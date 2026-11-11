@@ -8,4 +8,4 @@
 - Not tested: whether the deny rule in `.claude/settings.json` blocks the read by itself
   (not tried, so that a real key would not appear in the chat if the block failed)
 
-File written by Claude Code at my request; I checked it: [ ]
+File written by Claude Code at my request; I checked it: [x]
