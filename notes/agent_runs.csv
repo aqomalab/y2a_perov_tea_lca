@@ -1,0 +1,2 @@
+date,task,model,prompt_or_script_version,input_set,output_file,gate_results
+2026-11-09,check W1 reading DOIs exist in OpenAlex (works/doi:<DOI>),claude-opus-5-5,inline curl (no key),"10.1145/1273445.1273458; 10.1021/es101316v; 10.1038/s41893-026-01844-5",none (chat only),3 of 3 found in OpenAlex; all oa_status closed
