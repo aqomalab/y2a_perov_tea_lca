@@ -1,8 +1,10 @@
 # Planned changes for prompt v2
 
-These are decisions the student makes while checking the v1 output by hand. All of them are applied together when
-v2 is built. Until then, v1 (`prompt_extract_v1.md`, `fields.csv` and `units.csv`) stays exactly as it was when the
-agent ran, so the v1 run can always be checked again.
+These are decisions the student makes while checking the v1 output by hand. v1 is saved in commit 53339cc:
+`prompt_extract_v1.md`, plus `fields.csv` and `units.csv` as they were when the agent ran. So the v1 run can always
+be checked again (for example `git show 53339cc:pilot/agent/fields.csv`). Since that commit, `fields.csv` and
+`units.csv` are the v2 draft: each decision below goes into them when it is made. v2 is frozen when it first runs
+on a paper.
 
 ## 1. Add `maintenance` to the cost items list (2026-11-30)
 
@@ -25,4 +27,4 @@ agent ran, so the v1 run can always be checked again.
   rule gap.
 - **Still open:** Havid: should `maintenance` be added to CLAUDE.md A8 as well? Only Havid changes CLAUDE.md. A12
   step 2 (the factory-gate list) and the A14 cost model would then need it too, or a rule that maps it to `overhead`.
-- **Status:** planned. It is not yet in `fields.csv`.
+- **Status:** in `fields.csv` (v2 draft) since 2026-11-30, with the definition above.

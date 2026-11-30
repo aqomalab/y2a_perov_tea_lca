@@ -11,7 +11,7 @@ factory_location,text,,Country of the costed factory as stated; not stated if ab
 production_volume,number,,Factory output per year (unit from units.csv); one row per unit printed
 currency,category,USD|EUR|AUD|CNY|other,Currency of the cost results
 cost_year,number,,"Price year of the costs, only if stated in words (for example ""in 2016 US dollars""); never inferred"
-cost_items_included,list,materials|utilities|labour|depreciation|overhead|margin|other,"Cost items inside the module cost; several allowed, separated by ""; """
+cost_items_included,list,materials|utilities|labour|depreciation|overhead|maintenance|margin|other,"Cost items inside the module cost; several allowed, separated by ""; "". maintenance = upkeep that is not wages, for example a maintenance rate or spare parts; wages of maintenance staff go under labour"
 efficiency_type,category,cell|module aperture|module total area|not stated,Which efficiency the study uses to turn cost per m2 into cost per W
 module_cost,number,,"Module manufacturing cost (factory gate) for one case. Not a price (MSP), not a system cost, not LCOE"
 efficiency,number,,Power conversion efficiency the study uses for cost per W or for its factory output; one row per use

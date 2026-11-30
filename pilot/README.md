@@ -28,8 +28,8 @@ The student's hand check of the 26 rows is in progress (7 rows checked so far). 
 |---|---|
 | `papers.csv` | The input papers: DOI, role (development or test), licence, source, sha256 |
 | `agent/prompt_extract_v1.md` | The agent's instructions (frozen once used; changes go into v2) |
-| `agent/fields.csv`, `agent/units.csv` | Fields to extract, allowed values and units, plausible ranges ([A]) |
-| `agent/v2_changes.md` | Changes planned for prompt v2, decided by the student during the hand check (applied all together, so v1 stays as it ran) |
+| `agent/fields.csv`, `agent/units.csv` | Fields to extract, allowed values and units, plausible ranges ([A]). Now the v2 draft; the v1 versions are in commit 53339cc |
+| `agent/v2_changes.md` | Changes for prompt v2, decided by the student during the hand check |
 | `tools/gates.py` | The three gates; writes `out/<id>_v1_gated.csv` |
 | `tools/pdftext.py`, `tools/pdf_to_text.swift` | PDF to text, one string per PDF page (macOS PDFKit) |
 | `tools/make_check_sheet.py` | Makes the student's checking sheet from a gated file |
@@ -83,6 +83,7 @@ python3 -I -m unittest discover -s pilot/tests -v
 |---|---|
 | 2026-11-29 | v1: fields, units, prompt v1, three gates, check sheet; first run on `chang2017a`. Gate 1 first failed on every row (Python could not check HTTPS certificates); fixed by loading the macOS certificate list, then re-run |
 | 2026-11-30 | Hand check in progress. Started `agent/v2_changes.md` (item 1: a `maintenance` cost item). Listed the open questions for Havid |
+| 2026-11-30 | The student committed v1 (53339cc). v2 draft started: `maintenance` added to `cost_items_included` in `fields.csv` |
 
 ## AI use
 
