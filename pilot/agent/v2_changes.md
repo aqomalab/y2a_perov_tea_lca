@@ -28,3 +28,15 @@ on a paper.
 - **Still open:** Havid: should `maintenance` be added to CLAUDE.md A8 as well? Only Havid changes CLAUDE.md. A12
   step 2 (the factory-gate list) and the A14 cost model would then need it too, or a rule that maps it to `overhead`.
 - **Status:** in `fields.csv` (v2 draft) since 2026-11-30, with the definition above.
+
+## 2. The quote must name the value (2026-11-30)
+
+- **Change:** add a rule to the v2 prompt: the quote must contain the value itself (the number, or the category
+  word such as "Silver"). If several places support a value, quote the one that names it most directly, for example
+  a table row, rather than a sentence that only implies it.
+- **Decided by:** the student, in chat, while checking row 7 of `eval/chang2017a_v1_check.csv`. Recorded by Claude.
+- **Why:** for Seq C's back contact (Ag), the agent quoted a sentence saying Seq C builds on Seq B; it does not name
+  silver. The student found that the figures name silver. The most direct quotable place is the Table 4 row
+  "Evaporation of Silver contact" (PDF p. 10), whose X marks show which sequences use it; this row is in the PDF
+  text, so the quote gate can check it.
+- **Status:** planned for the v2 prompt (the prompt file is not written yet).

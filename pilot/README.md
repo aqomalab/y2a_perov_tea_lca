@@ -6,7 +6,7 @@ extracts cost numbers; code gates check every row; the student checks every row 
 how accurate the agent is.
 
 **Status, 2026-11-30.** Prompt v1 has run on `chang2017a` (the development paper). All gates work.
-The student's hand check of the 26 rows is in progress (7 rows checked so far). Decisions for v2 are collected in
+The student's hand check of the 26 rows is done: 26 correct, 1 rule gap (`eval/accuracy_v1.csv`). Decisions for v2 are collected in
 `agent/v2_changes.md`. Nothing here is a result yet (CLAUDE.md 1.4.1).
 
 ## How it works
@@ -33,6 +33,8 @@ The student's hand check of the 26 rows is in progress (7 rows checked so far). 
 | `tools/gates.py` | The three gates; writes `out/<id>_v1_gated.csv` |
 | `tools/pdftext.py`, `tools/pdf_to_text.swift` | PDF to text, one string per PDF page (macOS PDFKit) |
 | `tools/make_check_sheet.py` | Makes the student's checking sheet from a gated file |
+| `tools/evaluate.py` | Counts the student's verdicts: accuracy per field and per evidence type, rule gaps, errors the gates caught; writes `eval/accuracy_<version>.csv` |
+| `tests/test_evaluate.py` | 7 tests of the evaluation, on a made-up sheet counted by hand |
 | `tests/test_gates.py` | 22 tests of the gates, with made-up rows (no internet needed) |
 | `out/` | Agent outputs (never edited after the gates run) and gated files |
 | `eval/` | The student's checking sheets |
@@ -45,6 +47,7 @@ The student's hand check of the 26 rows is in progress (7 rows checked so far). 
 python3 -I pilot/tools/pdftext.py pilot/fulltext/<study_id>.pdf
 python3 -I pilot/tools/gates.py pilot/out/<study_id>_v1.csv
 python3 -I pilot/tools/make_check_sheet.py pilot/out/<study_id>_v1_gated.csv
+python3 -I pilot/tools/evaluate.py
 python3 -I -m unittest discover -s pilot/tests -v
 ```
 
@@ -84,6 +87,7 @@ python3 -I -m unittest discover -s pilot/tests -v
 | 2026-11-29 | v1: fields, units, prompt v1, three gates, check sheet; first run on `chang2017a`. Gate 1 first failed on every row (Python could not check HTTPS certificates); fixed by loading the macOS certificate list, then re-run |
 | 2026-11-30 | Hand check in progress. Started `agent/v2_changes.md` (item 1: a `maintenance` cost item). Listed the open questions for Havid |
 | 2026-11-30 | The student committed v1 (53339cc). v2 draft started: `maintenance` added to `cost_items_included` in `fields.csv` |
+| 2026-11-30 | Hand check of `chang2017a` v1 finished: 26 of 26 rows correct, 1 rule gap (development paper, not a fair test). Added `tools/evaluate.py` and its tests |
 
 ## AI use
 
