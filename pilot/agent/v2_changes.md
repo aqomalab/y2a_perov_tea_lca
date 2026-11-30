@@ -1,0 +1,28 @@
+# Planned changes for prompt v2
+
+These are decisions the student makes while checking the v1 output by hand. All of them are applied together when
+v2 is built. Until then, v1 (`prompt_extract_v1.md`, `fields.csv` and `units.csv`) stays exactly as it was when the
+agent ran, so the v1 run can always be checked again.
+
+## 1. Add `maintenance` to the cost items list (2026-11-30)
+
+- **Change:** add `maintenance` to the allowed values of `cost_items_included` in `fields.csv`, and define it in the
+  prompt.
+- **Decided by:** the student, in chat, while checking row 16 of `eval/chang2017a_v1_check.csv`. Recorded by Claude.
+- **Why:** Chang 2017 (10.1002/pip.2871) lists maintenance as a cost item (PDF p. 3, Section 2.1). The paper has
+  three kinds of maintenance cost, all on PDF p. 11:
+  - maintenance technician wages (USD 9.3 per hour, Table 5);
+  - a building and facility maintenance rate (4 % of capex per year, Table 5);
+  - spare parts (a % of each tool's capex per year, Table 6).
+
+  None of the seven options in CLAUDE.md A8 clearly fits maintenance, and A8 does not define its options.
+- **Definition (student, 2026-11-30):** `maintenance` is upkeep that is not wages, such as the maintenance rate and
+  the spare parts in Chang 2017. Wages of maintenance staff stay under `labour`, so `labour` means all wages and
+  nothing is counted twice. Claude suggested this; Figure 5a of the paper has a Labour bar but no maintenance bar
+  [A, the paper does not say where the wages go].
+- **How v1 is judged:** by the v1 rules the agent was given. In row 16 of the Chang check, the agent folded
+  maintenance into `overhead` because v1 had no `maintenance` option. The student judged this correct and noted the
+  rule gap.
+- **Still open:** Havid: should `maintenance` be added to CLAUDE.md A8 as well? Only Havid changes CLAUDE.md. A12
+  step 2 (the factory-gate list) and the A14 cost model would then need it too, or a rule that maps it to `overhead`.
+- **Status:** planned. It is not yet in `fields.csv`.

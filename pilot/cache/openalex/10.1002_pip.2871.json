@@ -1,0 +1,1463 @@
+{
+ "id": "https://openalex.org/W2589600251",
+ "doi": "https://doi.org/10.1002/pip.2871",
+ "title": "A manufacturing cost estimation method with uncertainty analysis and its application to perovskite on glass photovoltaic modules",
+ "display_name": "A manufacturing cost estimation method with uncertainty analysis and its application to perovskite on glass photovoltaic modules",
+ "alternate_titles": [],
+ "publication_year": 2017,
+ "publication_date": "2017-02-24",
+ "ids": {
+  "openalex": "https://openalex.org/W2589600251",
+  "doi": "https://doi.org/10.1002/pip.2871",
+  "mag": "2589600251"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/pip.2871",
+  "doi": "https://doi.org/10.1002/pip.2871",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1002/pip.2871",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S148178125",
+   "display_name": "Progress in Photovoltaics Research and Applications",
+   "issn_l": "1062-7995",
+   "issn": [
+    "1062-7995",
+    "1099-159X"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Progress in Photovoltaics: Research and Applications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2589600251"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://unsworks.unsw.edu.au/bitstreams/a78d60f4-fa61-4fb3-8f5b-c47b9b7e53e8/download",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5071046290",
+    "display_name": "Nathan L. Chang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2744-582X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2744-582X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nathan L. Chang",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060853707",
+    "display_name": "Anita W. Y. Ho-Baillie",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9849-4755",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9849-4755"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Anita Wing Yi Ho‐Baillie",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9849-4755",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5075618953",
+    "display_name": "Paul A. Basore",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8795-0225",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8795-0225"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Paul A. Basore",
+   "raw_affiliation_strings": [
+    "PV Specialist Services LLC, CA, 92075 Solana Beach, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "PV Specialist Services LLC, CA, 92075 Solana Beach, USA",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5082072597",
+    "display_name": "Trevor L. Young",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9792-6402",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9792-6402"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Trevor L. Young",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5108605675",
+    "display_name": "Rhett Evans",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Rhett Evans",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5028700411",
+    "display_name": "Renate J. Egan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8970-4703",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8970-4703"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Renate J. Egan",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, 2052 Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5060853707"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I31746571"
+ ],
+ "apc_list": {
+  "value": 5150,
+  "currency": "USD",
+  "value_usd": 5150
+ },
+ "apc_paid": null,
+ "fwci": 6.7477,
+ "has_fulltext": true,
+ "cited_by_count": 241,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97861114,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "25",
+  "issue": "5",
+  "first_page": "390",
+  "last_page": "405"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.5898000001907349,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.5898000001907349,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.25119999051094055,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T14306",
+   "display_name": "Technology Assessment and Management",
+   "score": 0.013299999758601189,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1405",
+    "display_name": "Management of Technology and Innovation"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/production-cost-estimation",
+   "display_name": "production cost estimation",
+   "score": 0.9190000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/uncertainty-analysis",
+   "display_name": "uncertainty analysis",
+   "score": 0.8500000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.8569999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/organic-inorganic-hybrid-perovskites",
+   "display_name": "organic-inorganic hybrid perovskites",
+   "score": 0.9369999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.8600000143051147
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.6420000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/module-lifetime",
+   "display_name": "module lifetime",
+   "score": 0.859000027179718
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-reduction",
+   "display_name": "cost reduction",
+   "score": 0.4819999933242798
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.8652336597442627
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.7634515762329102
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.7437179088592529
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.6778702139854431
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.5849995017051697
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5789171457290649
+  },
+  {
+   "id": "https://openalex.org/C206588197",
+   "wikidata": "https://www.wikidata.org/wiki/Q846574",
+   "display_name": "Reuse",
+   "level": 2,
+   "score": 0.5720715522766113
+  },
+  {
+   "id": "https://openalex.org/C206658404",
+   "wikidata": "https://www.wikidata.org/wiki/Q12725",
+   "display_name": "Electricity",
+   "level": 2,
+   "score": 0.5464568734169006
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.4931137263774872
+  },
+  {
+   "id": "https://openalex.org/C2778820799",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454688",
+   "display_name": "Cost reduction",
+   "level": 2,
+   "score": 0.47746801376342773
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.4681406617164612
+  },
+  {
+   "id": "https://openalex.org/C11644782",
+   "wikidata": "https://www.wikidata.org/wiki/Q15401790",
+   "display_name": "Cost efficiency",
+   "level": 2,
+   "score": 0.44473904371261597
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.38833075761795044
+  },
+  {
+   "id": "https://openalex.org/C200601418",
+   "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+   "display_name": "Reliability engineering",
+   "level": 1,
+   "score": 0.3526604175567627
+  },
+  {
+   "id": "https://openalex.org/C117671659",
+   "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+   "display_name": "Manufacturing engineering",
+   "level": 1,
+   "score": 0.333773136138916
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.2763204276561737
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.2759944200515747
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.2740340828895569
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.19761529564857483
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.1552445888519287
+  },
+  {
+   "id": "https://openalex.org/C78519656",
+   "wikidata": "https://www.wikidata.org/wiki/Q101333",
+   "display_name": "Mechanical engineering",
+   "level": 1,
+   "score": 0.15516895055770874
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.08013573288917542
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C548081761",
+   "wikidata": "https://www.wikidata.org/wiki/Q180388",
+   "display_name": "Waste management",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1002/pip.2871",
+   "doi": "https://doi.org/10.1002/pip.2871",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/pip.2871",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S148178125",
+    "display_name": "Progress in Photovoltaics Research and Applications",
+    "issn_l": "1062-7995",
+    "issn": [
+     "1062-7995",
+     "1099-159X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Progress in Photovoltaics: Research and Applications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:unsworks.library.unsw.edu.au:1959.4/unsworks_48298",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/1959.4/unsworks_48298",
+   "pdf_url": "https://unsworks.unsw.edu.au/bitstreams/a78d60f4-fa61-4fb3-8f5b-c47b9b7e53e8/download",
+   "source": {
+    "id": "https://openalex.org/S4306401737",
+    "display_name": "UNSWorks (University of New South Wales, Sydney, Australia)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I40053085",
+    "host_organization_name": "Australian Defence Force Academy",
+    "host_organization_lineage": [
+     "https://openalex.org/I40053085"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Progress in Photovoltaics Research and Applications, 25, 5, 390-405",
+   "raw_type": "http://purl.org/coar/resource_type/c_6501"
+  },
+  {
+   "id": "pmh:oai:unsworks.unsw.edu.au:1959.4/unsworks_48298",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://handle.unsw.edu.au/1959.4/unsworks_48298",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4377196481",
+    "display_name": "UNSWorks (UNSW Sydney)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I31746571",
+    "host_organization_name": "UNSW Sydney",
+    "host_organization_lineage": [
+     "https://openalex.org/I31746571"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "text"
+  },
+  {
+   "id": "mag:2744907208",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://jglobal.jst.go.jp/public/20090422/201702270128347774",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S148178125",
+    "display_name": "Progress in Photovoltaics Research and Applications",
+    "issn_l": "1062-7995",
+    "issn": [
+     "1062-7995",
+     "1099-159X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Progress in Photovoltaics Research and Applications",
+   "raw_type": null
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:unsworks.library.unsw.edu.au:1959.4/unsworks_48298",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "http://hdl.handle.net/1959.4/unsworks_48298",
+  "pdf_url": "https://unsworks.unsw.edu.au/bitstreams/a78d60f4-fa61-4fb3-8f5b-c47b9b7e53e8/download",
+  "source": {
+   "id": "https://openalex.org/S4306401737",
+   "display_name": "UNSWorks (University of New South Wales, Sydney, Australia)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I40053085",
+   "host_organization_name": "Australian Defence Force Academy",
+   "host_organization_lineage": [
+    "https://openalex.org/I40053085"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "cc-by-nc-nd",
+  "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": "Progress in Photovoltaics Research and Applications, 25, 5, 390-405",
+  "raw_type": "http://purl.org/coar/resource_type/c_6501"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693
+  },
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 0.5378999710083008
+  },
+  {
+   "display_name": "Climate action",
+   "id": "https://metadata.un.org/sdg/13",
+   "score": 0.46149998903274536
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320313207",
+   "display_name": "Australian Centre for Advanced Photovoltaics",
+   "ror": "https://ror.org/04ayaw261"
+  },
+  {
+   "id": "https://openalex.org/F4320315885",
+   "display_name": "Australian Government",
+   "ror": "https://ror.org/0314h5y94"
+  },
+  {
+   "id": "https://openalex.org/F4320320965",
+   "display_name": "University of New South Wales",
+   "ror": "https://ror.org/03r8z3t63"
+  },
+  {
+   "id": "https://openalex.org/F4320320971",
+   "display_name": "Monash University",
+   "ror": "https://ror.org/02bfwt286"
+  },
+  {
+   "id": "https://openalex.org/F4320323119",
+   "display_name": "Australian Renewable Energy Agency",
+   "ror": "https://ror.org/005rhrm66"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2589600251.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2589600251.grobid-xml"
+ },
+ "referenced_works_count": 32,
+ "referenced_works": [
+  "https://openalex.org/W1501611312",
+  "https://openalex.org/W1569922368",
+  "https://openalex.org/W1859962276",
+  "https://openalex.org/W1875043390",
+  "https://openalex.org/W1988740444",
+  "https://openalex.org/W1998211376",
+  "https://openalex.org/W1999717631",
+  "https://openalex.org/W1999821092",
+  "https://openalex.org/W2000841204",
+  "https://openalex.org/W2006065218",
+  "https://openalex.org/W2009244270",
+  "https://openalex.org/W2027512843",
+  "https://openalex.org/W2030625649",
+  "https://openalex.org/W2035869425",
+  "https://openalex.org/W2064195144",
+  "https://openalex.org/W2076208415",
+  "https://openalex.org/W2082464615",
+  "https://openalex.org/W2114118829",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2136672396",
+  "https://openalex.org/W2146346282",
+  "https://openalex.org/W2167498985",
+  "https://openalex.org/W2169328609",
+  "https://openalex.org/W2170342251",
+  "https://openalex.org/W2211211873",
+  "https://openalex.org/W2341739539",
+  "https://openalex.org/W2347124623",
+  "https://openalex.org/W2465206327",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W4231546715",
+  "https://openalex.org/W4244473545",
+  "https://openalex.org/W4248892587"
+ ],
+ "related_works": [
+  "https://openalex.org/W2612054764",
+  "https://openalex.org/W2413772524",
+  "https://openalex.org/W2902041312",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W6946049996",
+  "https://openalex.org/W3210340569",
+  "https://openalex.org/W4411593047",
+  "https://openalex.org/W4210611549"
+ ],
+ "abstract_inverted_index": {
+  "Manufacturing": [
+   0
+  ],
+  "cost": [
+   1,
+   24,
+   34,
+   51,
+   66,
+   99,
+   122,
+   163,
+   196
+  ],
+  "analysis": [
+   2,
+   58,
+   157
+  ],
+  "is": [
+   3,
+   36,
+   96
+  ],
+  "becoming": [
+   4
+  ],
+  "an": [
+   5,
+   41,
+   56
+  ],
+  "increasingly": [
+   6
+  ],
+  "important": [
+   7
+  ],
+  "tool": [
+   8
+  ],
+  "in": [
+   9,
+   134
+  ],
+  "the": [
+   10,
+   49,
+   62,
+   70,
+   77,
+   162,
+   165,
+   192
+  ],
+  "photovoltaics": [
+   11
+  ],
+  "industry": [
+   12
+  ],
+  "to": [
+   13,
+   31,
+   72,
+   98,
+   104,
+   173,
+   190
+  ],
+  "identify": [
+   14
+  ],
+  "research": [
+   15
+  ],
+  "areas": [
+   16
+  ],
+  "that": [
+   17,
+   35,
+   59,
+   89,
+   127,
+   159
+  ],
+  "need": [
+   18
+  ],
+  "attention": [
+   19
+  ],
+  "and": [
+   20,
+   111,
+   148,
+   168,
+   182
+  ],
+  "enable": [
+   21
+  ],
+  "progress": [
+   22
+  ],
+  "towards": [
+   23
+  ],
+  "reduction": [
+   25
+  ],
+  "targets.": [
+   26,
+   199
+  ],
+  "We": [
+   27,
+   68
+  ],
+  "describe": [
+   28
+  ],
+  "a": [
+   29,
+   116,
+   141,
+   175
+  ],
+  "method": [
+   30
+  ],
+  "estimate": [
+   32,
+   52
+  ],
+  "manufacturing": [
+   33,
+   50
+  ],
+  "suitable": [
+   37
+  ],
+  "for": [
+   38,
+   64,
+   76
+  ],
+  "use": [
+   39
+  ],
+  "during": [
+   40
+  ],
+  "early": [
+   42
+  ],
+  "stage": [
+   43
+  ],
+  "of": [
+   44,
+   80,
+   123,
+   146,
+   150,
+   164,
+   180,
+   184,
+   197
+  ],
+  "technology": [
+   45,
+   130
+  ],
+  "development,": [
+   46
+  ],
+  "delivering": [
+   47
+  ],
+  "both": [
+   48
+  ],
+  "as": [
+   53,
+   55
+  ],
+  "well": [
+   54
+  ],
+  "uncertainty": [
+   57
+  ],
+  "quickly": [
+   60
+  ],
+  "highlights": [
+   61
+  ],
+  "opportunities": [
+   63
+  ],
+  "greatest": [
+   65
+  ],
+  "improvement.": [
+   67
+  ],
+  "apply": [
+   69
+  ],
+  "technique": [
+   71
+  ],
+  "three": [
+   73
+  ],
+  "process": [
+   74,
+   87
+  ],
+  "sequences": [
+   75,
+   95
+  ],
+  "large‐scale": [
+   78
+  ],
+  "production": [
+   79
+  ],
+  "organic‐inorganic": [
+   81
+  ],
+  "hybrid": [
+   82
+  ],
+  "perovskite": [
+   83,
+   93,
+   129
+  ],
+  "photovoltaic": [
+   84,
+   138
+  ],
+  "modules.": [
+   85
+  ],
+  "A": [
+   86,
+   120
+  ],
+  "sequence": [
+   88
+  ],
+  "combines": [
+   90
+  ],
+  "two": [
+   91
+  ],
+  "demonstrated": [
+   92
+  ],
+  "module": [
+   94,
+   142,
+   176
+  ],
+  "estimated": [
+   97
+  ],
+  "$107/m2": [
+   100
+  ],
+  "(uncertainty": [
+   101
+  ],
+  "range": [
+   102
+  ],
+  "$87": [
+   103
+  ],
+  "140/m2),": [
+   105
+  ],
+  "comparable": [
+   106
+  ],
+  "with": [
+   107,
+   136
+  ],
+  "commercial": [
+   108
+  ],
+  "crystalline": [
+   109
+  ],
+  "silicon": [
+   110
+  ],
+  "cadmium": [
+   112
+  ],
+  "telluride": [
+   113
+  ],
+  "technologies": [
+   114,
+   139
+  ],
+  "(on": [
+   115
+  ],
+  "US": [
+   117
+  ],
+  "$/m2": [
+   118
+  ],
+  "basis).": [
+   119
+  ],
+  "levelized": [
+   121,
+   195
+  ],
+  "electricity": [
+   124,
+   198
+  ],
+  "calculation": [
+   125
+  ],
+  "shows": [
+   126,
+   158
+  ],
+  "this": [
+   128
+  ],
+  "would": [
+   131,
+   187
+  ],
+  "be": [
+   132,
+   154,
+   188
+  ],
+  "competitive": [
+   133
+  ],
+  "2015": [
+   135
+  ],
+  "incumbent": [
+   137
+  ],
+  "if": [
+   140,
+   161
+  ],
+  "power": [
+   143,
+   177
+  ],
+  "conversion": [
+   144,
+   178
+  ],
+  "efficiency": [
+   145,
+   179
+  ],
+  "18%": [
+   147,
+   181
+  ],
+  "lifetime": [
+   149,
+   183
+  ],
+  "20": [
+   151,
+   185
+  ],
+  "years": [
+   152,
+   186
+  ],
+  "can": [
+   153
+  ],
+  "achieved.": [
+   155
+  ],
+  "Further": [
+   156
+  ],
+  "even": [
+   160
+  ],
+  "active": [
+   166
+  ],
+  "layers": [
+   167
+  ],
+  "rear": [
+   169
+  ],
+  "electrode": [
+   170
+  ],
+  "were": [
+   171
+  ],
+  "reduced": [
+   172
+  ],
+  "zero,": [
+   174
+  ],
+  "required": [
+   189
+  ],
+  "meet": [
+   191
+  ],
+  "2020": [
+   193
+  ],
+  "SunShot": [
+   194
+  ],
+  "Copyright": [
+   200
+  ],
+  "©": [
+   201
+  ],
+  "2017": [
+   202
+  ],
+  "John": [
+   203
+  ],
+  "Wiley": [
+   204
+  ],
+  "&": [
+   205
+  ],
+  "Sons,": [
+   206
+  ],
+  "Ltd.": [
+   207
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2589600251",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 18
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 29
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 29
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 36
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 30
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 25
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 34
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 13
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2017-03-03T00:00:00"
+}

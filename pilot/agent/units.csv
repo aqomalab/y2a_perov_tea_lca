@@ -1,0 +1,15 @@
+field,unit,min,max,label,note
+module_cost,USD/m2,1,2000,[A],Loose bounds to catch unit slips (for example per cm2 read as per m2); not a judgement of the study. Student and Havid to confirm
+module_cost,USD/W,0.01,10,[A],
+module_cost,USD/Wp,0.01,10,[A],Wp is treated as W at standard test conditions
+module_cost,EUR/m2,1,2000,[A],
+module_cost,EUR/W,0.01,10,[A],
+module_cost,AUD/m2,1,3000,[A],
+module_cost,AUD/W,0.01,15,[A],
+module_cost,CNY/m2,5,15000,[A],
+module_cost,CNY/W,0.05,70,[A],
+efficiency,%,1,40,[A],Cell or module power conversion efficiency
+production_volume,MW/yr,0.001,100000,[A],
+production_volume,GW/yr,0.000001,100,[A],
+production_volume,m2/yr,1,1000000000,[A],
+cost_year,year,1990,2026,[A],

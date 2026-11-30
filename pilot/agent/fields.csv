@@ -1,0 +1,17 @@
+field,kind,allowed_values,definition
+study_type,category,TEA|LCA|both,"What the study assesses: manufacturing cost (TEA), environmental impact (LCA) or both"
+device,category,single junction|perovskite-silicon tandem|all-perovskite tandem|other,Device type of the module that is costed
+architecture,category,n-i-p|p-i-n|carbon-based|other|not stated,"Layer order of the cell. If the paper only gives the layer stack, evidence = inferred"
+deposition,category,spin|blade|slot-die|inkjet|spray|vapour|mixed|not stated,"Method used to deposit the perovskite absorber; mixed if more than one method (name them in note)"
+back_contact,category,Au|Ag|Cu|Al|carbon|MoOx/Al|other|not stated,Rear electrode material; one row per case if the cases differ
+tco,category,ITO|FTO|other|none|not stated,Transparent conducting oxide on the front of the module
+substrate,category,glass|flexible|other,Substrate or superstrate of the module
+scale,category,lab|pilot|factory|not stated,Production scale that the cost refers to
+factory_location,text,,Country of the costed factory as stated; not stated if absent
+production_volume,number,,Factory output per year (unit from units.csv); one row per unit printed
+currency,category,USD|EUR|AUD|CNY|other,Currency of the cost results
+cost_year,number,,"Price year of the costs, only if stated in words (for example ""in 2016 US dollars""); never inferred"
+cost_items_included,list,materials|utilities|labour|depreciation|overhead|margin|other,"Cost items inside the module cost; several allowed, separated by ""; """
+efficiency_type,category,cell|module aperture|module total area|not stated,Which efficiency the study uses to turn cost per m2 into cost per W
+module_cost,number,,"Module manufacturing cost (factory gate) for one case. Not a price (MSP), not a system cost, not LCOE"
+efficiency,number,,Power conversion efficiency the study uses for cost per W or for its factory output; one row per use

@@ -1,2 +1,8 @@
 .env
 .DS_Store
+
+# Competition pilot: paper full texts and their text extracts are not committed (copyright); sha256 is in pilot/papers.csv
+pilot/fulltext/
+# compiled helper binary (rebuilt from pilot/tools/pdf_to_text.swift)
+pilot/tools/bin/
+__pycache__/
