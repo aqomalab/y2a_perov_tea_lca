@@ -42,6 +42,10 @@ The student's hand check of the 26 rows is done: 26 correct, 1 rule gap (`eval/a
 | `tools/make_screen_check_page.py` | Builds the blind check page (one record at a time, Y/N/U, Export CSV) |
 | `tools/screen_agreement.py` | Agent vs student on the sample: agreement and Cohen's kappa, 3 and 2 classes |
 | `tools/make_download_order.py` | Seeded, stratified download order of the records that passed screening; `tests/test_download_order.py` (4 tests) |
+| `agent/prompt_fulltext_v1.md` | The agent's full-text eligibility instructions: include or a reason code, a quote with its PDF page, and the cost evidence |
+| `tools/fulltext_gates.py` | Full-text gates (code fits decision; every quote on the page named; include has 1 to 3 cost quotes with numbers; allowed field values); writes `fulltext_screening/fulltext_<version>.csv`; `tests/test_fulltext_gates.py` (6 tests) |
+| `tools/make_fulltext_check_page.py` | Builds the student's check page for the full-text decisions (links open the PDF on the quoted page; not blind) |
+| `tools/fulltext_eval.py` | Agent vs student on the full-text check: decision accuracy and field accuracy; writes `eval/fulltext_eval_v1.csv`; `tests/test_fulltext_eval.py` (2 tests) |
 | `tests/test_screen_agreement.py` | 5 tests of kappa on hand-counted examples |
 | `tests/test_screen_gates.py` | 6 tests of the screening quote gate |
 | `tests/test_evaluate.py` | 7 tests of the evaluation, on a made-up sheet counted by hand |
@@ -100,6 +104,15 @@ is left out because prompt v1 was written on it. The student downloads in this o
 30 to 40 papers pass the full-text check. A paper that cannot be obtained is E6 and the next one takes its place;
 no other skipping.
 
+**Full texts 1 to 10** (2026-12-06): all 10 obtained (no E6), recorded in `papers.csv`. The agent's full-text
+check (`prompt_fulltext_v1`): include 9, unclear 1 (`zhang2024a`); all gates pass
+(`fulltext_screening/fulltext_v1.csv`). Student check of all 10 (2026-12-07, not blind; export
+`fulltext_check_v1.csv`, two final codes settled in chat in `fulltext_check_v1_fixes.csv`): decision right 9 of 10
+(`zhang2024a` UNC -> E2), agent includes confirmed 9 of 9; fields on the 9 includes: device 9/9, scale 8/9
+(`dauskardt2026a` factory -> pilot), cost basis 9/9 (`liu2025a` settled in chat: per W) (`eval/fulltext_eval_v1.csv`).
+Rule gaps for prompt v2: no capacity boundary between pilot and factory (100 MW case); no rule for the cost basis
+when both per W and per m2 appear (proposed: the unit of the total manufacturing cost).
+
 ## Open questions for Havid
 
 | # | Question | Why it matters |
@@ -114,6 +127,7 @@ no other skipping.
 | 8 | How should judges use the agent? It runs only on a Mac through Claude Code (Team plan) | The handbook asks for a working prototype with access details; option: GitHub link plus a demo video, and a live demo at the final |
 | 9 | Is it fine that the plan's weeks (G1 at W8) slip while the competition comes first? | The student put the competition first on 2026-11-29 |
 | 10 | Does the pilot need the PhD student's second check, or is the student's sample check enough for the competition? | CLAUDE.md 3.9 |
+| 11 | Where is the boundary between pilot and factory scale (for example 100 MW per year), or do we follow the authors' own words? | Prompt v1 has no rule; `dauskardt2026a` (100 MW facility, called a pilot line in Fig. 1) was the one field error; needed for harmonisation step 5 |
 
 ### Answers from Havid (meeting 2026-12-01, as reported by the student)
 

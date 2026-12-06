@@ -1,0 +1,29 @@
+{
+ "study_id": "bhati2025b",
+ "record_id": "R0012",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "A bottom-up cost of ownership (COO) methodology was used to estimate the cost of manufacturing the PST [5].",
+ "page": 1,
+ "note": "Own cost-of-ownership model of four perovskite-silicon tandem designs (2T and 4T) at a 1 GW factory in China, with a Switzerland case; a short 3-page PVSC conference paper, but a full paper with methods and results, so not E8. Not E5 with bhati2025a: same first author but different devices (tandem vs single junction) and different cost numbers; bhati2025a is the fuller paper overall.",
+ "cost_evidence": [
+  {
+   "quote": "For all the tandem modules analyzed, the costs are lying between 106.02 $/m2 and 113.02 $/m2.",
+   "page": 2,
+   "what": "total tandem module manufacturing cost range over the four designs, USD per m2, factory in China"
+  },
+  {
+   "quote": "The perovskite manufacturing costs are between 32.56 $/m2 and 35.21 $/m2 for the 2T configuration",
+   "page": 2,
+   "what": "perovskite subcell manufacturing cost range, USD per m2, 2T configuration"
+  },
+  {
+   "quote": "A 0.326 0.338 0.411 0.426",
+   "page": 3,
+   "what": "Table 2 row for cell design A: manufacturing cost 0.326 (2T) and 0.338 (4T) USD per Wp; MSP 0.411 and 0.426 USD per Wp, China"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "perovskite-silicon tandem"
+}

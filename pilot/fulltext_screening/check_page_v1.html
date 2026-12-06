@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full-text check v1</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+select { font:inherit; padding:6px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+#fix { display:none; margin:8px 0; gap:10px; flex-wrap:wrap; align-items:center; }
+#fix.show { display:flex; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Full-text check &middot; prompt v1</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <button id="btn-criteria">Criteria 标准</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>Include 纳入（INC）</h2>
+<p>论文<b>自己算出</b>了钙钛矿电池或组件的<b>制造成本数字</b>，带单位（例如 $/m2、$/W），可以是成本模型、材料和工艺成本、
+最低可持续价格等。单结或含钙钛矿的叠层都算。</p>
+<h2>Exclude 排除</h2>
+<ul>
+<li><b>E1</b> 不是钙钛矿光伏</li>
+<li><b>E2</b> 是钙钛矿光伏，但没有自己算的制造成本数字（只说 low cost、只有 LCA、器件或材料研究）</li>
+<li><b>E3</b> 综述，只汇总别人的成本</li>
+<li><b>E4</b> 只有 LCOE、系统或项目成本，组件成本引用别人的</li>
+<li><b>E5</b> 和另一篇是同一套成本数据（保留更完整的那篇）</li>
+<li><b>E8</b> 不是论文</li>
+</ul>
+<p class="warn">我们算的是<b>出厂成本</b>，不是 LCOE。LCOE 论文只有自己建了组件成本模型才纳入。<br>
+UNC（待定）= agent 判断不了，由你决定。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <p><a id="pdf" target="_blank">打开 PDF（第 1 页）</a></p>
+    <div class="box"><b>Agent 的判断</b><span id="decision"></span></div>
+    <div class="box"><b>理由和引用</b><span id="why"></span></div>
+    <div class="box"><b>成本证据（点页码打开 PDF 那一页）</b><span id="evidence"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>Agent 的判断对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="choices">
+      <button class="y" data-v="correct">Y &middot; 对 correct</button>
+      <button class="n" data-v="wrong">N &middot; 错 wrong</button>
+    </div>
+    <div id="fix">正确的应该是：
+      <select id="final">
+        <option value="">选择</option>
+        <option>INC</option><option>E1</option><option>E2</option><option>E3</option>
+        <option>E4</option><option>E5</option><option>E8</option>
+      </select>
+    </div>
+    <textarea id="note" placeholder="Why (optional) 理由（可不填；判错时请写）"></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>N</kbd> wrong &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move.
+  Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"study_id": "bhati2025a", "record_id": "R0019", "decision": "include", "reason_code": "INC", "quote": "Here, a bottom-up techno-economic model was developed to analyze the impacts of various decision variables including the materials and fabrication techniques.", "page": "1", "note": "Own bottom-up cost model of single-junction perovskite modules; Monte Carlo over material and process alternatives at 10 MW to 5 GW per year (Switzerland), module efficiency 20 %; also MSP and LCOE. Not E5 with bhati2025b: same group but different devices (single junction vs perovskite-silicon tandem), different method details and different numbers, so each is judged on its own.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.renene.2025.123752", "short_title": "Bhati et al. 2025: TEA framework at various manufacturing capacities", "pdf": "../fulltext/bhati2025a.pdf", "cost_evidence": [{"quote": "100 67.69 96.56 100.46 143.48 301.02 395.97", "page": 6, "what": "Table 4 row at 100 MW: manufacturing cost (MC) 10th percentile 67.69, median 100.46, 90th percentile 301.02 USD per m2 (MSP 96.56, 143.48, 395.97 USD per m2)"}, {"quote": "1000 39.07 52.94 63.01 83.53 272.87 336.67", "page": 6, "what": "Table 4 row at 1000 MW: MC 10th percentile 39.07, median 63.01, 90th percentile 272.87 USD per m2 (MSP 52.94, 83.53, 336.67 USD per m2)"}, {"quote": "5000 30.76 42.10 51.58 68.12 263.40 324.32", "page": 6, "what": "Table 4 row at 5000 MW: MC 10th percentile 30.76, median 51.58, 90th percentile 263.40 USD per m2 (MSP 42.10, 68.12, 324.32 USD per m2)"}]}, {"study_id": "bhati2025b", "record_id": "R0012", "decision": "include", "reason_code": "INC", "quote": "A bottom-up cost of ownership (COO) methodology was used to estimate the cost of manufacturing the PST [5].", "page": "1", "note": "Own cost-of-ownership model of four perovskite-silicon tandem designs (2T and 4T) at a 1 GW factory in China, with a Switzerland case; a short 3-page PVSC conference paper, but a full paper with methods and results, so not E8. Not E5 with bhati2025a: same first author but different devices (tandem vs single junction) and different cost numbers; bhati2025a is the fuller paper overall.", "cost_basis": "per m2", "scale": "factory", "device": "perovskite-silicon tandem", "gate_notes": "", "doi": "10.1109/pvsc59419.2025.11132939", "short_title": "Bhati et al. 2025: TEA of perovskite-tandem solar modules (PVSC)", "pdf": "../fulltext/R0012.pdf", "cost_evidence": [{"quote": "For all the tandem modules analyzed, the costs are lying between 106.02 $/m2 and 113.02 $/m2.", "page": 2, "what": "total tandem module manufacturing cost range over the four designs, USD per m2, factory in China"}, {"quote": "The perovskite manufacturing costs are between 32.56 $/m2 and 35.21 $/m2 for the 2T configuration", "page": 2, "what": "perovskite subcell manufacturing cost range, USD per m2, 2T configuration"}, {"quote": "A 0.326 0.338 0.411 0.426", "page": 3, "what": "Table 2 row for cell design A: manufacturing cost 0.326 (2T) and 0.338 (4T) USD per Wp; MSP 0.411 and 0.426 USD per Wp, China"}]}, {"study_id": "chang2017b", "record_id": "R0031", "decision": "include", "reason_code": "INC", "quote": "In this work, we use the costing method described in detail in pre-\nvious work [4]. This method calculates the cost of each process step", "page": "3", "note": "Own bottom-up Monte Carlo cost model of three demonstrated and two optimised roll-to-roll perovskite sequences on flexible PET, factory of 830,000 m2 per year (100 MW at 12% efficiency) in China. Per W costs are only in the supplementary Fig. S2, which is not in the file.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.solmat.2017.08.038", "short_title": "Chang et al. 2017: manufacturing cost of roll-to-roll perovskite cell processes", "pdf": "../fulltext/R0031.pdf", "cost_evidence": [{"quote": "Median, high and low values of Total Module Cost in US$/m2 for each Sequence.\nTechnology 10th Percentile Median 90th Percentile\nSeq A 52 65 82", "page": 6, "what": "total module manufacturing cost, USD per m2, Sequence A: P10 52, median 65, P90 82 (Table 4 also lists Seq B to E)"}, {"quote": "Technology 10th Percentile Median 90th Percentile\nSeq A 52 65 82\nSeq B 47 60 81\nSeq C 57 74 102\nSeq D 43 53 67\nSeq E 30 37 48", "page": 6, "what": "total module manufacturing cost, USD per m2, all five sequences A to E; optimised Sequence E median 37 (P10 30, P90 48)"}, {"quote": "Active/Solvent/Device 7 31 2 6 <1 52\nEncapsulation and Module 5 21 2 2 16 21\nEstimate Additional 10 10\nOther costs\nDepreciation 4 18 3 7 4 9\nLabour 5 2 4 6 2 7\nOther Opex 6 11 8 8 2 7\nTotal Cost 35 96 40 51 32 101", "page": 8, "what": "cost breakdown in USD per m2 for Sequence E (first column; total 35, sum of medians) compared with other studies (Table 5)"}]}, {"study_id": "dauskardt2026a", "record_id": "R0261", "decision": "include", "reason_code": "INC", "quote": "For each process, capital equipment costs, size, and utility requirements are received from direct vendor quotes and scaled up to match the exact tool demand of the modeled production throughput and web width.", "page": "83", "note": "DOE final technical report (Section 7.7) with the authors' own bottom-up module manufacturing cost model (materials, labor, utilities, maintenance, equipment/facilities) for open-air and conventional single-junction perovskite modules at a 100 MW facility, with scale curves from 100 kW to 10 GW. It also computes LCOE with NREL SAM, but the module cost is its own, so not E4; it is a full report, not E8. Assumed module efficiency is 19% (open-air) and 27% (conventional, p. 82) but 19.5% and 26.7% on p. 87: the student should check which applies to the $/W values.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.2172/3377855", "short_title": "Dauskardt (PI) 2026: open-air manufacturing of large-area perovskite cells, DOE final technical report", "pdf": "../fulltext/R0261.pdf", "cost_evidence": [{"quote": "For the 100 MW production facilities modeled in this study, resulting module costs for the open-air and conventional models are $41.91 and $76.12 per square meter, respectively", "page": 83, "what": "total module manufacturing cost, USD per m2, open-air (41.91) and conventional (76.12) models, 100 MW facility (Fig. 82)"}, {"quote": "The module manufacturing cost of energy for the open-air assembly is centered at $0.26/WDC.", "page": 86, "what": "module manufacturing cost, USD per W DC, open-air model (baseline of the sensitivity analysis)"}, {"quote": "The conventional perovskite manufacturing model is centered at $0.33/WDC.", "page": 86, "what": "module manufacturing cost, USD per W DC, conventional model (baseline of the sensitivity analysis)"}]}, {"study_id": "gao2026a", "record_id": "R0195", "decision": "include", "reason_code": "INC", "quote": "This model is based on a stable GW-scale mass-production scenario, assuming a module manufacturing yield of 98%.", "page": "4", "note": "Own cost model of a single-junction perovskite module on a 1 GW line (20 % efficiency) with a cost breakdown in CNY per W; also a parallel-connected perovskite-silicon tandem cost (surveyed TOPCon module cost plus own perovskite top-cell increment), plant construction cost and LCOE. Cost is in CNY; model inputs come partly from industry data and the details are in the SI, which is not in the file. Device field set to single junction; the tandem is also costed. E4 does not apply because the module cost is built by the authors.", "cost_basis": "per W", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1088/2752-5724/ae6465", "short_title": "Gao et al. 2026: cost-performance of perovskite and perovskite/silicon tandem PV", "pdf": "../fulltext/R0195.pdf", "cost_evidence": [{"quote": "Based on the modeling data for a 1 GW production line with a module conversion efficiency of 20%, the aver-age manufacturing cost is projected to be approximately 0.657 CNY/W", "page": 4, "what": "average manufacturing cost of a single-junction perovskite module, CNY per W, 1 GW line, 20 % efficiency"}, {"quote": "Other costs 0.0792 12.05 12.05 Total 0.657 100", "page": 5, "what": "Table 1: other costs (equipment depreciation and maintenance) 0.0792 CNY per W and total 0.657 CNY per W, single-junction module, 1 GW"}, {"quote": "the total module manufacturing cost is estimated at approximately 0.917 CNY/W, with the perovskite top cell contributing about 0.147 CNY/W in material costs.", "page": 7, "what": "parallel-connected perovskite-silicon tandem module manufacturing cost (2027 projection, over 27 % efficiency), CNY per W; perovskite top-cell material cost 0.147 CNY per W"}]}, {"study_id": "liu2025a", "record_id": "R0079", "decision": "include", "reason_code": "INC", "quote": "Here, we estimated the cost of PSMs as well as LCOE based on 100 MW ­year−1 manufacturing capacity.", "page": "3", "note": "Own bottom-up manufacturing cost (materials, capital, electricity, labour, land rent, maintenance) for an inverted perovskite module on a 100 MW per year line in China, 15 % efficiency and 50 % yield; also computes LCOE from it. Cost year and currency year not stated beyond 2024.", "cost_basis": "per W", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1007/s40820-025-01744-x", "short_title": "Liu et al. 2025: cost effectiveness of perovskite vs crystalline silicon cells", "pdf": "../fulltext/R0079.pdf", "cost_evidence": [{"quote": "The total manufacturing cost of the module was estimated to be 0.57 $", "page": 4, "what": "total module manufacturing cost, USD per W, current condition (15 % efficiency, 50 % yield)"}, {"quote": "the module with a size of 1 ­m2 to be approximately 29.3 $", "page": 4, "what": "materials cost of the module, USD per m2 (Table 1 total 29.3)"}, {"quote": "the condition of scenario 1 is set as an efficiency of 20% and a yield of 90%, the corresponding manufacturing cost is 0.238 $", "page": 6, "what": "module manufacturing cost, USD per W, scenario 1 (20 % efficiency, 90 % yield)"}]}, {"study_id": "luu2025a", "record_id": "R0466", "decision": "include", "reason_code": "INC", "quote": "The cost data is provided by the laboratories of the NEST project partners, which is sourced from the suppliers of the materials.", "page": "5", "note": "LCA plus life cycle costing of BIPV modules; the cost is the authors' own manufacturing-stage cost (material, energy, transport, lab equipment) from NEST lab data for perovskite cells, not taken from other studies, so not E4. Reported only in EUR per kWh (labelled LCOE), lab scale, and the components include glass and inverter; if a per-kWh-only cost with inverter is not accepted as a module manufacturing cost, UNC would apply.", "cost_basis": "other", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.energy.2025.137500", "short_title": "Luu et al. 2025: eco-design of emerging BIPV modules (LCA and LCC)", "pdf": "../fulltext/R0466.pdf", "cost_evidence": [{"quote": "Total cost without lab equipment 0.01 0.37 0.09 0.06 3.03 2.04", "page": 11, "what": "Table 5, total manufacturing-stage cost without lab equipment, EUR per kWh (unit from text): 3.03 for C5 (perovskite facade), 2.04 for C6 (perovskite roof)"}, {"quote": "Total cost 0.01 0.37 0.09 0.06 150.28 101.12", "page": 11, "what": "Table 5, total manufacturing-stage cost with lab equipment, EUR per kWh (unit from text): 150.28 for C5, 101.12 for C6"}, {"quote": "the LCOE generated from BIPV modules ranges from 0.01 EUR to 3 EUR per kWh", "page": 13, "what": "range of cost per kWh of BIPV modules, EUR per kWh, 0.01 (silicon) to 3 (perovskite, without lab equipment)"}]}, {"study_id": "song2017a", "record_id": "R0002", "decision": "include", "reason_code": "INC", "quote": "Here we evaluate the economic potential of PSCs by developing a\nbottom-up cost model for perovskite PV modules fabricated using feasible low-cost materials and", "page": "1", "note": "Own bottom-up cost model of a p-i-n glass-glass perovskite module made in the USA at 200 MWp per year; reports direct manufacturing cost per m2 and a minimum sustainable price per Wp, plus an LCOE. Supplementary information (input tables) is not in the file.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "cost_evidence": [{"quote": "The estimated manufacturing cost of the reference\nmodule is $31.7 5.5 per m2, which consists of $6.8 1.2 per\nm2 for processing the perovskite cells and $24.9 4.3 per m2 for\nthe associated BOM components", "page": 4, "what": "direct manufacturing cost of the reference module, USD per m2: 31.7 (plus or minus 5.5; sign lost in the text), split into 6.8 for the cells and 24.9 for balance of module"}, {"quote": "U.S. can achieve an MSP of $0.41 per Wp for perovskite PV\nmodules with a 16% module eﬃciency (Fig. 5)", "page": 5, "what": "minimum sustainable price of the module, USD per Wp, 0.41 at 16% module efficiency (includes overhead and cost of capital, so above factory-gate cost)"}]}, {"study_id": "zafoschnig2020a", "record_id": "R0020", "decision": "include", "reason_code": "INC", "quote": "In light of this large spread of available literature data, we performed our own bottom-up cost of ownership calculation to determine the processing costs with our production cost model", "page": "2", "note": "Own bottom-up cost of ownership model (SCost) for a 1.0 GWp factory in China, 2019 US$; also computes LCOE, but the perovskite module cost is the authors' own. The 38.8 $/m2 upper bound of the range used for LCOE is from Cai et al., not own.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1109/jphotov.2020.3024739", "short_title": "Zafoschnig et al. 2020: TEA of silicon, perovskite and tandem cells (LCOE race)", "pdf": "../fulltext/R0020.pdf", "cost_evidence": [{"quote": "For the simple concept, module A, we calculated a cost of 19.8 and 24.7 $/m² for the more complex module B.", "page": 2, "what": "total perovskite single-junction module manufacturing cost, USD2019 per m2: 19.8 for module A, 24.7 for module B"}, {"quote": "the additional costs for the top cell we calculated 3.7 – 9.4 $/m² based on our own data.", "page": 3, "what": "additional cost of the perovskite top cell in a perovskite-silicon tandem, USD2019 per m2, 3.7 (Tlow) to 9.4 (Thigh)"}]}, {"study_id": "zhang2024a", "record_id": "R0134", "decision": "unclear", "reason_code": "UNC", "quote": "According to data from relevant companies, the current\nmanufacturing cost for crystalline silicon solar modules (SSMs)\nis approximately 0.79 ¥/W (Figure 3).", "page": "2", "note": "The authors give their own projected module costs in CNY per W (rigid single junction 0.45 by 2030, flexible single junction 0.30 by 2035, flexible double junction 0.25 by 2040), but they get them by scaling a silicon module cost from unnamed companies with stated percentage cuts (electricity 60%, labour 75%, depreciation 75%); no bottom-up inputs are shown and the breakdown is only in Figure 3, which the text does not contain. The student must decide whether this top-down projection counts as an own manufacturing cost (then INC); otherwise the paper is mainly an investment and electricity cost study (E4 or E2).", "cost_basis": "per W", "scale": "not stated", "device": "all-perovskite tandem", "gate_notes": "", "doi": "10.1109/epee63731.2024.10875350", "short_title": "Zhang et al. 2024: future solar electricity cost based on perovskite PV", "pdf": "../fulltext/R0134.pdf", "cost_evidence": []}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const VERSION = "v1", KEY = "fulltext-check-" + VERSION;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function pg(r, p) { return `<a target="_blank" href="${esc(r.pdf)}#page=${p}">PDF 第 ${p} 页</a>`; }
+function done() { return ITEMS.filter(r => (answers[r.study_id] || {}).verdict).length; }
+function show() {
+  const r = ITEMS[i], a = answers[r.study_id] || {};
+  $("meta").textContent = `Paper ${i + 1} of ${ITEMS.length} · ${r.study_id} · ${r.record_id} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("pdf").href = r.pdf + "#page=1";
+  $("decision").innerHTML = `${esc(r.decision)} · <b style="display:inline">${esc(r.reason_code)}</b> · 基准 ${esc(r.cost_basis)} · 规模 ${esc(r.scale)} · 器件 ${esc(r.device)}`;
+  $("why").innerHTML = `${esc(r.note)}<br>引用（${pg(r, r.page)}）：<span class="q">${esc(r.quote)}</span>`;
+  $("evidence").innerHTML = r.cost_evidence.length ? r.cost_evidence.map((e, n) =>
+    `${n + 1}. ${esc(e.what)}（${pg(r, e.page)}）<br><span class="q">${esc(e.quote)}</span>`).join("<br>") : "无（不是纳入）";
+  $("gates").innerHTML = r.gate_notes ? `<span class="fail">没通过：${esc(r.gate_notes)}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll(".choices button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", a.verdict === "wrong");
+  $("final").value = a.final_code || "";
+  $("note").value = a.note || "";
+  $("count").textContent = `${done()}/${ITEMS.length}`;
+  $("bar").style.width = (100 * done() / ITEMS.length) + "%";
+}
+function setField(k, v) { const id = ITEMS[i].study_id; answers[id] = { ...(answers[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+document.querySelectorAll(".choices button").forEach(b => b.onclick = () => { setField("verdict", b.dataset.v); show(); });
+$("final").onchange = e => setField("final_code", e.target.value);
+$("note").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < ITEMS.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === "y") { setField("verdict", "correct"); show(); } else if (k === "n") { setField("verdict", "wrong"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = ITEMS.length - done();
+  if (missing && !confirm(`${missing} are not checked yet. Export anyway?`)) return;
+  const bad = ITEMS.filter(r => (answers[r.study_id] || {}).verdict === "wrong" && !(answers[r.study_id] || {}).final_code);
+  if (bad.length && !confirm(`${bad.map(r => r.study_id).join(", ")}: marked wrong without the right code. Export anyway?`)) return;
+  const lines = ["study_id,record_id,agent_code,verdict,final_code,note,checked_at"];
+  ITEMS.forEach(r => { const a = answers[r.study_id] || {};
+    const final = a.verdict === "correct" ? r.reason_code : (a.final_code || "");
+    lines.push([r.study_id, r.record_id, r.reason_code, a.verdict || "", final, a.note || "", a.at || ""].map(cell).join(",")); });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `fulltext_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+ "study_id": "zafoschnig2020a",
+ "record_id": "R0020",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "In light of this large spread of available literature data, we performed our own bottom-up cost of ownership calculation to determine the processing costs with our production cost model",
+ "page": 2,
+ "note": "Own bottom-up cost of ownership model (SCost) for a 1.0 GWp factory in China, 2019 US$; also computes LCOE, but the perovskite module cost is the authors' own. The 38.8 $/m2 upper bound of the range used for LCOE is from Cai et al., not own.",
+ "cost_evidence": [
+  {
+   "quote": "For the simple concept, module A, we calculated a cost of 19.8 and 24.7 $/m² for the more complex module B.",
+   "page": 2,
+   "what": "total perovskite single-junction module manufacturing cost, USD2019 per m2: 19.8 for module A, 24.7 for module B"
+  },
+  {
+   "quote": "the additional costs for the top cell we calculated 3.7 – 9.4 $/m² based on our own data.",
+   "page": 3,
+   "what": "additional cost of the perovskite top cell in a perovskite-silicon tandem, USD2019 per m2, 3.7 (Tlow) to 9.4 (Thigh)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

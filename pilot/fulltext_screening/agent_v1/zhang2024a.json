@@ -1,0 +1,13 @@
+{
+ "study_id": "zhang2024a",
+ "record_id": "R0134",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "According to data from relevant companies, the current\nmanufacturing cost for crystalline silicon solar modules (SSMs)\nis approximately 0.79 ¥/W (Figure 3).",
+ "page": 2,
+ "note": "The authors give their own projected module costs in CNY per W (rigid single junction 0.45 by 2030, flexible single junction 0.30 by 2035, flexible double junction 0.25 by 2040), but they get them by scaling a silicon module cost from unnamed companies with stated percentage cuts (electricity 60%, labour 75%, depreciation 75%); no bottom-up inputs are shown and the breakdown is only in Figure 3, which the text does not contain. The student must decide whether this top-down projection counts as an own manufacturing cost (then INC); otherwise the paper is mainly an investment and electricity cost study (E4 or E2).",
+ "cost_evidence": [],
+ "cost_basis": "per W",
+ "scale": "not stated",
+ "device": "all-perovskite tandem"
+}

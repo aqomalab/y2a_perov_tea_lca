@@ -1,0 +1,5 @@
+study_id,item,agent_value,student_value,status,source
+dauskardt2026a,decision,INC,INC,confirmed_in_chat,"Exported as wrong with no code; student in chat 2026-12-07: INC is right, only the scale is wrong"
+zhang2024a,decision,UNC,E2,confirmed_in_chat,"Exported as wrong with no code, note 'no own data (E2)'; student in chat 2026-12-07: final code E2"
+dauskardt2026a,scale,factory,pilot,wrong,"Student note: 规模原文里写的是pilot line (figure 1); the 100 MW facility is the rule gap with no pilot/factory boundary in prompt v1"
+liu2025a,cost_basis,per W,per W,accepted,"Student note: 基准per W存疑，文章中有per W和per m2; settled by the student in chat 2026-12-07: per W, the total manufacturing cost is given in $ W-1 (p. 1, p. 4); $ m-2 is only the materials table"

@@ -1,0 +1,29 @@
+{
+ "study_id": "chang2017b",
+ "record_id": "R0031",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "In this work, we use the costing method described in detail in pre-\nvious work [4]. This method calculates the cost of each process step",
+ "page": 3,
+ "note": "Own bottom-up Monte Carlo cost model of three demonstrated and two optimised roll-to-roll perovskite sequences on flexible PET, factory of 830,000 m2 per year (100 MW at 12% efficiency) in China. Per W costs are only in the supplementary Fig. S2, which is not in the file.",
+ "cost_evidence": [
+  {
+   "quote": "Median, high and low values of Total Module Cost in US$/m2 for each Sequence.\nTechnology 10th Percentile Median 90th Percentile\nSeq A 52 65 82",
+   "page": 6,
+   "what": "total module manufacturing cost, USD per m2, Sequence A: P10 52, median 65, P90 82 (Table 4 also lists Seq B to E)"
+  },
+  {
+   "quote": "Technology 10th Percentile Median 90th Percentile\nSeq A 52 65 82\nSeq B 47 60 81\nSeq C 57 74 102\nSeq D 43 53 67\nSeq E 30 37 48",
+   "page": 6,
+   "what": "total module manufacturing cost, USD per m2, all five sequences A to E; optimised Sequence E median 37 (P10 30, P90 48)"
+  },
+  {
+   "quote": "Active/Solvent/Device 7 31 2 6 <1 52\nEncapsulation and Module 5 21 2 2 16 21\nEstimate Additional 10 10\nOther costs\nDepreciation 4 18 3 7 4 9\nLabour 5 2 4 6 2 7\nOther Opex 6 11 8 8 2 7\nTotal Cost 35 96 40 51 32 101",
+   "page": 8,
+   "what": "cost breakdown in USD per m2 for Sequence E (first column; total 35, sum of medians) compared with other studies (Table 5)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

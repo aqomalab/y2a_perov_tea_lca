@@ -1,0 +1,29 @@
+{
+ "study_id": "luu2025a",
+ "record_id": "R0466",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The cost data is provided by the laboratories of the NEST project partners, which is sourced from the suppliers of the materials.",
+ "page": 5,
+ "note": "LCA plus life cycle costing of BIPV modules; the cost is the authors' own manufacturing-stage cost (material, energy, transport, lab equipment) from NEST lab data for perovskite cells, not taken from other studies, so not E4. Reported only in EUR per kWh (labelled LCOE), lab scale, and the components include glass and inverter; if a per-kWh-only cost with inverter is not accepted as a module manufacturing cost, UNC would apply.",
+ "cost_evidence": [
+  {
+   "quote": "Total cost without lab equipment 0.01 0.37 0.09 0.06 3.03 2.04",
+   "page": 11,
+   "what": "Table 5, total manufacturing-stage cost without lab equipment, EUR per kWh (unit from text): 3.03 for C5 (perovskite facade), 2.04 for C6 (perovskite roof)"
+  },
+  {
+   "quote": "Total cost 0.01 0.37 0.09 0.06 150.28 101.12",
+   "page": 11,
+   "what": "Table 5, total manufacturing-stage cost with lab equipment, EUR per kWh (unit from text): 150.28 for C5, 101.12 for C6"
+  },
+  {
+   "quote": "the LCOE generated from BIPV modules ranges from 0.01 EUR to 3 EUR per kWh",
+   "page": 13,
+   "what": "range of cost per kWh of BIPV modules, EUR per kWh, 0.01 (silicon) to 3 (perovskite, without lab equipment)"
+  }
+ ],
+ "cost_basis": "other",
+ "scale": "lab",
+ "device": "single junction"
+}

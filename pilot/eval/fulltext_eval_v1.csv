@@ -1,0 +1,11 @@
+study_id,record_id,agent_code,final_code,decision_correct,cost_basis,scale,device
+bhati2025a,R0019,INC,INC,True,accepted,accepted,accepted
+bhati2025b,R0012,INC,INC,True,accepted,accepted,accepted
+chang2017b,R0031,INC,INC,True,accepted,accepted,accepted
+dauskardt2026a,R0261,INC,INC,True,accepted,"wrong: agent 'factory', student 'pilot'",accepted
+gao2026a,R0195,INC,INC,True,accepted,accepted,accepted
+liu2025a,R0079,INC,INC,True,accepted,accepted,accepted
+luu2025a,R0466,INC,INC,True,accepted,accepted,accepted
+song2017a,R0002,INC,INC,True,accepted,accepted,accepted
+zafoschnig2020a,R0020,INC,INC,True,accepted,accepted,accepted
+zhang2024a,R0134,UNC,E2,False,not judged,not judged,not judged

@@ -1,0 +1,29 @@
+{
+ "study_id": "gao2026a",
+ "record_id": "R0195",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "This model is based on a stable GW-scale mass-production scenario, assuming a module manufacturing yield of 98%.",
+ "page": 4,
+ "note": "Own cost model of a single-junction perovskite module on a 1 GW line (20 % efficiency) with a cost breakdown in CNY per W; also a parallel-connected perovskite-silicon tandem cost (surveyed TOPCon module cost plus own perovskite top-cell increment), plant construction cost and LCOE. Cost is in CNY; model inputs come partly from industry data and the details are in the SI, which is not in the file. Device field set to single junction; the tandem is also costed. E4 does not apply because the module cost is built by the authors.",
+ "cost_evidence": [
+  {
+   "quote": "Based on the modeling data for a 1 GW production line with a module conversion efficiency of 20%, the aver-age manufacturing cost is projected to be approximately 0.657 CNY/W",
+   "page": 4,
+   "what": "average manufacturing cost of a single-junction perovskite module, CNY per W, 1 GW line, 20 % efficiency"
+  },
+  {
+   "quote": "Other costs 0.0792 12.05 12.05 Total 0.657 100",
+   "page": 5,
+   "what": "Table 1: other costs (equipment depreciation and maintenance) 0.0792 CNY per W and total 0.657 CNY per W, single-junction module, 1 GW"
+  },
+  {
+   "quote": "the total module manufacturing cost is estimated at approximately 0.917 CNY/W, with the perovskite top cell contributing about 0.147 CNY/W in material costs.",
+   "page": 7,
+   "what": "parallel-connected perovskite-silicon tandem module manufacturing cost (2027 projection, over 27 % efficiency), CNY per W; perovskite top-cell material cost 0.147 CNY per W"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

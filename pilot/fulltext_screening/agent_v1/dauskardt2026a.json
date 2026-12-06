@@ -1,0 +1,29 @@
+{
+ "study_id": "dauskardt2026a",
+ "record_id": "R0261",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "For each process, capital equipment costs, size, and utility requirements are received from direct vendor quotes and scaled up to match the exact tool demand of the modeled production throughput and web width.",
+ "page": 83,
+ "note": "DOE final technical report (Section 7.7) with the authors' own bottom-up module manufacturing cost model (materials, labor, utilities, maintenance, equipment/facilities) for open-air and conventional single-junction perovskite modules at a 100 MW facility, with scale curves from 100 kW to 10 GW. It also computes LCOE with NREL SAM, but the module cost is its own, so not E4; it is a full report, not E8. Assumed module efficiency is 19% (open-air) and 27% (conventional, p. 82) but 19.5% and 26.7% on p. 87: the student should check which applies to the $/W values.",
+ "cost_evidence": [
+  {
+   "quote": "For the 100 MW production facilities modeled in this study, resulting module costs for the open-air and conventional models are $41.91 and $76.12 per square meter, respectively",
+   "page": 83,
+   "what": "total module manufacturing cost, USD per m2, open-air (41.91) and conventional (76.12) models, 100 MW facility (Fig. 82)"
+  },
+  {
+   "quote": "The module manufacturing cost of energy for the open-air assembly is centered at $0.26/WDC.",
+   "page": 86,
+   "what": "module manufacturing cost, USD per W DC, open-air model (baseline of the sensitivity analysis)"
+  },
+  {
+   "quote": "The conventional perovskite manufacturing model is centered at $0.33/WDC.",
+   "page": 86,
+   "what": "module manufacturing cost, USD per W DC, conventional model (baseline of the sensitivity analysis)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

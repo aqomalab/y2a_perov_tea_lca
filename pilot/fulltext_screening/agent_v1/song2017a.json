@@ -1,0 +1,24 @@
+{
+ "study_id": "song2017a",
+ "record_id": "R0002",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Here we evaluate the economic potential of PSCs by developing a\nbottom-up cost model for perovskite PV modules fabricated using feasible low-cost materials and",
+ "page": 1,
+ "note": "Own bottom-up cost model of a p-i-n glass-glass perovskite module made in the USA at 200 MWp per year; reports direct manufacturing cost per m2 and a minimum sustainable price per Wp, plus an LCOE. Supplementary information (input tables) is not in the file.",
+ "cost_evidence": [
+  {
+   "quote": "The estimated manufacturing cost of the reference\nmodule is $31.7 5.5 per m2, which consists of $6.8 1.2 per\nm2 for processing the perovskite cells and $24.9 4.3 per m2 for\nthe associated BOM components",
+   "page": 4,
+   "what": "direct manufacturing cost of the reference module, USD per m2: 31.7 (plus or minus 5.5; sign lost in the text), split into 6.8 for the cells and 24.9 for balance of module"
+  },
+  {
+   "quote": "U.S. can achieve an MSP of $0.41 per Wp for perovskite PV\nmodules with a 16% module eﬃciency (Fig. 5)",
+   "page": 5,
+   "what": "minimum sustainable price of the module, USD per Wp, 0.41 at 16% module efficiency (includes overhead and cost of capital, so above factory-gate cost)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

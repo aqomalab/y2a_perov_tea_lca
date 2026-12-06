@@ -1,0 +1,12 @@
+study_id,record_id,agent_code,verdict,final_code,note,checked_at
+bhati2025a,R0019,INC,correct,INC,,2026-12-06T15:46:00.427Z
+bhati2025b,R0012,INC,correct,INC,,2026-12-06T15:47:15.841Z
+chang2017b,R0031,INC,correct,INC,,2026-12-06T15:49:01.490Z
+dauskardt2026a,R0261,INC,wrong,,规模原文里写的是pilot line（figure1图示）,2026-12-06T15:52:11.730Z
+gao2026a,R0195,INC,correct,INC,,2026-12-06T16:00:56.715Z
+liu2025a,R0079,INC,correct,INC,基准per W存疑，文章中有per W和per m2,2026-12-06T16:14:36.142Z
+luu2025a,R0466,INC,correct,INC,,2026-12-06T16:04:12.796Z
+song2017a,R0002,INC,correct,INC,,2026-12-06T16:05:12.478Z
+zafoschnig2020a,R0020,INC,correct,INC,,2026-12-06T16:06:44.128Z
+zhang2024a,R0134,UNC,wrong,,"no own data（E2）
+",2026-12-06T16:15:05.680Z
