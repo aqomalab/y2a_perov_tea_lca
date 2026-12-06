@@ -40,3 +40,17 @@ on a paper.
   "Evaporation of Silver contact" (PDF p. 10), whose X marks show which sequences use it; this row is in the PDF
   text, so the quote gate can check it.
 - **Status:** planned for the v2 prompt (the prompt file is not written yet).
+
+## 3. Screening: read the whole abstract for a calculated cost (2026-12-06)
+
+- **Change (screening prompt v2):** before excluding with E2, read the whole abstract for any manufacturing cost the
+  study calculated (a number with a cost unit, or "we calculated / estimated the cost"). A device or materials paper
+  that also reports its own cost estimate is unclear or include, not E2.
+- **Decided from:** the student's blind check of 50 records and the follow-up on the 9 disagreements
+  (`eval/screening_final_seed20261202.csv`). The agent wrongly excluded 2 of the 50: R0260 (E2, but the abstract states
+  a calculated manufacturing cost in $/m2) and R0374 (E1, but the abstract mentions a detailed cost analysis).
+- **Result that led to it:** agent right on 46 of 50 (92.0 %) for include/unclear/exclude and 47 of 50 (94.0 %) for
+  goes on/dropped; the student's blind answers were right on 42 of 50 (84.0 %) [C, `tools/screen_final.py`].
+- **Status:** done 2026-12-06 as `prompt_screen_v2.md` (rules 6 and 7). Used to re-check the 344 excluded records
+  outside the sample, rescue only: 52 moved to unclear (`screening/screening_v2.csv`). Not yet evaluated on a new
+  sample, so its accuracy is unknown.

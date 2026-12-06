@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screening Disagreements</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.who { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0; }
+.who div { background:var(--chip); border-radius:8px; padding:10px 12px; font-size:15px; }
+.who b { display:block; }
+mark { background:#ffe58a; color:#1d1d1f; border-radius:3px; }
+label.rule { display:flex; gap:8px; align-items:center; margin:8px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Screening disagreements &middot; seed 20261202</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <button id="btn-criteria">Criteria 标准</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>The question (CLAUDE.md A11)</h2>
+<p><b>Did this paper itself calculate what it costs to make a perovskite solar cell or module (factory-gate
+cost), with a number?</b><br>这篇论文有没有自己算出"做一块钙钛矿电池或组件要花多少钱"（出厂成本），并给出数字？</p>
+<ol>
+<li><b>Perovskite solar cells?</b> No (silicon only, perovskite LED, catalyst, detector) &rarr; <b>N</b>.
+Perovskite tandems count. 不是钙钛矿光伏 &rarr; N；叠层也算。</li>
+<li><b>Own study, not a review?</b> Review, perspective, book chapter &rarr; <b>N</b>. 综述 &rarr; N。</li>
+<li><b>Own manufacturing cost?</b>
+<ul>
+<li>Own cost model, cost per m2 or per W &rarr; <b>Y</b> 自己算了成本 &rarr; Y</li>
+<li>Only says a material is "low-cost" &rarr; <b>N</b> 只说便宜，没算 &rarr; N</li>
+<li>Only carbon (LCA), no cost &rarr; <b>N</b> 只算碳排放 &rarr; N</li>
+<li>Only system cost or LCOE, module cost taken from elsewhere &rarr; <b>N</b> 只有 LCOE，组件成本是别处拿的 &rarr; N</li>
+<li>LCOE <i>and</i> its own module cost model &rarr; <b>Y</b> (we use only the factory-gate cost)</li>
+<li>Cannot tell from the abstract, or no abstract and the title does not settle it &rarr; <b>U</b></li>
+</ul></li>
+</ol>
+<p class="warn"><b>When in doubt, choose U, never N.</b> U goes on to the full-text check; N is never looked at
+again. 拿不准就选 U，不要选 N。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <div id="abstract"></div>
+    <div class="who">
+      <div><b>Agent 的判断</b><span id="agent"></span></div>
+      <div><b>你盲判时的判断</b><span id="student"></span></div>
+    </div>
+    <p><b>最终决定</b>（看完两边的理由后，由你定）：</p>
+    <div class="choices">
+      <button class="y" data-v="include">Y &middot; include 纳入</button>
+      <button class="n" data-v="exclude">N &middot; exclude 排除</button>
+      <button class="u" data-v="unclear">U &middot; unclear 待定</button>
+    </div>
+    <label class="rule"><input type="checkbox" id="rule"> 标准本身没写清楚（rule unclear）</label>
+    <textarea id="note" placeholder="Why (optional) 理由（可不填）"></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> <kbd>N</kbd> <kbd>U</kbd> final decision &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move.
+  Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"record_id": "R0058", "title": "Technoeconomically competitive four-terminal perovskite/graphene-silicon tandem solar cells with over 20% efficiency", "year": "2021", "type": "article", "abstract": "Perovskite/Silicon (PS) tandem solar cells have attracted much interest over recent years. However, the most popular crystalline silicon solar cells utilized in tandems require complicated fabrication processes mainly including texturization, diffusion, passivation and metallization, which takes up much cost in photovoltaic market. Here, we report a facile graphene/silicon (Gr/Si) solar cell featuring of low-temperature (≤ 200 ℃) processing and an efficiency of 13.56%. For reducing the heat dissipation loss of high energy photon, the perovskite solar cell (PSC) with a wide band gap of 1.76 eV was adopted as the top cell for the tandem. To reduce the loss of parasitic absorption in hole transport layers (HTLs), thickness of Spiro-OMeTAD is re-optimized by compromising the efficiency and the optical transmittance of the devices. As a result, the semitransparent top perovskite solar cell yields a highest efficiency of 13.35%. Furthermore, we firstly achieved a low-temperature-processed four-terminal (4-T) perovskite/graphene-silicon (PGS) heterojunction tandem solar cell with the efficiency of 20.37%. The levelized cost of electricity (LCOE) of PGS 4-T modules were estimated to a competitive price, exhibiting much greater potential for practical application compared to that of PS 4-T modules.", "agent_decision": "unclear", "agent_code": "UNC", "agent_quote": "The levelized cost of electricity (LCOE) of PGS 4-T modules were estimated to a competitive price", "agent_note": "Device paper that estimates the LCOE of its tandem modules; not clear if it builds its own module cost (E4 if the module cost comes from elsewhere).", "student_decision": "include"}, {"record_id": "R0070", "title": "Rapid Open-Air Processing of Low-Cost Perovskite Solar Modules", "year": "2021", "type": "conference-paper", "abstract": "We report an industrially relevant approach to both scalable and fast open-air perovskite photovoltaic (PV) module production. This work resolves some of the most formidable barriers to module-level scaling that the perovskite community has been facing. Key advances include scalable large-area spray deposition, new monolithic integration scribing techniques, advanced photoluminescence characterization, and reproducible high-throughput manufacturability. Our rapid spray processing techniques enabled the highest perovskite PV efficiency produced in open-air. Innovations in scribing techniques enabled the first single-source laser process to achieve perovskite module monolithic integration and technoeconomic analysis led to a comprehensive cost model for perovskite module manufacturing. We report significant progress in reducing perovskite manufacturing costs necessary to potentially compete with incumbent Si-based PV for utility-scale power generation.", "agent_decision": "include", "agent_code": "INC", "agent_quote": "technoeconomic analysis led to a comprehensive cost model for perovskite module manufacturing", "agent_note": "Own cost model for perovskite module manufacturing.", "student_decision": "exclude"}, {"record_id": "R0171", "title": "Upscaling of perovskite photovoltaics: Statistical analysis and key issues", "year": "2025", "type": "article", "abstract": "", "agent_decision": "unclear", "agent_code": "UNC", "agent_quote": "Upscaling of perovskite photovoltaics: Statistical analysis and key issues", "agent_note": "no abstract; upscaling analysis may or may not include cost.", "student_decision": "exclude"}, {"record_id": "R0191", "title": "The coming photovoltaic glass wave: techno-economic sensitivity, learning effects, and material flow insights", "year": "2026", "type": "article", "abstract": "The prime objective of this study is to develop a cost-based sensitivity analysis of recycling perovskite solar module glass and to project future glass availability for recycling in Europe. To do this, we use global average prices data and an extended bottom-up cost model, with modifications to account for the recycling of perovskite photovoltaic glass. We conduct sensitivity analyses with 0, 2, and 5% changes in technical and economic factors, and learning-rate-based projections, to identify the key process steps that improve the economic benefits of glass recycling. For the PV glass projections, we employ the combination of the Weibull distribution and material flow analysis methods. While applying learning rate projections based on the EU-installed volume, we use conservative, base, and optimistic approaches with 10, 15, and 20% learning rates, respectively. The sensitivity analysis outcomes demonstrate that chemical/thermal treatment, washing, emission control, size reduction, and transport are key contributors to glass recycling costs. The learning rate projections for recycling costs indicate that recycling costs can be reduced by up to $7 per square meter with scalability up to 4 TW, based on current recycling infrastructure and technologies. Lastly, the results of the material flow analysis indicate that Europe alone will produce 10 to 25 million tons of glass per year from 2035 to 2070, depending on module life cycle and installation scenarios. The study suggests that there will be an urgent need for glass recycling infrastructure and reforms, recycling startups, and PV manufacturing businesses (SDG-7: clean and affordable energy) to support PV recycling and enhance circularity, thereby reducing the EU's resource dependence.", "agent_decision": "unclear", "agent_code": "UNC", "agent_quote": "we use global average prices data and an extended bottom-up cost model, with modifications to account for the recycling of perovskite photovoltaic glass", "agent_note": "Bottom-up cost model aimed at glass recycling; not clear whether it includes an own module manufacturing cost (could be E2).", "student_decision": "include"}, {"record_id": "R0193", "title": "Cost analysis of thin film tandem solar cells using real world energy yield modelling", "year": "2019", "type": "conference-paper", "abstract": "Tandem photovoltaic (PV) cells with higher efficiency limits than current market dominated crystalline silicon PV devices are poised to be the next generation of solar cells. In this study we focus on analysis of perovskite/Cu(InxGa1-x)Se2tandem solar cells in the context of real-world conditions. Using material properties and the most recently updated atmospheric data we simulate the device energy yield for locations with different climate conditions. We use the resultant data in calculating module levelized cost and analyze the conditions under which using different forms of tracking become the cost-effective approach at each location.", "agent_decision": "unclear", "agent_code": "UNC", "agent_quote": "We use the resultant data in calculating module levelized cost and analyze the conditions under which using different forms of tracking become the cost-effective approach at each location.", "agent_note": "Perovskite/CIGS levelized cost study; not clear whether the module cost is its own (could be E4).", "student_decision": "include"}, {"record_id": "R0227", "title": "A NH4F interface passivation strategy to produce air-processed high-performance planar perovskite solar cells", "year": "2018", "type": "article", "abstract": "The simple assembling process and lower manufacturing cost are crucial for wide application of perovskite solar cells. In this work, we report an efficient interface passivation strategy for preparing high-performance planar perovskite solar cells, which does not require well-controlled moisture and oxygen atmosphere. A NH4F solution-based additive is introduced to passivated TiO2 electron transfer layer, which offers reduction of oxygen-induced defects and residual surface hydroxyl groups, and lower trap state level. Using a typical planar structure of FTO/NH4F-TiO2/CH3NH3PbI3/Spiro-OMeTAD/Au, the champion device achieves a power conversion efficiency of 15.61%. After 28-day durability test, the device with NH4F-treated TiO2 storing in air without any encapsulation exhibits a little efficiency loss (", "agent_decision": "exclude", "agent_code": "E2", "agent_quote": "The simple assembling process and lower manufacturing cost are crucial for wide application of perovskite solar cells.", "agent_note": "Device passivation study where cost is only a motivation, with no own cost estimate.", "student_decision": "unclear"}, {"record_id": "R0260", "title": "SnOx electron selective layers for perovskite/silicon tandem solar cells using atomic layer deposition", "year": "2018", "type": "dissertation", "abstract": "In this work the application of ALD deposited SnOx films as electron transport layers in perovskite solar cells is analysed. Processes to fabricate homogeneous, transparent and conductive tin oxide films were developed on an Oxford Instruments FlexAL tool using a TDMASn precursor and H2O as oxidiser. Two process regimes were investigated; an ALD regime, where the precursor gases are fully separated by long purging steps and a pulsed-CVD regime, where short purge times allow for continuous reactions. Both process regimes were analysed at deposition temperatures from 100 – 250°C and showed a decrease in growth rate with an increase in refractive index for higher temperatures. In terms, of optical properties highly transparent films in the visible range (> 80%) were obtained for all analysed processes. The samples with the lowest absorption were SnOx films deposited at low temperatures in the pulsed-CVD regime. Films with low absorption also exhibited improved conductivity in the range of 200 – 500 Ωcm, which decreased further when the samples were heated. All investigated films were amorphous with a tin rich atomic composition of SnOx. The processes were performed to be compatible with n-i-p and inverted perovskite single junction solar cells as well as tandem devices on textured silicon bottom cells, due to conformal coating at low deposition temperatures and no need for thermal annealing steps. For the application on cell level, perovskite single junction solar cells in a n-i-p architecture were fabricated with a ~15 nm SnOx film as electron transport layer. To improve electron extraction properties different organic interlayers and mesoporous TiO2 were investigated below the perovskite absorber. It was seen that the use of PCBM on top of SnOx improved the solar cell performance of devices with a co-evaporated MAPbI3 absorber. Solar cells with efficiencies close to 6% were fabricated which exhibited a moderately high Voc of ~990 mV but low Jsc of < 10 mA/cm². For devices with wet-chemically deposited perovskite absorber materials, the fullerene solutions did not form a closed film due to wettability issues on SnOx and the risk of washing away by the spin-coated perovskite solution. SEM-images confirmed that no closed interlayers were formed in the wet-chemical devices which could be the cause of poor reproducibility for devices with a planar structure and SnOx as electron contact. The best performing device was achieved with SnOx and mesoporous TiO2 deposited by spin-coating and a MAPbI3 absorber. It showed a mean PCE from forward and reverse scans of 12.8% with a Voc > 990 mV and a Jsc close to 20 mA/cm². Compared to the TiO2 reference cells the devices using SnOx showed lower efficiencies but improved reproducibility and reduced hysteresis in the mesoporous structure. The produced cells serve as an initial proof of concept for the use of SnOx by ALD in the analysed solar cell structure. To analyse the potential for commercialisation of perovskite based photovoltaic technologies a techno-economic analysis was performed. Taking into account up-scaled manufacturing processes for perovskite modules, manufacturing costs of 21.0 $/m² were calculated. This cost is below the calculated allowed extra costs for the top cell of a tandem device with 30 % efficiency, estimated at 30 – 80 $/m². Projections of the LCOE showed that perovskite single junction cells with a PCE of 15% and a lifetime of 25 years could achieve an LCOE of 5.2 c/kWh. For two-terminal tandem devices with a similar lifetime and an efficiency of 27% an LCOE of 6.6 c/kWh could potentially be achieved, making both technologies competitive with conventional energy technologies in Germany. An overview of literature on life cycle assessments showed that despite the use of lead based absorber materials, perovskite technologies have a minor environmental impact and are considered more sustainable than other photovoltaic technologies.", "agent_decision": "exclude", "agent_code": "E2", "agent_quote": "In this work the application of ALD deposited SnOx films as electron transport layers in perovskite solar cells is analysed.", "agent_note": "Device and layer deposition work on perovskite cells with no own cost estimate.", "student_decision": "include"}, {"record_id": "R0345", "title": "Simulation-Based Analysis of Non-Ideal Effects in CH 3 NH 3 GeI 3 Lead-Free Perovskite Solar Cells", "year": "2026", "type": "conference-paper", "abstract": "Perovskite solar cells (PSCs) are promising photovoltaic cells due to their optoelectronic attributes, adjustable bandgap, and minimal manufacturing cost. A lead-free CH3NH3GeI3-based perovskite solar cell is systematically analyzed in this work with the help of the SCAPS-1D numerical simulation approach. This paper shows the non-ideal effects of the device and the prevailing loss mechanisms. The effect of the absorber thickness, the doping concentration, optical reflectance, the working temperature, and defect density of the device on the electrical and optical properties of the device is studied in the real operating conditions. The power conversion efficiency (PCE) of an optimized non-ideal device configuration is 18.04%, which is compared to 17.36% of the first non-optimized one. In the model of loss measurements, optical, resistive, bulk defect, and interfacial recombination effects are independently calculated in the simulation model. It is shown through the analysis that blocking of non-radiative recombination, especially in interfaces, results in increased quasi-Fermi level separation and better open-circuit voltage. Theoretical maximum performance is simulated as idealized simulations, which have predicted a maximum PCE of 26.78%. Comprehensively, the findings highlight the fact that the presence of defects and interface-related recombination losses has a pre-eminent role in the inhibition of the performance of CH3NH3GeI3-based PSCs, and optical and resistive losses have relatively minor effects. This paper presents a diagnosis of the loss mechanisms of lead-free germanium-based perovskite solar cells.", "agent_decision": "exclude", "agent_code": "E2", "agent_quote": "A lead-free CH3NH3GeI3-based perovskite solar cell is systematically analyzed in this work with the help of the SCAPS-1D numerical simulation approach.", "agent_note": "Device simulation study; low cost is only mentioned as background, no own cost estimate.", "student_decision": "unclear"}, {"record_id": "R0374", "title": "An insight into titania nanopowders modifying with manganese ions: A promising route for highly efficient and stable photoelectrochemical solar cells", "year": "2017", "type": "article", "abstract": "In this study, we firstly report the synthesis of pure and manganese (Mn) doped titania nanopowders by solution-based chemical process followed by ball-milling and ultra-sonication processes and their usage as photoanode material in dye-sensitized solar cells (DSSCs). Besides examining the properties of physical and charge transfer dynamics, we also made a detailed cost analysis to compare with commercial P25 nanopowders. By incorporating Mn 4+ ions into titania matrix, we have also succeeded not only in lower price but also in significantly enhancing the dye loading capability by increasing specific surface area and the retarding the recombination of electron-hole pairs by forming the discrete interstitial states within the band gap as well as accelerating electron transfer by tailoring in energy gap, leading to better photovoltaic performance. Such that, the cell assembled with 0.4 mol% Mn doped TiO 2 yields an efficiency of 7.33%, which is ∼17% and ∼65% higher than the value obtained for P25 and pure titania-based photoanode, respectively, and shows a fast, stable, and completely reversible photocurrent response accompanying each switch-on/off event. Furthermore, the photoinduced electron transfer (PET) measurements indicate an efficient interfacial charge transfer for 0.4 mol%Mn doped titania (k ET = 0.99 × 10 8 s –1 ) compared to the both synthesized pure TiO 2 (0.74 × 10 8 s –1 ) and commercial P25 (0.94 × 10 8 s –1 ) photoanodes. This work renders the possibility of synthesizing low-cost and easy-preparation Mn-doped titania nanopowders and describes an innovative approach to further boost the efficiency of green technologies such as solar-driven water splitting, photoelectrochemical and perovskite solar cells applications.", "agent_decision": "exclude", "agent_code": "E1", "agent_quote": "In this study, we firstly report the synthesis of pure and manganese (Mn) doped titania nanopowders by solution-based chemical process followed by ball-milling and ultra-sonication processes and their usage as photoanode material in dye-sensitized solar cells (DSSCs).", "agent_note": "Dye-sensitized solar cell work whose cost analysis is for TiO2 nanopowders, with perovskite cells only named as a possible future use.", "student_decision": "include"}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const SEED = "20261202", KEY = "screen-reconcile-" + SEED;
+const NAMES = { include: "纳入 include", unclear: "待定 unclear", exclude: "排除 exclude" };
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function marked(text, quote) {
+  const t = esc(text), q = esc((quote || "").trim());
+  const k = q ? t.toLowerCase().indexOf(q.toLowerCase()) : -1;
+  return k < 0 ? t : t.slice(0, k) + "<mark>" + t.slice(k, k + q.length) + "</mark>" + t.slice(k + q.length);
+}
+function done() { return ITEMS.filter(r => answers[r.record_id] && answers[r.record_id].decision).length; }
+function show() {
+  const r = ITEMS[i], a = answers[r.record_id] || {};
+  $("meta").textContent = `Disagreement ${i + 1} of ${ITEMS.length} · ${r.record_id} · ${r.year} · ${r.type}`;
+  $("title").innerHTML = marked(r.title, r.agent_quote);
+  const ab = $("abstract");
+  if (r.abstract) { ab.className = "abstract"; ab.innerHTML = marked(r.abstract, r.agent_quote); }
+  else { ab.className = "none"; ab.textContent = "No abstract (only the title)."; }
+  $("agent").innerHTML = `${NAMES[r.agent_decision]} · ${esc(r.agent_code)}<br>理由：${esc(r.agent_note)}<br>引用：<i>${esc(r.agent_quote)}</i>`;
+  $("student").textContent = NAMES[r.student_decision];
+  document.querySelectorAll(".choices button").forEach(b => b.classList.toggle("on", b.dataset.v === a.decision));
+  $("rule").checked = !!a.rule_unclear;
+  $("note").value = a.note || "";
+  $("count").textContent = `${done()}/${ITEMS.length}`;
+  $("bar").style.width = (100 * done() / ITEMS.length) + "%";
+}
+function setField(k, v) { const id = ITEMS[i].record_id; answers[id] = { ...(answers[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+document.querySelectorAll(".choices button").forEach(b => b.onclick = () => { setField("decision", b.dataset.v); show(); });
+$("rule").onchange = e => setField("rule_unclear", e.target.checked);
+$("note").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < ITEMS.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
+  const k = e.key.toLowerCase();
+  if (k === "y") { setField("decision", "include"); show(); } else if (k === "n") { setField("decision", "exclude"); show(); }
+  else if (k === "u") { setField("decision", "unclear"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = ITEMS.length - done();
+  if (missing && !confirm(`${missing} are not decided yet. Export anyway?`)) return;
+  const lines = ["record_id,final_decision,rule_unclear,note,decided_at"];
+  ITEMS.forEach(r => { const a = answers[r.record_id] || {};
+    lines.push([r.record_id, a.decision || "", a.rule_unclear ? "yes" : "", a.note || "", a.at || ""].map(cell).join(",")); });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `reconcile_seed${SEED}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

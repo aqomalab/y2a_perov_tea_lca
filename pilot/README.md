@@ -41,6 +41,7 @@ The student's hand check of the 26 rows is done: 26 correct, 1 rule gap (`eval/a
 | `tools/draw_screen_sample.py` | Draws the seeded random sample of screening records for the student's blind check |
 | `tools/make_screen_check_page.py` | Builds the blind check page (one record at a time, Y/N/U, Export CSV) |
 | `tools/screen_agreement.py` | Agent vs student on the sample: agreement and Cohen's kappa, 3 and 2 classes |
+| `tools/make_download_order.py` | Seeded, stratified download order of the records that passed screening; `tests/test_download_order.py` (4 tests) |
 | `tests/test_screen_agreement.py` | 5 tests of kappa on hand-counted examples |
 | `tests/test_screen_gates.py` | 6 tests of the screening quote gate |
 | `tests/test_evaluate.py` | 7 tests of the evaluation, on a made-up sheet counted by hand |
@@ -85,7 +86,19 @@ OpenAlex TEA query: 512 records, 511 after removing 1 duplicate. The agent scree
 abstract (prompt_screen_v1): include 39, unclear 95, exclude 377. Then 28 missing abstracts were found
 (Semantic Scholar, Crossref; `tools/fetch_abstracts.py`) and those records were screened again (round 2;
 8 changed, none from exclude to include). Now: include 42, unclear 89, exclude 380; all gates pass;
-84 records have no abstract anywhere. Not yet checked by the student.
+84 records have no abstract anywhere.
+
+Student's blind check of 50 random records (seed 20261202), then the student settled the 9 disagreements: the agent
+was right on 46/50 (92.0 %), 47/50 (94.0 %) for goes on/dropped; it wrongly dropped 2. Prompt v2 (two new rules)
+re-checked the other 344 exclusions, rescue only: 52 moved to unclear. The agent's decisions
+(`screening/screening_v2.csv`): include 42, unclear 141, exclude 328. With the student's final decisions for the 50
+sampled records: include 42, unclear 142, exclude 327.
+
+**Download order** (`screening/download_order_seed20261206.csv`, `tools/make_download_order.py`): the 183 records
+that go on, in a seeded random order, stratified: the 41 includes first, then the 142 unclears. `chang2017a` (R0028)
+is left out because prompt v1 was written on it. The student downloads in this order, about 10 at a time, until
+30 to 40 papers pass the full-text check. A paper that cannot be obtained is E6 and the next one takes its place;
+no other skipping.
 
 ## Open questions for Havid
 

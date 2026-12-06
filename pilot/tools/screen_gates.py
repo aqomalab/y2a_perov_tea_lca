@@ -3,7 +3,8 @@
 Usage (from the repo folder):
     python3 -I pilot/tools/screen_gates.py pilot/search/records_<run>.csv pilot/screening/agent_v1 [more folders]
 Reads the search records and every batch_*.jsonl the agent wrote, and writes
-pilot/screening/screening_v1.csv: one row per record with the agent's decision and the gate results.
+pilot/screening/screening_v1.csv (screening_v2.csv when a v2 folder is given): one row per record with
+the agent's decision and the gate results.
 Several agent folders can be given, in order (round 1, round 2, ...): a later round replaces the decision of an
 earlier round for the same record (for example a re-screen after a missing abstract was found). The column
 `round` says which round the kept decision came from.
@@ -90,7 +91,8 @@ def main(argv):
         row["gate_notes"] = "; ".join(notes)
         row["check_status"] = "needs_human_check" if notes else "agent_only"
         rows.append(row)
-    out = Path(argv[2]).parent / "screening_v1.csv"
+    out = Path(argv[2]).parent / ("screening_v2.csv" if any("v2" in Path(a).name for a in argv[2:])
+                                  else "screening_v1.csv")
     with open(out, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=OUT)
         writer.writeheader()

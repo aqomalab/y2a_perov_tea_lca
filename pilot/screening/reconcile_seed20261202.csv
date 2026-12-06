@@ -1,0 +1,11 @@
+record_id,final_decision,rule_unclear,note,decided_at
+R0058,unclear,,,2026-12-05T11:58:39.064Z
+R0070,unclear,,"这里没有表现是own吧
+",2026-12-05T16:43:28.347Z
+R0171,unclear,,,2026-12-05T16:44:34.846Z
+R0191,unclear,,,2026-12-05T16:46:08.978Z
+R0193,exclude,,这里是real world，那是不是就是不是自己的module的数据，是别的的数据,2026-12-05T16:52:38.189Z
+R0227,exclude,,,2026-12-05T16:53:07.539Z
+R0260,include,,"Taking into account up-scaled manufacturing processes for perovskite modules, manufacturing costs of 21.0 $/m² were calculated. This cost is below the calculated allowed extra costs for the top cell of a tandem device with 30 % efficiency, estimated at 30 – 80 $/m².",2026-12-05T16:53:48.040Z
+R0345,exclude,,,2026-12-05T16:54:24.538Z
+R0374,unclear,,we also made a detailed cost analysis to compare with commercial P25 nanopowders.,2026-12-05T16:55:20.704Z
