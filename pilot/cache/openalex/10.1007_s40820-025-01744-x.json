@@ -1,0 +1,1671 @@
+{
+ "id": "https://openalex.org/W4409471471",
+ "doi": "https://doi.org/10.1007/s40820-025-01744-x",
+ "title": "Cost Effectivities Analysis of Perovskite Solar Cells: Will it Outperform Crystalline Silicon Ones?",
+ "display_name": "Cost Effectivities Analysis of Perovskite Solar Cells: Will it Outperform Crystalline Silicon Ones?",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-04-15",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4409471471",
+  "doi": "https://doi.org/10.1007/s40820-025-01744-x",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/40232344",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12000492"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1007/s40820-025-01744-x",
+  "doi": "https://doi.org/10.1007/s40820-025-01744-x",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1007/s40820-025-01744-x",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40820-025-01744-x.pdf",
+  "source": {
+   "id": "https://openalex.org/S9070373",
+   "display_name": "Nano-Micro Letters",
+   "issn_l": "2150-5551",
+   "issn": [
+    "2150-5551",
+    "2311-6706"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-2",
+    "norway-1",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nano-Micro Letters",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4409471471"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s40820-025-01744-x.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5056109890",
+    "display_name": "Yingming Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5630-7234",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5630-7234",
+     "https://orcid.org/0009-0002-8282-5948"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767745",
+     "display_name": "State Key Laboratory of Metal Matrix Composites",
+     "ror": "https://ror.org/031z5jh56",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yingming Liu",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5103917509",
+    "display_name": "Ziyang Zhang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0006-8377-8046",
+    "observed_orcids": [
+     "https://orcid.org/0009-0006-8377-8046"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767745",
+     "display_name": "State Key Laboratory of Metal Matrix Composites",
+     "ror": "https://ror.org/031z5jh56",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ziyang Zhang",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100678105",
+    "display_name": "Tianhao Wu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9795-1782",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9795-1782"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I113940042",
+     "display_name": "Shanghai University",
+     "ror": "https://ror.org/006teas31",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tianhao Wu",
+   "raw_affiliation_strings": [
+    "Materials Genome Institute, Shanghai University, Shanghai, 200444, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Materials Genome Institute, Shanghai University, Shanghai, 200444, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5076482376",
+    "display_name": "Wenxiang Xiang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-7024-0299",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-7024-0299"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767745",
+     "display_name": "State Key Laboratory of Metal Matrix Composites",
+     "ror": "https://ror.org/031z5jh56",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wenxiang Xiang",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5035412738",
+    "display_name": "Zhenzhen Qin",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-9057-5782",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-9057-5782"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767745",
+     "display_name": "State Key Laboratory of Metal Matrix Composites",
+     "ror": "https://ror.org/031z5jh56",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhenzhen Qin",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102211484",
+    "display_name": "Xiangqian Shen",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I96908189",
+     "display_name": "Xinjiang University",
+     "ror": "https://ror.org/059gw8r13",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I96908189"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiangqian Shen",
+   "raw_affiliation_strings": [
+    "Xinjiang Key Laboratory of Solid State Physics and Devices, School of Physical Science and Technology, Xinjiang University, Urumqi, 830046, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Xinjiang Key Laboratory of Solid State Physics and Devices, School of Physical Science and Technology, Xinjiang University, Urumqi, 830046, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I96908189"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5010319188",
+    "display_name": "Yong Peng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4543-8212",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4543-8212"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I196699116",
+     "display_name": "Wuhan University of Technology",
+     "ror": "https://ror.org/03fe7t173",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I196699116"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767798",
+     "display_name": "State Key Laboratory of Advanced Technology For Materials Synthesis and Processing",
+     "ror": "https://ror.org/05njhbf68",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I196699116",
+      "https://openalex.org/I4391767798"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yong Peng",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Advanced Technology for Materials Synthesis and Processing, Wuhan University of Technology, Wuhan, 430070, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Advanced Technology for Materials Synthesis and Processing, Wuhan University of Technology, Wuhan, 430070, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I196699116",
+      "https://openalex.org/I4391767798"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100530655",
+    "display_name": "Shen Wenzhong",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wenzhong Shen",
+   "raw_affiliation_strings": [
+    "Institute of Solar Energy, Key Laboratory of Artificial Structures and Quantum Control (Ministry of Education), School of Physics and Astronomy, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Solar Energy, Key Laboratory of Artificial Structures and Quantum Control (Ministry of Education), School of Physics and Astronomy, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I183067930"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100694086",
+    "display_name": "Yongfang Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2565-2748",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2565-2748"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210116048",
+     "display_name": "Beijing National Laboratory for Molecular Sciences",
+     "ror": "https://ror.org/02601yx74",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210116048"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210155088",
+     "display_name": "Institute of Chemistry",
+     "ror": "https://ror.org/048y1rc66",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210155088"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yongfang Li",
+   "raw_affiliation_strings": [
+    "Beijing National Laboratory for Molecular Sciences, CAS Key Laboratory of Organic Solids, Institute of Chemistry, Chinese Academy of Sciences, Beijing, 100190, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing National Laboratory for Molecular Sciences, CAS Key Laboratory of Organic Solids, Institute of Chemistry, Chinese Academy of Sciences, Beijing, 100190, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210116048",
+      "https://openalex.org/I4210155088"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100452573",
+    "display_name": "Liyuan Han",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9766-9015",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9766-9015"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I183067930",
+     "display_name": "Shanghai Jiao Tong University",
+     "ror": "https://ror.org/0220qvk04",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I183067930"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767745",
+     "display_name": "State Key Laboratory of Metal Matrix Composites",
+     "ror": "https://ror.org/031z5jh56",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Liyuan Han",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China. han.liyuan@sjtu.edu.cn"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, Shanghai Jiao Tong University, Shanghai, 200240, People's Republic of China. han.liyuan@sjtu.edu.cn",
+     "institution_ids": [
+      "https://openalex.org/I183067930",
+      "https://openalex.org/I4391767745"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 9,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5100452573"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I183067930",
+  "https://openalex.org/I4391767745"
+ ],
+ "apc_list": {
+  "value": 1690,
+  "currency": "USD",
+  "value_usd": 1690
+ },
+ "apc_paid": {
+  "value": 1690,
+  "currency": "USD",
+  "value_usd": 1690
+ },
+ "fwci": 16.7103,
+ "has_fulltext": true,
+ "cited_by_count": 101,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99748101,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "17",
+  "issue": "1",
+  "first_page": "219",
+  "last_page": "219"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.8916000127792358,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.8916000127792358,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.06199999898672104,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.006399999838322401,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 1.0
+  },
+  {
+   "id": "https://openalex.org/keywords/electricity-prices",
+   "display_name": "electricity prices",
+   "score": 0.7630000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.984000027179718
+  },
+  {
+   "id": "https://openalex.org/keywords/production-costs",
+   "display_name": "production costs",
+   "score": 0.9139999747276306
+  },
+  {
+   "id": "https://openalex.org/keywords/crystalline-silicon-solar-cells",
+   "display_name": "crystalline silicon solar cells",
+   "score": 0.8610000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/material-costs",
+   "display_name": "material costs",
+   "score": 0.7670000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-cell-efficiency",
+   "display_name": "solar cell efficiency",
+   "score": 0.6309999823570251
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-cell-lifetime",
+   "display_name": "solar cell lifetime",
+   "score": 0.7089999914169312
+  },
+  {
+   "id": "https://openalex.org/keywords/charge-transport",
+   "display_name": "charge transport",
+   "score": 0.6949999928474426
+  },
+  {
+   "id": "https://openalex.org/keywords/commercialization",
+   "display_name": "commercialization",
+   "score": 0.492000013589859
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.9085181355476379
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6900991201400757
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.5571526885032654
+  },
+  {
+   "id": "https://openalex.org/C179428855",
+   "wikidata": "https://www.wikidata.org/wiki/Q1069216",
+   "display_name": "Microscale chemistry",
+   "level": 2,
+   "score": 0.5512274503707886
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.5468789935112
+  },
+  {
+   "id": "https://openalex.org/C2780625559",
+   "wikidata": "https://www.wikidata.org/wiki/Q5152592",
+   "display_name": "Commercialization",
+   "level": 2,
+   "score": 0.49820804595947266
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.4745175242424011
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.46871060132980347
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.46320924162864685
+  },
+  {
+   "id": "https://openalex.org/C2983335822",
+   "wikidata": "https://www.wikidata.org/wiki/Q942582",
+   "display_name": "Cost analysis",
+   "level": 2,
+   "score": 0.43393227458000183
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.4291073977947235
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.4281983971595764
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.41563594341278076
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.35636967420578003
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.32151535153388977
+  },
+  {
+   "id": "https://openalex.org/C200601418",
+   "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+   "display_name": "Reliability engineering",
+   "level": 1,
+   "score": 0.17242589592933655
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.14826250076293945
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.14060291647911072
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.12391898036003113
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.1117422878742218
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.11129254102706909
+  },
+  {
+   "id": "https://openalex.org/C78519656",
+   "wikidata": "https://www.wikidata.org/wiki/Q101333",
+   "display_name": "Mechanical engineering",
+   "level": 1,
+   "score": 0.0820014476776123
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.07848161458969116
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C145420912",
+   "wikidata": "https://www.wikidata.org/wiki/Q853077",
+   "display_name": "Mathematics education",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1007/s40820-025-01744-x",
+   "doi": "https://doi.org/10.1007/s40820-025-01744-x",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/s40820-025-01744-x",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40820-025-01744-x.pdf",
+   "source": {
+    "id": "https://openalex.org/S9070373",
+    "display_name": "Nano-Micro Letters",
+    "issn_l": "2150-5551",
+    "issn": [
+     "2150-5551",
+     "2311-6706"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nano-Micro Letters",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:12000492",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000492/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nanomicro Lett",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:40232344",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40232344",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nano-micro letters",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:28003c0143bd460aaf7ceed0eb5f5dfb",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/28003c0143bd460aaf7ceed0eb5f5dfb",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nano-Micro Letters, Vol 17, Iss 1, Pp 1-11 (2025)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1007/s40820-025-01744-x",
+  "doi": "https://doi.org/10.1007/s40820-025-01744-x",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1007/s40820-025-01744-x",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40820-025-01744-x.pdf",
+  "source": {
+   "id": "https://openalex.org/S9070373",
+   "display_name": "Nano-Micro Letters",
+   "issn_l": "2150-5551",
+   "issn": [
+    "2150-5551",
+    "2311-6706"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-2",
+    "norway-1",
+    "oarl",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nano-Micro Letters",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G4220714740",
+   "display_name": null,
+   "funder_award_id": "U21A20171",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8480140219",
+   "display_name": null,
+   "funder_award_id": "2021YFB3800068",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320335777",
+   "display_name": "National Key Research and Development Program of China",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4409471471.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4409471471.grobid-xml"
+ },
+ "referenced_works_count": 43,
+ "referenced_works": [
+  "https://openalex.org/W1927627425",
+  "https://openalex.org/W1965464747",
+  "https://openalex.org/W1970810735",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2169328609",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2557842213",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2968812891",
+  "https://openalex.org/W2972229819",
+  "https://openalex.org/W2998919826",
+  "https://openalex.org/W3003171774",
+  "https://openalex.org/W3010753802",
+  "https://openalex.org/W3092832245",
+  "https://openalex.org/W3177839310",
+  "https://openalex.org/W3210340569",
+  "https://openalex.org/W4210727748",
+  "https://openalex.org/W4225752372",
+  "https://openalex.org/W4294308853",
+  "https://openalex.org/W4307424988",
+  "https://openalex.org/W4308603243",
+  "https://openalex.org/W4309233139",
+  "https://openalex.org/W4310772233",
+  "https://openalex.org/W4311200235",
+  "https://openalex.org/W4312192968",
+  "https://openalex.org/W4321018370",
+  "https://openalex.org/W4367173694",
+  "https://openalex.org/W4377989973",
+  "https://openalex.org/W4385295057",
+  "https://openalex.org/W4387770902",
+  "https://openalex.org/W4388937412",
+  "https://openalex.org/W4390794005",
+  "https://openalex.org/W4390827210",
+  "https://openalex.org/W4391432351",
+  "https://openalex.org/W4391753726",
+  "https://openalex.org/W4392760798",
+  "https://openalex.org/W4400038606",
+  "https://openalex.org/W4400208219",
+  "https://openalex.org/W4400301836",
+  "https://openalex.org/W4402447672",
+  "https://openalex.org/W4403393268",
+  "https://openalex.org/W4404395692"
+ ],
+ "related_works": [
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W4312192968",
+  "https://openalex.org/W3210340569",
+  "https://openalex.org/W4402447672",
+  "https://openalex.org/W6945254453",
+  "https://openalex.org/W4225492233",
+  "https://openalex.org/W7222935469",
+  "https://openalex.org/W3174823882",
+  "https://openalex.org/W3090972568",
+  "https://openalex.org/W4308971181"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0
+  ],
+  "commercialization": [
+   1
+  ],
+  "of": [
+   2,
+   19,
+   29,
+   40,
+   50,
+   53,
+   75,
+   85,
+   97,
+   101,
+   123,
+   145
+  ],
+  "perovskite": [
+   3
+  ],
+  "solar": [
+   4,
+   118
+  ],
+  "cells": [
+   5,
+   119
+  ],
+  "(PSCs)": [
+   6
+  ],
+  "has": [
+   7
+  ],
+  "garnered": [
+   8
+  ],
+  "worldwide": [
+   9
+  ],
+  "attention": [
+   10
+  ],
+  "and": [
+   11,
+   21,
+   46,
+   61,
+   67,
+   88,
+   105,
+   127,
+   156,
+   161,
+   166
+  ],
+  "many": [
+   12
+  ],
+  "efforts": [
+   13
+  ],
+  "were": [
+   14
+  ],
+  "devoted": [
+   15
+  ],
+  "on": [
+   16,
+   32
+  ],
+  "the": [
+   17,
+   26,
+   33,
+   38,
+   43,
+   47,
+   70,
+   76,
+   83,
+   95,
+   98,
+   102,
+   109,
+   112,
+   116,
+   121,
+   142,
+   149,
+   164
+  ],
+  "improvement": [
+   18,
+   84
+  ],
+  "efficiency": [
+   20,
+   126
+  ],
+  "stability.": [
+   22
+  ],
+  "Here,": [
+   23
+  ],
+  "we": [
+   24,
+   68
+  ],
+  "estimated": [
+   25,
+   56
+  ],
+  "cost": [
+   27,
+   45,
+   49,
+   72,
+   92,
+   96,
+   104
+  ],
+  "effectivities": [
+   28
+  ],
+  "PSCs": [
+   30,
+   54,
+   110
+  ],
+  "based": [
+   31
+  ],
+  "current": [
+   34,
+   41
+  ],
+  "industrial": [
+   35
+  ],
+  "condition.": [
+   36
+  ],
+  "Through": [
+   37
+  ],
+  "analysis": [
+   39,
+   80
+  ],
+  "process,": [
+   42
+  ],
+  "manufacturing": [
+   44
+  ],
+  "levelized": [
+   48
+  ],
+  "electricity": [
+   51
+  ],
+  "(LCOE)": [
+   52
+  ],
+  "is": [
+   55,
+   137
+  ],
+  "as": [
+   57
+  ],
+  "0.57": [
+   58
+  ],
+  "$": [
+   59
+  ],
+  "W-1": [
+   60
+  ],
+  "18-22": [
+   62
+  ],
+  "US": [
+   63
+  ],
+  "cents": [
+   64
+  ],
+  "(kWh)-1,": [
+   65
+  ],
+  "respectively,": [
+   66
+  ],
+  "demonstrate": [
+   69
+  ],
+  "materials": [
+   71,
+   91
+  ],
+  "shares": [
+   73
+  ],
+  "70%": [
+   74
+  ],
+  "total": [
+   77
+  ],
+  "cost.": [
+   78
+  ],
+  "Sensitivity": [
+   79
+  ],
+  "indicates": [
+   81,
+   107
+  ],
+  "that": [
+   82,
+   108
+  ],
+  "efficiency,": [
+   86
+  ],
+  "yield": [
+   87
+  ],
+  "decrease": [
+   89
+  ],
+  "in": [
+   90,
+   120,
+   130,
+   148
+  ],
+  "significantly": [
+   93
+  ],
+  "reduce": [
+   94
+  ],
+  "modules.": [
+   99
+  ],
+  "Analysis": [
+   100
+  ],
+  "module": [
+   103
+  ],
+  "LCOE": [
+   106
+  ],
+  "have": [
+   111
+  ],
+  "potential": [
+   113
+  ],
+  "to": [
+   114,
+   139,
+   168
+  ],
+  "outperform": [
+   115
+  ],
+  "silicon": [
+   117
+  ],
+  "condition": [
+   122
+  ],
+  "over": [
+   124
+  ],
+  "25%": [
+   125
+  ],
+  "25-year": [
+   128
+  ],
+  "lifetime": [
+   129
+  ],
+  "future.": [
+   131
+  ],
+  "To": [
+   132
+  ],
+  "achieve": [
+   133
+  ],
+  "this": [
+   134
+  ],
+  "target,": [
+   135
+  ],
+  "it": [
+   136
+  ],
+  "essential": [
+   138
+  ],
+  "further": [
+   140
+  ],
+  "refine": [
+   141
+  ],
+  "fabrication": [
+   143
+  ],
+  "processes": [
+   144
+  ],
+  "each": [
+   146
+  ],
+  "layer": [
+   147
+  ],
+  "module,": [
+   150
+  ],
+  "develop": [
+   151
+  ],
+  "stable": [
+   152
+  ],
+  "inorganic": [
+   153
+  ],
+  "transport": [
+   154
+  ],
+  "materials,": [
+   155
+  ],
+  "precisely": [
+   157
+  ],
+  "control": [
+   158
+  ],
+  "material": [
+   159
+  ],
+  "formation": [
+   160
+  ],
+  "processing": [
+   162
+  ],
+  "at": [
+   163
+  ],
+  "microscale": [
+   165
+  ],
+  "nanoscale": [
+   167
+  ],
+  "enhance": [
+   169
+  ],
+  "charge": [
+   170
+  ],
+  "transport.": [
+   171
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409471471",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 78
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 23
+  }
+ ],
+ "updated_date": "2026-12-05T11:01:43.913822",
+ "created_date": "2025-04-16T00:00:00"
+}

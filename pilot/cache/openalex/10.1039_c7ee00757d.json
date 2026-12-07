@@ -1,0 +1,1199 @@
+{
+ "id": "https://openalex.org/W2613031547",
+ "doi": "https://doi.org/10.1039/c7ee00757d",
+ "title": "A technoeconomic analysis of perovskite solar module manufacturing with low-cost materials and techniques",
+ "display_name": "A technoeconomic analysis of perovskite solar module manufacturing with low-cost materials and techniques",
+ "alternate_titles": [],
+ "publication_year": 2017,
+ "publication_date": "2017-01-01",
+ "publication_date_precision": "year",
+ "ids": {
+  "openalex": "https://openalex.org/W2613031547",
+  "doi": "https://doi.org/10.1039/c7ee00757d",
+  "mag": "2613031547"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1039/c7ee00757d",
+  "doi": "https://doi.org/10.1039/c7ee00757d",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1039/c7ee00757d",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S117082959",
+   "display_name": "Energy & Environmental Science",
+   "issn_l": "1754-5692",
+   "issn": [
+    "1754-5692",
+    "1754-5706"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320556",
+   "host_organization_name": "Royal Society of Chemistry",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320556"
+   ],
+   "host_organization_lineage_names": [
+    "Royal Society of Chemistry"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Energy &amp; Environmental Science",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2613031547"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5033043374",
+    "display_name": "Zhaoning Song",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6677-0994",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6677-0994"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhaoning Song",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-6677-0994",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074992832",
+    "display_name": "Chad L. McElvany",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chad L. McElvany",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5010996843",
+    "display_name": "Adam B. Phillips",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2675-5052",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2675-5052"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Adam B. Phillips",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5078207718",
+    "display_name": "Ilke Celik",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9776-4685",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9776-4685"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ilke Celik",
+   "raw_affiliation_strings": [
+    "Department of Civil Engineering",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "University of Toledo, Department of Civil Engineering, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Civil Engineering",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Department of Civil Engineering, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5052807615",
+    "display_name": "Patrick Krantz",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4179-2131",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4179-2131"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Patrick W. Krantz",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5007046126",
+    "display_name": "Suneth C. Watthage",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8728-9561",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8728-9561"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Suneth C. Watthage",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5041824837",
+    "display_name": "Geethika K. Liyanage",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4000-0729",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4000-0729"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Geethika K. Liyanage",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5063549640",
+    "display_name": "Defne S. Apul",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0753-1106",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0753-1106"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Defne Apul",
+   "raw_affiliation_strings": [
+    "Department of Civil Engineering",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "University of Toledo, Department of Civil Engineering, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Civil Engineering",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Department of Civil Engineering, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5005357564",
+    "display_name": "Michael J. Heben",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3788-3471",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3788-3471"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90871651",
+     "display_name": "University of Toledo",
+     "ror": "https://ror.org/01pbdzh19",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Michael J. Heben",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy",
+    "Toledo",
+    "USA",
+    "University of Toledo",
+    "Wright Center for Photovoltaics Innovation and Commercialization",
+    "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-3788-3471",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Toledo",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "USA",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wright Center for Photovoltaics Innovation and Commercialization",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "University of Toledo, Wright Center for Photovoltaics Innovation and Commercialization, Department of Physics and Astronomy, 2801 W. Bancroft St., Toledo, OH, USA",
+     "institution_ids": [
+      "https://openalex.org/I90871651"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5005357564"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I90871651"
+ ],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 21.8692,
+ "has_fulltext": false,
+ "cited_by_count": 695,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.9977493,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "10",
+  "issue": "6",
+  "first_page": "1297",
+  "last_page": "1305"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.7865999937057495,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.7865999937057495,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.14949999749660492,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.0034000000450760126,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/photovoltaic-module-manufacturing",
+   "display_name": "solar panel manufacturing",
+   "score": 0.9089999794960022
+  },
+  {
+   "id": "https://openalex.org/keywords/electricity-prices",
+   "display_name": "electricity prices",
+   "score": 0.5899999737739563
+  },
+  {
+   "id": "https://openalex.org/keywords/low-cost-materials",
+   "display_name": "low-cost materials",
+   "score": 0.8859999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/photovoltaic-power-generation",
+   "display_name": "photovoltaic power generation",
+   "score": 0.8450000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-leadership",
+   "display_name": "cost leadership",
+   "score": 0.7009999752044678
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.8080426454544067
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.7652210593223572
+  },
+  {
+   "id": "https://openalex.org/C2983335822",
+   "wikidata": "https://www.wikidata.org/wiki/Q942582",
+   "display_name": "Cost analysis",
+   "level": 2,
+   "score": 0.5470796227455139
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.45632317662239075
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.3741256892681122
+  },
+  {
+   "id": "https://openalex.org/C171146098",
+   "wikidata": "https://www.wikidata.org/wiki/Q124192",
+   "display_name": "Automotive engineering",
+   "level": 1,
+   "score": 0.3523266911506653
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.32139158248901367
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.2635394334793091
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.24290791153907776
+  },
+  {
+   "id": "https://openalex.org/C200601418",
+   "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+   "display_name": "Reliability engineering",
+   "level": 1,
+   "score": 0.21857649087905884
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.1626948118209839
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1039/c7ee00757d",
+   "doi": "https://doi.org/10.1039/c7ee00757d",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1039/c7ee00757d",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S117082959",
+    "display_name": "Energy & Environmental Science",
+    "issn_l": "1754-5692",
+    "issn": [
+     "1754-5692",
+     "1754-5706"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320556",
+    "host_organization_name": "Royal Society of Chemistry",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320556"
+    ],
+    "host_organization_lineage_names": [
+     "Royal Society of Chemistry"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energy &amp; Environmental Science",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.7207000255584717,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G4574557577",
+   "display_name": null,
+   "funder_award_id": "FA9453-11-C-0253",
+   "funder_id": "https://openalex.org/F4320338294",
+   "funder_display_name": "Air Force Research Laboratory"
+  },
+  {
+   "id": "https://openalex.org/G5603593067",
+   "display_name": null,
+   "funder_award_id": "N00014-17-I-2223",
+   "funder_id": "https://openalex.org/F4320337345",
+   "funder_display_name": "Office of Naval Research"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306084",
+   "display_name": "U.S. Department of Energy",
+   "ror": "https://ror.org/01bj3aw27"
+  },
+  {
+   "id": "https://openalex.org/F4320337345",
+   "display_name": "Office of Naval Research",
+   "ror": "https://ror.org/00rk2pe57"
+  },
+  {
+   "id": "https://openalex.org/F4320338294",
+   "display_name": "Air Force Research Laboratory",
+   "ror": "https://ror.org/02e2egq70"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 65,
+ "referenced_works": [
+  "https://openalex.org/W1629273100",
+  "https://openalex.org/W1801274152",
+  "https://openalex.org/W1802734970",
+  "https://openalex.org/W1927627425",
+  "https://openalex.org/W1971533902",
+  "https://openalex.org/W1988740444",
+  "https://openalex.org/W1991210869",
+  "https://openalex.org/W1998211376",
+  "https://openalex.org/W1999717631",
+  "https://openalex.org/W2000841204",
+  "https://openalex.org/W2004079776",
+  "https://openalex.org/W2005267817",
+  "https://openalex.org/W2019162166",
+  "https://openalex.org/W2020683240",
+  "https://openalex.org/W2024409744",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2070278096",
+  "https://openalex.org/W2070603801",
+  "https://openalex.org/W2076208415",
+  "https://openalex.org/W2082464615",
+  "https://openalex.org/W2086160515",
+  "https://openalex.org/W2098049927",
+  "https://openalex.org/W2100716359",
+  "https://openalex.org/W2106729225",
+  "https://openalex.org/W2113914369",
+  "https://openalex.org/W2118783923",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2136291721",
+  "https://openalex.org/W2136672396",
+  "https://openalex.org/W2147503943",
+  "https://openalex.org/W2150262099",
+  "https://openalex.org/W2157372271",
+  "https://openalex.org/W2167498985",
+  "https://openalex.org/W2197824282",
+  "https://openalex.org/W2206784480",
+  "https://openalex.org/W2231517473",
+  "https://openalex.org/W2234054032",
+  "https://openalex.org/W2234073406",
+  "https://openalex.org/W2234530713",
+  "https://openalex.org/W2270644212",
+  "https://openalex.org/W2307803660",
+  "https://openalex.org/W2311518558",
+  "https://openalex.org/W2323066956",
+  "https://openalex.org/W2339358608",
+  "https://openalex.org/W2340005653",
+  "https://openalex.org/W2341739539",
+  "https://openalex.org/W2345129684",
+  "https://openalex.org/W2347124623",
+  "https://openalex.org/W2407841232",
+  "https://openalex.org/W2410619939",
+  "https://openalex.org/W2464799443",
+  "https://openalex.org/W2510705912",
+  "https://openalex.org/W2510734911",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2519346103",
+  "https://openalex.org/W2523613879",
+  "https://openalex.org/W2525986166",
+  "https://openalex.org/W2527042386",
+  "https://openalex.org/W2583396742",
+  "https://openalex.org/W2587733592",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2591043499",
+  "https://openalex.org/W2598894214",
+  "https://openalex.org/W2599241597",
+  "https://openalex.org/W2607200708"
+ ],
+ "related_works": [
+  "https://openalex.org/W3210340569",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W4387067436",
+  "https://openalex.org/W4411593047",
+  "https://openalex.org/W6946391690",
+  "https://openalex.org/W7155053166",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W3216606919",
+  "https://openalex.org/W4318257551",
+  "https://openalex.org/W4318243961"
+ ],
+ "abstract_inverted_index": {
+  "This": [
+   0
+  ],
+  "technoeconomic": [
+   1
+  ],
+  "analysis": [
+   2
+  ],
+  "shows": [
+   3
+  ],
+  "that": [
+   4
+  ],
+  "perovskite": [
+   5
+  ],
+  "solar": [
+   6
+  ],
+  "cells": [
+   7
+  ],
+  "can": [
+   8
+  ],
+  "emerge": [
+   9
+  ],
+  "as": [
+   10
+  ],
+  "a": [
+   11
+  ],
+  "cost": [
+   12
+  ],
+  "leader": [
+   13
+  ],
+  "in": [
+   14
+  ],
+  "photovoltaic": [
+   15
+  ],
+  "power": [
+   16
+  ],
+  "generation.": [
+   17
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2613031547",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 59
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 81
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 73
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 75
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 74
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 107
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 76
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 73
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 62
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 15
+  }
+ ],
+ "updated_date": "2026-12-05T11:01:43.913822",
+ "created_date": "2017-05-19T00:00:00"
+}

@@ -46,6 +46,10 @@ The student's hand check of the 26 rows is done: 26 correct, 1 rule gap (`eval/a
 | `tools/fulltext_gates.py` | Full-text gates (code fits decision; every quote on the page named; include has 1 to 3 cost quotes with numbers; allowed field values); writes `fulltext_screening/fulltext_<version>.csv`; `tests/test_fulltext_gates.py` (6 tests) |
 | `tools/make_fulltext_check_page.py` | Builds the student's check page for the full-text decisions (links open the PDF on the quoted page; not blind) |
 | `tools/fulltext_eval.py` | Agent vs student on the full-text check: decision accuracy and field accuracy; writes `eval/fulltext_eval_v1.csv`; `tests/test_fulltext_eval.py` (2 tests) |
+| `agent/prompt_extract_v2.md` | Extraction prompt v2 (frozen 2026-12-07): v1 plus rules on quotes naming categories, maintenance, own values only, one module_cost row per printed unit, scale in the authors' words (`agent/v2_changes.md`) |
+| `tools/make_extract_check_page.py` | Builds the student's check page for every extracted row (`out/extract_check_page_<version>.html`; filters: module_cost only, needs human check, not yet judged; missed items) |
+| `tools/import_extract_check.py` | Turns the page's export into `eval/<study_id>_<version>_check.csv`, which `tools/evaluate.py` counts; `tests/test_import_extract_check.py` (2 tests) |
+| `tools/draw_extract_sample.py` | Extraction check sample: all module_cost rows plus 40 other rows drawn with seed 20261207 (student's decision 2026-12-07, to fit the deadline); writes `eval/extract_sample_v2_seed20261207.csv`, never overwritten |
 | `tests/test_screen_agreement.py` | 5 tests of kappa on hand-counted examples |
 | `tests/test_screen_gates.py` | 6 tests of the screening quote gate |
 | `tests/test_evaluate.py` | 7 tests of the evaluation, on a made-up sheet counted by hand |

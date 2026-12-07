@@ -1,0 +1,1237 @@
+{
+ "id": "https://openalex.org/W4411593047",
+ "doi": "https://doi.org/10.1016/j.renene.2025.123752",
+ "title": "Techno-economic analysis framework for perovskite solar module production at various manufacturing capacities",
+ "display_name": "Techno-economic analysis framework for perovskite solar module production at various manufacturing capacities",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-06-24",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4411593047",
+  "doi": "https://doi.org/10.1016/j.renene.2025.123752"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.renene.2025.123752",
+  "doi": "https://doi.org/10.1016/j.renene.2025.123752",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.renene.2025.123752",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S815301",
+   "display_name": "Renewable Energy",
+   "issn_l": "0960-1481",
+   "issn": [
+    "0960-1481",
+    "1879-0682"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Renewable Energy",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4411593047"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://doi.org/10.1016/j.renene.2025.123752",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5085799983",
+    "display_name": "Naveen Bhati",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0835-5343",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0835-5343"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Naveen Bhati",
+   "raw_affiliation_strings": [
+    "Industrial Process and Energy Systems Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Sion, 1951, Valais, Switzerland"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-0835-5343",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Industrial Process and Energy Systems Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Sion, 1951, Valais, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5044433603",
+    "display_name": "Paul J. Dyson",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3117-3249",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3117-3249"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Paul J. Dyson",
+   "raw_affiliation_strings": [
+    "Institute of Chemical Sciences and Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Lausanne, 1015, Vaud, Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Chemical Sciences and Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Lausanne, 1015, Vaud, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088767687",
+    "display_name": "Mohammad Khaja Nazeeruddin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5955-4786",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5955-4786"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mohammad Khaja Nazeeruddin",
+   "raw_affiliation_strings": [
+    "Institute of Chemical Sciences and Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Lausanne, 1015, Vaud, Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Chemical Sciences and Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Lausanne, 1015, Vaud, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5005675555",
+    "display_name": "Francois M. A. Marechal",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1752-5690",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1752-5690"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "François Maréchal",
+   "raw_affiliation_strings": [
+    "Industrial Process and Energy Systems Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Sion, 1951, Valais, Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Industrial Process and Energy Systems Engineering, École Polytechnique Fedérale de Lausanne (EPFL), Sion, 1951, Valais, Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5085799983"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I5124864"
+ ],
+ "apc_list": {
+  "value": 4460,
+  "currency": "USD",
+  "value_usd": 4460
+ },
+ "apc_paid": {
+  "value": 4460,
+  "currency": "USD",
+  "value_usd": 4460
+ },
+ "fwci": 1.7108,
+ "has_fulltext": false,
+ "cited_by_count": 15,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.83329152,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 96,
+  "max": 97
+ },
+ "biblio": {
+  "volume": "256",
+  "issue": null,
+  "first_page": "123752",
+  "last_page": "123752"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.5454000234603882,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.5454000234603882,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.3156999945640564,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11976",
+   "display_name": "Capital Investment and Risk Analysis",
+   "score": 0.014700000174343586,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2003",
+    "display_name": "Finance"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/20",
+    "display_name": "Economics, Econometrics and Finance"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9679999947547913
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-modules",
+   "display_name": "perovskite solar modules",
+   "score": 0.9100000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.9380000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/production-costs",
+   "display_name": "production costs",
+   "score": 0.6039999723434448
+  },
+  {
+   "id": "https://openalex.org/keywords/economies-of-scale",
+   "display_name": "economies of scale",
+   "score": 0.9480000138282776
+  },
+  {
+   "id": "https://openalex.org/keywords/automation",
+   "display_name": "automation",
+   "score": 0.6000000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.8880000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/industrial-upscaling",
+   "display_name": "industrial upscaling",
+   "score": 0.8830000162124634
+  },
+  {
+   "id": "https://openalex.org/keywords/production-bottlenecks",
+   "display_name": "production bottlenecks",
+   "score": 0.6819999814033508
+  },
+  {
+   "id": "https://openalex.org/keywords/sensitivity-analysis",
+   "display_name": "sensitivity analysis",
+   "score": 0.5559999942779541
+  },
+  {
+   "id": "https://openalex.org/keywords/morris-method",
+   "display_name": "Morris method",
+   "score": 0.6959999799728394
+  },
+  {
+   "id": "https://openalex.org/keywords/bottom-up-model",
+   "display_name": "bottom-up model",
+   "score": 0.4490000009536743
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7885311841964722
+  },
+  {
+   "id": "https://openalex.org/C2778348673",
+   "wikidata": "https://www.wikidata.org/wiki/Q739302",
+   "display_name": "Production (economics)",
+   "level": 2,
+   "score": 0.6843540668487549
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.45601561665534973
+  },
+  {
+   "id": "https://openalex.org/C117671659",
+   "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+   "display_name": "Manufacturing engineering",
+   "level": 1,
+   "score": 0.4428459107875824
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.41672849655151367
+  },
+  {
+   "id": "https://openalex.org/C134560507",
+   "wikidata": "https://www.wikidata.org/wiki/Q753291",
+   "display_name": "Environmental economics",
+   "level": 1,
+   "score": 0.3324342370033264
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.30883416533470154
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.23218399286270142
+  },
+  {
+   "id": "https://openalex.org/C162324750",
+   "wikidata": "https://www.wikidata.org/wiki/Q8134",
+   "display_name": "Economics",
+   "level": 0,
+   "score": 0.13181743025779724
+  },
+  {
+   "id": "https://openalex.org/C139719470",
+   "wikidata": "https://www.wikidata.org/wiki/Q39680",
+   "display_name": "Macroeconomics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.renene.2025.123752",
+   "doi": "https://doi.org/10.1016/j.renene.2025.123752",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.renene.2025.123752",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S815301",
+    "display_name": "Renewable Energy",
+    "issn_l": "0960-1481",
+    "issn": [
+     "0960-1481",
+     "1879-0682"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Renewable Energy",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "doi:10.2139/ssrn.5141902",
+   "doi": "https://doi.org/10.2139/ssrn.5141902",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5141902",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  {
+   "id": "pmh:oai:infoscience.epfl.ch:20.500.14299/252230",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://infoscience.epfl.ch/handle/20.500.14299/252230",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400487",
+    "display_name": "Infoscience (Ecole Polytechnique Fédérale de Lausanne)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I5124864",
+    "host_organization_name": "École Polytechnique Fédérale de Lausanne",
+    "host_organization_lineage": [
+     "https://openalex.org/I5124864"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "research article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.renene.2025.123752",
+  "doi": "https://doi.org/10.1016/j.renene.2025.123752",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.renene.2025.123752",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S815301",
+   "display_name": "Renewable Energy",
+   "issn_l": "0960-1481",
+   "issn": [
+    "0960-1481",
+    "1879-0682"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-2",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Renewable Energy",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 1.0,
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 1.0,
+   "display_name": "Industry, innovation and infrastructure"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/13",
+   "score": 0.46149998903274536,
+   "display_name": "Climate action"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5542439649",
+   "display_name": "A new PhD training for the next generation of sustainable science leaders",
+   "funder_award_id": "945363",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320300",
+   "display_name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320332999",
+   "display_name": "Horizon 2020 Framework Programme",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320338337",
+   "display_name": "H2020 Marie Skłodowska-Curie Actions",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 23,
+ "referenced_works": [
+  "https://openalex.org/W2006065218",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W3005205500",
+  "https://openalex.org/W3120771602",
+  "https://openalex.org/W3168131221",
+  "https://openalex.org/W3173767691",
+  "https://openalex.org/W3174823882",
+  "https://openalex.org/W3180403058",
+  "https://openalex.org/W3210709004",
+  "https://openalex.org/W4200394152",
+  "https://openalex.org/W4283392296",
+  "https://openalex.org/W4294308853",
+  "https://openalex.org/W4366088081",
+  "https://openalex.org/W4384281945",
+  "https://openalex.org/W4386395328",
+  "https://openalex.org/W4387067436",
+  "https://openalex.org/W4396615763",
+  "https://openalex.org/W7036124197",
+  "https://openalex.org/W7053394367"
+ ],
+ "related_works": [
+  "https://openalex.org/W7106389195",
+  "https://openalex.org/W3174823882",
+  "https://openalex.org/W3210340569",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W3216606919",
+  "https://openalex.org/W4417293772",
+  "https://openalex.org/W4386796956",
+  "https://openalex.org/W1569922368",
+  "https://openalex.org/W3005205500",
+  "https://openalex.org/W3005098970"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "solar": [
+   1
+  ],
+  "cells": [
+   2,
+   42
+  ],
+  "have": [
+   3,
+   36
+  ],
+  "disrupted": [
+   4
+  ],
+  "the": [
+   5,
+   15,
+   19,
+   46,
+   81,
+   88,
+   101,
+   134,
+   143,
+   154,
+   186,
+   194
+  ],
+  "PV": [
+   6,
+   149
+  ],
+  "technology": [
+   7
+  ],
+  "space": [
+   8,
+   48
+  ],
+  "with": [
+   9,
+   57,
+   107,
+   123,
+   185
+  ],
+  "impressive": [
+   10
+  ],
+  "power": [
+   11
+  ],
+  "conversion": [
+   12
+  ],
+  "efficiencies": [
+   13,
+   63
+  ],
+  "in": [
+   14
+  ],
+  "last": [
+   16
+  ],
+  "decade.": [
+   17
+  ],
+  "Given": [
+   18
+  ],
+  "solution-phase": [
+   20
+  ],
+  "processability,": [
+   21
+  ],
+  "band-gap": [
+   22
+  ],
+  "tunability,": [
+   23
+  ],
+  "and": [
+   24,
+   33,
+   43,
+   62,
+   69,
+   90,
+   160,
+   176
+  ],
+  "low": [
+   25
+  ],
+  "energy": [
+   26,
+   180
+  ],
+  "intensity": [
+   27
+  ],
+  "of": [
+   28,
+   83,
+   103,
+   105,
+   110,
+   179,
+   188
+  ],
+  "production,": [
+   29
+  ],
+  "many": [
+   30
+  ],
+  "fabrication": [
+   31,
+   91
+  ],
+  "techniques": [
+   32
+  ],
+  "cell": [
+   34
+  ],
+  "architectures": [
+   35
+  ],
+  "been": [
+   37
+  ],
+  "explored": [
+   38
+  ],
+  "to": [
+   39,
+   79,
+   99,
+   112,
+   132
+  ],
+  "manufacture": [
+   40
+  ],
+  "these": [
+   41,
+   50,
+   164
+  ],
+  "modules.": [
+   44
+  ],
+  "However,": [
+   45
+  ],
+  "design": [
+   47
+  ],
+  "for": [
+   49,
+   117,
+   147,
+   157,
+   163
+  ],
+  "third-generation": [
+   51
+  ],
+  "PVs": [
+   52
+  ],
+  "is": [
+   53
+  ],
+  "highly": [
+   54
+  ],
+  "complex": [
+   55
+  ],
+  "coupled": [
+   56
+  ],
+  "uncertainty": [
+   58
+  ],
+  "regarding": [
+   59
+  ],
+  "their": [
+   60
+  ],
+  "lifetimes": [
+   61
+  ],
+  "which": [
+   64
+  ],
+  "requires": [
+   65
+  ],
+  "a": [
+   66,
+   73
+  ],
+  "more": [
+   67,
+   114
+  ],
+  "detailed": [
+   68
+  ],
+  "comprehensive": [
+   70
+  ],
+  "analysis.": [
+   71
+  ],
+  "Here,": [
+   72
+  ],
+  "bottom-up": [
+   74
+  ],
+  "techno-economic": [
+   75
+  ],
+  "model": [
+   76,
+   94
+  ],
+  "was": [
+   77,
+   95,
+   129
+  ],
+  "developed": [
+   78
+  ],
+  "analyze": [
+   80,
+   100
+  ],
+  "impacts": [
+   82
+  ],
+  "various": [
+   84
+  ],
+  "decision": [
+   85
+  ],
+  "variables": [
+   86
+  ],
+  "including": [
+   87,
+   169
+  ],
+  "materials": [
+   89
+  ],
+  "techniques.": [
+   92
+  ],
+  "The": [
+   93
+  ],
+  "then": [
+   96
+  ],
+  "further": [
+   97
+  ],
+  "employed": [
+   98
+  ],
+  "effect": [
+   102
+  ],
+  "economies": [
+   104
+  ],
+  "scale": [
+   106
+  ],
+  "different": [
+   108,
+   118,
+   189
+  ],
+  "levels": [
+   109
+  ],
+  "automation": [
+   111
+  ],
+  "provide": [
+   113
+  ],
+  "realistic": [
+   115
+  ],
+  "estimates": [
+   116
+  ],
+  "key": [
+   119
+  ],
+  "performance": [
+   120
+  ],
+  "indicators": [
+   121
+  ],
+  "associated": [
+   122
+  ],
+  "this": [
+   124,
+   148,
+   152
+  ],
+  "technology.": [
+   125,
+   150
+  ],
+  "A": [
+   126
+  ],
+  "sensitivity": [
+   127
+  ],
+  "analysis": [
+   128
+  ],
+  "also": [
+   130
+  ],
+  "conducted": [
+   131
+  ],
+  "identify": [
+   133
+  ],
+  "important": [
+   135
+  ],
+  "input": [
+   136
+  ],
+  "parameters": [
+   137
+  ],
+  "using": [
+   138
+  ],
+  "Morris’s": [
+   139
+  ],
+  "statistical": [
+   140
+  ],
+  "method": [
+   141
+  ],
+  "given": [
+   142
+  ],
+  "pre-commercial": [
+   144
+  ],
+  "production": [
+   145,
+   162
+  ],
+  "stage": [
+   146
+  ],
+  "Using": [
+   151
+  ],
+  "approach,": [
+   153
+  ],
+  "main": [
+   155
+  ],
+  "bottlenecks": [
+   156
+  ],
+  "industrial": [
+   158
+  ],
+  "upscaling": [
+   159
+  ],
+  "mass": [
+   161
+  ],
+  "technologies": [
+   165
+  ],
+  "were": [
+   166,
+   182
+  ],
+  "identified.": [
+   167
+  ],
+  "Metrics": [
+   168
+  ],
+  "module": [
+   170,
+   190
+  ],
+  "manufacturing": [
+   171
+  ],
+  "cost,": [
+   172
+  ],
+  "minimum": [
+   173
+  ],
+  "sustainable": [
+   174
+  ],
+  "price,": [
+   175
+  ],
+  "levelized": [
+   177
+  ],
+  "cost": [
+   178
+  ],
+  "(LCOE)": [
+   181
+  ],
+  "evaluated": [
+   183
+  ],
+  "along": [
+   184
+  ],
+  "implications": [
+   187
+  ],
+  "replacement": [
+   191
+  ],
+  "strategies": [
+   192
+  ],
+  "on": [
+   193
+  ],
+  "LCOE.": [
+   195
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411593047",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 4
+  }
+ ],
+ "updated_date": "2026-11-30T10:53:49.223530",
+ "created_date": "2025-10-10T00:00:00"
+}

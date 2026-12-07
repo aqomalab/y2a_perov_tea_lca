@@ -1,0 +1,1646 @@
+{
+ "id": "https://openalex.org/W7155531255",
+ "doi": "https://doi.org/10.1088/2752-5724/ae6465",
+ "title": "Cost-performance analysis of terrestrial perovskite and perovskite/silicon tandem photovoltaics",
+ "display_name": "Cost-performance analysis of terrestrial perovskite and perovskite/silicon tandem photovoltaics",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-06-23",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W7155531255",
+  "doi": "https://doi.org/10.1088/2752-5724/ae6465"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1088/2752-5724/ae6465",
+  "doi": "https://doi.org/10.1088/2752-5724/ae6465",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1088/2752-5724/ae6465",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210236739",
+   "display_name": "Materials Futures",
+   "issn_l": "2752-5724",
+   "issn": [
+    "2752-5724"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl"
+   ],
+   "host_organization": "https://openalex.org/P4310320083",
+   "host_organization_name": "IOP Publishing",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320083",
+    "https://openalex.org/P4310311669"
+   ],
+   "host_organization_lineage_names": [
+    "IOP Publishing",
+    "Institute of Physics"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Materials Futures",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7155531255"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "diamond",
+  "oa_url": "https://doi.org/10.1088/2752-5724/ae6465",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5134514882",
+    "display_name": "Feng Gao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210101009",
+     "display_name": "Huaneng Clean Energy Research Institute",
+     "ror": "https://ror.org/00y3jnz30",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210101009"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Feng Gao",
+   "raw_affiliation_strings": [
+    "Huaneng Clean Energy Research Institute"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huaneng Clean Energy Research Institute",
+     "institution_ids": [
+      "https://openalex.org/I4210101009"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100358355",
+    "display_name": "Jialiang Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4896-3693",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4896-3693",
+     "https://orcid.org/0009-0009-9503-5778"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767892",
+     "display_name": "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources",
+     "ror": "https://ror.org/045hfth47",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I153473198",
+      "https://openalex.org/I4391767892"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jialiang Liu",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources, School of New Energy, North China Electric Power University"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources, School of New Energy, North China Electric Power University",
+     "institution_ids": [
+      "https://openalex.org/I153473198",
+      "https://openalex.org/I4391767892"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102950397",
+    "display_name": "Qingyong Tian",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3185-9857",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3185-9857",
+     "https://orcid.org/0009-0001-0540-6136"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210102873",
+     "display_name": "Kunshan Govisionox Optoelectronic (China)",
+     "ror": "https://ror.org/01bqq8340",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210102873"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qingyong Tian",
+   "raw_affiliation_strings": [
+    "Kunshan GCL Optoelectronic Materials Co., Ltd"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Kunshan GCL Optoelectronic Materials Co., Ltd",
+     "institution_ids": [
+      "https://openalex.org/I4210102873"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5134545995",
+    "display_name": "Dexu Zheng",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I157771985",
+     "display_name": "China National Nuclear Corporation",
+     "ror": "https://ror.org/01d5ymp84",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I157771985"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dexu Zheng",
+   "raw_affiliation_strings": [
+    "CNNC Optoelectronics Technology Co., Ltd"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "CNNC Optoelectronics Technology Co., Ltd",
+     "institution_ids": [
+      "https://openalex.org/I157771985"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5103998111",
+    "display_name": "Buyi Yan",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0007-0251-9411",
+    "observed_orcids": [
+     "https://orcid.org/0009-0007-0251-9411"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Buyi Yan",
+   "raw_affiliation_strings": [
+    "Hangzhou Microquanta Semiconductor Co., Ltd"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Hangzhou Microquanta Semiconductor Co., Ltd",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5000572264",
+    "display_name": "Yaohua Mai",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3795-361X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3795-361X",
+     "https://orcid.org/0000-0002-0155-158X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I159948400",
+     "display_name": "Jinan University",
+     "ror": "https://ror.org/02xe5ns62",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I159948400"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yaohua Mai",
+   "raw_affiliation_strings": [
+    "Guangdong Mellow Energy Co., Ltd",
+    "Institute of New Energy Technology, College of Physics & Optoelectronic Engineering,Jinan University"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Guangdong Mellow Energy Co., Ltd",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "Institute of New Energy Technology, College of Physics & Optoelectronic Engineering,Jinan University",
+     "institution_ids": [
+      "https://openalex.org/I159948400"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5003505403",
+    "display_name": "Shao Jun",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jun Shao",
+   "raw_affiliation_strings": [
+    "Utmolight Co., Ltd"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Utmolight Co., Ltd",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5024349330",
+    "display_name": "Hairen Tan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0821-476X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0821-476X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I881766915",
+     "display_name": "Nanjing University",
+     "ror": "https://ror.org/01rxvg760",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I881766915"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hairen Tan",
+   "raw_affiliation_strings": [
+    "Nanjing University",
+    "Renshine Solar (Suzhou) Co., Ltd"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Nanjing University",
+     "institution_ids": [
+      "https://openalex.org/I881766915"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Renshine Solar (Suzhou) Co., Ltd",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102828572",
+    "display_name": "Zihe Cai",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3246-1763",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3246-1763"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210101009",
+     "display_name": "Huaneng Clean Energy Research Institute",
+     "ror": "https://ror.org/00y3jnz30",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210101009"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zihe Cai",
+   "raw_affiliation_strings": [
+    "Huaneng Clean Energy Research Institute",
+    "Perovskite Professional and Technical Committee, China Photovoltaic Industry Association"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huaneng Clean Energy Research Institute",
+     "institution_ids": [
+      "https://openalex.org/I4210101009"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Perovskite Professional and Technical Committee, China Photovoltaic Industry Association",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5044432849",
+    "display_name": "Huaidong Yin",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210114608",
+     "display_name": "Songshan Lake Materials Laboratory",
+     "ror": "https://ror.org/020vtf184",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210114608",
+      "https://openalex.org/I4210137180",
+      "https://openalex.org/I4210159876"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Huaidong Yin",
+   "raw_affiliation_strings": [
+    "Songshan Lake Materials Laboratory"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Songshan Lake Materials Laboratory",
+     "institution_ids": [
+      "https://openalex.org/I4210114608"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5134534127",
+    "display_name": "Hua Jiang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210108204",
+     "display_name": "China Electronic Information Industry Development",
+     "ror": "https://ror.org/01mbbxx50",
+     "country_code": "CN",
+     "type": "other",
+     "lineage": [
+      "https://openalex.org/I4210108204",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hua Jiang",
+   "raw_affiliation_strings": [
+    "China Center for Information Industry Development",
+    "China Photovoltaic Industry Association"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "China Center for Information Industry Development",
+     "institution_ids": [
+      "https://openalex.org/I4210108204"
+     ]
+    },
+    {
+     "raw_affiliation_string": "China Photovoltaic Industry Association",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5021530398",
+    "display_name": "Meicheng Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0731-741X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0731-741X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4391767892",
+     "display_name": "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources",
+     "ror": "https://ror.org/045hfth47",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I153473198",
+      "https://openalex.org/I4391767892"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Meicheng Li",
+   "raw_affiliation_strings": [
+    "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources, School of New Energy, North China Electric Power University"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources, School of New Energy, North China Electric Power University",
+     "institution_ids": [
+      "https://openalex.org/I153473198",
+      "https://openalex.org/I4391767892"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5125285523",
+    "display_name": "Zhiguo Zhao",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-7886-8005",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-7886-8005"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210101009",
+     "display_name": "Huaneng Clean Energy Research Institute",
+     "ror": "https://ror.org/00y3jnz30",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210101009"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhiguo Zhao",
+   "raw_affiliation_strings": [
+    "Huaneng Clean Energy Research Institute",
+    "Perovskite Professional and Technical Committee, China Photovoltaic Industry Association"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0002-7886-8005",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Huaneng Clean Energy Research Institute",
+     "institution_ids": [
+      "https://openalex.org/I4210101009"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Perovskite Professional and Technical Committee, China Photovoltaic Industry Association",
+     "institution_ids": []
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 9,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5021530398"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I153473198",
+  "https://openalex.org/I4391767892"
+ ],
+ "apc_list": {
+  "value": 0,
+  "currency": "USD",
+  "value_usd": 0
+ },
+ "apc_paid": null,
+ "fwci": 1.9037,
+ "has_fulltext": false,
+ "cited_by_count": 3,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.8281481,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 97,
+  "max": 98
+ },
+ "biblio": {
+  "volume": "5",
+  "issue": "3",
+  "first_page": "035104",
+  "last_page": "035104"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.6699000000953674,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.6699000000953674,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.10440000146627426,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.09929999709129333,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-modules",
+   "display_name": "perovskite solar modules",
+   "score": 0.9739999771118164
+  },
+  {
+   "id": "https://openalex.org/keywords/electricity-prices",
+   "display_name": "electricity prices",
+   "score": 0.5709999799728394
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9190000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-performance-analysis",
+   "display_name": "cost-performance analysis",
+   "score": 0.5649999976158142
+  },
+  {
+   "id": "https://openalex.org/keywords/crystalline-silicon-comparison",
+   "display_name": "crystalline silicon comparison",
+   "score": 0.6460000276565552
+  },
+  {
+   "id": "https://openalex.org/keywords/balance-of-system-costs",
+   "display_name": "balance-of-system costs",
+   "score": 0.8389999866485596
+  },
+  {
+   "id": "https://openalex.org/keywords/energy-transition",
+   "display_name": "energy transition",
+   "score": 0.5320000052452087
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8629000186920166
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.8388000130653381
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.6687999963760376
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.6419000029563904
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.5827000141143799
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5665000081062317
+  },
+  {
+   "id": "https://openalex.org/C541104983",
+   "wikidata": "https://www.wikidata.org/wiki/Q40015",
+   "display_name": "Solar energy",
+   "level": 2,
+   "score": 0.5194000005722046
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.47909998893737793
+  },
+  {
+   "id": "https://openalex.org/C2778820799",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454688",
+   "display_name": "Cost reduction",
+   "level": 2,
+   "score": 0.4507000148296356
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.4447999894618988
+  },
+  {
+   "id": "https://openalex.org/C186503672",
+   "wikidata": "https://www.wikidata.org/wiki/Q761847",
+   "display_name": "Grid parity",
+   "level": 4,
+   "score": 0.439300000667572
+  },
+  {
+   "id": "https://openalex.org/C2985847231",
+   "wikidata": "https://www.wikidata.org/wiki/Q12154181",
+   "display_name": "Production cost",
+   "level": 2,
+   "score": 0.43630000948905945
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.4036000072956085
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.3917999863624573
+  },
+  {
+   "id": "https://openalex.org/C99844830",
+   "wikidata": "https://www.wikidata.org/wiki/Q102441924",
+   "display_name": "Scaling",
+   "level": 2,
+   "score": 0.38029998540878296
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.36550000309944153
+  },
+  {
+   "id": "https://openalex.org/C2778348673",
+   "wikidata": "https://www.wikidata.org/wiki/Q739302",
+   "display_name": "Production (economics)",
+   "level": 2,
+   "score": 0.35269999504089355
+  },
+  {
+   "id": "https://openalex.org/C525592911",
+   "wikidata": "https://www.wikidata.org/wiki/Q14554973",
+   "display_name": "Energy technology",
+   "level": 2,
+   "score": 0.3515999913215637
+  },
+  {
+   "id": "https://openalex.org/C3020572553",
+   "wikidata": "https://www.wikidata.org/wiki/Q5280351",
+   "display_name": "Labor cost",
+   "level": 2,
+   "score": 0.328900009393692
+  },
+  {
+   "id": "https://openalex.org/C2983335822",
+   "wikidata": "https://www.wikidata.org/wiki/Q942582",
+   "display_name": "Cost analysis",
+   "level": 2,
+   "score": 0.31119999289512634
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.30230000615119934
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.2985999882221222
+  },
+  {
+   "id": "https://openalex.org/C2779473208",
+   "wikidata": "https://www.wikidata.org/wiki/Q285927",
+   "display_name": "Concentrated solar power",
+   "level": 3,
+   "score": 0.29829999804496765
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.2978000044822693
+  },
+  {
+   "id": "https://openalex.org/C2777618391",
+   "wikidata": "https://www.wikidata.org/wiki/Q1483757",
+   "display_name": "Solar power",
+   "level": 3,
+   "score": 0.2840000092983246
+  },
+  {
+   "id": "https://openalex.org/C144822601",
+   "wikidata": "https://www.wikidata.org/wiki/Q11271324",
+   "display_name": "Energy transformation",
+   "level": 2,
+   "score": 0.2822999954223633
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.27959999442100525
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.2791000008583069
+  },
+  {
+   "id": "https://openalex.org/C2742236",
+   "wikidata": "https://www.wikidata.org/wiki/Q924713",
+   "display_name": "Efficient energy use",
+   "level": 2,
+   "score": 0.2766999900341034
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.2669999897480011
+  },
+  {
+   "id": "https://openalex.org/C3019966295",
+   "wikidata": "https://www.wikidata.org/wiki/Q1341368",
+   "display_name": "Energy cost",
+   "level": 2,
+   "score": 0.2646999955177307
+  },
+  {
+   "id": "https://openalex.org/C186370098",
+   "wikidata": "https://www.wikidata.org/wiki/Q442787",
+   "display_name": "Energy (signal processing)",
+   "level": 2,
+   "score": 0.26409998536109924
+  },
+  {
+   "id": "https://openalex.org/C95821633",
+   "wikidata": "https://www.wikidata.org/wiki/Q973302",
+   "display_name": "Cost driver",
+   "level": 2,
+   "score": 0.2554999887943268
+  },
+  {
+   "id": "https://openalex.org/C111335779",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454686",
+   "display_name": "Reduction (mathematics)",
+   "level": 2,
+   "score": 0.251800000667572
+  },
+  {
+   "id": "https://openalex.org/C3019080777",
+   "wikidata": "https://www.wikidata.org/wiki/Q1754768",
+   "display_name": "Cost effectiveness",
+   "level": 2,
+   "score": 0.2502000033855438
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1088/2752-5724/ae6465",
+   "doi": "https://doi.org/10.1088/2752-5724/ae6465",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1088/2752-5724/ae6465",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210236739",
+    "display_name": "Materials Futures",
+    "issn_l": "2752-5724",
+    "issn": [
+     "2752-5724"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl"
+    ],
+    "host_organization": "https://openalex.org/P4310320083",
+    "host_organization_name": "IOP Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320083",
+     "https://openalex.org/P4310311669"
+    ],
+    "host_organization_lineage_names": [
+     "IOP Publishing",
+     "Institute of Physics"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Materials Futures",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:2f0ebea9e8d741f19ca15b3c39e7ac4c",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/2f0ebea9e8d741f19ca15b3c39e7ac4c",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Materials Futures, Vol 5, Iss 3, p 035104 (2026)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1088/2752-5724/ae6465",
+  "doi": "https://doi.org/10.1088/2752-5724/ae6465",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1088/2752-5724/ae6465",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210236739",
+   "display_name": "Materials Futures",
+   "issn_l": "2752-5724",
+   "issn": [
+    "2752-5724"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl"
+   ],
+   "host_organization": "https://openalex.org/P4310320083",
+   "host_organization_name": "IOP Publishing",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320083",
+    "https://openalex.org/P4310311669"
+   ],
+   "host_organization_lineage_names": [
+    "IOP Publishing",
+    "Institute of Physics"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Materials Futures",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 1.0,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.7207000255584717,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  },
+  {
+   "score": 0.5924999713897705,
+   "id": "https://metadata.un.org/sdg/13",
+   "display_name": "Climate action"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F1012327202",
+   "display_name": "China Huaneng Group",
+   "ror": "https://ror.org/059wz5438"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 21,
+ "referenced_works": [
+  "https://openalex.org/W1545532890",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2980046541",
+  "https://openalex.org/W4386395328",
+  "https://openalex.org/W4390780177",
+  "https://openalex.org/W4390794005",
+  "https://openalex.org/W4393201020",
+  "https://openalex.org/W4403905056",
+  "https://openalex.org/W4404395692",
+  "https://openalex.org/W4404961604",
+  "https://openalex.org/W4405003609",
+  "https://openalex.org/W4409471471",
+  "https://openalex.org/W4410244307",
+  "https://openalex.org/W4410706109",
+  "https://openalex.org/W4410734662",
+  "https://openalex.org/W4410850969",
+  "https://openalex.org/W4412653356",
+  "https://openalex.org/W4412826907",
+  "https://openalex.org/W4413980916",
+  "https://openalex.org/W4416571071"
+ ],
+ "related_works": [
+  "https://openalex.org/W3212696160",
+  "https://openalex.org/W7135176153",
+  "https://openalex.org/W2767750788",
+  "https://openalex.org/W4404395692",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W4413822475",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W3090972568",
+  "https://openalex.org/W2901192183",
+  "https://openalex.org/W2559086216"
+ ],
+ "abstract_inverted_index": {
+  "While": [
+   0
+  ],
+  "crystalline": [
+   1
+  ],
+  "silicon": [
+   2,
+   155
+  ],
+  "(c-Si)": [
+   3
+  ],
+  "dominates": [
+   4
+  ],
+  "the": [
+   5,
+   8,
+   15,
+   23,
+   56,
+   66,
+   121,
+   150,
+   159
+  ],
+  "photovoltaic": [
+   6
+  ],
+  "market,": [
+   7
+  ],
+  "plateau": [
+   9
+  ],
+  "in": [
+   10,
+   89,
+   113
+  ],
+  "its": [
+   11
+  ],
+  "efficiency": [
+   12
+  ],
+  "enhancement": [
+   13
+  ],
+  "and": [
+   14,
+   41
+  ],
+  "constrained": [
+   16
+  ],
+  "potential": [
+   17,
+   141
+  ],
+  "for": [
+   18,
+   25,
+   47,
+   126
+  ],
+  "further": [
+   19
+  ],
+  "cost": [
+   20,
+   53,
+   87,
+   123
+  ],
+  "reductions": [
+   21
+  ],
+  "underscore": [
+   22
+  ],
+  "imperative": [
+   24
+  ],
+  "next-generation": [
+   26
+  ],
+  "technologies.": [
+   27
+  ],
+  "This": [
+   28
+  ],
+  "study": [
+   29
+  ],
+  "presents": [
+   30
+  ],
+  "a": [
+   31,
+   99,
+   110
+  ],
+  "comprehensive": [
+   32
+  ],
+  "cost-performance": [
+   33
+  ],
+  "analysis": [
+   34
+  ],
+  "of": [
+   35,
+   102,
+   124,
+   153
+  ],
+  "terrestrial": [
+   36
+  ],
+  "perovskite": [
+   37
+  ],
+  "solar": [
+   38,
+   44
+  ],
+  "modules": [
+   39,
+   45
+  ],
+  "(PSMs)": [
+   40
+  ],
+  "perovskite/silicon": [
+   42
+  ],
+  "tandem": [
+   43,
+   127
+  ],
+  "(TSMs)": [
+   46
+  ],
+  "utility-scale": [
+   48
+  ],
+  "power": [
+   49,
+   90
+  ],
+  "plants,": [
+   50
+  ],
+  "projecting": [
+   51
+  ],
+  "their": [
+   52,
+   139
+  ],
+  "trajectories": [
+   54
+  ],
+  "against": [
+   55
+  ],
+  "c-Si": [
+   57,
+   94
+  ],
+  "benchmark.": [
+   58
+  ],
+  "Our": [
+   59
+  ],
+  "findings": [
+   60
+  ],
+  "reveal": [
+   61
+  ],
+  "that": [
+   62
+  ],
+  "scaling": [
+   63
+  ],
+  "production": [
+   64
+  ],
+  "to": [
+   65,
+   73,
+   85,
+   109,
+   131,
+   142
+  ],
+  "GW-level": [
+   67
+  ],
+  "could": [
+   68
+  ],
+  "reduce": [
+   69
+  ],
+  "PSM": [
+   70
+  ],
+  "manufacturing": [
+   71
+  ],
+  "costs": [
+   72,
+   115
+  ],
+  "0.657": [
+   74
+  ],
+  "CNY/W": [
+   75,
+   104
+  ],
+  "at": [
+   76
+  ],
+  "20%": [
+   77
+  ],
+  "efficiency.": [
+   78,
+   119
+  ],
+  "More": [
+   79
+  ],
+  "significantly,": [
+   80
+  ],
+  "parallel-connected": [
+   81
+  ],
+  "TSMs": [
+   82
+  ],
+  "are": [
+   83
+  ],
+  "projected": [
+   84
+  ],
+  "achieve": [
+   86
+  ],
+  "parity": [
+   88
+  ],
+  "plant": [
+   91
+  ],
+  "construction": [
+   92
+  ],
+  "with": [
+   93,
+   146
+  ],
+  "systems": [
+   95,
+   128
+  ],
+  "by": [
+   96,
+   105,
+   117,
+   136
+  ],
+  "2027,": [
+   97,
+   137
+  ],
+  "developing": [
+   98
+  ],
+  "decisive": [
+   100
+  ],
+  "advantage": [
+   101
+  ],
+  "0.09": [
+   103
+  ],
+  "2030,": [
+   106
+  ],
+  "primarily": [
+   107
+  ],
+  "due": [
+   108
+  ],
+  "drastic": [
+   111
+  ],
+  "reduction": [
+   112
+  ],
+  "balance-of-system": [
+   114
+  ],
+  "driven": [
+   116
+  ],
+  "high": [
+   118
+  ],
+  "Consequently,": [
+   120
+  ],
+  "levelized": [
+   122
+  ],
+  "energy": [
+   125,
+   160
+  ],
+  "is": [
+   129
+  ],
+  "expected": [
+   130
+  ],
+  "fall": [
+   132
+  ],
+  "below": [
+   133
+  ],
+  "0.150": [
+   134
+  ],
+  "CNY/kWh": [
+   135
+  ],
+  "demonstrating": [
+   138
+  ],
+  "strong": [
+   140
+  ],
+  "not": [
+   143
+  ],
+  "only": [
+   144
+  ],
+  "compete": [
+   145
+  ],
+  "but": [
+   147
+  ],
+  "eventually": [
+   148
+  ],
+  "surpass": [
+   149
+  ],
+  "economic": [
+   151
+  ],
+  "viability": [
+   152
+  ],
+  "incumbent": [
+   154
+  ],
+  "technology,": [
+   156
+  ],
+  "thereby": [
+   157
+  ],
+  "accelerating": [
+   158
+  ],
+  "transition.": [
+   161
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155531255",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-12-02T15:51:56.393564",
+ "created_date": "2026-04-25T00:00:00"
+}

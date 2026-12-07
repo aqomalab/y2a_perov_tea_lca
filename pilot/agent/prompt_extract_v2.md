@@ -1,7 +1,7 @@
 # TEA extraction agent: prompt v2
 
-Version `prompt_extract_v2`, DRAFT 2026-12-07. Agent code written by Claude Code, to be reviewed by the
-student. It is frozen when it first runs on a paper; after that, never edit it: write `prompt_extract_v3.md`
+Version `prompt_extract_v2`, 2026-12-07, frozen at its first run (2026-12-07, 9 papers). Agent code written by
+Claude Code, reviewed by the student (rules 11 to 13 accepted in chat 2026-12-07). It is frozen; after that, never edit it: write `prompt_extract_v3.md`
 and record the change in `pilot/README.md`. Changes from v1 are listed in `pilot/agent/v2_changes.md`
 (items 1, 2, 4, 5 and 6) and marked [v2] below.
 
