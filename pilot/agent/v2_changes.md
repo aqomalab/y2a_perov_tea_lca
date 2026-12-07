@@ -39,7 +39,7 @@ on a paper.
   silver. The student found that the figures name silver. The most direct quotable place is the Table 4 row
   "Evaporation of Silver contact" (PDF p. 10), whose X marks show which sequences use it; this row is in the PDF
   text, so the quote gate can check it.
-- **Status:** planned for the v2 prompt (the prompt file is not written yet).
+- **Status:** rule 2 of the draft `prompt_extract_v2.md` (2026-12-07).
 
 ## 3. Screening: read the whole abstract for a calculated cost (2026-12-06)
 
@@ -54,3 +54,28 @@ on a paper.
 - **Status:** done 2026-12-06 as `prompt_screen_v2.md` (rules 6 and 7). Used to re-check the 344 excluded records
   outside the sample, rescue only: 52 moved to unclear (`screening/screening_v2.csv`). Not yet evaluated on a new
   sample, so its accuracy is unknown.
+
+## 4. Only the study's own values (2026-12-07, proposed)
+
+- **Change:** extraction rule 11: a number the paper cites from another study for comparison is not this study's
+  value.
+- **From:** the full-text check of papers 1 to 10. In `zafoschnig2020a` the 38.8 $/m2 upper bound is from Cai et
+  al., not the authors' own; the full-text agent flagged it, but the extraction prompt v1 had no rule for it.
+- **Proposed by:** Claude. **Status:** in the draft `prompt_extract_v2.md`; the student accepts or changes it.
+
+## 5. Module cost in every unit printed (2026-12-07, proposed)
+
+- **Change:** extraction rule 12: one `module_cost` row per unit the total cost is printed in (for example USD/m2 and
+  USD/W), never converted; a part cost (materials subtotal) is not `module_cost`.
+- **From:** the student's full-text check of `liu2025a` (2026-12-07): the total manufacturing cost is in $ W-1, and
+  $ m-2 is only the materials table. The student set the cost basis to per W.
+- **Proposed by:** Claude. **Status:** in the draft `prompt_extract_v2.md`; the student accepts or changes it.
+
+## 6. Scale: the authors' own word; no capacity boundary yet (2026-12-07, proposed)
+
+- **Change:** extraction rule 13: use the authors' word for the scale; if only a capacity is given and it is not
+  plain, write `not stated` with the capacity in `note` and `needs_human_check`.
+- **From:** the student's full-text check of `dauskardt2026a` (2026-12-07): the agent wrote factory for a 100 MW
+  facility; the student found it is called a pilot line (Fig. 1). Prompt v1 has no capacity boundary.
+- **Still open:** Havid sets a boundary, or confirms "the authors' word" (question 11 in `pilot/README.md`).
+- **Proposed by:** Claude. **Status:** in the draft `prompt_extract_v2.md`; the student accepts or changes it.

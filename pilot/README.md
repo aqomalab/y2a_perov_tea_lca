@@ -128,6 +128,8 @@ when both per W and per m2 appear (proposed: the unit of the total manufacturing
 | 9 | Is it fine that the plan's weeks (G1 at W8) slip while the competition comes first? | The student put the competition first on 2026-11-29 |
 | 10 | Does the pilot need the PhD student's second check, or is the student's sample check enough for the competition? | CLAUDE.md 3.9 |
 | 11 | Where is the boundary between pilot and factory scale (for example 100 MW per year), or do we follow the authors' own words? | Prompt v1 has no rule; `dauskardt2026a` (100 MW facility, called a pilot line in Fig. 1) was the one field error; needed for harmonisation step 5 |
+| 12 | Does a top-down cost projection (a silicon cost cut by stated percentages, no bottom-up inputs) count as the study's own manufacturing cost? | `zhang2024a`: agent UNC, student E2; the protocol says "own model" but not how rough it may be |
+| 13 | Is a study whose own manufacturing cost is reported only per kWh (labelled LCOE) included, and dropped later at the per W step? | `luu2025a`: student kept it INC with the flag `per_kWh_only` (it has a 1 m2 module inventory, so not E4 by its wording) |
 
 ### Answers from Havid (meeting 2026-12-01, as reported by the student)
 
