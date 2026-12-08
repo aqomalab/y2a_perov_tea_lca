@@ -18,6 +18,23 @@ class ImportExtractCheckTest(unittest.TestCase):
         self.assertEqual([r["row_id"] for r in out["a"]], ["1", "missed-1"])
         self.assertEqual(list(out["a"][0]), imp.COLUMNS)
 
+    def test_fixes_need_matching_old_value(self):
+        rows = [{"study_id": "a", "row_id": "1", "student_verdict": "wrong_location"}]
+        fx = {"study_id": "a", "row_id": "1", "column": "student_verdict", "old_value": "wrong_location",
+              "new_value": "wrong_case"}
+        self.assertEqual(imp.apply_fixes(rows, [fx])[0]["student_verdict"], "wrong_case")
+        with self.assertRaises(ValueError):   # old value no longer matches: never fix the wrong cell
+            imp.apply_fixes(rows, [fx])
+
+    def test_only_sample_rows_are_counted(self):
+        rows = [{"study_id": "a", "row_id": "1", "student_verdict": "correct"},
+                {"study_id": "a", "row_id": "2", "student_verdict": "correct"},
+                {"study_id": "a", "row_id": "3", "student_verdict": ""},
+                {"study_id": "a", "row_id": "missed-1", "student_verdict": "missed"}]
+        keep, outside = imp.in_sample(rows, {("a", "1")})
+        self.assertEqual([r["row_id"] for r in keep], ["1", "missed-1"])
+        self.assertEqual([r["row_id"] for r in outside], ["2"])
+
     def test_page_verdicts_match_evaluate(self):
         page_verdicts = {v for v, _, _ in page.VERDICTS} | {"missed"}
         self.assertEqual(page_verdicts, evaluate.VERDICTS)
@@ -38,3 +55,10 @@ class DrawExtractSampleTest(unittest.TestCase):
         self.assertEqual(sum(r["field"] == "module_cost" for r in s1), 10)
         self.assertEqual(len(s1), 20)
         self.assertEqual(s1, s2)   # same seed, same sample, whatever the input order
+
+
+class RuleGapTest(unittest.TestCase):
+    def test_both_colons(self):
+        self.assertTrue(evaluate.is_rule_gap("Rule gap: x"))
+        self.assertTrue(evaluate.is_rule_gap("Rule gap：x"))
+        self.assertFalse(evaluate.is_rule_gap("no gap"))

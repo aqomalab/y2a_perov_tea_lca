@@ -11,7 +11,7 @@ Counting rules:
 - Items the agent missed (row_id "missed-1", ..., verdict "missed") are errors of their field, so
   accuracy = correct / (rows judged + rows missed).
 - Rows with no verdict yet are not counted; they are listed, and the summary says the check is incomplete.
-- "Rule gap:" in student_note marks a gap in the rules (student's decision, 2026-11-30). The row keeps its
+- "Rule gap:" (or "Rule gap：" with a Chinese colon) in student_note marks a gap in the rules (student's decision, 2026-11-30). The row keeps its
   verdict; rule gaps are counted on their own so the rules can be fixed.
 - Versions are never mixed: v1 and v2 are judged by different rules.
 - Gate check: of the agent's wrong rows, how many had check_status needs_human_check? This shows how
@@ -53,6 +53,10 @@ def check_verdicts(rows):
         sys.exit(f"unknown verdicts (fix the sheet first): {bad}")
 
 
+def is_rule_gap(note):
+    return "Rule gap:" in note or "Rule gap\uff1a" in note
+
+
 def count(rows):
     """Counts for one group of rows (judged rows only, missed rows included)."""
     missed = [r for r in rows if r["student_verdict"].strip() == "missed"]
@@ -61,7 +65,7 @@ def count(rows):
     total = len(judged) + len(missed)
     return {"rows_judged": len(judged), "rows_missed": len(missed), "correct": correct,
             "accuracy_pct": round(100 * correct / total, 1) if total else "",
-            "rule_gaps": sum("Rule gap:" in r.get("student_note", "") for r in rows)}
+            "rule_gaps": sum(is_rule_gap(r.get("student_note", "")) for r in rows)}
 
 
 def summarise(rows):
