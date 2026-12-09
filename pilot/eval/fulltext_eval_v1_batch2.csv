@@ -1,7 +1,7 @@
 study_id,record_id,agent_code,final_code,decision_correct,cost_basis,scale,device
 cai2016a,R0004,INC,INC,True,accepted,accepted,accepted
 chang2020a,R0030,INC,INC,True,accepted,accepted,accepted
-choodam2026a,R0150,UNC,E2,False,not judged,not judged,not judged
+choodam2026a,R0150,UNC,INC,False,accepted,accepted,accepted
 dauskardt2022a,R0106,E5,E5,True,not judged,not judged,not judged
 kajal2021a,R0225,INC,INC,True,accepted,accepted,accepted
 kothawade2026a,R0051,UNC,E4,False,not judged,not judged,not judged

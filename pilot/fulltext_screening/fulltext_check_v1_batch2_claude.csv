@@ -1,0 +1,19 @@
+study_id,record_id,agent_code,verdict,final_code,note,checked_at
+cai2016a,R0004,INC,correct,INC,虽标 Essay，p.3/p.5 自己算了 Module A/B 成本（0.250 / 0.214 US$/W，100 MW），INC 对。,2026-12-09T02:50:13.000Z
+chang2020a,R0030,INC,correct,INC,p.2 自建 bottom-up 模型，p.6 Seq F1 $83/m2、p.11 Seq F ~$2.5/cell，INC 对。,2026-12-09T02:50:13.000Z
+choodam2026a,R0150,UNC,wrong,INC,按宽标准判 INC：p.10–11 自己用文献最低价（ref 91）算了三种电池结构的材料成本 139.33/23.62/11.98 $/m2（实验室，1 cm2 室内电池）。只含材料，没有工艺、设备、人工，提取时 cost_items 只标 materials。,2026-12-09T02:50:13.000Z
+dauskardt2022a,R0106,E5,correct,E5,DOE 报告 p.63 的 $36.60/m2、$0.23/W 与 rolston2020a 原文相同，p.67 的 1.80/1.65 $/W 与 rolston2021a 相同，p.68 自己说模型已发表于 Joule。E5 对，保留 rolston2020a 和 rolston2021a。,2026-12-09T02:50:13.000Z
+kajal2021a,R0225,INC,correct,INC,p.7 生产成本 0.21/0.15 US$/W，p.8 MSP 21.07/15.48 ¢/W，自建 100 MW 印度工厂模型，INC 对。,2026-12-09T02:50:13.000Z
+kothawade2026a,R0051,UNC,wrong,E4,成本是引用的：总额 $0.155–0.211/W 就是 kajal2021a（IIT Mandi，100 MW，印度，碳电极 Module A/B）的 MSP 15.48/21.07 ¢/W，p.2 文献综述明确写 'Bottom-up IIT Mandi analysis'。p.5/p.6 表 1 的分项（材料 40%）与 kajal 的 57.55% 不符且没有推导。论文自己只做了 LCOE，判 E4。,2026-12-09T02:50:13.000Z
+li2018a,R0003,INC,correct,INC,p.3 自建 bottom-up 模型，p.6 四种组件 89.59/32.69/121.18/45.23 $/m2 和 0.43/0.17/0.48/0.21 $/W，INC 对。,2026-12-09T02:50:13.000Z
+liu2026a,R0198,INC,correct,INC,p.10 自建 1 GW bottom-up 模型，p.3–5 钙钛矿部分成本自己算（硅部分用 CPIA 数据），INC 对。,2026-12-09T02:50:13.000Z
+londono2025a,R0050,INC,wrong,E2,p.2 Table 2 各层成本（玻璃/ITO $8.95、Al $1.69、spiro、钙钛矿、SnO2）全部引自 ref [49]，占 Alt1 成本 90% 以上；论文自己只算了低维材料（rGO 等）每克的生产成本（Table 1）。钙钛矿电池本身的制造成本不是自己算的，判 E2。这是本批最接近边界的一篇。,2026-12-09T02:50:13.000Z
+mathews2019a,R0439,INC,correct,INC,p.1 自建小规模 R2R 工厂成本模型（3.6 MW/年，在 Chang et al. 基础上调整），p.2 $86/$231 per m2、0.72/1.93 $/W，INC 对。,2026-12-09T02:50:13.000Z
+messmer2020a,R0131,INC,correct,INC,p.6 自建 SCost 模型，5 GWp 东欧工厂；p.11 叠层全组件成本 19.4–20.9 €ct/Wp 是自己算的（钙钛矿顶电池 12 €/m2 引自 Zafoschnig）。数据和 zafoschnig2020a 不同，不是 E5，INC 对。,2026-12-09T02:50:13.000Z
+pourjafari2022a,R0038,INC,correct,INC,按宽标准 INC。p.1 自己算了原材料和工艺能耗成本（实验室子组件），p.9 每块器件 $51.75→$25.5、$23.5→$18，p.11 16.4→9.2 $/kWh，INC 对。,2026-12-09T02:50:13.000Z
+rolston2020a,R0016,INC,correct,INC,p.13 自建 9 步 RSPP 工艺成本模型，$36.60/m2、$0.23/W（100 MW），p.14 不同效率下 0.21/0.23/0.27 $/W，INC 对。,2026-12-09T02:50:13.000Z
+rolston2021a,R0117,INC,correct,INC,虽是 Perspective，p.4 给出自己新的中试线成本（0.1 m2 组件，4 或 19 MW/年，$1.80/W 或 $1.65/W）；100 MW 部分重复 rolston2020a。INC 对。,2026-12-09T02:50:13.000Z
+sofia2020a,R0425,INC,correct,INC,p.3 自建 4T 叠层 bottom-up 组件成本模型（钙钛矿部分基于 Song 2017 模型），p.4 Table 2 MSP $80.25/$96.88/$38.69 per m2。是自己建了组件成本模型的 LCOE 论文，INC 对。,2026-12-09T02:50:13.000Z
+song2018a,R0007,INC,correct,INC,p.1/p.3 单结 $28.7/m2、2T $33.8/m2、4T $42.3/m2（200 MWp，美国）。单结数值与 song2017a 的 $31.7 不同（已更新），叠层是新数据，不算 E5，INC 对。,2026-12-09T02:50:13.000Z
+warren2026a,R0377,INC,wrong,E5,"DOE 报告 p.15–17 的成本结果（MSP $0.428/$0.423 per WDC，3 GW，美国，25%）全部是 Cordell et al., Joule 2024（10.1016/j.joule.2024.10.013）的摘要和图的转载，报告自己注明 'reproduced from Cordell et al.'。同一套成本数据，保留 Cordell 2024；若 Cordell 不在检索结果里，应把它补进来，而不是保留这份报告。与 dauskardt2022a 的处理一致。",2026-12-09T02:50:13.000Z
+zhao2024a,R0065,INC,correct,INC,"p.4 自己做了经济清单（材料含运费、电费、设备折旧），p.8 每 m2 组件 101/206/13,881 €，INC 对。",2026-12-09T02:50:13.000Z

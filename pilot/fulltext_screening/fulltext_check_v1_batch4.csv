@@ -1,0 +1,9 @@
+study_id,record_id,agent_code,verdict,final_code,note,checked_at
+duan2026a,R0457,E2,correct,E2,,2026-12-09T02:53:25.438Z
+hadi2021a,R0350,UNC,wrong,INC,组件成本按原材料和能耗自己算，按宽标准纳入，但提取前要拿到 SI Table S2,2026-12-09T02:55:22.256Z
+hsu2021a,R0224,E2,correct,E2,,2026-12-09T02:54:12.503Z
+li2024a,R0103,E4,correct,E4,,2026-12-09T02:54:14.036Z
+mcgovern2023a,R0011,E4,correct,E4,,2026-12-09T02:54:15.804Z
+principe2026a,R0205,INC,correct,INC,,2026-12-09T02:54:18.503Z
+sharifi2016a,R0383,INC,correct,INC,,2026-12-09T02:55:01.602Z
+zhou2021a,R0231,UNC,wrong,E2,正文和图里都没有组件成本数字，只有材料每克的合成成本。,2026-12-09T02:55:00.108Z

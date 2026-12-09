@@ -1,0 +1,9 @@
+study_id,record_id,agent_code,verdict,final_code,note,checked_at
+ahangharnejhad2022a,R0013,INC,correct,INC,,2026-12-09T02:09:18.473Z
+chen2021a,R0018,INC,wrong,E2,E2 全文没有 labour、utilities、equipment、depreciation、overhead 任何一项，只是材料清单价。不是出厂制造成本,2026-12-09T02:10:55.095Z
+martin2023a,R0436,INC,correct,INC,,2026-12-09T02:09:31.856Z
+mccalmont2023a,R0032,E2,correct,E2,,2026-12-09T02:09:33.523Z
+okia2026a,R0248,E2,correct,E2,,2026-12-09T02:09:35.040Z
+raju2025a,R0029,E3,correct,E3,,2026-12-09T02:09:36.639Z
+su2026a,R0287,E2,correct,E2,,2026-12-09T02:09:38.357Z
+yue2025a,R0161,INC,wrong,E2,E2 公式里虽然列了 Ui/Li/Ei/Di，但实际计算全是 Mi；所以是封装材料成本，不是模块制造成本,2026-12-09T02:10:49.108Z

@@ -1,0 +1,9 @@
+study_id,record_id,agent_code,final_code,decision_correct,cost_basis,scale,device
+duan2026a,R0457,E2,E2,True,not judged,not judged,not judged
+hadi2021a,R0350,UNC,INC,False,accepted,accepted,accepted
+hsu2021a,R0224,E2,E2,True,not judged,not judged,not judged
+li2024a,R0103,E4,E4,True,not judged,not judged,not judged
+mcgovern2023a,R0011,E4,E4,True,not judged,not judged,not judged
+principe2026a,R0205,INC,INC,True,accepted,accepted,accepted
+sharifi2016a,R0383,INC,INC,True,accepted,accepted,accepted
+zhou2021a,R0231,UNC,E2,False,not judged,not judged,not judged

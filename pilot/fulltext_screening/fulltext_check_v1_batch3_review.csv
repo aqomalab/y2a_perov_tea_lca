@@ -1,0 +1,9 @@
+study_id,record_id,agent_code,verdict,final_code,note,checked_at
+ahangharnejhad2022a,R0013,INC,correct,INC,"Full bottom-up manufacturing cost (equipment, depreciation, maintenance) and MSP at 500 MW/yr; quotes and pages p.2-3 verified in PDF.",2026-12-09
+chen2021a,R0018,INC,wrong,E2,"Materials-only cost: '$24.8 /m2' total material cost (Table 1, p.8); paper says 'we mainly consider the material cost' (p.6). No labour, utilities, equipment or depreciation anywhere. Not a factory-gate manufacturing cost. Batch2 precedent: londono2025a and choodam2026a were corrected to E2 for materials-only costs.",2026-12-09
+martin2023a,R0436,INC,correct,INC,"Own triple-junction module COO: 29.9 euro cent/Wp (Table 1, p.7) from a process-step cost breakdown (Figs. 6-7, p.5-6). Perovskite stack cost is based on ref. 18, but the module cost is the paper's own assessment.",2026-12-09
+mccalmont2023a,R0032,exclude,correct,E2,"Life-cycle cost of recycling only ($10.70/m2, p.1); no cost of making a cell or module.",2026-12-09
+okia2026a,R0248,exclude,correct,E2,"'Cost' is a unitless weighted acquisition-function proxy built from actuator/heater power, not a monetary cost per m2 or W (p.1, p.7).",2026-12-09
+raju2025a,R0029,exclude,correct,E3,Review article; the $0.428-0.306/W DC MSP figures are cited to refs. 414 and 417-419 (p.34); no own cost model.,2026-12-09
+su2026a,R0287,exclude,correct,E2,"Only the abstract mentions 'manufacturing cost' qualitatively; no cost number, model or table anywhere in the 12-page PDF.",2026-12-09
+yue2025a,R0161,include,wrong,E2,"MSP 1.618/1.60 $/W (p.8) is computed from encapsulation raw materials only: 'when only the cost of encapsulation raw materials is considered, the Mi of TPU is 30.392 $ m-2' (and 31.932 for conventional). The MC formula lists utilities, labour, maintenance and depreciation, but none are used. Materials-only, not a manufacturing cost.",2026-12-09
