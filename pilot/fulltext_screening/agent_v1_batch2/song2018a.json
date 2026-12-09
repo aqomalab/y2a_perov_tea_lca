@@ -1,0 +1,10 @@
+{"study_id": "song2018a", "record_id": "R0007", "decision": "include", "reason_code": "INC",
+ "quote": "Our calculation shows the direct manufacturing costs are 28.7, 33.8, and 42.3 $/m2 for single-junction, two-terminal tandem, and four- terminal tandem modules, respectively",
+ "page": 1,
+ "note": "Own bottom-up cost model (200 MWp per year, US factory) for single-junction and 2T and 4T all-perovskite tandem modules, with MSP in $/Wp. Device field set to other because three devices are costed. The single-junction cost reuses the authors' earlier model (Song 2017, not in this batch; Fig. 3a is adapted from it), so the student should check overlap with Song 2017 for E5.",
+ "cost_evidence": [
+  {"quote": "The estimated manufacturing cost of the reference single-junction module (Fig. 3b) is $28.7 ± 4.9/m2", "page": 3, "what": "direct manufacturing cost, single-junction module, USD per m2 (2018 US$)"},
+  {"quote": "The 4T-tandem module shows a higher cost ($42.3/m2) than its 2T counterpart ($33.8/m2)", "page": 3, "what": "direct manufacturing cost, 4T and 2T all-perovskite tandem modules, USD per m2"},
+  {"quote": "a minimum sustainable price (MSP) of 0.32, 0.34, and 0.37 $/Wp for the modules manufactured in the United States", "page": 1, "what": "minimum sustainable price, single-junction, 2T and 4T tandem modules, USD per Wp"}
+ ],
+ "cost_basis": "per m2", "scale": "factory", "device": "other"}

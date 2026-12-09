@@ -1,0 +1,9 @@
+{"study_id": "pourjafari2022a", "record_id": "R0038", "decision": "include", "reason_code": "INC",
+ "quote": "we estimated the cost of raw materials and the manufacturing process for sub-modules using two different methods: registration and scribing.",
+ "page": 1,
+ "note": "Own lab-scale cost (raw materials plus process electricity only, no capital or labour) of carbon-electrode sub-modules, R1 to R6 and S1 to S2; only R2 and S1 were actually made. The page text of pp. 4 to 10 is garbled (two columns mixed), and it is unclear whether 51.75 USD is per device or per unit area: check the PDF and SI Tables S2 to S5.",
+ "cost_evidence": [
+  {"quote": "The cost per unit area of device is reduced from $51.75 to $25.5 from R1 to R6 and from $23.5 to $18 from S1 to S2.", "page": 9, "what": "sub-module manufacturing cost, USD per device (stated as per unit area of device), R1 to R6 and S1 to S2"},
+  {"quote": "The total manufacturing cost decreased from 16.4 to 9.2 $/kWh by changing the design parameters of the R2 module to the S1 module.", "page": 11, "what": "manufacturing cost per lifetime energy, USD per kWh, R2 and S1 modules (7 to 8 % efficiency, 1440 h lifetime)"}
+ ],
+ "cost_basis": "other", "scale": "lab", "device": "single junction"}

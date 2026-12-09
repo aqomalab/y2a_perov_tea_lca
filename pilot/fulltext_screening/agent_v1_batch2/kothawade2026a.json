@@ -1,0 +1,13 @@
+{
+ "study_id": "kothawade2026a",
+ "record_id": "R0051",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "up IIT Mandi analysis: materials 40% CAPEX ($0.062/W), labor/overhead 25%, depreciation 25%—total $0.155-0.211/W.",
+ "page": 2,
+ "note": "The paper calls its 0.155 USD per W (100 MW, carbon-based module, India) the result of its own bottom-up model (Table 1, p. 5), but the literature review on p. 2 gives the same total and the same materials share as an IIT Mandi analysis, and p. 6 labels it Module B. Missing: whether the cost breakdown is the authors' own calculation or copied; no derivation is shown, and 85 million USD CAPEX with 10-year straight-line depreciation over 100 MW per year does not obviously give the 0.038 USD per W depreciation row. If copied, the code would be E2 or E4.",
+ "cost_evidence": [],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

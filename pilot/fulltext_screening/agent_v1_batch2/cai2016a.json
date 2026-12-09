@@ -1,0 +1,9 @@
+{"study_id": "cai2016a", "record_id": "R0004", "decision": "include", "reason_code": "INC",
+ "quote": "We selected two representative examples of PSCs and performed a cost analysis of their productions",
+ "page": 1,
+ "note": "Labelled an Essay, but it builds its own module cost (materials, overhead, capital) for two 1 m2 module designs at 100 MW per year; capital cost is scaled from DSC and thin-film silicon lines, not bottom-up equipment lists. Module B is 0.214 USD per W on p. 5 but 0.215 on p. 3.",
+ "cost_evidence": [
+  {"quote": "The resultant module costs calculated based on our assumptions were 0.250 US$/W and 0.214 US$/W for Module A and B, respectively", "page": 5, "what": "baseline module cost with amortised capital, USD per W, Module A (printable mesoporous, 12 %) and Module B (planar inverted, 19 %)"},
+  {"quote": "the amortizing module costs were calculated to be 0.250 US$ for Module A and 0.215 US$ for Module B", "page": 3, "what": "amortised module cost, USD per W (unit printed as US$), Module A and Module B"}
+ ],
+ "cost_basis": "per W", "scale": "factory", "device": "single junction"}

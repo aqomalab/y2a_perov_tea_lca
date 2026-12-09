@@ -1,0 +1,9 @@
+{"study_id": "londono2025a", "record_id": "R0050", "decision": "include", "reason_code": "INC",
+ "quote": "Total manufacturing costs of the enhanced LD-PSCs for the two alternatives range from $11.40 to $18.77 per m²",
+ "page": 1,
+ "note": "Own cradle-to-gate cost per m2 of n-i-p single-junction cells with low-dimensional materials added (two alternatives). Borderline: the base layer costs (glass/ITO, Al and others, Table 2) are taken from ref. [49] and make up more than 90 % of Alt1, and only materials and energy appear to be costed (no equipment or labour). If the student judges this is not an own estimate, the other code is E2.",
+ "cost_evidence": [
+  {"quote": "for Alt1 and Alt2 these range from $11.40 to $18.77 per m²", "page": 3, "what": "total manufacturing cost of the cell, Alt1 and Alt2, USD per m2"},
+  {"quote": "the major cost for Alt2, out of back contact and ITO/glass, is linked to rGO integration, accounting for 35.0% of the total manufacturing cost of $18.77/m²", "page": 3, "what": "total manufacturing cost, Alt2, USD per m2 (rGO integration share in %)"}
+ ],
+ "cost_basis": "per m2", "scale": "factory", "device": "single junction"}

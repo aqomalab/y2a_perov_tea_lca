@@ -1,0 +1,10 @@
+{"study_id": "chang2020a", "record_id": "R0030", "decision": "include", "reason_code": "INC",
+ "quote": "This is followed by a detailed bottom-up cost estimate of SPTs using an uncertainty model that has previously been used for two types of single-junction perovskite technologies.",
+ "page": 2,
+ "note": "Own bottom-up cost-of-ownership model with Monte Carlo uncertainty for six demonstrated 2T perovskite-silicon tandem sequences plus a hypothetical Seq G, at a 244 MW per year factory in China. Results are mostly per cell (244 cm2 wafer), shown mainly in figures; one module cost per m2 is given for Seq F1. The LCOE part does not change the decision.",
+ "cost_evidence": [
+  {"quote": "has a projected likely cost of $1.50/cell, which if combined with 25% efficiency would give a favourable levelised cost of electricity", "page": 1, "what": "median cell cost, hypothetical low-cost tandem Seq G, USD per cell"},
+  {"quote": "the structure is almost identical to our Seq F1 here, which has a module cost of $83/m2", "page": 6, "what": "module cost, Seq F1 (heterojunction tandem with improved perovskite deposition), USD per m2"},
+  {"quote": "the lowest cost demonstrated sequence analysed here was Sequence F, at around $2.5/cell", "page": 11, "what": "cell cost, demonstrated Seq F, USD per cell"}
+ ],
+ "cost_basis": "per cell", "scale": "factory", "device": "perovskite-silicon tandem"}

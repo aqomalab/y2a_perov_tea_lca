@@ -1,0 +1,10 @@
+{"study_id": "kajal2021a", "record_id": "R0225", "decision": "include", "reason_code": "INC",
+ "quote": "A technoeconomic analysis of a 100 MW carbon-based perovskite solar module (CPSM) factory located in India is presented in this paper.",
+ "page": 1,
+ "note": "Own bottom-up cost and minimum sustainable price (MSP) for two carbon-electrode modules (A: high-temperature, B: low-temperature) in a 100 MW plant in India; the LCOE uses its own MSP. The text gives the same numbers (0.21 and 0.15 USD per W) for production cost and for MSP, so check which one the values are before extraction.",
+ "cost_evidence": [
+  {"quote": "The average production cost for Modules A and Module B are US$ 0.21 per W and US$ 0.15 per W, respectively.", "page": 7, "what": "average module production cost, USD per W, Module A (0.21) and Module B (0.15)"},
+  {"quote": "Module A with an MSP of 21.07 c W−1 at a PCE of 12.77%", "page": 8, "what": "minimum sustainable price of Module A, US cents per W, at 12.77 % module efficiency"},
+  {"quote": "While Module B exhibits an MSP of 15.48 c W−1 at a PCE of 13.57%", "page": 8, "what": "minimum sustainable price of Module B, US cents per W, at 13.57 % module efficiency"}
+ ],
+ "cost_basis": "per W", "scale": "factory", "device": "single junction"}

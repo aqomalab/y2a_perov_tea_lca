@@ -1,0 +1,10 @@
+{"study_id": "liu2026a", "record_id": "R0198", "decision": "include", "reason_code": "INC",
+ "quote": "The cost analysis was conducted using a bottom-up techno- economic model at a 1-GW scale production line, rep- resenting typical industrial manufacturing conditions.",
+ "page": 10,
+ "note": "Own bottom-up cost of the perovskite component (materials, depreciation, electricity, land, labour) at a 1 GW line in China, for 2T and 4T perovskite-silicon tandem modules, plus a 10 GW case and LCOE. The silicon component cost is taken from CPIA data, not modelled by the authors.",
+ "cost_evidence": [
+  {"quote": "the cor- responding costs decline to 0.131 $/W and 0.164 $/W, respectively", "page": 4, "what": "module manufacturing cost, 2T (35 %) and 4T (33 %) tandem at 1 GW, USD per W"},
+  {"quote": "In this case, the cost of the 2T module is estimated to be 0.190 $/W", "page": 3, "what": "module manufacturing cost, 2T tandem at 24 % efficiency, USD per W"},
+  {"quote": "the material costs of perovskite components are approximately 8.1 $/m2 and 17.7 $/m2 for the 2T and 4T configurations, respectively", "page": 5, "what": "material cost of the perovskite component, 2T and 4T, USD per m2"}
+ ],
+ "cost_basis": "per W", "scale": "factory", "device": "perovskite-silicon tandem"}

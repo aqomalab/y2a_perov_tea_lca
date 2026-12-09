@@ -1,0 +1,19 @@
+{
+ "study_id": "zhao2024a",
+ "record_id": "R0065",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The economic inventory includes machine costs for producing solar cells (equipment) and manufacture cost (material and energy only) (Table 2).",
+ "page": 4,
+ "note": "LCA plus own fabrication cost per m2 of module (materials with shipping, electricity, equipment depreciation; Tables 1 and 2) from measured Swansea data: lab spin coating (gold) and envisaged pilot R2R slot-die (gold or carbon) for aerospace. Labour, maintenance and overhead are excluded. Scale set to pilot for the main slot-die cases; the lab case is also given.",
+ "cost_evidence": [
+  {
+   "quote": "To fabricate 1 m2 PSC module using R2R slot-die with carbon electrode, R2R slot-die with the gold electrode, and spin coating with gold electrode, the cost is 101 €, 206 €, and 13,881 € respectively.",
+   "page": 8,
+   "what": "fabrication cost of 1 m2 module, EUR per m2: R2R slot-die with carbon 101, R2R slot-die with gold 206, lab spin coating with gold 13,881"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "pilot",
+ "device": "single junction"
+}

@@ -1,0 +1,29 @@
+{
+ "study_id": "messmer2020a",
+ "record_id": "R0131",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The calculations for all concepts were performed for a green field production facility located in Eastern Europe with an annual production capacity of 5 GWp",
+ "page": 6,
+ "note": "Own bottom-up SCost model (SEMI E35/E10) of all-in bottom cell cost and all-in module cost for perovskite-silicon tandems with four silicon bottom cells, 5 GWp factory in Eastern Europe, EUR 2020; also LCOE. The perovskite top-cell cost (12 EUR per m2) is assumed from earlier work (refs 6 and 43, Zafoschnig et al.), so it may overlap with zafoschnig2020a, which is outside this batch; the silicon bottom cell and module costs are the authors' own.",
+ "cost_evidence": [
+  {
+   "quote": "all-in module costs in the range of 19.4 €ct/Wp to 20.9 €ct/Wp with the Pero-TOPerc structure exhibiting the lowest value",
+   "page": 11,
+   "what": "all-in module cost of the tandem concepts, 19.4 to 20.9 EUR cents per Wp (Pero-TOPerc lowest)"
+  },
+  {
+   "quote": "TOPerc yields the lowest cost of 47.8 €ct/piece, closely followed by the P[E]RC bottom cell with 48.4 €ct/piece.",
+   "page": 9,
+   "what": "all-in bottom cell cost, EUR cents per piece: TOPerc 47.8, P[E]RC 48.4 (ReCO interconnection)"
+  },
+  {
+   "quote": "The SHJ bottom cell yields even higher costs with 61.2 €ct/piece (for ReCO).",
+   "page": 10,
+   "what": "all-in bottom cell cost, SHJ, 61.2 EUR cents per piece (ReCO interconnection)"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "perovskite-silicon tandem"
+}

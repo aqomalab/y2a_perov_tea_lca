@@ -1,0 +1,9 @@
+{"study_id": "rolston2021a", "record_id": "R0117", "decision": "include", "reason_code": "INC",
+ "quote": "This line consists of 0.1 m2 modules, with total annual production of either 4 or 19 MW of annual production, and the cost model estimates prices of $1.80/W or $1.65/W respectively",
+ "page": 4,
+ "note": "Labelled a Perspective (E3 could apply), but it reports the authors' own new cost-model results for a lab-scale pilot line (0.1 m2 modules, 4 or 19 MW per year). Its 100 MW factory numbers repeat rolston2020a (and it says 36.50 USD per m2 and 1 m/min where rolston2020a says 36.60 and 12 m/min); its pilot-line numbers also appear in dauskardt2022a.",
+ "cost_evidence": [
+  {"quote": "This line consists of 0.1 m2 modules, with total annual production of either 4 or 19 MW of annual production, and the cost model estimates prices of $1.80/W or $1.65/W respectively", "page": 4, "what": "module cost of a lab-scale pilot line, USD per W, 4 MW per year (1.80) and 19 MW per year (1.65)"},
+  {"quote": "module production in a 9-step process were each calculated based for the entire process (Figure 2A) and amounted to $36.50/m2 or $0.23/W", "page": 4, "what": "module cost of the 100 MW factory case, USD per m2 and USD per W (previously reported, see rolston2020a)"}
+ ],
+ "cost_basis": "per W", "scale": "pilot", "device": "single junction"}

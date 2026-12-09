@@ -1,0 +1,30 @@
+order,record_id,doi,type,status,reason,date
+11,R0117,10.3389/fenrg.2021.684082,article,obtained,,2026-12-09
+12,R0225,10.1002/gch2.202100070,article,obtained,,2026-12-09
+13,R0004,10.1002/advs.201600269,review,obtained,,2026-12-09
+14,R0038,10.3390/en15020641,article,obtained,,2026-12-09
+15,R0007,10.1109/pvsc.2018.8547676,conference-paper,obtained,,2026-12-09
+16,R0016,10.1016/j.joule.2020.11.001,article,obtained,,2026-12-09
+17,R0104,10.1002/solr.202300503,article,E6,Solar RRL: not in XMU subscription (WebVPN redirects to abstract); no open copy in OpenAlex,2026-12-09
+18,R0239,10.18297/etd/4113,dissertation,skipped,dissertation (deviation 2026-12-08),2026-12-09
+19,R0060,10.7939/r3-wtfq-2764,dissertation,skipped,dissertation (deviation 2026-12-08),2026-12-09
+20,R0034,,dissertation,skipped,dissertation (deviation 2026-12-08),2026-12-09
+21,R0439,10.1109/pvsc40753.2019.8980464,conference-paper,obtained,,2026-12-09
+22,R0379,10.4229/eupvsec20212021-7do.12.4,article,E6,"EU PVSEC proceedings: needs an EU PVSEC member login, also through WebVPN",2026-12-09
+23,R0412,10.29363/nanoge.sus-mhp.2022.006,conference-paper,abstract_only,"nanoGe Sus-MHP 2022 invited talk: only a short abstract exists at the source, no numbers; full-text decision (E8 proposed) is the student's",2026-12-09
+24,R0030,10.1002/pip.3354,article,obtained,,2026-12-09
+25,R0260,,dissertation,skipped,dissertation (deviation 2026-12-08),2026-12-09
+26,R0349,10.4229/eupvsec2025/5dv.3.67,conference-paper,E6,"EU PVSEC proceedings: needs an EU PVSEC member login, also through WebVPN",2026-12-09
+27,R0050,10.1109/pvsc59419.2025.11133209,conference-paper,obtained,,2026-12-09
+28,R0324,10.1016/j.rineng.2025.105685,article,pending,ScienceDirect PDF needs the student to pass a security check and save it,2026-12-09
+29,R0026,10.1002/solr.202500148,article,E6,Solar RRL: not in XMU subscription (WebVPN redirects to abstract); no open copy in OpenAlex,2026-12-09
+30,R0198,10.1007/s44503-026-00001-5,article,obtained,,2026-12-09
+31,R0425,10.1039/c9se00948e,article,obtained,,2026-12-09
+32,R0259,,dissertation,skipped,dissertation (deviation 2026-12-08),2026-12-09
+33,R0003,10.1016/j.joule.2018.05.001,article,obtained,,2026-12-09
+34,R0051,10.5281/zenodo.19326898,article,obtained,,2026-12-09
+35,R0150,10.1002/smsc.202500451,article,obtained,,2026-12-09
+36,R0131,10.1002/pip.3372,article,obtained,,2026-12-09
+37,R0377,10.66816/tp6712117,report,obtained,,2026-12-09
+38,R0106,10.2172/2280684,report,obtained,,2026-12-09
+39,R0065,10.1016/j.solener.2024.112602,article,obtained,,2026-12-09

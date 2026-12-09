@@ -1,0 +1,29 @@
+{
+ "study_id": "li2018a",
+ "record_id": "R0003",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Here, we adopted a bottom-up cost model to estimate the module cost and further LCOE",
+ "page": 3,
+ "note": "Own bottom-up cost model (materials, utilities, labour, maintenance, depreciation; Equation 1) for four modules at about 100 MW per year: silicon PERC reference (A), single-junction perovskite (B), perovskite-silicon tandem (C) and all-perovskite tandem (D); then LCOE. Device set to other because it covers three perovskite device types; module A is silicon, not perovskite. It is not stated whether the per W values include the 15 % overhead and 14 % WACC of Equation 2. Supplementary tables S1 to S4 are not in the file.",
+ "cost_evidence": [
+  {
+   "quote": "the manufacturing costs are estimated to be 89.59, 32.69, 121.18 and 45.23 US$ m 2 for modules A, B, C, and D, respectively.",
+   "page": 6,
+   "what": "manufacturing cost per module type, USD per m2: A (silicon) 89.59, B (single-junction perovskite) 32.69, C (perovskite-silicon tandem) 121.18, D (all-perovskite tandem) 45.23"
+  },
+  {
+   "quote": "Taking the PCE into ac- count,themodulecostsare0.43,0.17,0.48,and0.21US$/Wforthefourmodules.",
+   "page": 6,
+   "what": "module cost, USD per W: A 0.43, B 0.17, C 0.48, D 0.21"
+  },
+  {
+   "quote": "Perovskite layer PbI2 700 (400–1,400) 1.40 0.980",
+   "page": 5,
+   "what": "Table 1 row: PbI2 price 700 USD per kg, 1.40 g per m2, material cost 0.980 USD per m2 (one row of the own materials cost table)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "other"
+}

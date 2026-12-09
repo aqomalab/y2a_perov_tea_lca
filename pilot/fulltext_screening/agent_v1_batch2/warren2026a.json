@@ -1,0 +1,24 @@
+{
+ "study_id": "warren2026a",
+ "record_id": "R0377",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "This task focused on bottom-up cost modeling for tandem PV production.",
+ "page": 15,
+ "note": "DOE final technical report of the NREL/NLR tandem core program. Its TEA subtask built a bottom-up cost model of 2T and 4T perovskite-silicon tandem modules (3 GW per year, USA, 25 % efficiency); the cost results are given only as the reproduced abstract and figures of the program's own paper, Cordell et al., Joule 2024 (10.1016/j.joule.2024.10.013). That paper is outside this batch and is likely the fuller source of the same cost data (possible E5); the student should check.",
+ "cost_evidence": [
+  {
+   "quote": "minimum sustainable price (MSP) of $0.428/WDC for our baseline two-terminal design and $0.423/WDC for our baseline four-terminal design",
+   "page": 15,
+   "what": "minimum sustainable price, USD per W DC: 0.428 for the baseline 2T design and 0.423 for the baseline 4T design"
+  },
+  {
+   "quote": "each at a module efficiency of 25% and module production of 3 GW per year in the United States.",
+   "page": 15,
+   "what": "conditions of the MSP values: 25 % module efficiency, 3 GW per year production, USA"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "perovskite-silicon tandem"
+}

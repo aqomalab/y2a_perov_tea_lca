@@ -108,6 +108,10 @@ is left out because prompt v1 was written on it. The student downloads in this o
 30 to 40 papers pass the full-text check. A paper that cannot be obtained is E6 and the next one takes its place;
 no other skipping.
 
+**Deviation (student, 2026-12-08, decided before any of these full texts was opened):** records of type `dissertation` in the download order are skipped, because a thesis of 100+ pages does not fit the competition time. The rule goes by the OpenAlex `type` only, never by content, and is logged. In orders 11 to 30 it skips R0239 (18), R0060 (19), R0034 (20) and R0260 (25); R0259 (32) is skipped too. Their places go to the next records: R0425 (31), R0003 (33), R0051 (34), R0150 (35). 11 of the 183 records are dissertations. Limitation: the pilot's sample has no theses.
+
+**Full texts 11 to 39 (batch 2, 2026-12-08/09):** 18 obtained (`papers.csv`; log of every order in `screening/download_log_seed20261206.csv`: 5 dissertations skipped, 4 E6, 1 abstract only, R0324 pending). The agent's full-text check (`prompt_fulltext_v1`, `fulltext_screening/fulltext_v1_batch2.csv`): include 15, E5 1, unclear 2; all gates pass. Check of the 18 (`fulltext_check_v1_batch2.csv`, final codes in `fulltext_check_v1_batch2_fixes.csv`): decision right 14 of 18, agent includes confirmed 13 of 15 (`eval/fulltext_eval_v1_batch2.csv`). **This check is AI-assisted, not an independent student check** (student's decision 2026-12-09): the verdicts come from the pre-filled script `fulltext_screening/fill_fulltext_check_v1_batch2.js`, which the student reviewed and accepted. 13 papers go on to extraction.
+
 **Full texts 1 to 10** (2026-12-06): all 10 obtained (no E6), recorded in `papers.csv`. The agent's full-text
 check (`prompt_fulltext_v1`): include 9, unclear 1 (`zhang2024a`); all gates pass
 (`fulltext_screening/fulltext_v1.csv`). Student check of all 10 (2026-12-07, not blind; export

@@ -1,0 +1,6 @@
+{"study_id": "dauskardt2022a", "record_id": "R0106", "decision": "exclude", "reason_code": "E5",
+ "quote": "The above cost model is published in Joule and motivates the discussion within our publication in Frontiers in Energy Research.",
+ "page": 68,
+ "note": "DOE final technical report; its cost results (36.60 USD per m2, 0.23 USD per W at 100 MW; 1.80 and 1.65 USD per W for the 0.1 m2 pilot line) are the same as in rolston2020a and rolston2021a, as the report itself says. rolston2020a is fuller for the 100 MW model (methods, cost at 14 to 18 % efficiency); the report adds only layer-level transport-layer costs (NiO, C60, p. 62) from the same model, so the student may prefer to keep it as a supplementary source. Not E8: it is a full report, not slides or an abstract.",
+ "cost_evidence": [],
+ "cost_basis": "per m2", "scale": "factory", "device": "single junction"}

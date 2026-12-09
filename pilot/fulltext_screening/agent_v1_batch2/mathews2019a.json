@@ -1,0 +1,10 @@
+{"study_id": "mathews2019a", "record_id": "R0439", "decision": "include", "reason_code": "INC",
+ "quote": "The modeled low and high costs to manufacture perovskite solar panels on plastic film are $86/m2 and $231/m2",
+ "page": 2,
+ "note": "Own cost model for one small roll-to-roll line (3.6 MW per year, US) making flexible single-junction modules, low and high scenarios. Scale set to factory because it models a commercial line, but it is very small (3.6 MW per year); the student may prefer pilot. The cell stack is taken from Chang et al. (sequence D), but the cost estimate is the authors' own.",
+ "cost_evidence": [
+  {"quote": "The modeled low and high costs to manufacture perovskite solar panels on plastic film are $86/m2 and $231/m2", "page": 2, "what": "module manufacturing cost, low and high scenarios, USD per m2"},
+  {"quote": "The modeled costs we establish translate to 0.72 and 1.93 $/W for the low and high module costs respectively assuming a module efficiency of 12%", "page": 2, "what": "module manufacturing cost, low and high scenarios, USD per W at 12 % module efficiency"},
+  {"quote": "Low 86 0.72 178 317", "page": 3, "what": "Table II, low scenario: cost USD per m2 and USD per W (then operating margins in %)"}
+ ],
+ "cost_basis": "per m2", "scale": "factory", "device": "single junction"}

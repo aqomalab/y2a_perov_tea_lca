@@ -18,6 +18,7 @@ Rules:
 The check was not blind: the student saw the agent's decision while checking.
 """
 import csv
+import sys
 from pathlib import Path
 
 PILOT = Path(__file__).resolve().parent.parent
@@ -72,11 +73,13 @@ def summary(rows):
     return out
 
 
-def main():
+def main(argv):
+    """Optional argument: the batch tag, "v1" (default) or "v1_batch2"."""
+    tag = argv[1] if len(argv) > 1 else "v1"
     base = PILOT / "fulltext_screening"
-    rows = evaluate(read(base / "fulltext_v1.csv"), read(base / "fulltext_check_v1.csv"),
-                    read(base / "fulltext_check_v1_fixes.csv"))
-    out = PILOT / "eval" / "fulltext_eval_v1.csv"
+    rows = evaluate(read(base / f"fulltext_{tag}.csv"), read(base / f"fulltext_check_{tag}.csv"),
+                    read(base / f"fulltext_check_{tag}_fixes.csv"))
+    out = PILOT / "eval" / f"fulltext_eval_{tag}.csv"
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
@@ -91,4 +94,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv)

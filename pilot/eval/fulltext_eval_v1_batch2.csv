@@ -1,0 +1,19 @@
+study_id,record_id,agent_code,final_code,decision_correct,cost_basis,scale,device
+cai2016a,R0004,INC,INC,True,accepted,accepted,accepted
+chang2020a,R0030,INC,INC,True,accepted,accepted,accepted
+choodam2026a,R0150,UNC,E2,False,not judged,not judged,not judged
+dauskardt2022a,R0106,E5,E5,True,not judged,not judged,not judged
+kajal2021a,R0225,INC,INC,True,accepted,accepted,accepted
+kothawade2026a,R0051,UNC,E4,False,not judged,not judged,not judged
+li2018a,R0003,INC,INC,True,accepted,accepted,accepted
+liu2026a,R0198,INC,INC,True,accepted,accepted,accepted
+londono2025a,R0050,INC,E2,False,not judged,not judged,not judged
+mathews2019a,R0439,INC,INC,True,accepted,accepted,accepted
+messmer2020a,R0131,INC,INC,True,accepted,accepted,accepted
+pourjafari2022a,R0038,INC,INC,True,accepted,accepted,accepted
+rolston2020a,R0016,INC,INC,True,accepted,accepted,accepted
+rolston2021a,R0117,INC,INC,True,accepted,accepted,accepted
+sofia2020a,R0425,INC,INC,True,accepted,accepted,accepted
+song2018a,R0007,INC,INC,True,accepted,accepted,accepted
+warren2026a,R0377,INC,E5,False,not judged,not judged,not judged
+zhao2024a,R0065,INC,INC,True,accepted,accepted,accepted

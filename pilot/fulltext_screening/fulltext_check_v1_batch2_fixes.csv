@@ -1,0 +1,5 @@
+study_id,item,agent_value,student_value,status,source
+choodam2026a,decision,UNC,E2,from_note,final code written in the note column of the export; the final_code column was left empty
+kothawade2026a,decision,UNC,E4,from_note,final code written in the note column of the export; the final_code column was left empty
+londono2025a,decision,INC,E2,from_note,final code written in the note column of the export; the final_code column was left empty
+warren2026a,decision,INC,E5,from_note,"final code written in the note column of the export; the final_code column was left empty. The fuller source (Cordell et al. 2024, record R0006) is download order 134 and not yet obtained, so these cost data are not in the extraction set"

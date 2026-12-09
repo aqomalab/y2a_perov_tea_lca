@@ -1,0 +1,10 @@
+{"study_id": "sofia2020a", "record_id": "R0425", "decision": "include", "reason_code": "INC",
+ "quote": "We de ne a manufacturing process ow for each tandem module and used this to developed a bottom-up module manufacturing cost model for the two four-terminal tandems based on existing cost models",
+ "page": 3,
+ "note": "Own bottom-up module cost model giving minimum sustainable prices per m2 (Table 2) for 4T perovskite-silicon tandems, used for LCOE. Borderline with E4: the perovskite cell costs are based on the cost model of ref. 3 (Song 2017, not in this batch), and the detailed breakdown is in the ESI, which is not in the file. Production volume not stated.",
+ "cost_evidence": [
+  {"quote": "‘Low-cost’ 4T tandem $80.25 per m2", "page": 4, "what": "minimum sustainable price, low-cost 4T tandem module (mc-Si PERC bottom cell), USD per m2"},
+  {"quote": "‘High-e ciency’ 4T tandem $96.88 per m2", "page": 4, "what": "minimum sustainable price, high-efficiency 4T tandem module (HIT bottom cell), USD per m2"},
+  {"quote": "Perovskite SJ $38.69 per m2", "page": 4, "what": "minimum sustainable price, perovskite single-junction module, USD per m2"}
+ ],
+ "cost_basis": "per m2", "scale": "not stated", "device": "perovskite-silicon tandem"}

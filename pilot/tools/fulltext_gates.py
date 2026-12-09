@@ -3,7 +3,8 @@
 Usage (from the repo folder):
     python3 -I pilot/tools/fulltext_gates.py pilot/fulltext_screening/agent_v1
 Reads every <study_id>.json the agent wrote (prompt_fulltext_v1.md), finds the paper's page texts through
-pilot/papers.csv, and writes pilot/fulltext_screening/fulltext_<version>.csv, one row per paper.
+pilot/papers.csv, and writes pilot/fulltext_screening/fulltext_<folder name without agent_>.csv, one row per paper
+(agent_v1 -> fulltext_v1.csv; a second batch in agent_v1_batch2 -> fulltext_v1_batch2.csv, so batches never overwrite each other).
 
 Gates:
   code      decision is include, exclude or unclear, with a reason code that fits it
@@ -110,7 +111,7 @@ def main(argv):
         row["check_status"] = "needs_human_check" if human else "agent_only"
         rows.append(row)
     version = re.search(r"v\d+", folder.name).group(0)
-    out = folder.parent / f"fulltext_{version}.csv"
+    out = folder.parent / f"fulltext_{folder.name.removeprefix('agent_')}.csv"   # agent_v1 -> fulltext_v1.csv; agent_v1_batch2 -> fulltext_v1_batch2.csv
     with open(out, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=OUT)
         writer.writeheader()

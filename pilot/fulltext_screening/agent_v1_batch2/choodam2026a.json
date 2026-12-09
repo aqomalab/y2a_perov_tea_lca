@@ -1,0 +1,13 @@
+{
+ "study_id": "choodam2026a",
+ "record_id": "R0150",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "In this study, the LCOE was calculated under idealized con- ditions using the lowest reported market prices for materials from previous studies,[91] a fixed efficiency of 20%",
+ "page": 10,
+ "note": "Mainly lab device work (1 cm2 spray-coated carbon-based indoor cells). It gives a total material cost per m2 for three stacks (139.33, 23.62 and 11.98 USD per m2, pp. 10-11) built from material prices of previous studies, plus an indoor LCOE. Missing: whether a materials-only cost with no process, labour or equipment cost counts as an own manufacturing cost; the cost inputs are in Table S7 and the supporting information, which is not in the file. Otherwise E2.",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "lab",
+ "device": "single junction"
+}

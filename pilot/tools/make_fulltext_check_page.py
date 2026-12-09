@@ -162,7 +162,7 @@ def main(argv):
     if len(argv) != 2:
         sys.exit(__doc__)
     gated = Path(argv[1])
-    version = re.search(r"v\d+", gated.name).group(0)
+    version = gated.stem.removeprefix("fulltext_")   # "v1", or "v1_batch2" for a second batch
     papers = {r["study_id"]: r for r in csv.DictReader(open(PILOT / "papers.csv", encoding="utf-8"))}
     items = []
     for r in csv.DictReader(open(gated, encoding="utf-8")):
