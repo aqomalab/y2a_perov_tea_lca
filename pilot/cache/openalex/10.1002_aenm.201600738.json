@@ -1,0 +1,1569 @@
+{
+ "id": "https://openalex.org/W2503287062",
+ "doi": "https://doi.org/10.1002/aenm.201600738",
+ "title": "Toward a Low‐Cost Artificial Leaf: Driving Carbon‐Based and Bifunctional Catalyst Electrodes with Solution‐Processed Perovskite Photovoltaics",
+ "display_name": "Toward a Low‐Cost Artificial Leaf: Driving Carbon‐Based and Bifunctional Catalyst Electrodes with Solution‐Processed Perovskite Photovoltaics",
+ "alternate_titles": [],
+ "publication_year": 2016,
+ "publication_date": "2016-07-19",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2503287062",
+  "doi": "https://doi.org/10.1002/aenm.201600738",
+  "mag": "2503287062"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/aenm.201600738",
+  "doi": "https://doi.org/10.1002/aenm.201600738",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.201600738",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201600738",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2503287062"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201600738",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5089906202",
+    "display_name": "Tiva Sharifi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5454-1254",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5454-1254"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tiva Sharifi",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5017652985",
+    "display_name": "Christian Larsen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2480-3786",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2480-3786"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christian Larsen",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100404623",
+    "display_name": "Jia Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8530-8132",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8530-8132"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jia Wang",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5062448177",
+    "display_name": "Wai Ling Kwong",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9732-8867",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9732-8867"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wai Ling Kwong",
+   "raw_affiliation_strings": [
+    "Department of Chemistry Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Chemistry Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5085209636",
+    "display_name": "Eduardo Gracia‐Espino",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9239-0541",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9239-0541"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Eduardo Gracia‐Espino",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5061632476",
+    "display_name": "Guillaume Mercier",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Guillaume Mercier",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5045637353",
+    "display_name": "Johannes Messinger",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2790-7721",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2790-7721"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Johannes Messinger",
+   "raw_affiliation_strings": [
+    "Department of Chemistry Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Chemistry Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5041032133",
+    "display_name": "Thomas Wågberg",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5080-8273",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5080-8273"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Thomas Wågberg",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5090088177",
+    "display_name": "Ludvig Edman",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2495-7037",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2495-7037"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I90267481",
+     "display_name": "Umeå University",
+     "ror": "https://ror.org/05kb8h459",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ],
+   "countries": [
+    "SE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Ludvig Edman",
+   "raw_affiliation_strings": [
+    "Department of Physics Umeå University  Umeå 90187 Sweden"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics Umeå University  Umeå 90187 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I90267481"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5041032133",
+  "https://openalex.org/A5090088177"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I90267481"
+ ],
+ "apc_list": {
+  "value": 5790,
+  "currency": "USD",
+  "value_usd": 5790
+ },
+ "apc_paid": {
+  "value": 5790,
+  "currency": "USD",
+  "value_usd": 5790
+ },
+ "fwci": 0.6199,
+ "has_fulltext": true,
+ "cited_by_count": 35,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.62893675,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 92,
+  "max": 93
+ },
+ "biblio": {
+  "volume": "6",
+  "issue": "20",
+  "first_page": "1600738",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10030",
+  "display_name": "Electrocatalysts for Energy Conversion",
+  "score": 0.9872999787330627,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10030",
+   "display_name": "Electrocatalysts for Energy Conversion",
+   "score": 0.9872999787330627,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10078",
+   "display_name": "Advanced Photocatalysis Techniques",
+   "score": 0.009800000116229057,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11784",
+   "display_name": "CO2 Reduction Techniques and Catalysts",
+   "score": 0.0008999999845400453,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/artificial-leaf",
+   "display_name": "artificial leaf",
+   "score": 0.9879999756813049
+  },
+  {
+   "id": "https://openalex.org/keywords/water-splitting",
+   "display_name": "water splitting",
+   "score": 0.8560000061988831
+  },
+  {
+   "id": "https://openalex.org/keywords/bifunctional-electrocatalysts",
+   "display_name": "bifunctional electrocatalysts",
+   "score": 0.8659999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/nitrogen-doped-carbon-nanotubes",
+   "display_name": "nitrogen-doped carbon nanotubes",
+   "score": 0.925000011920929
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-photovoltaics",
+   "display_name": "perovskite photovoltaics",
+   "score": 0.8920000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/solution-processed-thin-film-solar-cells",
+   "display_name": "solution-processed thin-film solar cells",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/oxygen-evolution-reaction",
+   "display_name": "oxygen evolution reaction",
+   "score": 0.8569999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/hydrogen-evolution-reaction",
+   "display_name": "hydrogen evolution reaction",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-to-hydrogen-conversion-efficiency",
+   "display_name": "solar-to-hydrogen efficiency",
+   "score": 0.8840000033378601
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-analysis",
+   "display_name": "cost analysis",
+   "score": 0.6159999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/earth-abundant-materials",
+   "display_name": "earth-abundant materials",
+   "score": 0.7559999823570251
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C186460083",
+   "wikidata": "https://www.wikidata.org/wiki/Q333853",
+   "display_name": "Overpotential",
+   "level": 4,
+   "score": 0.903302788734436
+  },
+  {
+   "id": "https://openalex.org/C33989665",
+   "wikidata": "https://www.wikidata.org/wiki/Q5357962",
+   "display_name": "Electrocatalyst",
+   "level": 4,
+   "score": 0.8359402418136597
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7937350869178772
+  },
+  {
+   "id": "https://openalex.org/C2780443040",
+   "wikidata": "https://www.wikidata.org/wiki/Q3737863",
+   "display_name": "Bifunctional",
+   "level": 3,
+   "score": 0.7273088097572327
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.678097128868103
+  },
+  {
+   "id": "https://openalex.org/C89395315",
+   "wikidata": "https://www.wikidata.org/wiki/Q181232",
+   "display_name": "Anode",
+   "level": 3,
+   "score": 0.6089549660682678
+  },
+  {
+   "id": "https://openalex.org/C135473242",
+   "wikidata": "https://www.wikidata.org/wiki/Q4147614",
+   "display_name": "Oxygen evolution",
+   "level": 4,
+   "score": 0.5909175276756287
+  },
+  {
+   "id": "https://openalex.org/C130349721",
+   "wikidata": "https://www.wikidata.org/wiki/Q5434705",
+   "display_name": "Faraday efficiency",
+   "level": 4,
+   "score": 0.5762839913368225
+  },
+  {
+   "id": "https://openalex.org/C49110097",
+   "wikidata": "https://www.wikidata.org/wiki/Q175233",
+   "display_name": "Cathode",
+   "level": 2,
+   "score": 0.5596456527709961
+  },
+  {
+   "id": "https://openalex.org/C17525397",
+   "wikidata": "https://www.wikidata.org/wiki/Q176140",
+   "display_name": "Electrode",
+   "level": 2,
+   "score": 0.5464509725570679
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.546349823474884
+  },
+  {
+   "id": "https://openalex.org/C35590869",
+   "wikidata": "https://www.wikidata.org/wiki/Q2697332",
+   "display_name": "Water splitting",
+   "level": 4,
+   "score": 0.5101883411407471
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.4841623902320862
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.4676491916179657
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.4317893981933594
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.33669131994247437
+  },
+  {
+   "id": "https://openalex.org/C161790260",
+   "wikidata": "https://www.wikidata.org/wiki/Q82264",
+   "display_name": "Catalysis",
+   "level": 2,
+   "score": 0.26780518889427185
+  },
+  {
+   "id": "https://openalex.org/C52859227",
+   "wikidata": "https://www.wikidata.org/wiki/Q7877",
+   "display_name": "Electrochemistry",
+   "level": 3,
+   "score": 0.2591701149940491
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.12075376510620117
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.09313824772834778
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.08629494905471802
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.06909835338592529
+  },
+  {
+   "id": "https://openalex.org/C65165184",
+   "wikidata": "https://www.wikidata.org/wiki/Q218831",
+   "display_name": "Photocatalysis",
+   "level": 3,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C104779481",
+   "wikidata": "https://www.wikidata.org/wiki/Q50707",
+   "display_name": "Composite number",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C147789679",
+   "wikidata": "https://www.wikidata.org/wiki/Q11372",
+   "display_name": "Physical chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1002/aenm.201600738",
+   "doi": "https://doi.org/10.1002/aenm.201600738",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/aenm.201600738",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201600738",
+   "source": {
+    "id": "https://openalex.org/S2502627819",
+    "display_name": "Advanced Energy Materials",
+    "issn_l": "1614-6832",
+    "issn": [
+     "1614-6832",
+     "1614-6840"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Energy Materials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:DiVA.org:umu-128457",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-128457",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400361",
+    "display_name": "DiVA at Umeå University (Umeå University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I90267481",
+    "host_organization_name": "Umeå University",
+    "host_organization_lineage": [
+     "https://openalex.org/I90267481"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/aenm.201600738",
+  "doi": "https://doi.org/10.1002/aenm.201600738",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.201600738",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201600738",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 1.0,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2996473158",
+   "display_name": "Synthesis, modification and characterization of carbon nanostructures with unique properties and their implementation in energy and electronics applications",
+   "funder_award_id": "2013-05252",
+   "funder_id": "https://openalex.org/F4320322581",
+   "funder_display_name": "Vetenskapsrådet"
+  },
+  {
+   "id": "https://openalex.org/G2997930486",
+   "display_name": null,
+   "funder_award_id": "36648-1",
+   "funder_id": "https://openalex.org/F4320322711",
+   "funder_display_name": "Energimyndigheten"
+  },
+  {
+   "id": "https://openalex.org/G7628400620",
+   "display_name": "Organisk elektronik - nanodesign för funktionella applikationer",
+   "funder_award_id": "P34145-2",
+   "funder_id": "https://openalex.org/F4320322711",
+   "funder_display_name": "Energimyndigheten"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320314997",
+   "display_name": "Strong",
+   "ror": "https://ror.org/041vyzr56"
+  },
+  {
+   "id": "https://openalex.org/F4320316838",
+   "display_name": "Kempe Foundation",
+   "ror": "https://ror.org/05vbwqf43"
+  },
+  {
+   "id": "https://openalex.org/F4320322581",
+   "display_name": "Vetenskapsrådet",
+   "ror": "https://ror.org/03zttf063"
+  },
+  {
+   "id": "https://openalex.org/F4320322711",
+   "display_name": "Energimyndigheten",
+   "ror": "https://ror.org/0359z7n90"
+  },
+  {
+   "id": "https://openalex.org/F4320322971",
+   "display_name": "Umeå Universitet",
+   "ror": "https://ror.org/05kb8h459"
+  },
+  {
+   "id": "https://openalex.org/F4320324135",
+   "display_name": "Kempestiftelserna",
+   "ror": "https://ror.org/05cszw148"
+  },
+  {
+   "id": "https://openalex.org/F4320334214",
+   "display_name": "Center for Exercise Medicine, University of Alabama at Birmingham",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2503287062.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2503287062.grobid-xml"
+ },
+ "referenced_works_count": 73,
+ "referenced_works": [
+  "https://openalex.org/W1751424437",
+  "https://openalex.org/W1781963689",
+  "https://openalex.org/W1941120611",
+  "https://openalex.org/W1968759998",
+  "https://openalex.org/W1971113415",
+  "https://openalex.org/W1971975878",
+  "https://openalex.org/W1974487750",
+  "https://openalex.org/W1977851359",
+  "https://openalex.org/W1985579356",
+  "https://openalex.org/W1986589597",
+  "https://openalex.org/W1986829915",
+  "https://openalex.org/W1992258332",
+  "https://openalex.org/W1997801042",
+  "https://openalex.org/W2003118813",
+  "https://openalex.org/W2004316221",
+  "https://openalex.org/W2005762854",
+  "https://openalex.org/W2010363100",
+  "https://openalex.org/W2011685920",
+  "https://openalex.org/W2014690784",
+  "https://openalex.org/W2015127275",
+  "https://openalex.org/W2028956449",
+  "https://openalex.org/W2032335843",
+  "https://openalex.org/W2035616341",
+  "https://openalex.org/W2038591363",
+  "https://openalex.org/W2041580209",
+  "https://openalex.org/W2041733209",
+  "https://openalex.org/W2042050383",
+  "https://openalex.org/W2048840006",
+  "https://openalex.org/W2049342820",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2058839039",
+  "https://openalex.org/W2060033270",
+  "https://openalex.org/W2062956340",
+  "https://openalex.org/W2064786858",
+  "https://openalex.org/W2065124355",
+  "https://openalex.org/W2073128200",
+  "https://openalex.org/W2074417836",
+  "https://openalex.org/W2075511306",
+  "https://openalex.org/W2077362098",
+  "https://openalex.org/W2086679966",
+  "https://openalex.org/W2086758880",
+  "https://openalex.org/W2087059155",
+  "https://openalex.org/W2087642091",
+  "https://openalex.org/W2098049927",
+  "https://openalex.org/W2101545687",
+  "https://openalex.org/W2107801999",
+  "https://openalex.org/W2113102420",
+  "https://openalex.org/W2114118829",
+  "https://openalex.org/W2125191072",
+  "https://openalex.org/W2135960212",
+  "https://openalex.org/W2137901878",
+  "https://openalex.org/W2138111524",
+  "https://openalex.org/W2140042874",
+  "https://openalex.org/W2144574847",
+  "https://openalex.org/W2168429268",
+  "https://openalex.org/W2168954577",
+  "https://openalex.org/W2170549062",
+  "https://openalex.org/W2172178324",
+  "https://openalex.org/W2174909390",
+  "https://openalex.org/W2178783903",
+  "https://openalex.org/W2195673372",
+  "https://openalex.org/W2229597030",
+  "https://openalex.org/W2237945597",
+  "https://openalex.org/W2278655393",
+  "https://openalex.org/W2288176145",
+  "https://openalex.org/W2298808723",
+  "https://openalex.org/W2318514767",
+  "https://openalex.org/W2319430767",
+  "https://openalex.org/W2325961349",
+  "https://openalex.org/W2329351968",
+  "https://openalex.org/W2409455835",
+  "https://openalex.org/W3022457912",
+  "https://openalex.org/W4240631198"
+ ],
+ "related_works": [
+  "https://openalex.org/W1941120611",
+  "https://openalex.org/W4298824209",
+  "https://openalex.org/W3205912387",
+  "https://openalex.org/W2908376679",
+  "https://openalex.org/W3017317621",
+  "https://openalex.org/W2015127275",
+  "https://openalex.org/W4401282738",
+  "https://openalex.org/W2027246260",
+  "https://openalex.org/W4410130034"
+ ],
+ "abstract_inverted_index": {
+  "Molecular": [
+   0
+  ],
+  "hydrogen": [
+   1,
+   114
+  ],
+  "can": [
+   2,
+   78
+  ],
+  "be": [
+   3,
+   33
+  ],
+  "generated": [
+   4
+  ],
+  "renewably": [
+   5
+  ],
+  "by": [
+   6,
+   24,
+   93
+  ],
+  "water": [
+   7,
+   21
+  ],
+  "splitting": [
+   8
+  ],
+  "with": [
+   9,
+   35,
+   123
+  ],
+  "an": [
+   10,
+   103
+  ],
+  "“artificial‐leaf": [
+   11
+  ],
+  "device”,": [
+   12
+  ],
+  "which": [
+   13,
+   158
+  ],
+  "essentially": [
+   14
+  ],
+  "comprises": [
+   15
+  ],
+  "two": [
+   16,
+   119
+  ],
+  "electrocatalyst": [
+   17,
+   44,
+   71
+  ],
+  "electrodes": [
+   18,
+   122
+  ],
+  "immersed": [
+   19
+  ],
+  "in": [
+   20,
+   75,
+   86
+  ],
+  "and": [
+   22,
+   32,
+   84,
+   113,
+   145
+  ],
+  "powered": [
+   23
+  ],
+  "photovoltaics.": [
+   25
+  ],
+  "Ideally,": [
+   26
+  ],
+  "this": [
+   27,
+   165
+  ],
+  "device": [
+   28,
+   133,
+   166
+  ],
+  "should": [
+   29
+  ],
+  "operate": [
+   30,
+   80
+  ],
+  "efficiently": [
+   31,
+   79
+  ],
+  "fabricated": [
+   34
+  ],
+  "cost‐efficient": [
+   36
+  ],
+  "means": [
+   37
+  ],
+  "using": [
+   38
+  ],
+  "earth‐abundant": [
+   39
+  ],
+  "materials.": [
+   40
+  ],
+  "Here,": [
+   41
+  ],
+  "a": [
+   42,
+   56,
+   61,
+   94,
+   124,
+   130,
+   138,
+   146
+  ],
+  "lightweight": [
+   43
+  ],
+  "electrode,": [
+   45
+  ],
+  "comprising": [
+   46
+  ],
+  "large": [
+   47
+  ],
+  "surface‐area": [
+   48
+  ],
+  "NiCo2O4": [
+   49
+  ],
+  "nanorods": [
+   50
+  ],
+  "that": [
+   51,
+   76,
+   136,
+   160
+  ],
+  "are": [
+   52
+  ],
+  "firmly": [
+   53
+  ],
+  "anchored": [
+   54
+  ],
+  "onto": [
+   55
+  ],
+  "carbon–paper": [
+   57
+  ],
+  "current": [
+   58,
+   96
+  ],
+  "collector": [
+   59
+  ],
+  "via": [
+   60
+  ],
+  "dense": [
+   62
+  ],
+  "network": [
+   63
+  ],
+  "of": [
+   64,
+   98,
+   105,
+   110,
+   143,
+   150,
+   164,
+   168,
+   171
+  ],
+  "nitrogen‐doped": [
+   65
+  ],
+  "carbon": [
+   66
+  ],
+  "nanotubes": [
+   67
+  ],
+  "is": [
+   68,
+   73,
+   134,
+   156,
+   167
+  ],
+  "presented.": [
+   69
+  ],
+  "This": [
+   70
+  ],
+  "electrode": [
+   72
+  ],
+  "bifunctional": [
+   74
+  ],
+  "it": [
+   77
+  ],
+  "as": [
+   81,
+   91
+  ],
+  "both": [
+   82
+  ],
+  "anode": [
+   83
+  ],
+  "cathode": [
+   85
+  ],
+  "the": [
+   87,
+   111,
+   161,
+   169
+  ],
+  "same": [
+   88
+  ],
+  "alkaline": [
+   89
+  ],
+  "solution,": [
+   90
+  ],
+  "quantified": [
+   92
+  ],
+  "delivered": [
+   95
+  ],
+  "density": [
+   97
+  ],
+  "10": [
+   99
+  ],
+  "mA": [
+   100
+  ],
+  "cm−2": [
+   101
+  ],
+  "at": [
+   102
+  ],
+  "overpotential": [
+   104
+  ],
+  "400": [
+   106
+  ],
+  "mV": [
+   107
+  ],
+  "for": [
+   108
+  ],
+  "each": [
+   109
+  ],
+  "oxygen": [
+   112
+  ],
+  "evolution": [
+   115,
+   141
+  ],
+  "reactions.": [
+   116
+  ],
+  "By": [
+   117
+  ],
+  "driving": [
+   118
+  ],
+  "such": [
+   120
+  ],
+  "identical": [
+   121
+  ],
+  "solution‐processed": [
+   125
+  ],
+  "thin‐film": [
+   126
+  ],
+  "perovskite": [
+   127
+  ],
+  "photovoltaic": [
+   128
+  ],
+  "assembly,": [
+   129
+  ],
+  "wired": [
+   131
+  ],
+  "artificial‐leaf": [
+   132
+  ],
+  "obtained": [
+   135
+  ],
+  "features": [
+   137
+  ],
+  "Faradaic": [
+   139
+  ],
+  "H2": [
+   140
+  ],
+  "efficiency": [
+   142,
+   149
+  ],
+  "100%,": [
+   144
+  ],
+  "solar‐to‐hydrogen": [
+   147
+  ],
+  "conversion": [
+   148
+  ],
+  "6.2%.": [
+   151
+  ],
+  "A": [
+   152
+  ],
+  "detailed": [
+   153
+  ],
+  "cost": [
+   154
+  ],
+  "analysis": [
+   155
+  ],
+  "presented,": [
+   157
+  ],
+  "implies": [
+   159
+  ],
+  "material‐payback": [
+   162
+  ],
+  "time": [
+   163
+  ],
+  "order": [
+   170
+  ],
+  "100": [
+   172
+  ],
+  "days.": [
+   173
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2503287062",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2016-08-23T00:00:00"
+}

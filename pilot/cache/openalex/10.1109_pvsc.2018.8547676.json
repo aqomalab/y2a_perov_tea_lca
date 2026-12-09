@@ -1,0 +1,880 @@
+{
+ "id": "https://openalex.org/W2902041312",
+ "doi": "https://doi.org/10.1109/pvsc.2018.8547676",
+ "title": "Manufacturing Cost Analysis of Perovskite Solar Modules in Single-Junction and All-Perovskite Tandem Configurations",
+ "display_name": "Manufacturing Cost Analysis of Perovskite Solar Modules in Single-Junction and All-Perovskite Tandem Configurations",
+ "alternate_titles": [],
+ "publication_year": 2018,
+ "publication_date": "2018-06-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W2902041312",
+  "doi": "https://doi.org/10.1109/pvsc.2018.8547676",
+  "mag": "2902041312"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/pvsc.2018.8547676",
+  "doi": "https://doi.org/10.1109/pvsc.2018.8547676",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/pvsc.2018.8547676",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4306421319",
+   "display_name": "World Conference on Photovoltaic Energy Conversion",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2018 IEEE 7th World Conference on Photovoltaic Energy Conversion (WCPEC) (A Joint Conference of 45th IEEE PVSC, 28th PVSEC &amp; 34th EU PVSEC)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4245340863",
+   "display_name": "2018 IEEE 7th World Conference on Photovoltaic Energy Conversion (WCPEC) (A Joint Conference of 45th IEEE PVSC, 28th PVSEC & 34th EU PVSEC)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W2902041312",
+  "https://openalex.org/W4245340863"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5033043374",
+    "display_name": "Zhaoning Song",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6677-0994",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6677-0994"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhaoning Song",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5010996843",
+    "display_name": "Adam B. Phillips",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2675-5052",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2675-5052"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Adam B. Phillips",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5078207718",
+    "display_name": "Ilke Celik",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9776-4685",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9776-4685"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ilke Celik",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5041824837",
+    "display_name": "Geethika K. Liyanage",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4000-0729",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4000-0729"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Geethika K. Liyanage",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5022981268",
+    "display_name": "Dewei Zhao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7914-6288",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7914-6288"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dewei Zhao",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5063549640",
+    "display_name": "Defne S. Apul",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0753-1106",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0753-1106"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Defne Apul",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088860714",
+    "display_name": "Yanfa Yan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3977-5789",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3977-5789"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yanfa Yan",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5005357564",
+    "display_name": "Michael J. Heben",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3788-3471",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3788-3471"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Michael J. Heben",
+   "raw_affiliation_strings": [],
+   "raw_orcid": null,
+   "affiliations": []
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 0,
+ "institutions_distinct_count": 0,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 4.3929,
+ "has_fulltext": false,
+ "cited_by_count": 25,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.95690185,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 89,
+  "max": 90
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "1134",
+  "last_page": "1138"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9258000254631042,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9258000254631042,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.030799999833106995,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.009600000455975533,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9739999771118164
+  },
+  {
+   "id": "https://openalex.org/keywords/manufacturing-cost-analysis",
+   "display_name": "manufacturing cost analysis",
+   "score": 0.6460000276565552
+  },
+  {
+   "id": "https://openalex.org/keywords/four-terminal-tandem",
+   "display_name": "four-terminal tandem",
+   "score": 0.7360000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-per-watt",
+   "display_name": "cost per watt",
+   "score": 0.8450000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/photovoltaic-module-cost",
+   "display_name": "photovoltaic module cost",
+   "score": 0.6449999809265137
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8871338367462158
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.8687199950218201
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.580510675907135
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.44469383358955383
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.34708529710769653
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.3432615399360657
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.15238553285598755
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.12877997756004333
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.08367088437080383
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1109/pvsc.2018.8547676",
+   "doi": "https://doi.org/10.1109/pvsc.2018.8547676",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/pvsc.2018.8547676",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306421319",
+    "display_name": "World Conference on Photovoltaic Energy Conversion",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2018 IEEE 7th World Conference on Photovoltaic Energy Conversion (WCPEC) (A Joint Conference of 45th IEEE PVSC, 28th PVSEC &amp; 34th EU PVSEC)",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "score": 0.9090999960899353,
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 22,
+ "referenced_works": [
+  "https://openalex.org/W1801274152",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2120790297",
+  "https://openalex.org/W2167498985",
+  "https://openalex.org/W2206784480",
+  "https://openalex.org/W2238266363",
+  "https://openalex.org/W2345129684",
+  "https://openalex.org/W2347124623",
+  "https://openalex.org/W2512549170",
+  "https://openalex.org/W2573551060",
+  "https://openalex.org/W2588813628",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2591756686",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2615095658",
+  "https://openalex.org/W2735952616",
+  "https://openalex.org/W2740381648",
+  "https://openalex.org/W2754215642",
+  "https://openalex.org/W2756084885",
+  "https://openalex.org/W2767693464",
+  "https://openalex.org/W2769342209",
+  "https://openalex.org/W2782252421"
+ ],
+ "related_works": [
+  "https://openalex.org/W4404411189",
+  "https://openalex.org/W4413822475",
+  "https://openalex.org/W4404395692",
+  "https://openalex.org/W2612054764",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2559086216",
+  "https://openalex.org/W4411176357",
+  "https://openalex.org/W2767750788",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2519266090"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "solar": [
+   1
+  ],
+  "cells": [
+   2,
+   50
+  ],
+  "are": [
+   3,
+   61,
+   70
+  ],
+  "promising": [
+   4
+  ],
+  "to": [
+   5,
+   15,
+   86
+  ],
+  "become": [
+   6
+  ],
+  "one": [
+   7
+  ],
+  "of": [
+   8,
+   35,
+   48,
+   92
+  ],
+  "the": [
+   9,
+   32,
+   66,
+   99,
+   103,
+   109,
+   118,
+   123
+  ],
+  "cheapest": [
+   10
+  ],
+  "photovoltaic": [
+   11
+  ],
+  "(PV)": [
+   12
+  ],
+  "technologies": [
+   13
+  ],
+  "due": [
+   14
+  ],
+  "low": [
+   16
+  ],
+  "material": [
+   17
+  ],
+  "utilization,": [
+   18
+  ],
+  "easy": [
+   19
+  ],
+  "manufacturing": [
+   20,
+   33,
+   68
+  ],
+  "processes,": [
+   21
+  ],
+  "and": [
+   22,
+   44,
+   54,
+   56,
+   73,
+   80,
+   95
+  ],
+  "high": [
+   23
+  ],
+  "power": [
+   24
+  ],
+  "conversion": [
+   25
+  ],
+  "efficiencies.": [
+   26
+  ],
+  "In": [
+   27
+  ],
+  "this": [
+   28
+  ],
+  "work,": [
+   29
+  ],
+  "we": [
+   30
+  ],
+  "evaluate": [
+   31
+  ],
+  "costs": [
+   34,
+   69
+  ],
+  "perovskite": [
+   36,
+   49
+  ],
+  "PV": [
+   37
+  ],
+  "modules": [
+   38,
+   100
+  ],
+  "fabricated": [
+   39
+  ],
+  "using": [
+   40
+  ],
+  "feasible": [
+   41
+  ],
+  "low-cost": [
+   42
+  ],
+  "materials": [
+   43
+  ],
+  "processes.": [
+   45
+  ],
+  "Three": [
+   46
+  ],
+  "types": [
+   47
+  ],
+  "based": [
+   51
+  ],
+  "on": [
+   52
+  ],
+  "single-junction": [
+   53
+  ],
+  "two-": [
+   55
+  ],
+  "fourterminal": [
+   57,
+   81
+  ],
+  "all-perovskite": [
+   58
+  ],
+  "tandem": [
+   59,
+   82,
+   124
+  ],
+  "configurations": [
+   60
+  ],
+  "analyzed.": [
+   62
+  ],
+  "Our": [
+   63
+  ],
+  "calculation": [
+   64
+  ],
+  "shows": [
+   65
+  ],
+  "direct": [
+   67
+  ],
+  "28.7,": [
+   71
+  ],
+  "33.8,": [
+   72
+  ],
+  "42.3": [
+   74
+  ],
+  "$/m$^{\\mathbf{2}}$": [
+   75
+  ],
+  "for": [
+   76,
+   98,
+   111,
+   122
+  ],
+  "single-junction,": [
+   77
+  ],
+  "two-terminal": [
+   78
+  ],
+  "tandem,": [
+   79
+  ],
+  "modules,": [
+   83
+  ],
+  "respectively,": [
+   84
+  ],
+  "corresponding": [
+   85
+  ],
+  "a": [
+   87
+  ],
+  "minimum": [
+   88
+  ],
+  "sustainable": [
+   89
+  ],
+  "price": [
+   90
+  ],
+  "(MSP)": [
+   91
+  ],
+  "0.32,": [
+   93
+  ],
+  "0.34,": [
+   94
+  ],
+  "0.37": [
+   96
+  ],
+  "$/Wp": [
+   97
+  ],
+  "manufactured": [
+   101
+  ],
+  "in": [
+   102
+  ],
+  "United": [
+   104
+  ],
+  "States.": [
+   105
+  ],
+  "We": [
+   106
+  ],
+  "also": [
+   107
+  ],
+  "discuss": [
+   108
+  ],
+  "potential": [
+   110
+  ],
+  "efficiency": [
+   112
+  ],
+  "gains": [
+   113
+  ],
+  "that": [
+   114
+  ],
+  "could": [
+   115
+  ],
+  "further": [
+   116
+  ],
+  "lower": [
+   117
+  ],
+  "cost": [
+   119
+  ],
+  "per": [
+   120
+  ],
+  "watt": [
+   121
+  ],
+  "modules.": [
+   125
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2902041312",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-07T08:38:52.554165",
+ "created_date": "2018-12-11T00:00:00"
+}

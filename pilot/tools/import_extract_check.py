@@ -61,7 +61,7 @@ def main(argv):
     if len(argv) != 2:
         sys.exit(__doc__)
     export = Path(argv[1])
-    version = re.search(r"_(v\d+)", export.name).group(1)
+    version = re.search(r"_(v\d+(?:_set\d+)?)", export.name).group(1)  # a later test set is labelled v2_set2
     with open(export, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     fixes_path = PILOT / "eval" / f"extract_check_{version}_fixes.csv"

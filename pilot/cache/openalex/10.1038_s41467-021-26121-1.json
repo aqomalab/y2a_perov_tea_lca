@@ -1,0 +1,1677 @@
+{
+ "id": "https://openalex.org/W3203403144",
+ "doi": "https://doi.org/10.1038/s41467-021-26121-1",
+ "title": "Recycling lead and transparent conductors from perovskite solar modules",
+ "display_name": "Recycling lead and transparent conductors from perovskite solar modules",
+ "alternate_titles": [],
+ "publication_year": 2021,
+ "publication_date": "2021-10-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3203403144",
+  "doi": "https://doi.org/10.1038/s41467-021-26121-1",
+  "mag": "3203403144",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/34615875",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8494795"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1038/s41467-021-26121-1",
+  "doi": "https://doi.org/10.1038/s41467-021-26121-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-26121-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-021-26121-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3203403144"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "datacite",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.nature.com/articles/s41467-021-26121-1.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5100427300",
+    "display_name": "Bo Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0088-8906",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0088-8906"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Bo Chen",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056507374",
+    "display_name": "Chengbin Fei",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8981-091X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8981-091X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chengbin Fei",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5067180493",
+    "display_name": "Shangshang Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4828-8608",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4828-8608"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shangshang Chen",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-4828-8608",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5053098693",
+    "display_name": "Hangyu Gu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0378-9185",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0378-9185"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hangyu Gu",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5032642621",
+    "display_name": "Xun Xiao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9810-2448",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9810-2448"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xun Xiao",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9810-2448",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5068022903",
+    "display_name": "Jinsong Huang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0509-8778",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0509-8778"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I114027177",
+     "display_name": "University of North Carolina at Chapel Hill",
+     "ror": "https://ror.org/0130frc33",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jinsong Huang",
+   "raw_affiliation_strings": [
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA. jhuang@unc.edu",
+    "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-0509-8778",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA. jhuang@unc.edu",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Applied Physical Sciences, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA",
+     "institution_ids": [
+      "https://openalex.org/I114027177"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5068022903"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I114027177"
+ ],
+ "apc_list": {
+  "value": 5560,
+  "currency": "USD",
+  "value_usd": 5560
+ },
+ "apc_paid": {
+  "value": 5560,
+  "currency": "USD",
+  "value_usd": 5560
+ },
+ "fwci": 5.5371,
+ "has_fulltext": true,
+ "cited_by_count": 249,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97621022,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "12",
+  "issue": "1",
+  "first_page": "5859",
+  "last_page": "5859"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.43459999561309814,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.43459999561309814,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.31690001487731934,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11091",
+   "display_name": "Extraction and Separation Processes",
+   "score": 0.13989999890327454,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2506",
+    "display_name": "Metals and Alloys"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-modules",
+   "display_name": "perovskite solar modules",
+   "score": 0.9710000157356262
+  },
+  {
+   "id": "https://openalex.org/keywords/lead-recycling",
+   "display_name": "lead recycling",
+   "score": 0.9490000009536743
+  },
+  {
+   "id": "https://openalex.org/keywords/transparent-conductive-materials",
+   "display_name": "transparent conductors",
+   "score": 0.9419999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/end-of-life-photovoltaics",
+   "display_name": "end-of-life photovoltaics",
+   "score": 0.7450000047683716
+  },
+  {
+   "id": "https://openalex.org/keywords/cation-exchange-resin",
+   "display_name": "cation exchange resin",
+   "score": 0.8659999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/lead-iodide",
+   "display_name": "lead iodide",
+   "score": 0.7540000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-analysis",
+   "display_name": "cost analysis",
+   "score": 0.5899999737739563
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.8424719572067261
+  },
+  {
+   "id": "https://openalex.org/C2777093003",
+   "wikidata": "https://www.wikidata.org/wiki/Q6508345",
+   "display_name": "Lead (geology)",
+   "level": 2,
+   "score": 0.736048698425293
+  },
+  {
+   "id": "https://openalex.org/C206588197",
+   "wikidata": "https://www.wikidata.org/wiki/Q846574",
+   "display_name": "Reuse",
+   "level": 2,
+   "score": 0.7134875655174255
+  },
+  {
+   "id": "https://openalex.org/C202374169",
+   "wikidata": "https://www.wikidata.org/wiki/Q124291",
+   "display_name": "Electrical conductor",
+   "level": 2,
+   "score": 0.6589798331260681
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5959913730621338
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5477544069290161
+  },
+  {
+   "id": "https://openalex.org/C206139338",
+   "wikidata": "https://www.wikidata.org/wiki/Q192355",
+   "display_name": "Raw material",
+   "level": 2,
+   "score": 0.5147359371185303
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.3647574782371521
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3618737757205963
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.3279293179512024
+  },
+  {
+   "id": "https://openalex.org/C548081761",
+   "wikidata": "https://www.wikidata.org/wiki/Q180388",
+   "display_name": "Waste management",
+   "level": 1,
+   "score": 0.28487473726272583
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.12445008754730225
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.11196869611740112
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.09295257925987244
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C114793014",
+   "wikidata": "https://www.wikidata.org/wiki/Q52109",
+   "display_name": "Geomorphology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C8010536",
+   "wikidata": "https://www.wikidata.org/wiki/Q160398",
+   "display_name": "Crystallography",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C127313418",
+   "wikidata": "https://www.wikidata.org/wiki/Q1069",
+   "display_name": "Geology",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 13,
+ "locations": [
+  {
+   "id": "doi:10.1038/s41467-021-26121-1",
+   "doi": "https://doi.org/10.1038/s41467-021-26121-1",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-021-26121-1",
+   "pdf_url": "https://www.nature.com/articles/s41467-021-26121-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:europepmc.org:7388280",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://europepmc.org/articles/PMC8494795",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400806",
+    "display_name": "Europe PMC (PubMed Central)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1303153112",
+    "host_organization_name": "European Bioinformatics Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/I1303153112"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:8494795",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8494795/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nat Commun",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:34615875",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34615875",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature communications",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:repository.hkust.edu.hk:1783.1-160957",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://repository.hkust.edu.hk/ir/Record/1783.1-160957",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401796",
+    "display_name": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I200769079",
+    "host_organization_name": "Hong Kong University of Science and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/I200769079"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:cdr.lib.unc.edu:1n79hh58d",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17615/bd2x-6c63",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401075",
+    "display_name": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I114027177",
+    "host_organization_name": "University of North Carolina at Chapel Hill",
+    "host_organization_lineage": [
+     "https://openalex.org/I114027177"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nature Communications, 12(1)",
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:RePEc:nat:natcom:v:12:y:2021:i:1:d:10.1038_s41467-021-26121-1",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.nature.com/articles/s41467-021-26121-1",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401271",
+    "display_name": "RePEc: Research Papers in Economics",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I77793887",
+    "host_organization_name": "Federal Reserve Bank of St. Louis",
+    "host_organization_lineage": [
+     "https://openalex.org/I77793887"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:4171858cd35146f890ea22d968c7d566",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/4171858cd35146f890ea22d968c7d566",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nature Communications, Vol 12, Iss 1, Pp 1-10 (2021)",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:osti.gov:1824896",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1824896",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1828874",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1828874",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1884312",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1884312",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1894673",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1894673",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "doi:10.17615/bd2x-6c63",
+   "doi": "https://doi.org/10.17615/bd2x-6c63",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17615/bd2x-6c63",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407051488",
+    "display_name": "UNC Libraries",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1038/s41467-021-26121-1",
+  "doi": "https://doi.org/10.1038/s41467-021-26121-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-021-26121-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-021-26121-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Responsible consumption and production",
+   "score": 1.0,
+   "id": "https://metadata.un.org/sdg/12"
+  },
+  {
+   "display_name": "Affordable and clean energy",
+   "score": 0.878000020980835,
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2610171166",
+   "display_name": "SCALABLE MANUFACTURING OF EFFICIENT PEROVSKITE/SILICON TANDEM MODULES",
+   "funder_award_id": "DEEE0008749",
+   "funder_id": "https://openalex.org/F4320306084",
+   "funder_display_name": "U.S. Department of Energy"
+  },
+  {
+   "id": "https://openalex.org/G5122389643",
+   "display_name": "Bifacial all perovskite tandem solar cells for a sustainable energy future",
+   "funder_award_id": "2050357",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G6187373223",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008749",
+   "funder_id": "https://openalex.org/F4320332360",
+   "funder_display_name": "Office of Energy Efficiency and Renewable Energy"
+  },
+  {
+   "id": "https://openalex.org/G7385419948",
+   "display_name": null,
+   "funder_award_id": "DE‐EE0008749",
+   "funder_id": "https://openalex.org/F4320337712",
+   "funder_display_name": "Solar Energy Technologies Office"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320306084",
+   "display_name": "U.S. Department of Energy",
+   "ror": "https://ror.org/01bj3aw27"
+  },
+  {
+   "id": "https://openalex.org/F4320332170",
+   "display_name": "Directorate for Engineering",
+   "ror": "https://ror.org/00b6sbb32"
+  },
+  {
+   "id": "https://openalex.org/F4320332360",
+   "display_name": "Office of Energy Efficiency and Renewable Energy",
+   "ror": "https://ror.org/02xznz413"
+  },
+  {
+   "id": "https://openalex.org/F4320337712",
+   "display_name": "Solar Energy Technologies Office",
+   "ror": "https://ror.org/033jmdj81"
+  },
+  {
+   "id": "https://openalex.org/F4320337919",
+   "display_name": "Office of Energy Efficiency",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3203403144.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3203403144.grobid-xml"
+ },
+ "referenced_works_count": 50,
+ "referenced_works": [
+  "https://openalex.org/W1975043855",
+  "https://openalex.org/W1999451402",
+  "https://openalex.org/W2020683240",
+  "https://openalex.org/W2039247945",
+  "https://openalex.org/W2054093403",
+  "https://openalex.org/W2060726941",
+  "https://openalex.org/W2063693374",
+  "https://openalex.org/W2158961121",
+  "https://openalex.org/W2179113257",
+  "https://openalex.org/W2196634387",
+  "https://openalex.org/W2238904542",
+  "https://openalex.org/W2253322513",
+  "https://openalex.org/W2256051179",
+  "https://openalex.org/W2289137680",
+  "https://openalex.org/W2301233778",
+  "https://openalex.org/W2407334816",
+  "https://openalex.org/W2483401799",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2734305357",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2756084885",
+  "https://openalex.org/W2790131079",
+  "https://openalex.org/W2801135043",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2810301090",
+  "https://openalex.org/W2919043374",
+  "https://openalex.org/W2923019151",
+  "https://openalex.org/W2934047558",
+  "https://openalex.org/W2940970057",
+  "https://openalex.org/W2950254173",
+  "https://openalex.org/W2955255345",
+  "https://openalex.org/W2993477695",
+  "https://openalex.org/W2996969306",
+  "https://openalex.org/W3008965931",
+  "https://openalex.org/W3009149870",
+  "https://openalex.org/W3026324270",
+  "https://openalex.org/W3041408116",
+  "https://openalex.org/W3045730220",
+  "https://openalex.org/W3046780513",
+  "https://openalex.org/W3047335277",
+  "https://openalex.org/W3048659995",
+  "https://openalex.org/W3091523599",
+  "https://openalex.org/W3095847864",
+  "https://openalex.org/W3120771602",
+  "https://openalex.org/W3133978753",
+  "https://openalex.org/W3139574201",
+  "https://openalex.org/W3147596910",
+  "https://openalex.org/W3165114889"
+ ],
+ "related_works": [
+  "https://openalex.org/W4405590755",
+  "https://openalex.org/W4308687028",
+  "https://openalex.org/W4324346283",
+  "https://openalex.org/W2398335655",
+  "https://openalex.org/W4408085889",
+  "https://openalex.org/W7165389840",
+  "https://openalex.org/W6891687417",
+  "https://openalex.org/W7118168778",
+  "https://openalex.org/W4401699939",
+  "https://openalex.org/W7165362775"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "photovoltaics": [
+   1,
+   14
+  ],
+  "are": [
+   2
+  ],
+  "gaining": [
+   3
+  ],
+  "increasing": [
+   4
+  ],
+  "common": [
+   5
+  ],
+  "ground": [
+   6
+  ],
+  "to": [
+   7,
+   15,
+   54,
+   62
+  ],
+  "partner": [
+   8
+  ],
+  "with": [
+   9,
+   12,
+   100,
+   112
+  ],
+  "or": [
+   10
+  ],
+  "compete": [
+   11
+  ],
+  "silicon": [
+   13
+  ],
+  "reduce": [
+   16
+  ],
+  "cost": [
+   17
+  ],
+  "of": [
+   18,
+   35,
+   104
+  ],
+  "solar": [
+   19,
+   52
+  ],
+  "energy.": [
+   20
+  ],
+  "However,": [
+   21
+  ],
+  "a": [
+   22,
+   101
+  ],
+  "cost-effective": [
+   23
+  ],
+  "waste": [
+   24
+  ],
+  "management": [
+   25,
+   49
+  ],
+  "for": [
+   26,
+   50,
+   98
+  ],
+  "toxic": [
+   27,
+   56
+  ],
+  "lead": [
+   28,
+   57,
+   125
+  ],
+  "(Pb),": [
+   29
+  ],
+  "which": [
+   30,
+   86
+  ],
+  "might": [
+   31
+  ],
+  "determine": [
+   32
+  ],
+  "the": [
+   33,
+   64,
+   109
+  ],
+  "fate": [
+   34
+  ],
+  "this": [
+   36,
+   144
+  ],
+  "technology,": [
+   37
+  ],
+  "has": [
+   38
+  ],
+  "not": [
+   39
+  ],
+  "been": [
+   40
+  ],
+  "developed": [
+   41
+  ],
+  "yet.": [
+   42
+  ],
+  "Here,": [
+   43
+  ],
+  "we": [
+   44
+  ],
+  "report": [
+   45
+  ],
+  "an": [
+   46
+  ],
+  "end-of-life": [
+   47
+  ],
+  "material": [
+   48
+  ],
+  "perovskite": [
+   51
+  ],
+  "modules": [
+   53,
+   79,
+   111
+  ],
+  "recycle": [
+   55
+  ],
+  "and": [
+   58,
+   66,
+   116,
+   127
+  ],
+  "valuable": [
+   59
+  ],
+  "transparent": [
+   60,
+   114,
+   129
+  ],
+  "conductors": [
+   61,
+   115,
+   130
+  ],
+  "protect": [
+   63
+  ],
+  "environment": [
+   65
+  ],
+  "create": [
+   67
+  ],
+  "dramatic": [
+   68
+  ],
+  "economic": [
+   69
+  ],
+  "benefits": [
+   70
+  ],
+  "from": [
+   71,
+   77
+  ],
+  "recycled": [
+   72,
+   124,
+   128
+  ],
+  "materials.": [
+   73,
+   140
+  ],
+  "Lead": [
+   74
+  ],
+  "is": [
+   75,
+   147
+  ],
+  "separated": [
+   76
+  ],
+  "decommissioned": [
+   78
+  ],
+  "by": [
+   80,
+   94
+  ],
+  "weakly": [
+   81
+  ],
+  "acidic": [
+   82
+  ],
+  "cation": [
+   83
+  ],
+  "exchange": [
+   84
+  ],
+  "resin,": [
+   85
+  ],
+  "could": [
+   87
+  ],
+  "be": [
+   88
+  ],
+  "released": [
+   89
+  ],
+  "as": [
+   90,
+   96,
+   134
+  ],
+  "soluble": [
+   91
+  ],
+  "Pb(NO3)2": [
+   92
+  ],
+  "followed": [
+   93
+  ],
+  "precipitation": [
+   95
+  ],
+  "PbI2": [
+   97
+  ],
+  "reuse,": [
+   99
+  ],
+  "recycling": [
+   102,
+   145
+  ],
+  "efficiency": [
+   103
+  ],
+  "99.2%.": [
+   105
+  ],
+  "Thermal": [
+   106
+  ],
+  "delamination": [
+   107
+  ],
+  "disassembles": [
+   108
+  ],
+  "encapsulated": [
+   110
+  ],
+  "intact": [
+   113
+  ],
+  "cover": [
+   117
+  ],
+  "glasses.": [
+   118
+  ],
+  "The": [
+   119
+  ],
+  "refabricated": [
+   120
+  ],
+  "devices": [
+   121,
+   135
+  ],
+  "based": [
+   122,
+   136
+  ],
+  "on": [
+   123,
+   137
+  ],
+  "iodide": [
+   126
+  ],
+  "show": [
+   131
+  ],
+  "comparable": [
+   132
+  ],
+  "performance": [
+   133
+  ],
+  "fresh": [
+   138
+  ],
+  "raw": [
+   139
+  ],
+  "Cost": [
+   141
+  ],
+  "analysis": [
+   142
+  ],
+  "shows": [
+   143
+  ],
+  "technology": [
+   146
+  ],
+  "economically": [
+   148
+  ],
+  "attractive.": [
+   149
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3203403144",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 75
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 59
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 38
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 39
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 35
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2021-10-11T00:00:00"
+}

@@ -2,6 +2,7 @@
 
 Usage (from the repo folder), after gates.py has run on each paper:
     python3 -I pilot/tools/make_extract_check_page.py v2
+    python3 -I pilot/tools/make_extract_check_page.py v2_set2    a later test set (studies listed in pilot/eval/extract_v2_set2_studies.txt)
 Reads every pilot/out/<study_id>_<version>_gated.csv and writes pilot/out/extract_check_page_<version>.html.
 If pilot/eval/extract_sample_<version>_seed<seed>.csv exists (draw_extract_sample.py), only the sampled rows are
 to be checked: they are shown first and counted; the export holds the sampled rows and any other row judged.
@@ -221,14 +222,20 @@ show();
 """
 
 
-def build_rows(version):
+def build_rows(label):
+    version = label.split("_set")[0]
+    studies = None
+    if "_set" in label:
+        studies = {x.strip() for x in open(PILOT / "eval" / f"extract_{label}_studies.txt", encoding="utf-8") if x.strip()}
     sample = None
-    found = sorted((PILOT / "eval").glob(f"extract_sample_{version}_seed*.csv"))
+    found = sorted((PILOT / "eval").glob(f"extract_sample_{label}_seed*.csv"))
     if found:
         sample = {(r["study_id"], int(r["row_id"])) for r in csv.DictReader(open(found[-1], encoding="utf-8"))}
     papers = {r["study_id"]: r for r in csv.DictReader(open(PILOT / "papers.csv", encoding="utf-8"))}
     rows = []
     for gated in sorted((PILOT / "out").glob(f"*_{version}_gated.csv")):
+        if studies is not None and gated.name[: -len(f"_{version}_gated.csv")] not in studies:
+            continue
         for n, r in enumerate(csv.DictReader(open(gated, encoding="utf-8")), start=1):
             p = papers[r["study_id"]]
             rows.append({"row_id": n, "in_sample": sample is None or (r["study_id"], n) in sample, "study_id": r["study_id"], "doi": p["doi"], "short_title": p["short_title"],
@@ -237,14 +244,15 @@ def build_rows(version):
 
 
 def main(argv):
-    if len(argv) != 2 or not re.fullmatch(r"v\d+", argv[1]):
+    if len(argv) != 2 or not re.fullmatch(r"v\d+(_set\d+)?", argv[1]):
         sys.exit(__doc__)
-    version = argv[1]
+    version = argv[1]  # the label; the prompt version is the part before "_set"
     rows = build_rows(version)
     if not rows:
         sys.exit(f"no pilot/out/*_{version}_gated.csv found")
     fields = [r["field"] for r in csv.DictReader(open(PILOT / "agent" / "fields.csv", encoding="utf-8"))]
-    guide = (GUIDE.replace("__VERDICTS__", "\n".join(f"<li><b>{label}</b>（{v}）：{help}</li>" for v, label, help in VERDICTS))
+    guide = (GUIDE.replace("prompt_extract___VERSION__.md", f"prompt_extract_{version.split('_set')[0]}.md")
+             .replace("__VERDICTS__", "\n".join(f"<li><b>{label}</b>（{v}）：{help}</li>" for v, label, help in VERDICTS))
              .replace("__VERSION__", version))
     dump = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")  # noqa: E731
     page = (PAGE.replace("__STYLE__", STYLE).replace("__GUIDE__", guide).replace("__VERSION__", version)

@@ -1,0 +1,1000 @@
+{
+ "id": "https://openalex.org/W2803389731",
+ "doi": "https://doi.org/10.1016/j.joule.2018.05.001",
+ "title": "Cost Analysis of Perovskite Tandem Photovoltaics",
+ "display_name": "Cost Analysis of Perovskite Tandem Photovoltaics",
+ "alternate_titles": [],
+ "publication_year": 2018,
+ "publication_date": "2018-05-24",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2803389731",
+  "doi": "https://doi.org/10.1016/j.joule.2018.05.001",
+  "mag": "2803389731"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.joule.2018.05.001",
+  "doi": "https://doi.org/10.1016/j.joule.2018.05.001",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.joule.2018.05.001",
+  "pdf_url": "https://www.cell.com/article/S2542435118301910/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898305631",
+   "display_name": "Joule",
+   "issn_l": "2542-4351",
+   "issn": [
+    "2542-4351",
+    "2542-4785"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-2",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Joule",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2803389731"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://www.cell.com/article/S2542435118301910/pdf",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5073189343",
+    "display_name": "Zongqi Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7608-4085",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7608-4085"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zongqi Li",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5024633459",
+    "display_name": "Yingzhi Zhao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0553-9788",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0553-9788",
+     "https://orcid.org/0009-0009-9030-4748"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yingzhi Zhao",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101665332",
+    "display_name": "Xi Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-4602-9581",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-4602-9581"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xi Wang",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5055416949",
+    "display_name": "Yuchao Sun",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8165-3932",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8165-3932"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuchao Sun",
+   "raw_affiliation_strings": [
+    "Beijing Yaoneng Solar Technology Co. Ltd., A407, 12# Shangdi Xinxi Road, Haidian District, Beijing 100084, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Yaoneng Solar Technology Co. Ltd., A407, 12# Shangdi Xinxi Road, Haidian District, Beijing 100084, P.R. China",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Zhiguo Zhao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210101009",
+     "display_name": "Huaneng Clean Energy Research Institute",
+     "ror": "https://ror.org/00y3jnz30",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210101009"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4392738174",
+     "display_name": "China Huaneng Group Co., Ltd. (China)",
+     "ror": "https://ror.org/059wz5438",
+     "country_code": "CN",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4392738174"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhiguo Zhao",
+   "raw_affiliation_strings": [
+    "Clean Energy Research Institute, China Huaneng Group, Beijing 102209, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Clean Energy Research Institute, China Huaneng Group, Beijing 102209, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I4210101009",
+      "https://openalex.org/I4392738174"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100425008",
+    "display_name": "Yujing Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5440-5343",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5440-5343"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yujing Li",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5110297789",
+    "display_name": "Huanping Zhou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4882-5354",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4882-5354"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Huanping Zhou",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory for Theory and Technology of Advanced Battery Materials, Department of Materials Science and Engineering & Department of Energy and Resources Engineering, College of Engineering, Peking University, Beijing 100871, P.R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory for Theory and Technology of Advanced Battery Materials, Department of Materials Science and Engineering & Department of Energy and Resources Engineering, College of Engineering, Peking University, Beijing 100871, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100340193",
+    "display_name": "Qi Henry Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9647-5873",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9647-5873"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Qi Chen",
+   "raw_affiliation_strings": [
+    "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9647-5873",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing Key Laboratory of Nanophotonics and Ultrafine Optoelectronic Systems, School of Materials Science & Engineering, Beijing Institute of Technology, 5# Zhongguancun South Street, Haidian District, Beijing 100081, P.R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5100340193",
+  "https://openalex.org/A5110297789"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I125839683",
+  "https://openalex.org/I20231570"
+ ],
+ "apc_list": {
+  "value": 9350,
+  "currency": "USD",
+  "value_usd": 9350
+ },
+ "apc_paid": null,
+ "fwci": 11.5342,
+ "has_fulltext": true,
+ "cited_by_count": 470,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99222036,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "2",
+  "issue": "8",
+  "first_page": "1559",
+  "last_page": "1572"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.5205000042915344,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.5205000042915344,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.38449999690055847,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.016200000420212746,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9369999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/tandem-solar-cells",
+   "display_name": "tandem solar cells",
+   "score": 0.8679999709129333
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.8790000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-analysis",
+   "display_name": "cost analysis",
+   "score": 0.640999972820282
+  },
+  {
+   "id": "https://openalex.org/keywords/multi-junction-solar-cells",
+   "display_name": "multijunction solar cells",
+   "score": 0.8519999980926514
+  },
+  {
+   "id": "https://openalex.org/keywords/module-lifetime",
+   "display_name": "module lifetime",
+   "score": 0.6159999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/commercialization",
+   "display_name": "commercialization",
+   "score": 0.5680000185966492
+  },
+  {
+   "id": "https://openalex.org/keywords/multicrystalline-silicon-solar-cells",
+   "display_name": "multicrystalline silicon solar cells",
+   "score": 0.7990000247955322
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8890462517738342
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.8830894231796265
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.796238899230957
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.7945654392242432
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5947926044464111
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.5386483669281006
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.4782368540763855
+  },
+  {
+   "id": "https://openalex.org/C2780625559",
+   "wikidata": "https://www.wikidata.org/wiki/Q5152592",
+   "display_name": "Commercialization",
+   "level": 2,
+   "score": 0.4699568748474121
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.4291321635246277
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.35405629873275757
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.3365558981895447
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.32108718156814575
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.3074412941932678
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.22450858354568481
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.18816089630126953
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.17163518071174622
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.16799089312553406
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0952252745628357
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.09019380807876587
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0881885290145874
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.joule.2018.05.001",
+   "doi": "https://doi.org/10.1016/j.joule.2018.05.001",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.joule.2018.05.001",
+   "pdf_url": "https://www.cell.com/article/S2542435118301910/pdf",
+   "source": {
+    "id": "https://openalex.org/S2898305631",
+    "display_name": "Joule",
+    "issn_l": "2542-4351",
+    "issn": [
+     "2542-4351",
+     "2542-4785"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-2",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Joule",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.joule.2018.05.001",
+  "doi": "https://doi.org/10.1016/j.joule.2018.05.001",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.joule.2018.05.001",
+  "pdf_url": "https://www.cell.com/article/S2542435118301910/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898305631",
+   "display_name": "Joule",
+   "issn_l": "2542-4351",
+   "issn": [
+    "2542-4351",
+    "2542-4785"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-2",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Joule",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1011100402",
+   "display_name": null,
+   "funder_award_id": "51672008",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  },
+  {
+   "id": "https://openalex.org/G1803664220",
+   "display_name": "有机无机杂化钙钛矿晶体中组分间相互作用及其光电特性的可控研究",
+   "funder_award_id": "51673025",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G2603745178",
+   "display_name": null,
+   "funder_award_id": "2016YFB0700700",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  },
+  {
+   "id": "https://openalex.org/G7497272184",
+   "display_name": "基于全杂化钙钛矿的高效叠层太阳能电池开发及性能研究",
+   "funder_award_id": "51672008",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8443098261",
+   "display_name": null,
+   "funder_award_id": "2016YFB0700700",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320330590",
+   "display_name": "Economic Research Institute",
+   "ror": "https://ror.org/05qkfsj27"
+  },
+  {
+   "id": "https://openalex.org/F4320335777",
+   "display_name": "National Key Research and Development Program of China",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2803389731.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2803389731.grobid-xml"
+ },
+ "referenced_works_count": 34,
+ "referenced_works": [
+  "https://openalex.org/W814803441",
+  "https://openalex.org/W1801274152",
+  "https://openalex.org/W1998262740",
+  "https://openalex.org/W2006312779",
+  "https://openalex.org/W2017169905",
+  "https://openalex.org/W2020693050",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2076208415",
+  "https://openalex.org/W2113914369",
+  "https://openalex.org/W2118783923",
+  "https://openalex.org/W2120790297",
+  "https://openalex.org/W2137901878",
+  "https://openalex.org/W2167498985",
+  "https://openalex.org/W2220594910",
+  "https://openalex.org/W2263970527",
+  "https://openalex.org/W2270322822",
+  "https://openalex.org/W2341739539",
+  "https://openalex.org/W2345129684",
+  "https://openalex.org/W2488545181",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2549518562",
+  "https://openalex.org/W2587935668",
+  "https://openalex.org/W2588813628",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2743677849",
+  "https://openalex.org/W2754698436",
+  "https://openalex.org/W2755647455",
+  "https://openalex.org/W2761275107",
+  "https://openalex.org/W2764173049",
+  "https://openalex.org/W2765675115",
+  "https://openalex.org/W2765749455",
+  "https://openalex.org/W2767076295",
+  "https://openalex.org/W2769254440"
+ ],
+ "related_works": [
+  "https://openalex.org/W4413822475",
+  "https://openalex.org/W3090972568",
+  "https://openalex.org/W7135176153",
+  "https://openalex.org/W4404395692",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W3212696160",
+  "https://openalex.org/W3004902514",
+  "https://openalex.org/W4411128810",
+  "https://openalex.org/W4386796956"
+ ],
+ "abstract_inverted_index": null,
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2803389731",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 45
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 75
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 76
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 77
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 67
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 60
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 44
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 21
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 5
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2018-06-01T00:00:00"
+}

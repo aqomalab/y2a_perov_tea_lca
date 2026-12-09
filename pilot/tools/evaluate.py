@@ -24,7 +24,7 @@ from pathlib import Path
 
 PILOT = Path(__file__).resolve().parent.parent
 EVAL_DIR = PILOT / "eval"
-SHEET_NAME = re.compile(r"^(?P<study>.+)_(?P<version>v\d+)_check\.csv$")
+SHEET_NAME = re.compile(r"^(?P<study>.+)_(?P<version>v\d+(?:_set\d+)?)_check\.csv$")
 VERDICTS = {"correct", "wrong_value", "wrong_unit", "wrong_case", "wrong_location", "not_supported",
             "should_be_not_reported", "should_be_reported", "missed"}
 OUT_COLUMNS = ["version", "group", "name", "rows_judged", "rows_missed", "correct", "accuracy_pct",

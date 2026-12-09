@@ -1,0 +1,1789 @@
+{
+ "id": "https://openalex.org/W3106894117",
+ "doi": "https://doi.org/10.1002/pip.3372",
+ "title": "The race for the best silicon bottom cell: Efficiency and cost evaluation of perovskite–silicon tandem solar cells",
+ "display_name": "The race for the best silicon bottom cell: Efficiency and cost evaluation of perovskite–silicon tandem solar cells",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-11-27",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3106894117",
+  "doi": "https://doi.org/10.1002/pip.3372",
+  "mag": "3106894117"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/pip.3372",
+  "doi": "https://doi.org/10.1002/pip.3372",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/pip.3372",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pip.3372",
+  "source": {
+   "id": "https://openalex.org/S148178125",
+   "display_name": "Progress in Photovoltaics Research and Applications",
+   "issn_l": "1062-7995",
+   "issn": [
+    "1062-7995",
+    "1099-159X"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Progress in Photovoltaics: Research and Applications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3106894117"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pip.3372",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5055658568",
+    "display_name": "Christoph A. Messmer",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0363-8109",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0363-8109"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I161046081",
+     "display_name": "University of Freiburg",
+     "ror": "https://ror.org/0245cg223",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Christoph Messmer",
+   "raw_affiliation_strings": [
+    "INATECH, University of Freiburg, Freiburg, Germany",
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-0363-8109",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "INATECH, University of Freiburg, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5019533042",
+    "display_name": "Baljeet Singh Goraya",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-9786-5688",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-9786-5688"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Baljeet S. Goraya",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5082522145",
+    "display_name": "Sebastian Nold",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7661-8072",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7661-8072"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sebastian Nold",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5028749709",
+    "display_name": "Patricia S. C. Schulze",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1924-6153",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1924-6153"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Patricia S.C. Schulze",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5066670313",
+    "display_name": "V. Sittinger",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1472-171X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1472-171X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210149217",
+     "display_name": "Fraunhofer Institute for Surface Engineering and Thin Films",
+     "ror": "https://ror.org/048vzmn57",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210149217",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Volker Sittinger",
+   "raw_affiliation_strings": [
+    "Chemical Vapour Deposition, Fraunhofer Institute for Surface Engineering and Thin Films IST, Braunschweig, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Chemical Vapour Deposition, Fraunhofer Institute for Surface Engineering and Thin Films IST, Braunschweig, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210149217"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5016849038",
+    "display_name": "Jonas Schön",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6031-0500",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6031-0500"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I161046081",
+     "display_name": "University of Freiburg",
+     "ror": "https://ror.org/0245cg223",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jonas Schön",
+   "raw_affiliation_strings": [
+    "INATECH, University of Freiburg, Freiburg, Germany",
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "INATECH, University of Freiburg, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5015611582",
+    "display_name": "Jan Christoph Goldschmidt",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3256-1366",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3256-1366"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jan Christoph Goldschmidt",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5048748769",
+    "display_name": "Martin Bivour",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0008-0980-8774",
+    "observed_orcids": [
+     "https://orcid.org/0009-0008-0980-8774"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Bivour",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5006702918",
+    "display_name": "Stefan W. Glunz",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9877-2097",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9877-2097"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I161046081",
+     "display_name": "University of Freiburg",
+     "ror": "https://ror.org/0245cg223",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Stefan W. Glunz",
+   "raw_affiliation_strings": [
+    "INATECH, University of Freiburg, Freiburg, Germany",
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "INATECH, University of Freiburg, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I161046081"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5035734103",
+    "display_name": "Martin Hermle",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2412-1734",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2412-1734"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210117272",
+     "display_name": "Fraunhofer Institute for Solar Energy Systems",
+     "ror": "https://ror.org/02kfzvh91",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210117272",
+      "https://openalex.org/I4923324"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Hermle",
+   "raw_affiliation_strings": [
+    "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Photovoltaics, Fraunhofer Institute for Solar Energy Systems ISE, Freiburg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210117272"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5055658568"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I161046081",
+  "https://openalex.org/I4210117272"
+ ],
+ "apc_list": {
+  "value": 4500,
+  "currency": "USD",
+  "value_usd": 4500
+ },
+ "apc_paid": {
+  "value": 4500,
+  "currency": "USD",
+  "value_usd": 4500
+ },
+ "fwci": 4.1186,
+ "has_fulltext": true,
+ "cited_by_count": 134,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.95436909,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "29",
+  "issue": "7",
+  "first_page": "744",
+  "last_page": "759"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10624",
+  "display_name": "Silicon and Solar Cell Technologies",
+  "score": 0.9696999788284302,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.9696999788284302,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.007799999788403511,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.0044999998062849045,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-silicon-tandem-solar-cells",
+   "display_name": "perovskite/silicon tandem solar cells",
+   "score": 0.9649999737739563
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-bottom-cell",
+   "display_name": "silicon bottom cell",
+   "score": 0.9700000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-heterojunction",
+   "display_name": "silicon heterojunction",
+   "score": 0.8579999804496765
+  },
+  {
+   "id": "https://openalex.org/keywords/perc",
+   "display_name": "PERC",
+   "score": 0.7400000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/topcon",
+   "display_name": "TOPCon",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/electricity-prices",
+   "display_name": "electricity prices",
+   "score": 0.597000002861023
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.8090000152587891
+  },
+  {
+   "id": "https://openalex.org/keywords/industrial-mass-production",
+   "display_name": "industrial mass production",
+   "score": 0.6480000019073486
+  },
+  {
+   "id": "https://openalex.org/keywords/upscaling",
+   "display_name": "upscaling",
+   "score": 0.6330000162124634
+  },
+  {
+   "id": "https://openalex.org/keywords/long-term-stability",
+   "display_name": "long-term stability",
+   "score": 0.7260000109672546
+  },
+  {
+   "id": "https://openalex.org/keywords/computer-simulation",
+   "display_name": "computer simulation",
+   "score": 0.4230000078678131
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8321495056152344
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.6030390858650208
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.5213500261306763
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.4662771224975586
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.43896886706352234
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.4350469708442688
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.41931238770484924
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.40998557209968567
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.35101795196533203
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.32913458347320557
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.27130579948425293
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.20368140935897827
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.16485163569450378
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.08592599630355835
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 6,
+ "locations": [
+  {
+   "id": "doi:10.1002/pip.3372",
+   "doi": "https://doi.org/10.1002/pip.3372",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/pip.3372",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pip.3372",
+   "source": {
+    "id": "https://openalex.org/S148178125",
+    "display_name": "Progress in Photovoltaics Research and Applications",
+    "issn_l": "1062-7995",
+    "issn": [
+     "1062-7995",
+     "1099-159X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Progress in Photovoltaics: Research and Applications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:publica.fraunhofer.de:publica/265486",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://publica.fraunhofer.de/handle/publica/265486",
+   "pdf_url": "https://publica.fraunhofer.de/bitstreams/3e6925fc-e0d7-4394-968e-11234f22532a/download",
+   "source": {
+    "id": "https://openalex.org/S4306400318",
+    "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4923324",
+    "host_organization_name": "Fraunhofer-Gesellschaft",
+    "host_organization_lineage": [
+     "https://openalex.org/I4923324"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "journal article"
+  },
+  {
+   "id": "pmh:oai:publica.fraunhofer.de:publica/409174",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://publica.fraunhofer.de/handle/publica/409174",
+   "pdf_url": "https://publica.fraunhofer.de/bitstreams/8c4919f0-aa72-4c34-a205-0dec7704cd69/download",
+   "source": {
+    "id": "https://openalex.org/S4306400318",
+    "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4923324",
+    "host_organization_name": "Fraunhofer-Gesellschaft",
+    "host_organization_lineage": [
+     "https://openalex.org/I4923324"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "presentation"
+  },
+  {
+   "id": "pmh:oai:fraunhofer.de:N-618596",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://publica.fraunhofer.de/documents/N-618596.html",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400318",
+    "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4923324",
+    "host_organization_name": "Fraunhofer-Gesellschaft",
+    "host_organization_lineage": [
+     "https://openalex.org/I4923324"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Fraunhofer IST",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:freidok.uni-freiburg.de:220609",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://freidok.uni-freiburg.de/data/220609",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401057",
+    "display_name": "FreiDok plus (Universitätsbibliothek Freiburg)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I161046081",
+    "host_organization_name": "University of Freiburg",
+    "host_organization_lineage": [
+     "https://openalex.org/I161046081"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Progress in photovoltaics. - 29, 7 (2020) , 744-759, ISSN: 1099-159X",
+   "raw_type": "article"
+  },
+  {
+   "id": "doi:10.24406/publica-fhg-409174",
+   "doi": "https://doi.org/10.24406/publica-fhg-409174",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.24406/publica-fhg-409174",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400318",
+    "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4923324",
+    "host_organization_name": "Fraunhofer-Gesellschaft",
+    "host_organization_lineage": [
+     "https://openalex.org/I4923324"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/pip.3372",
+  "doi": "https://doi.org/10.1002/pip.3372",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/pip.3372",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pip.3372",
+  "source": {
+   "id": "https://openalex.org/S148178125",
+   "display_name": "Progress in Photovoltaics Research and Applications",
+   "issn_l": "1062-7995",
+   "issn": [
+    "1062-7995",
+    "1099-159X"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-2",
+    "ki-jl-1",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Progress in Photovoltaics: Research and Applications",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy",
+   "score": 0.9853000044822693
+  },
+  {
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.5378999710083008
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320309954",
+   "display_name": "Deutsche Bundesstiftung Umwelt",
+   "ror": "https://ror.org/05pmq5w14"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3106894117.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3106894117.grobid-xml"
+ },
+ "referenced_works_count": 40,
+ "referenced_works": [
+  "https://openalex.org/W1581504414",
+  "https://openalex.org/W1606941831",
+  "https://openalex.org/W1968360573",
+  "https://openalex.org/W2006065218",
+  "https://openalex.org/W2006312779",
+  "https://openalex.org/W2016765171",
+  "https://openalex.org/W2020313895",
+  "https://openalex.org/W2030855324",
+  "https://openalex.org/W2039488901",
+  "https://openalex.org/W2051783351",
+  "https://openalex.org/W2080086353",
+  "https://openalex.org/W2104556915",
+  "https://openalex.org/W2106130127",
+  "https://openalex.org/W2118783923",
+  "https://openalex.org/W2328598990",
+  "https://openalex.org/W2536873010",
+  "https://openalex.org/W2560439830",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2600660283",
+  "https://openalex.org/W2603789271",
+  "https://openalex.org/W2614185643",
+  "https://openalex.org/W2759710271",
+  "https://openalex.org/W2764192968",
+  "https://openalex.org/W2785057478",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2884135669",
+  "https://openalex.org/W2885266963",
+  "https://openalex.org/W2894740839",
+  "https://openalex.org/W2901028246",
+  "https://openalex.org/W2914053211",
+  "https://openalex.org/W2943251397",
+  "https://openalex.org/W2944463659",
+  "https://openalex.org/W2982330691",
+  "https://openalex.org/W2985596893",
+  "https://openalex.org/W2995313586",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W3018517605",
+  "https://openalex.org/W3021629448",
+  "https://openalex.org/W3090972568",
+  "https://openalex.org/W6907492507"
+ ],
+ "related_works": [
+  "https://openalex.org/W7141181844",
+  "https://openalex.org/W3004902514",
+  "https://openalex.org/W4210888391",
+  "https://openalex.org/W2902592674",
+  "https://openalex.org/W4206412959",
+  "https://openalex.org/W4400191861",
+  "https://openalex.org/W3096039458",
+  "https://openalex.org/W4312427983",
+  "https://openalex.org/W7135176153",
+  "https://openalex.org/W2804851247"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite–silicon": [
+   0
+  ],
+  "tandem": [
+   1,
+   50,
+   60,
+   152,
+   196,
+   213
+  ],
+  "solar": [
+   2
+  ],
+  "cells": [
+   3
+  ],
+  "have": [
+   4
+  ],
+  "shown": [
+   5
+  ],
+  "a": [
+   6
+  ],
+  "rapid": [
+   7
+  ],
+  "progress": [
+   8
+  ],
+  "within": [
+   9
+  ],
+  "the": [
+   10,
+   29,
+   38,
+   53,
+   105,
+   115,
+   138,
+   154,
+   170,
+   183,
+   194,
+   221,
+   230,
+   233,
+   243
+  ],
+  "past": [
+   11
+  ],
+  "5": [
+   12
+  ],
+  "years": [
+   13
+  ],
+  "in": [
+   14,
+   59,
+   174,
+   199,
+   227
+  ],
+  "terms": [
+   15,
+   175,
+   200
+  ],
+  "of": [
+   16,
+   32,
+   40,
+   71,
+   161,
+   176,
+   201,
+   224
+  ],
+  "their": [
+   17
+  ],
+  "research": [
+   18,
+   61,
+   76
+  ],
+  "cell": [
+   19,
+   44,
+   134,
+   172,
+   178,
+   197,
+   237,
+   246
+  ],
+  "efficiency": [
+   20,
+   90,
+   116,
+   155,
+   184
+  ],
+  "and": [
+   21,
+   88,
+   91,
+   96,
+   111,
+   117,
+   141,
+   186
+  ],
+  "are": [
+   22,
+   215
+  ],
+  "currently": [
+   23
+  ],
+  "being": [
+   24
+  ],
+  "investigated": [
+   25,
+   158,
+   244
+  ],
+  "as": [
+   26,
+   120,
+   122
+  ],
+  "candidates": [
+   27,
+   217
+  ],
+  "for": [
+   28,
+   49,
+   104,
+   232
+  ],
+  "next": [
+   30
+  ],
+  "generation": [
+   31
+  ],
+  "industrial": [
+   33,
+   79
+  ],
+  "PV": [
+   34,
+   106
+  ],
+  "devices.": [
+   35
+  ],
+  "This": [
+   36
+  ],
+  "raises": [
+   37
+  ],
+  "question": [
+   39
+  ],
+  "which": [
+   41,
+   82
+  ],
+  "silicon": [
+   42,
+   54,
+   132,
+   235
+  ],
+  "bottom": [
+   43,
+   133,
+   171,
+   236,
+   245
+  ],
+  "will": [
+   45
+  ],
+  "be": [
+   46
+  ],
+  "most": [
+   47
+  ],
+  "suitable": [
+   48
+  ],
+  "application.": [
+   51
+  ],
+  "Currently,": [
+   52
+  ],
+  "heterojunction": [
+   55
+  ],
+  "(SHJ)": [
+   56
+  ],
+  "technology": [
+   57,
+   143
+  ],
+  "dominates": [
+   58
+  ],
+  "achieving": [
+   62
+  ],
+  "world": [
+   63
+  ],
+  "records.": [
+   64
+  ],
+  "However,": [
+   65
+  ],
+  "it": [
+   66,
+   100
+  ],
+  "is": [
+   67,
+   83,
+   101,
+   157,
+   238
+  ],
+  "an": [
+   68,
+   162
+  ],
+  "open": [
+   69,
+   240
+  ],
+  "issue": [
+   70
+  ],
+  "how": [
+   72
+  ],
+  "to": [
+   73,
+   78,
+   108,
+   192,
+   218,
+   241
+  ],
+  "transfer": [
+   74
+  ],
+  "these": [
+   75
+  ],
+  "results": [
+   77,
+   209
+  ],
+  "mass": [
+   80
+  ],
+  "production,": [
+   81
+  ],
+  "driven": [
+   84
+  ],
+  "by": [
+   85,
+   159
+  ],
+  "cost": [
+   86,
+   118,
+   187,
+   204,
+   223
+  ],
+  "reduction": [
+   87
+  ],
+  "resource": [
+   89
+  ],
+  "includes": [
+   92
+  ],
+  "challenges": [
+   93
+  ],
+  "like": [
+   94
+  ],
+  "upscaling": [
+   95
+  ],
+  "long‐term": [
+   97
+  ],
+  "stability.": [
+   98
+  ],
+  "Therefore,": [
+   99
+  ],
+  "highly": [
+   102
+  ],
+  "relevant": [
+   103
+  ],
+  "industry": [
+   107
+  ],
+  "get": [
+   109
+  ],
+  "reliable": [
+   110
+  ],
+  "predictive": [
+   112
+  ],
+  "estimates": [
+   113
+  ],
+  "on": [
+   114,
+   131,
+   137
+  ],
+  "potential,": [
+   119
+  ],
+  "well": [
+   121
+  ],
+  "technologically": [
+   123
+  ],
+  "feasible": [
+   124
+  ],
+  "solutions.": [
+   125
+  ],
+  "In": [
+   126
+  ],
+  "this": [
+   127
+  ],
+  "work,": [
+   128
+  ],
+  "we": [
+   129,
+   168
+  ],
+  "elaborate": [
+   130
+  ],
+  "concepts": [
+   135,
+   173,
+   198
+  ],
+  "based": [
+   136
+  ],
+  "PERC,": [
+   139
+  ],
+  "TOPCon,": [
+   140
+  ],
+  "SHJ": [
+   142
+  ],
+  "combined": [
+   144
+  ],
+  "with": [
+   145
+  ],
+  "two": [
+   146
+  ],
+  "different": [
+   147,
+   195
+  ],
+  "interconnection": [
+   148
+  ],
+  "concepts.": [
+   149
+  ],
+  "For": [
+   150
+  ],
+  "each": [
+   151
+  ],
+  "device,": [
+   153
+  ],
+  "potential": [
+   156,
+   185
+  ],
+  "means": [
+   160
+  ],
+  "experimentally": [
+   163
+  ],
+  "validated": [
+   164
+  ],
+  "simulation": [
+   165
+  ],
+  "model.": [
+   166
+  ],
+  "Second,": [
+   167
+  ],
+  "evaluate": [
+   169
+  ],
+  "all‐in": [
+   177,
+   202
+  ],
+  "costs": [
+   179
+  ],
+  "per": [
+   180,
+   205
+  ],
+  "piece.": [
+   181
+  ],
+  "Bringing": [
+   182
+  ],
+  "evaluation": [
+   188
+  ],
+  "together": [
+   189
+  ],
+  "allows": [
+   190
+  ],
+  "us": [
+   191
+  ],
+  "assess": [
+   193
+  ],
+  "module": [
+   203
+  ],
+  "watt": [
+   206
+  ],
+  "peak.": [
+   207
+  ],
+  "Our": [
+   208
+  ],
+  "show": [
+   210
+  ],
+  "that": [
+   211,
+   229
+  ],
+  "perovskite–silicon": [
+   212
+  ],
+  "devices": [
+   214
+  ],
+  "promising": [
+   216
+  ],
+  "significantly": [
+   219
+  ],
+  "reduce": [
+   220
+  ],
+  "levelized": [
+   222
+  ],
+  "electricity": [
+   225
+  ],
+  "and,": [
+   226
+  ],
+  "particular,": [
+   228
+  ],
+  "“race”": [
+   231
+  ],
+  "best": [
+   234
+  ],
+  "still": [
+   239
+  ],
+  "all": [
+   242
+  ],
+  "technologies.": [
+   247
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3106894117",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 21
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 28
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 30
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 25
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 18
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 12
+  }
+ ],
+ "updated_date": "2026-12-07T08:38:52.554165",
+ "created_date": "2020-12-07T00:00:00"
+}

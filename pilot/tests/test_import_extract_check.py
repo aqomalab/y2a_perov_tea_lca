@@ -62,3 +62,21 @@ class RuleGapTest(unittest.TestCase):
         self.assertTrue(evaluate.is_rule_gap("Rule gap: x"))
         self.assertTrue(evaluate.is_rule_gap("Rule gap：x"))
         self.assertFalse(evaluate.is_rule_gap("no gap"))
+
+
+class TestSetLabelTest(unittest.TestCase):
+    """A later test set is labelled v2_set2 and is never mixed with the first test set."""
+
+    def test_sheet_name_with_set(self):
+        import evaluate
+        m = evaluate.SHEET_NAME.match("rolston2021a_v2_set2_check.csv")
+        self.assertEqual((m["study"], m["version"]), ("rolston2021a", "v2_set2"))
+        m = evaluate.SHEET_NAME.match("rolston2021a_v2_check.csv")
+        self.assertEqual((m["study"], m["version"]), ("rolston2021a", "v2"))
+
+    def test_population_only_listed_studies(self):
+        import draw_extract_sample as d
+        everyone = d.population("v2")
+        some = d.population("v2", {"song2018a"})
+        self.assertTrue(some and {r["study_id"] for r in some} == {"song2018a"})
+        self.assertGreater(len(everyone), len(some))

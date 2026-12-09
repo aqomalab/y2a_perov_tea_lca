@@ -1,0 +1,1377 @@
+{
+ "id": "https://openalex.org/W3005098970",
+ "doi": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+ "title": "Economically sustainable growth of small-scale perovskite manufacturing in alternative PV markets",
+ "display_name": "Economically sustainable growth of small-scale perovskite manufacturing in alternative PV markets",
+ "alternate_titles": [],
+ "publication_year": 2019,
+ "publication_date": "2019-06-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W3005098970",
+  "doi": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+  "mag": "3005098970"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1109/pvsc40753.2019.8980464",
+  "doi": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210168774",
+   "display_name": "Conference record of the IEEE Photovoltaic Specialists Conference",
+   "issn_l": "0160-8371",
+   "issn": [
+    "0160-8371"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "jufo-1",
+    "norway-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319808",
+   "host_organization_name": "Institute of Electrical and Electronics Engineers",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319808"
+   ],
+   "host_organization_lineage_names": [
+    "Institute of Electrical and Electronics Engineers"
+   ],
+   "type": "conference"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "2019 IEEE 46th Photovoltaic Specialists Conference (PVSC)",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4230147898",
+   "display_name": "2019 IEEE 46th Photovoltaic Specialists Conference (PVSC)",
+   "link_type": "subwork"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W3005098970",
+  "https://openalex.org/W4230147898"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5004980141",
+    "display_name": "Ian Mathews",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6029-6670",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6029-6670"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ian Mathews",
+   "raw_affiliation_strings": [
+    "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+    "Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5025753887",
+    "display_name": "Sarah E. Sofia",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7471-7133",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7471-7133"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sarah Sofia",
+   "raw_affiliation_strings": [
+    "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+    "Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102370308",
+    "display_name": "Erica Ma",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I189731429",
+     "display_name": "Wellesley College",
+     "ror": "https://ror.org/01srpnj69",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I189731429"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Erica Ma",
+   "raw_affiliation_strings": [
+    "Wellesley College,Wellesley,MA,USA,02481",
+    "Wellesley College, Wellesley, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Wellesley College,Wellesley,MA,USA,02481",
+     "institution_ids": [
+      "https://openalex.org/I189731429"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Wellesley College, Wellesley, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I189731429"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5037552125",
+    "display_name": "Joel Jean",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7758-1742",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7758-1742"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210103453",
+     "display_name": "Swift Solar (United States)",
+     "ror": "https://ror.org/0191qaw76",
+     "country_code": "US",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210103453"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Joel Jean",
+   "raw_affiliation_strings": [
+    "Swift Solar,Golden,USA,CO",
+    "Swift Solar, Golden, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Swift Solar,Golden,USA,CO",
+     "institution_ids": [
+      "https://openalex.org/I4210103453"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Swift Solar, Golden, USA",
+     "institution_ids": [
+      "https://openalex.org/I4210103453"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5063245155",
+    "display_name": "Hannu S. Laine",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7233-311X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7233-311X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hannu Laine",
+   "raw_affiliation_strings": [
+    "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+    "Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5085344547",
+    "display_name": "Tonio Buonassisi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8345-4937",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8345-4937"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tonio Buonassisi",
+   "raw_affiliation_strings": [
+    "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+    "Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5061704673",
+    "display_name": "Ian Marius Peters",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1725-0909",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1725-0909"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I63966007",
+     "display_name": "Massachusetts Institute of Technology",
+     "ror": "https://ror.org/042nb2s44",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ian Marius Peters",
+   "raw_affiliation_strings": [
+    "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+    "Massachusetts Institute of Technology, Cambridge, MA, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology,Cambridge,MA,USA,02139",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, MA, USA",
+     "institution_ids": [
+      "https://openalex.org/I63966007"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 1.3932,
+ "has_fulltext": false,
+ "cited_by_count": 3,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.76178461,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 67,
+  "max": 70
+ },
+ "biblio": {
+  "volume": "2019",
+  "issue": null,
+  "first_page": "0480",
+  "last_page": "0483"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.4740999937057495,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.4740999937057495,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.2671000063419342,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T14306",
+   "display_name": "Technology Assessment and Management",
+   "score": 0.04179999977350235,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1405",
+    "display_name": "Management of Technology and Innovation"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-photovoltaics",
+   "display_name": "perovskite photovoltaics",
+   "score": 0.9129999876022339
+  },
+  {
+   "id": "https://openalex.org/keywords/small-scale-manufacturing",
+   "display_name": "small-scale manufacturing",
+   "score": 0.6449999809265137
+  },
+  {
+   "id": "https://openalex.org/keywords/roll-to-roll-printing",
+   "display_name": "roll-to-roll printing",
+   "score": 0.7940000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/production-cost-modeling",
+   "display_name": "production cost modeling",
+   "score": 0.6880000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.8119999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/economic-sustainability",
+   "display_name": "economic sustainability",
+   "score": 0.4410000145435333
+  },
+  {
+   "id": "https://openalex.org/keywords/flexible-solar-panels",
+   "display_name": "flexible solar panels",
+   "score": 0.8889999985694885
+  },
+  {
+   "id": "https://openalex.org/keywords/internet-of-things",
+   "display_name": "Internet of Things",
+   "score": 0.625
+  },
+  {
+   "id": "https://openalex.org/keywords/niche-markets",
+   "display_name": "niche markets",
+   "score": 0.5400000214576721
+  },
+  {
+   "id": "https://openalex.org/keywords/capital-expenditure",
+   "display_name": "capital expenditure",
+   "score": 0.5600000023841858
+  },
+  {
+   "id": "https://openalex.org/keywords/operating-margin",
+   "display_name": "return on sales",
+   "score": 0.5720000267028809
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C175700187",
+   "wikidata": "https://www.wikidata.org/wiki/Q187939",
+   "display_name": "Manufacturing",
+   "level": 2,
+   "score": 0.53421550989151
+  },
+  {
+   "id": "https://openalex.org/C2778755073",
+   "wikidata": "https://www.wikidata.org/wiki/Q10858537",
+   "display_name": "Scale (ratio)",
+   "level": 2,
+   "score": 0.5308457612991333
+  },
+  {
+   "id": "https://openalex.org/C40700",
+   "wikidata": "https://www.wikidata.org/wiki/Q1411783",
+   "display_name": "Industrial organization",
+   "level": 1,
+   "score": 0.5176480412483215
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.5052152276039124
+  },
+  {
+   "id": "https://openalex.org/C29321873",
+   "wikidata": "https://www.wikidata.org/wiki/Q5970087",
+   "display_name": "Economies of scale",
+   "level": 2,
+   "score": 0.4971316158771515
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.4782463610172272
+  },
+  {
+   "id": "https://openalex.org/C66204764",
+   "wikidata": "https://www.wikidata.org/wiki/Q219416",
+   "display_name": "Sustainability",
+   "level": 2,
+   "score": 0.47356951236724854
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.4609883427619934
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.44828522205352783
+  },
+  {
+   "id": "https://openalex.org/C117671659",
+   "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+   "display_name": "Manufacturing engineering",
+   "level": 1,
+   "score": 0.4474473297595978
+  },
+  {
+   "id": "https://openalex.org/C774472",
+   "wikidata": "https://www.wikidata.org/wiki/Q6760393",
+   "display_name": "Margin (machine learning)",
+   "level": 2,
+   "score": 0.4471556842327118
+  },
+  {
+   "id": "https://openalex.org/C2778348673",
+   "wikidata": "https://www.wikidata.org/wiki/Q739302",
+   "display_name": "Production (economics)",
+   "level": 2,
+   "score": 0.4459559917449951
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.42185091972351074
+  },
+  {
+   "id": "https://openalex.org/C134560507",
+   "wikidata": "https://www.wikidata.org/wiki/Q753291",
+   "display_name": "Environmental economics",
+   "level": 1,
+   "score": 0.3835605978965759
+  },
+  {
+   "id": "https://openalex.org/C54750564",
+   "wikidata": "https://www.wikidata.org/wiki/Q26643",
+   "display_name": "Commerce",
+   "level": 1,
+   "score": 0.3265622854232788
+  },
+  {
+   "id": "https://openalex.org/C162324750",
+   "wikidata": "https://www.wikidata.org/wiki/Q8134",
+   "display_name": "Economics",
+   "level": 0,
+   "score": 0.26575616002082825
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.2183404564857483
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.19371870160102844
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.16863811016082764
+  },
+  {
+   "id": "https://openalex.org/C175444787",
+   "wikidata": "https://www.wikidata.org/wiki/Q39072",
+   "display_name": "Microeconomics",
+   "level": 1,
+   "score": 0.1503753662109375
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.10654953122138977
+  },
+  {
+   "id": "https://openalex.org/C119857082",
+   "wikidata": "https://www.wikidata.org/wiki/Q2539",
+   "display_name": "Machine learning",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C18903297",
+   "wikidata": "https://www.wikidata.org/wiki/Q7150",
+   "display_name": "Ecology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1109/pvsc40753.2019.8980464",
+   "doi": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/pvsc40753.2019.8980464",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210168774",
+    "display_name": "Conference record of the IEEE Photovoltaic Specialists Conference",
+    "issn_l": "0160-8371",
+    "issn": [
+     "0160-8371"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2019 IEEE 46th Photovoltaic Specialists Conference (PVSC)",
+   "raw_type": "proceedings-article"
+  },
+  {
+   "id": "mag:3080668319",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202002274813144953",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306512817",
+    "display_name": "IEEE Conference Proceedings",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "IEEE Conference Proceedings",
+   "raw_type": null
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "score": 0.9090999960899353,
+   "id": "https://metadata.un.org/sdg/7"
+  },
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.8970999717712402,
+   "id": "https://metadata.un.org/sdg/9"
+  },
+  {
+   "display_name": "Decent work and economic growth",
+   "score": 0.48510000109672546,
+   "id": "https://metadata.un.org/sdg/8"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 10,
+ "referenced_works": [
+  "https://openalex.org/W1801274152",
+  "https://openalex.org/W1991210869",
+  "https://openalex.org/W2123664627",
+  "https://openalex.org/W2200716638",
+  "https://openalex.org/W2237157888",
+  "https://openalex.org/W2336060952",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2767693464",
+  "https://openalex.org/W2800402899",
+  "https://openalex.org/W2898866699"
+ ],
+ "related_works": [
+  "https://openalex.org/W3005205500",
+  "https://openalex.org/W3216606919",
+  "https://openalex.org/W4411593047",
+  "https://openalex.org/W2612054764",
+  "https://openalex.org/W3174823882",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W7106389195",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W1801274152"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0,
+   183
+  ],
+  "substantial": [
+   1
+  ],
+  "capital": [
+   2
+  ],
+  "expense": [
+   3
+  ],
+  "of": [
+   4,
+   41,
+   81,
+   104,
+   126,
+   135,
+   181,
+   185
+  ],
+  "PV": [
+   5,
+   44
+  ],
+  "manufacturing": [
+   6,
+   26,
+   45,
+   78,
+   146
+  ],
+  "has": [
+   7
+  ],
+  "made": [
+   8
+  ],
+  "it": [
+   9
+  ],
+  "difficult": [
+   10
+  ],
+  "for": [
+   11,
+   72,
+   101,
+   119
+  ],
+  "new": [
+   12,
+   43,
+   58
+  ],
+  "technologies": [
+   13
+  ],
+  "and": [
+   14,
+   20,
+   87,
+   94,
+   133
+  ],
+  "companies": [
+   15
+  ],
+  "to": [
+   16,
+   62,
+   89,
+   112,
+   140,
+   151,
+   189
+  ],
+  "enter": [
+   17
+  ],
+  "the": [
+   18,
+   38,
+   50,
+   65,
+   91,
+   98,
+   120,
+   179
+  ],
+  "market": [
+   19,
+   68
+  ],
+  "compete": [
+   21
+  ],
+  "on": [
+   22,
+   97,
+   130
+  ],
+  "price": [
+   23,
+   132
+  ],
+  "with": [
+   24,
+   193
+  ],
+  "incumbents": [
+   25
+  ],
+  "modules": [
+   27,
+   103
+  ],
+  "at": [
+   28,
+   49,
+   162
+  ],
+  "massive": [
+   29
+  ],
+  "scale.": [
+   30
+  ],
+  "We": [
+   31,
+   108,
+   137
+  ],
+  "present": [
+   32
+  ],
+  "a": [
+   33,
+   42,
+   57,
+   73,
+   123,
+   143,
+   168
+  ],
+  "technoeconomic": [
+   34
+  ],
+  "model": [
+   35
+  ],
+  "that": [
+   36,
+   139,
+   170
+  ],
+  "evaluates": [
+   37
+  ],
+  "start-up": [
+   39
+  ],
+  "phase": [
+   40
+  ],
+  "company": [
+   46,
+   121,
+   147
+  ],
+  "by": [
+   47
+  ],
+  "looking": [
+   48
+  ],
+  "following": [
+   51
+  ],
+  "question": [
+   52
+  ],
+  "-how": [
+   53
+  ],
+  "do": [
+   54
+  ],
+  "you": [
+   55
+  ],
+  "get": [
+   56
+  ],
+  "solar": [
+   59
+  ],
+  "cell": [
+   60
+  ],
+  "technology": [
+   61
+  ],
+  "flourish": [
+   63
+  ],
+  "under": [
+   64,
+   156
+  ],
+  "current": [
+   66
+  ],
+  "challenging": [
+   67
+  ],
+  "conditions?": [
+   69
+  ],
+  "A": [
+   70
+  ],
+  "cost-model": [
+   71
+  ],
+  "small-scale": [
+   74
+  ],
+  "roll-to-roll": [
+   75
+  ],
+  "perovskite": [
+   76,
+   145
+  ],
+  "photovoltaic": [
+   77
+  ],
+  "line": [
+   79
+  ],
+  "capable": [
+   80
+  ],
+  "producing": [
+   82
+  ],
+  "3.6": [
+   83,
+   149
+  ],
+  "MW/year": [
+   84,
+   150,
+   154
+  ],
+  "is": [
+   85
+  ],
+  "developed": [
+   86
+  ],
+  "used": [
+   88
+  ],
+  "establish": [
+   90
+  ],
+  "expected": [
+   92
+  ],
+  "low": [
+   93
+  ],
+  "high": [
+   95
+  ],
+  "bounds": [
+   96
+  ],
+  "production": [
+   99
+  ],
+  "cost": [
+   100,
+   134,
+   196
+  ],
+  "flexible": [
+   102
+  ],
+  "$86/m2and": [
+   105
+  ],
+  "$231/m2,": [
+   106
+  ],
+  "respectively.": [
+   107
+  ],
+  "use": [
+   109
+  ],
+  "these": [
+   110
+  ],
+  "numbers": [
+   111
+  ],
+  "calculate": [
+   113
+  ],
+  "economically": [
+   114
+  ],
+  "sustainable": [
+   115
+  ],
+  "annual": [
+   116
+  ],
+  "growth": [
+   117
+  ],
+  "rates": [
+   118
+  ],
+  "obtaining": [
+   122
+  ],
+  "wide": [
+   124
+  ],
+  "range": [
+   125
+  ],
+  "possible": [
+   127
+  ],
+  "values,": [
+   128
+  ],
+  "depending": [
+   129
+  ],
+  "selling": [
+   131,
+   160
+  ],
+  "manufacturing.": [
+   136
+  ],
+  "show": [
+   138
+  ],
+  "sustainably": [
+   141
+  ],
+  "grow": [
+   142
+  ],
+  "U.S.-based": [
+   144
+  ],
+  "from": [
+   148
+  ],
+  "over": [
+   152,
+   166
+  ],
+  "100": [
+   153
+  ],
+  "in": [
+   155,
+   174
+  ],
+  "10": [
+   157
+  ],
+  "years": [
+   158
+  ],
+  "requires": [
+   159
+  ],
+  "products": [
+   161
+  ],
+  "an": [
+   163
+  ],
+  "operating": [
+   164
+  ],
+  "margin": [
+   165
+  ],
+  "100%,": [
+   167
+  ],
+  "level": [
+   169
+  ],
+  "might": [
+   171
+  ],
+  "be": [
+   172
+  ],
+  "achievable": [
+   173
+  ],
+  "certain": [
+   175
+  ],
+  "niche": [
+   176
+  ],
+  "markets": [
+   177
+  ],
+  "like": [
+   178
+  ],
+  "Internet": [
+   180
+  ],
+  "Things.": [
+   182
+  ],
+  "conclusion": [
+   184
+  ],
+  "this": [
+   186
+  ],
+  "study": [
+   187
+  ],
+  "extends": [
+   188
+  ],
+  "other": [
+   190
+  ],
+  "materials": [
+   191
+  ],
+  "systems": [
+   192
+  ],
+  "similar": [
+   194
+  ],
+  "low-capex": [
+   195
+  ],
+  "structures.": [
+   197
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3005098970",
+ "counts_by_year": [
+  {
+   "year": 2021,
+   "cited_by_count": 2
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2020-02-14T00:00:00"
+}

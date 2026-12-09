@@ -1,0 +1,1437 @@
+{
+ "id": "https://openalex.org/W3210340569",
+ "doi": "https://doi.org/10.1002/gch2.202100070",
+ "title": "Costing Analysis of Scalable Carbon‐Based Perovskite Modules Using Bottom Up Technique",
+ "display_name": "Costing Analysis of Scalable Carbon‐Based Perovskite Modules Using Bottom Up Technique",
+ "alternate_titles": [],
+ "publication_year": 2021,
+ "publication_date": "2021-10-31",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3210340569",
+  "doi": "https://doi.org/10.1002/gch2.202100070",
+  "mag": "3210340569",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/35140980",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8812919"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/gch2.202100070",
+  "doi": "https://doi.org/10.1002/gch2.202100070",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/gch2.202100070",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/gch2.202100070",
+  "source": {
+   "id": "https://openalex.org/S4210214099",
+   "display_name": "Global Challenges",
+   "issn_l": "2056-6646",
+   "issn": [
+    "2056-6646"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-d",
+    "jufo-1",
+    "norway-1",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Global Challenges",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3210340569"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/gch2.202100070",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5019863047",
+    "display_name": "Priyanka Kajal",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0766-3961",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0766-3961"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I9579091",
+     "display_name": "Indian Institute of Technology Mandi",
+     "ror": "https://ror.org/05r9r2f34",
+     "country_code": "IN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I9579091"
+     ]
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Priyanka Kajal",
+   "raw_affiliation_strings": [
+    "School of Engineering, Indian Institute of Technology Mandi, Mandi, Himachal Pradesh, 175005 India"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering, Indian Institute of Technology Mandi, Mandi, Himachal Pradesh, 175005 India",
+     "institution_ids": [
+      "https://openalex.org/I9579091"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5071017927",
+    "display_name": "Bhupesh Verma",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2802876690",
+     "display_name": "Center for Study of Science Technology and Policy",
+     "ror": "https://ror.org/052fbwe76",
+     "country_code": "IN",
+     "type": "nonprofit",
+     "lineage": [
+      "https://openalex.org/I2802876690"
+     ]
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Bhupesh Verma",
+   "raw_affiliation_strings": [
+    "Center for Study of Science, Technology and Policy, Bangalore, Karnataka, 560094 India"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Study of Science, Technology and Policy, Bangalore, Karnataka, 560094 India",
+     "institution_ids": [
+      "https://openalex.org/I2802876690"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080904636",
+    "display_name": "Satya Gangadhara Rao Vadaga",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Satya Gangadhara Rao Vadaga",
+   "raw_affiliation_strings": [
+    "Ananyavijaya Consultancy LLP, Bangalore, Karnataka, 562107 India"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Ananyavijaya Consultancy LLP, Bangalore, Karnataka, 562107 India",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5073443416",
+    "display_name": "Satvasheel Powar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4116-9932",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4116-9932"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I122274158",
+     "display_name": "Dalarna University",
+     "ror": "https://ror.org/000hdh770",
+     "country_code": "SE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I122274158"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I9579091",
+     "display_name": "Indian Institute of Technology Mandi",
+     "ror": "https://ror.org/05r9r2f34",
+     "country_code": "IN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I9579091"
+     ]
+    }
+   ],
+   "countries": [
+    "IN",
+    "SE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Satvasheel Powar",
+   "raw_affiliation_strings": [
+    "School of Engineering, Indian Institute of Technology Mandi, Mandi, Himachal Pradesh, 175005 India",
+    "School of Technology and Business Studies Energy Technology  Högskolan Dalarna Falun 79188 Sweden"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4116-9932",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Engineering, Indian Institute of Technology Mandi, Mandi, Himachal Pradesh, 175005 India",
+     "institution_ids": [
+      "https://openalex.org/I9579091"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Technology and Business Studies Energy Technology  Högskolan Dalarna Falun 79188 Sweden",
+     "institution_ids": [
+      "https://openalex.org/I122274158"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5073443416"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I122274158",
+  "https://openalex.org/I9579091"
+ ],
+ "apc_list": {
+  "value": 2500,
+  "currency": "USD",
+  "value_usd": 2500
+ },
+ "apc_paid": {
+  "value": 2500,
+  "currency": "USD",
+  "value_usd": 2500
+ },
+ "fwci": 1.1556,
+ "has_fulltext": true,
+ "cited_by_count": 48,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.73297561,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 95,
+  "max": 96
+ },
+ "biblio": {
+  "volume": "6",
+  "issue": "2",
+  "first_page": "2100070",
+  "last_page": "2100070"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.9106000065803528,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.9106000065803528,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.04410000145435333,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T14138",
+   "display_name": "Life Cycle Costing Analysis",
+   "score": 0.005400000140070915,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2215",
+    "display_name": "Building and Construction"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9919999837875366
+  },
+  {
+   "id": "https://openalex.org/keywords/electricity-prices",
+   "display_name": "electricity prices",
+   "score": 0.527999997138977
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9459999799728394
+  },
+  {
+   "id": "https://openalex.org/keywords/production-costs",
+   "display_name": "production costs",
+   "score": 0.5350000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/high-temperature-treatment",
+   "display_name": "high-temperature treatment",
+   "score": 0.8420000076293945
+  },
+  {
+   "id": "https://openalex.org/keywords/low-temperature-processing",
+   "display_name": "low-temperature processing",
+   "score": 0.9959999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/module-lifetime",
+   "display_name": "module lifetime",
+   "score": 0.6990000009536743
+  },
+  {
+   "id": "https://openalex.org/keywords/microcosting",
+   "display_name": "micro-costing",
+   "score": 0.5040000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/crystalline-silicon-comparison",
+   "display_name": "crystalline silicon comparison",
+   "score": 0.6019999980926514
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.798933744430542
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.6940236687660217
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6880123019218445
+  },
+  {
+   "id": "https://openalex.org/C164624739",
+   "wikidata": "https://www.wikidata.org/wiki/Q754331",
+   "display_name": "Activity-based costing",
+   "level": 2,
+   "score": 0.5969676375389099
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.455695778131485
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.4291272759437561
+  },
+  {
+   "id": "https://openalex.org/C27548731",
+   "wikidata": "https://www.wikidata.org/wiki/Q88272",
+   "display_name": "Investment (military)",
+   "level": 3,
+   "score": 0.4173535704612732
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.39619317650794983
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.3924143612384796
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.35089975595474243
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.34995436668395996
+  },
+  {
+   "id": "https://openalex.org/C171146098",
+   "wikidata": "https://www.wikidata.org/wiki/Q124192",
+   "display_name": "Automotive engineering",
+   "level": 1,
+   "score": 0.34411320090293884
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.32962602376937866
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.29892951250076294
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.28560733795166016
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.2212125062942505
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.21384623646736145
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.16772496700286865
+  },
+  {
+   "id": "https://openalex.org/C104779481",
+   "wikidata": "https://www.wikidata.org/wiki/Q50707",
+   "display_name": "Composite number",
+   "level": 2,
+   "score": 0.09766364097595215
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0914888083934784
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C17744445",
+   "wikidata": "https://www.wikidata.org/wiki/Q36442",
+   "display_name": "Political science",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C199539241",
+   "wikidata": "https://www.wikidata.org/wiki/Q7748",
+   "display_name": "Law",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C94625758",
+   "wikidata": "https://www.wikidata.org/wiki/Q7163",
+   "display_name": "Politics",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 6,
+ "locations": [
+  {
+   "id": "doi:10.1002/gch2.202100070",
+   "doi": "https://doi.org/10.1002/gch2.202100070",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/gch2.202100070",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/gch2.202100070",
+   "source": {
+    "id": "https://openalex.org/S4210214099",
+    "display_name": "Global Challenges",
+    "issn_l": "2056-6646",
+    "issn": [
+     "2056-6646"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-d",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global Challenges",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:8812919",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8812919/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Glob Chall",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:35140980",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/35140980",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global challenges (Hoboken, NJ)",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:DiVA.org:du-38763",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:du-38763",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4406922326",
+    "display_name": "Dalarna University College Electronic Archive",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:3b859705acb644e38b46211a4444aebc",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/3b859705acb644e38b46211a4444aebc",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Global Challenges, Vol 6, Iss 2, Pp n/a-n/a (2022)",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:frl.publisso.de:frl:6438685",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://repository.publisso.de/resource/frl:6438685",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402606",
+    "display_name": "Informationszentrum Lebenswissenschaften (ZB MED)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4210112663",
+    "host_organization_name": "ZB MED - Information Centre for Life Sciences",
+    "host_organization_lineage": [
+     "https://openalex.org/I4210112663"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Global challenges, 6(2):2100070",
+   "raw_type": "Zeitschriftenartikel"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/gch2.202100070",
+  "doi": "https://doi.org/10.1002/gch2.202100070",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/gch2.202100070",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/gch2.202100070",
+  "source": {
+   "id": "https://openalex.org/S4210214099",
+   "display_name": "Global Challenges",
+   "issn_l": "2056-6646",
+   "issn": [
+    "2056-6646"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-d",
+    "jufo-1",
+    "norway-1",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Global Challenges",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 1.0,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.9786999821662903,
+   "id": "https://metadata.un.org/sdg/13",
+   "display_name": "Climate action"
+  },
+  {
+   "score": 0.7207000255584717,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3210340569.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3210340569.grobid-xml"
+ },
+ "referenced_works_count": 44,
+ "referenced_works": [
+  "https://openalex.org/W1569922368",
+  "https://openalex.org/W2101218739",
+  "https://openalex.org/W2137261917",
+  "https://openalex.org/W2301558318",
+  "https://openalex.org/W2336998050",
+  "https://openalex.org/W2492564989",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2530152926",
+  "https://openalex.org/W2532414836",
+  "https://openalex.org/W2549996586",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2744038376",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2765612401",
+  "https://openalex.org/W2790581278",
+  "https://openalex.org/W2790804029",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2808551223",
+  "https://openalex.org/W2891146712",
+  "https://openalex.org/W2892712141",
+  "https://openalex.org/W2901685272",
+  "https://openalex.org/W2907824313",
+  "https://openalex.org/W2908723051",
+  "https://openalex.org/W2912324120",
+  "https://openalex.org/W2912853691",
+  "https://openalex.org/W2920050607",
+  "https://openalex.org/W2941314113",
+  "https://openalex.org/W2955255345",
+  "https://openalex.org/W2967904758",
+  "https://openalex.org/W2981670102",
+  "https://openalex.org/W2982463232",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W3014500870",
+  "https://openalex.org/W3023952953",
+  "https://openalex.org/W3043514293",
+  "https://openalex.org/W3083375161",
+  "https://openalex.org/W3084278585",
+  "https://openalex.org/W3117187483",
+  "https://openalex.org/W3119765560",
+  "https://openalex.org/W3128215171",
+  "https://openalex.org/W3128296938",
+  "https://openalex.org/W3163251905",
+  "https://openalex.org/W4243219838"
+ ],
+ "related_works": [
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W6946391690",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W4312192968",
+  "https://openalex.org/W4409471471",
+  "https://openalex.org/W4387067436",
+  "https://openalex.org/W4411593047",
+  "https://openalex.org/W4386796956",
+  "https://openalex.org/W7163547103",
+  "https://openalex.org/W3090972568"
+ ],
+ "abstract_inverted_index": {
+  "In": [
+   0
+  ],
+  "recent": [
+   1
+  ],
+  "years,": [
+   2
+  ],
+  "perovskite": [
+   3,
+   86,
+   195
+  ],
+  "solar": [
+   4,
+   87,
+   186,
+   196
+  ],
+  "cells": [
+   5
+  ],
+  "(PSCs)": [
+   6
+  ],
+  "have": [
+   7,
+   168
+  ],
+  "achieved": [
+   8
+  ],
+  "a": [
+   9,
+   20,
+   51,
+   62,
+   82,
+   156,
+   165
+  ],
+  "remarkable": [
+   10
+  ],
+  "power": [
+   11
+  ],
+  "conversion": [
+   12
+  ],
+  "efficiency": [
+   13
+  ],
+  "of": [
+   14,
+   53,
+   81,
+   119,
+   130,
+   135,
+   170
+  ],
+  "25.5%,": [
+   15
+  ],
+  "indicating": [
+   16
+  ],
+  "that": [
+   17
+  ],
+  "they": [
+   18,
+   189
+  ],
+  "are": [
+   19,
+   179,
+   190
+  ],
+  "promising": [
+   21
+  ],
+  "alternative": [
+   22
+  ],
+  "to": [
+   23,
+   33,
+   113,
+   140,
+   181
+  ],
+  "dominant": [
+   24,
+   183
+  ],
+  "Si": [
+   25
+  ],
+  "photovoltaic": [
+   26
+  ],
+  "(PV)": [
+   27
+  ],
+  "technology.": [
+   28,
+   57,
+   198
+  ],
+  "This": [
+   29
+  ],
+  "technology": [
+   30,
+   72
+  ],
+  "is": [
+   31,
+   61,
+   94,
+   138
+  ],
+  "expected": [
+   32,
+   112
+  ],
+  "solve": [
+   34
+  ],
+  "the": [
+   35,
+   128,
+   132
+  ],
+  "world's": [
+   36
+  ],
+  "energy": [
+   37,
+   136
+  ],
+  "demand": [
+   38
+  ],
+  "with": [
+   39,
+   155,
+   164
+  ],
+  "minimal": [
+   40
+  ],
+  "investment": [
+   41
+  ],
+  "and": [
+   42,
+   69,
+   106,
+   123,
+   148,
+   172,
+   188
+  ],
+  "very": [
+   43
+  ],
+  "low": [
+   44
+  ],
+  "CO2": [
+   45
+  ],
+  "emissions.": [
+   46
+  ],
+  "The": [
+   47,
+   161
+  ],
+  "market": [
+   48,
+   182
+  ],
+  "has": [
+   49
+  ],
+  "shown": [
+   50
+  ],
+  "lot": [
+   52
+  ],
+  "interest": [
+   54
+  ],
+  "in": [
+   55,
+   92,
+   96
+  ],
+  "PSCs": [
+   56
+  ],
+  "A": [
+   58,
+   78,
+   147
+  ],
+  "technoeconomic": [
+   59,
+   79
+  ],
+  "analysis": [
+   60,
+   80
+  ],
+  "useful": [
+   63
+  ],
+  "tool": [
+   64
+  ],
+  "for": [
+   65,
+   145,
+   152,
+   193
+  ],
+  "tracking": [
+   66
+  ],
+  "manufacturing": [
+   67
+  ],
+  "costs": [
+   68
+  ],
+  "forecasting": [
+   70
+  ],
+  "whether": [
+   71
+  ],
+  "will": [
+   73
+  ],
+  "eventually": [
+   74
+  ],
+  "achieve": [
+   75
+  ],
+  "market-driven": [
+   76
+  ],
+  "prices.": [
+   77
+  ],
+  "100": [
+   83
+  ],
+  "MW": [
+   84
+  ],
+  "carbon-based": [
+   85
+  ],
+  "module": [
+   88,
+   146,
+   153,
+   158
+  ],
+  "(CPSM)": [
+   89
+  ],
+  "factory": [
+   90
+  ],
+  "located": [
+   91
+  ],
+  "India": [
+   93
+  ],
+  "presented": [
+   95
+  ],
+  "this": [
+   97
+  ],
+  "paper.": [
+   98
+  ],
+  "Two": [
+   99
+  ],
+  "CPSMs": [
+   100,
+   103
+  ],
+  "architectures-high-temperature": [
+   101
+  ],
+  "processed": [
+   102,
+   108
+  ],
+  "(Module": [
+   104,
+   110
+  ],
+  "A)": [
+   105
+  ],
+  "low-temperature": [
+   107
+  ],
+  "CPSM's": [
+   109
+  ],
+  "B)-are": [
+   111
+  ],
+  "offer": [
+   114
+  ],
+  "minimum": [
+   115
+  ],
+  "sustainable": [
+   116
+  ],
+  "prices": [
+   117
+  ],
+  "(MSPs)": [
+   118
+  ],
+  "$": [
+   120,
+   124
+  ],
+  "0.21": [
+   121
+  ],
+  "W-1": [
+   122
+  ],
+  "0.15": [
+   125
+  ],
+  "W-1.": [
+   126
+  ],
+  "On": [
+   127
+  ],
+  "basis": [
+   129
+  ],
+  "MSP,": [
+   131
+  ],
+  "levelized": [
+   133
+  ],
+  "cost": [
+   134
+  ],
+  "(LCOE)": [
+   137
+  ],
+  "calculated": [
+   139
+  ],
+  "be": [
+   141
+  ],
+  "3.40": [
+   142
+  ],
+  "¢": [
+   143,
+   150,
+   174
+  ],
+  "kWh-1": [
+   144,
+   151
+  ],
+  "3.02": [
+   149
+  ],
+  "B,": [
+   154
+  ],
+  "10-year": [
+   157
+  ],
+  "lifetime": [
+   159
+  ],
+  "assumption.": [
+   160
+  ],
+  "same": [
+   162
+  ],
+  "modules": [
+   163
+  ],
+  "25-year": [
+   166
+  ],
+  "lifespan": [
+   167
+  ],
+  "LCOEs": [
+   169
+  ],
+  "1.66": [
+   171
+  ],
+  "1.47": [
+   173
+  ],
+  "kWh-1,": [
+   175
+  ],
+  "respectively.": [
+   176
+  ],
+  "These": [
+   177
+  ],
+  "estimates": [
+   178
+  ],
+  "comparable": [
+   180
+  ],
+  "crystalline": [
+   184
+  ],
+  "silicon": [
+   185
+  ],
+  "modules,": [
+   187
+  ],
+  "also": [
+   191
+  ],
+  "favorable": [
+   192
+  ],
+  "utilizing": [
+   194
+  ],
+  "cell": [
+   197
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3210340569",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 6
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2021-11-08T00:00:00"
+}

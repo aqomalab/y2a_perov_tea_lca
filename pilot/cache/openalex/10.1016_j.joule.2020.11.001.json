@@ -1,0 +1,1251 @@
+{
+ "id": "https://openalex.org/W3108453862",
+ "doi": "https://doi.org/10.1016/j.joule.2020.11.001",
+ "title": "Rapid Open-Air Fabrication of Perovskite Solar Modules",
+ "display_name": "Rapid Open-Air Fabrication of Perovskite Solar Modules",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-11-25",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3108453862",
+  "doi": "https://doi.org/10.1016/j.joule.2020.11.001",
+  "mag": "3108453862"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.joule.2020.11.001",
+  "doi": "https://doi.org/10.1016/j.joule.2020.11.001",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.joule.2020.11.001",
+  "pdf_url": "https://www.cell.com/article/S2542435120305092/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898305631",
+   "display_name": "Joule",
+   "issn_l": "2542-4351",
+   "issn": [
+    "2542-4351",
+    "2542-4785"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-2",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Joule",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3108453862"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://www.cell.com/article/S2542435120305092/pdf",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5047903045",
+    "display_name": "Nicholas Rolston",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8093-1689",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8093-1689"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/formal-analysis",
+     "display_name": "Formal analysis"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/software",
+     "display_name": "Software"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/visualization",
+     "display_name": "Visualization"
+    }
+   ],
+   "raw_author_name": "Nicholas Rolston",
+   "raw_affiliation_strings": [
+    "Department of Applied Physics, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physics, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074453990",
+    "display_name": "William Joseph Scheideler",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1626-1443",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1626-1443"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/formal-analysis",
+     "display_name": "Formal analysis"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/visualization",
+     "display_name": "Visualization"
+    }
+   ],
+   "raw_author_name": "William J. Scheideler",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5011510791",
+    "display_name": "Austin C. Flick",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9657-0619",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9657-0619"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/formal-analysis",
+     "display_name": "Formal analysis"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    }
+   ],
+   "raw_author_name": "Austin C. Flick",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5032191017",
+    "display_name": "Justin P. Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4704-8832",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4704-8832"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    }
+   ],
+   "raw_author_name": "Justin P. Chen",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5079905634",
+    "display_name": "Hannah Elmaraghi",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    }
+   ],
+   "raw_author_name": "Hannah Elmaraghi",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074134236",
+    "display_name": "Andrew Sleugh",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/software",
+     "display_name": "Software"
+    }
+   ],
+   "raw_author_name": "Andrew Sleugh",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5000131071",
+    "display_name": "Oliver Zhao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7668-7708",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7668-7708"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    }
+   ],
+   "raw_author_name": "Oliver Zhao",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5020926653",
+    "display_name": "Michael A. Woodhouse",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3121-9975",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3121-9975"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1297288678",
+     "display_name": "National Laboratory of the Rockies",
+     "ror": "https://ror.org/036266993",
+     "country_code": "US",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1297288678",
+      "https://openalex.org/I1330989302",
+      "https://openalex.org/I2800842121"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/supervision",
+     "display_name": "Supervision"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/validation",
+     "display_name": "Validation"
+    }
+   ],
+   "raw_author_name": "Michael Woodhouse",
+   "raw_affiliation_strings": [
+    "Strategic Energy Analysis Center, National Renewable Energy Laboratory, Golden, CO 80401, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Strategic Energy Analysis Center, National Renewable Energy Laboratory, Golden, CO 80401, USA",
+     "institution_ids": [
+      "https://openalex.org/I1297288678"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5065203509",
+    "display_name": "Reinhold Horst Dauskardt",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3989-362X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3989-362X",
+     "https://orcid.org/0000-0002-9332-8667",
+     "https://orcid.org/0009-0008-9135-212X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/conceptualization",
+     "display_name": "Conceptualization"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/funding-acquisition",
+     "display_name": "Funding acquisition"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/project-administration",
+     "display_name": "Project administration"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/supervision",
+     "display_name": "Supervision"
+    }
+   ],
+   "raw_author_name": "Reinhold H. Dauskardt",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5065203509"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I97018004"
+ ],
+ "apc_list": {
+  "value": 9350,
+  "currency": "USD",
+  "value_usd": 9350
+ },
+ "apc_paid": null,
+ "fwci": 5.6978,
+ "has_fulltext": true,
+ "cited_by_count": 148,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97430031,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "4",
+  "issue": "12",
+  "first_page": "2675",
+  "last_page": "2692"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9970999956130981,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9970999956130981,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-modules",
+   "display_name": "perovskite solar modules",
+   "score": 0.9900000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/spray-deposition",
+   "display_name": "spray deposition",
+   "score": 0.9509999752044678
+  },
+  {
+   "id": "https://openalex.org/keywords/large-area-perovskite-films",
+   "display_name": "large-area perovskite films",
+   "score": 0.6690000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/photoluminescence",
+   "display_name": "photoluminescence",
+   "score": 0.7630000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/carrier-lifetime",
+   "display_name": "carrier lifetime",
+   "score": 0.9350000023841858
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.7319999933242798
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9710000157356262
+  },
+  {
+   "id": "https://openalex.org/keywords/module-efficiency",
+   "display_name": "module efficiency",
+   "score": 0.4490000009536743
+  },
+  {
+   "id": "https://openalex.org/keywords/encapsulation",
+   "display_name": "encapsulation",
+   "score": 0.6230000257492065
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.7768306732177734
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5853289365768433
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5453453063964844
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.401040256023407
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.35062938928604126
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.24141481518745422
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.09489575028419495
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.07294920086860657
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.joule.2020.11.001",
+   "doi": "https://doi.org/10.1016/j.joule.2020.11.001",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.joule.2020.11.001",
+   "pdf_url": "https://www.cell.com/article/S2542435120305092/pdf",
+   "source": {
+    "id": "https://openalex.org/S2898305631",
+    "display_name": "Joule",
+    "issn_l": "2542-4351",
+    "issn": [
+     "2542-4351",
+     "2542-4785"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-2",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Joule",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:osti.gov:1765340",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1765340",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1769861",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1769861",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1814030",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1814030",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.joule.2020.11.001",
+  "doi": "https://doi.org/10.1016/j.joule.2020.11.001",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.joule.2020.11.001",
+  "pdf_url": "https://www.cell.com/article/S2542435120305092/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898305631",
+   "display_name": "Joule",
+   "issn_l": "2542-4351",
+   "issn": [
+    "2542-4351",
+    "2542-4785"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-2",
+    "poland-40",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Joule",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.7207000255584717,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1333989588",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G1502681674",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320320924",
+   "funder_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+  },
+  {
+   "id": "https://openalex.org/G2435459122",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320332360",
+   "funder_display_name": "Office of Energy Efficiency and Renewable Energy"
+  },
+  {
+   "id": "https://openalex.org/G2521557779",
+   "display_name": null,
+   "funder_award_id": "1542152",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G2911450482",
+   "display_name": null,
+   "funder_award_id": "DGE-165651 8",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G3597048743",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008559",
+   "funder_id": "https://openalex.org/F4320332360",
+   "funder_display_name": "Office of Energy Efficiency and Renewable Energy"
+  },
+  {
+   "id": "https://openalex.org/G3725396960",
+   "display_name": "NNCI: Stanford University - SNSF, SNF, MAF, EMF",
+   "funder_award_id": "1542152",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G4399378207",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320306084",
+   "funder_display_name": "U.S. Department of Energy"
+  },
+  {
+   "id": "https://openalex.org/G5267932457",
+   "display_name": "Graduate Research Fellowship Program (GRFP)",
+   "funder_award_id": "1656518",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G6257509462",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320337712",
+   "funder_display_name": "Solar Energy Technologies Office"
+  },
+  {
+   "id": "https://openalex.org/G7056790580",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008559",
+   "funder_id": "https://openalex.org/F4320337712",
+   "funder_display_name": "Solar Energy Technologies Office"
+  },
+  {
+   "id": "https://openalex.org/G77287689",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008559",
+   "funder_id": "https://openalex.org/F4320308507",
+   "funder_display_name": "Stanford University"
+  },
+  {
+   "id": "https://openalex.org/G9001198361",
+   "display_name": null,
+   "funder_award_id": "DGE-1656518",
+   "funder_id": "https://openalex.org/F4320306084",
+   "funder_display_name": "U.S. Department of Energy"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320306084",
+   "display_name": "U.S. Department of Energy",
+   "ror": "https://ror.org/01bj3aw27"
+  },
+  {
+   "id": "https://openalex.org/F4320308507",
+   "display_name": "Stanford University",
+   "ror": "https://ror.org/00f54p054"
+  },
+  {
+   "id": "https://openalex.org/F4320320924",
+   "display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+   "ror": "https://ror.org/00yjd3n13"
+  },
+  {
+   "id": "https://openalex.org/F4320332360",
+   "display_name": "Office of Energy Efficiency and Renewable Energy",
+   "ror": "https://ror.org/02xznz413"
+  },
+  {
+   "id": "https://openalex.org/F4320337392",
+   "display_name": "Division of Electrical, Communications and Cyber Systems",
+   "ror": "https://ror.org/01krpsy48"
+  },
+  {
+   "id": "https://openalex.org/F4320337712",
+   "display_name": "Solar Energy Technologies Office",
+   "ror": "https://ror.org/033jmdj81"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3108453862.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3108453862.grobid-xml"
+ },
+ "referenced_works_count": 40,
+ "referenced_works": [
+  "https://openalex.org/W1968294840",
+  "https://openalex.org/W1969177263",
+  "https://openalex.org/W1991210869",
+  "https://openalex.org/W2024069373",
+  "https://openalex.org/W2118783923",
+  "https://openalex.org/W2143338675",
+  "https://openalex.org/W2156631498",
+  "https://openalex.org/W2234054032",
+  "https://openalex.org/W2256532103",
+  "https://openalex.org/W2466423473",
+  "https://openalex.org/W2564888187",
+  "https://openalex.org/W2565054903",
+  "https://openalex.org/W2588813628",
+  "https://openalex.org/W2729523528",
+  "https://openalex.org/W2749766370",
+  "https://openalex.org/W2757829870",
+  "https://openalex.org/W2765998654",
+  "https://openalex.org/W2766026115",
+  "https://openalex.org/W2770481875",
+  "https://openalex.org/W2770830442",
+  "https://openalex.org/W2770874166",
+  "https://openalex.org/W2772720066",
+  "https://openalex.org/W2790131079",
+  "https://openalex.org/W2795886435",
+  "https://openalex.org/W2802461893",
+  "https://openalex.org/W2805898114",
+  "https://openalex.org/W2810301090",
+  "https://openalex.org/W2886314842",
+  "https://openalex.org/W2891372519",
+  "https://openalex.org/W2897392759",
+  "https://openalex.org/W2916391456",
+  "https://openalex.org/W2948673221",
+  "https://openalex.org/W2972229819",
+  "https://openalex.org/W2974761343",
+  "https://openalex.org/W2989602741",
+  "https://openalex.org/W3001203329",
+  "https://openalex.org/W3015036643",
+  "https://openalex.org/W3038004742",
+  "https://openalex.org/W3095087990",
+  "https://openalex.org/W4251013585"
+ ],
+ "related_works": [
+  "https://openalex.org/W3198090048",
+  "https://openalex.org/W4413823415",
+  "https://openalex.org/W3211629332",
+  "https://openalex.org/W3110797149",
+  "https://openalex.org/W7155053166",
+  "https://openalex.org/W3195384596",
+  "https://openalex.org/W3168131221",
+  "https://openalex.org/W3024226363",
+  "https://openalex.org/W4406185109",
+  "https://openalex.org/W4403778295"
+ ],
+ "abstract_inverted_index": null,
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3108453862",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 16
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 23
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 33
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 24
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 30
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 21
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2020-12-07T00:00:00"
+}

@@ -1,0 +1,1442 @@
+{
+ "id": "https://openalex.org/W3168131221",
+ "doi": "https://doi.org/10.3389/fenrg.2021.684082",
+ "title": "Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing",
+ "display_name": "Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing",
+ "alternate_titles": [],
+ "publication_year": 2021,
+ "publication_date": "2021-05-28",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3168131221",
+  "doi": "https://doi.org/10.3389/fenrg.2021.684082",
+  "mag": "3168131221"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.3389/fenrg.2021.684082",
+  "doi": "https://doi.org/10.3389/fenrg.2021.684082",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3389/fenrg.2021.684082",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.684082/pdf",
+  "source": {
+   "id": "https://openalex.org/S2595193159",
+   "display_name": "Frontiers in Energy Research",
+   "issn_l": "2296-598X",
+   "issn": [
+    "2296-598X"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320527",
+   "host_organization_name": "Frontiers Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320527"
+   ],
+   "host_organization_lineage_names": [
+    "Frontiers Media"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Frontiers in Energy Research",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3168131221"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.684082/pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5047903045",
+    "display_name": "Nicholas Rolston",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8093-1689",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8093-1689"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nicholas Rolston",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074134236",
+    "display_name": "Andrew Sleugh",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Andrew Sleugh",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5032191017",
+    "display_name": "Justin P. Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4704-8832",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4704-8832"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Justin P. Chen",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5000131071",
+    "display_name": "Oliver Zhao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7668-7708",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7668-7708"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Oliver Zhao",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5042644100",
+    "display_name": "Thomas William Colburn",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1856-5857",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1856-5857"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Thomas W. Colburn",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5011510791",
+    "display_name": "Austin C. Flick",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9657-0619",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9657-0619"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Austin C. Flick",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5065203509",
+    "display_name": "Reinhold Horst Dauskardt",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3989-362X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3989-362X",
+     "https://orcid.org/0000-0002-9332-8667",
+     "https://orcid.org/0009-0008-9135-212X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I97018004",
+     "display_name": "Stanford University",
+     "ror": "https://ror.org/00f54p054",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Reinhold H. Dauskardt",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA, United States",
+     "institution_ids": [
+      "https://openalex.org/I97018004"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5065203509"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I97018004"
+ ],
+ "apc_list": {
+  "value": 2490,
+  "currency": "USD",
+  "value_usd": 2490
+ },
+ "apc_paid": {
+  "value": 2490,
+  "currency": "USD",
+  "value_usd": 2490
+ },
+ "fwci": 1.2542,
+ "has_fulltext": true,
+ "cited_by_count": 28,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.76759316,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 91,
+  "max": 92
+ },
+ "biblio": {
+  "volume": "9",
+  "issue": null,
+  "first_page": "684082",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9984999895095825,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9984999895095825,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T13889",
+   "display_name": "Advanced Materials and Semiconductor Technologies",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.996999979019165
+  },
+  {
+   "id": "https://openalex.org/keywords/scalable-fabrication",
+   "display_name": "scalable fabrication",
+   "score": 0.6380000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/barrier-layer",
+   "display_name": "barrier layer",
+   "score": 0.5009999871253967
+  },
+  {
+   "id": "https://openalex.org/keywords/relative-humidity",
+   "display_name": "relative humidity",
+   "score": 0.5669999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/production-costs",
+   "display_name": "production costs",
+   "score": 0.5230000019073486
+  },
+  {
+   "id": "https://openalex.org/keywords/capital-expenditure",
+   "display_name": "capital expenditure",
+   "score": 0.7829999923706055
+  },
+  {
+   "id": "https://openalex.org/keywords/throughput",
+   "display_name": "throughput",
+   "score": 0.4490000009536743
+  },
+  {
+   "id": "https://openalex.org/keywords/in-line-processing",
+   "display_name": "in-line processing",
+   "score": 0.7839999794960022
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.7039999961853027
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.6132166385650635
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.5776152014732361
+  },
+  {
+   "id": "https://openalex.org/C157764524",
+   "wikidata": "https://www.wikidata.org/wiki/Q1383412",
+   "display_name": "Throughput",
+   "level": 3,
+   "score": 0.5014557838439941
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.4703781008720398
+  },
+  {
+   "id": "https://openalex.org/C21905920",
+   "wikidata": "https://www.wikidata.org/wiki/Q900452",
+   "display_name": "Incubator",
+   "level": 2,
+   "score": 0.4391847252845764
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.4293440878391266
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.4247640371322632
+  },
+  {
+   "id": "https://openalex.org/C157062255",
+   "wikidata": "https://www.wikidata.org/wiki/Q5035697",
+   "display_name": "Capital cost",
+   "level": 2,
+   "score": 0.417265921831131
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3635784983634949
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.26564934849739075
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.2119123637676239
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.16723155975341797
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.10158830881118774
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C89423630",
+   "wikidata": "https://www.wikidata.org/wiki/Q7193",
+   "display_name": "Microbiology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C555944384",
+   "wikidata": "https://www.wikidata.org/wiki/Q249",
+   "display_name": "Wireless",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.3389/fenrg.2021.684082",
+   "doi": "https://doi.org/10.3389/fenrg.2021.684082",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3389/fenrg.2021.684082",
+   "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.684082/pdf",
+   "source": {
+    "id": "https://openalex.org/S2595193159",
+    "display_name": "Frontiers in Energy Research",
+    "issn_l": "2296-598X",
+    "issn": [
+     "2296-598X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320527",
+    "host_organization_name": "Frontiers Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320527"
+    ],
+    "host_organization_lineage_names": [
+     "Frontiers Media"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in Energy Research",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:osti.gov:1848838",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.osti.gov/biblio/1848838",
+   "pdf_url": "https://www.osti.gov/servlets/purl/1848838",
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:e9c9b9326f0c4a03b48aba72b5e26767",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/e9c9b9326f0c4a03b48aba72b5e26767",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Frontiers in Energy Research, Vol 9 (2021)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.3389/fenrg.2021.684082",
+  "doi": "https://doi.org/10.3389/fenrg.2021.684082",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3389/fenrg.2021.684082",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.684082/pdf",
+  "source": {
+   "id": "https://openalex.org/S2595193159",
+   "display_name": "Frontiers in Energy Research",
+   "issn_l": "2296-598X",
+   "issn": [
+    "2296-598X"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320527",
+   "host_organization_name": "Frontiers Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320527"
+   ],
+   "host_organization_lineage_names": [
+    "Frontiers Media"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Frontiers in Energy Research",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693
+  },
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 0.8970999717712402
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1333989588",
+   "display_name": null,
+   "funder_award_id": "ECCS-1542152",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G1899545946",
+   "display_name": "ACCELERATED SCALING TO RAPID OPEN-AIR FABRICATION OF DURABLE PEROVSKITE SOLAR MODULES",
+   "funder_award_id": "DEEE0008559",
+   "funder_id": "https://openalex.org/F4320306084",
+   "funder_display_name": "U.S. Department of Energy"
+  },
+  {
+   "id": "https://openalex.org/G2521557779",
+   "display_name": null,
+   "funder_award_id": "1542152",
+   "funder_id": "https://openalex.org/F4320337392",
+   "funder_display_name": "Division of Electrical, Communications and Cyber Systems"
+  },
+  {
+   "id": "https://openalex.org/G2911450482",
+   "display_name": null,
+   "funder_award_id": "DGE-165651 8",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G3597048743",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008559",
+   "funder_id": "https://openalex.org/F4320332360",
+   "funder_display_name": "Office of Energy Efficiency and Renewable Energy"
+  },
+  {
+   "id": "https://openalex.org/G3725396960",
+   "display_name": "NNCI: Stanford University - SNSF, SNF, MAF, EMF",
+   "funder_award_id": "1542152",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G5267932457",
+   "display_name": "Graduate Research Fellowship Program (GRFP)",
+   "funder_award_id": "1656518",
+   "funder_id": "https://openalex.org/F4320306076",
+   "funder_display_name": "National Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G7056790580",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008559",
+   "funder_id": "https://openalex.org/F4320337712",
+   "funder_display_name": "Solar Energy Technologies Office"
+  },
+  {
+   "id": "https://openalex.org/G9001198361",
+   "display_name": null,
+   "funder_award_id": "DGE-1656518",
+   "funder_id": "https://openalex.org/F4320306084",
+   "funder_display_name": "U.S. Department of Energy"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320306084",
+   "display_name": "U.S. Department of Energy",
+   "ror": "https://ror.org/01bj3aw27"
+  },
+  {
+   "id": "https://openalex.org/F4320320924",
+   "display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+   "ror": "https://ror.org/00yjd3n13"
+  },
+  {
+   "id": "https://openalex.org/F4320332360",
+   "display_name": "Office of Energy Efficiency and Renewable Energy",
+   "ror": "https://ror.org/02xznz413"
+  },
+  {
+   "id": "https://openalex.org/F4320337392",
+   "display_name": "Division of Electrical, Communications and Cyber Systems",
+   "ror": "https://ror.org/01krpsy48"
+  },
+  {
+   "id": "https://openalex.org/F4320337712",
+   "display_name": "Solar Energy Technologies Office",
+   "ror": "https://ror.org/033jmdj81"
+  },
+  {
+   "id": "https://openalex.org/F4320337919",
+   "display_name": "Office of Energy Efficiency",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3168131221.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3168131221.grobid-xml"
+ },
+ "referenced_works_count": 40,
+ "referenced_works": [
+  "https://openalex.org/W1998341591",
+  "https://openalex.org/W2042260577",
+  "https://openalex.org/W2256532103",
+  "https://openalex.org/W2284117193",
+  "https://openalex.org/W2466423473",
+  "https://openalex.org/W2537364077",
+  "https://openalex.org/W2555588328",
+  "https://openalex.org/W2573896303",
+  "https://openalex.org/W2588813628",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2621222172",
+  "https://openalex.org/W2765998654",
+  "https://openalex.org/W2766026115",
+  "https://openalex.org/W2768541563",
+  "https://openalex.org/W2770830442",
+  "https://openalex.org/W2780624927",
+  "https://openalex.org/W2799854290",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2805898114",
+  "https://openalex.org/W2807415530",
+  "https://openalex.org/W2883518282",
+  "https://openalex.org/W2884375217",
+  "https://openalex.org/W2891372519",
+  "https://openalex.org/W2912153941",
+  "https://openalex.org/W2932710149",
+  "https://openalex.org/W2934969661",
+  "https://openalex.org/W2978446492",
+  "https://openalex.org/W2980994352",
+  "https://openalex.org/W2982295713",
+  "https://openalex.org/W2989602741",
+  "https://openalex.org/W2993477695",
+  "https://openalex.org/W3000435220",
+  "https://openalex.org/W3002058265",
+  "https://openalex.org/W3012625148",
+  "https://openalex.org/W3014206213",
+  "https://openalex.org/W3025447098",
+  "https://openalex.org/W3045730220",
+  "https://openalex.org/W3089650593",
+  "https://openalex.org/W3095087990",
+  "https://openalex.org/W3108453862"
+ ],
+ "related_works": [
+  "https://openalex.org/W3198090048",
+  "https://openalex.org/W7171863161",
+  "https://openalex.org/W4413823415",
+  "https://openalex.org/W3214076813",
+  "https://openalex.org/W3195384596",
+  "https://openalex.org/W4407752064",
+  "https://openalex.org/W3108453862",
+  "https://openalex.org/W7155053166",
+  "https://openalex.org/W1193772851",
+  "https://openalex.org/W4412109736"
+ ],
+ "abstract_inverted_index": {
+  "We": [
+   0
+  ],
+  "report": [
+   1
+  ],
+  "high": [
+   2,
+   52
+  ],
+  "throughput": [
+   3,
+   138
+  ],
+  "open-air": [
+   4
+  ],
+  "processing": [
+   5,
+   92,
+   123
+  ],
+  "techniques": [
+   6
+  ],
+  "for": [
+   7,
+   17,
+   132
+  ],
+  "the": [
+   8,
+   28,
+   36,
+   60,
+   101,
+   108,
+   130
+  ],
+  "scalable": [
+   9
+  ],
+  "production": [
+   10
+  ],
+  "of": [
+   11,
+   27,
+   62,
+   90
+  ],
+  "all": [
+   12
+  ],
+  "device": [
+   13
+  ],
+  "and": [
+   14,
+   24,
+   56,
+   107,
+   139
+  ],
+  "barrier": [
+   15
+  ],
+  "layers": [
+   16,
+   125
+  ],
+  "perovskite": [
+   18,
+   37,
+   110
+  ],
+  "photovoltaics": [
+   19
+  ],
+  "(PV).": [
+   20
+  ],
+  "This": [
+   21
+  ],
+  "work": [
+   22
+  ],
+  "discusses": [
+   23
+  ],
+  "resolves": [
+   25
+  ],
+  "some": [
+   26
+  ],
+  "most": [
+   29
+  ],
+  "formidable": [
+   30
+  ],
+  "barriers": [
+   31
+  ],
+  "to": [
+   32,
+   71,
+   97,
+   121
+  ],
+  "module-level": [
+   33
+  ],
+  "scaling": [
+   34
+  ],
+  "that": [
+   35,
+   48,
+   136
+  ],
+  "community": [
+   38
+  ],
+  "has": [
+   39,
+   83
+  ],
+  "been": [
+   40,
+   84
+  ],
+  "facing.": [
+   41
+  ],
+  "Our": [
+   42
+  ],
+  "advanced": [
+   43
+  ],
+  "technoeconomic": [
+   44
+  ],
+  "manufacturing": [
+   45,
+   149
+  ],
+  "analysis": [
+   46
+  ],
+  "indicates": [
+   47
+  ],
+  "vacuum-based": [
+   49
+  ],
+  "processes": [
+   50
+  ],
+  "with": [
+   51,
+   79,
+   94
+  ],
+  "capital": [
+   53
+  ],
+  "expenditures": [
+   54
+  ],
+  "(CapEx)": [
+   55
+  ],
+  "low": [
+   57,
+   68
+  ],
+  "throughputs": [
+   58
+  ],
+  "dominate": [
+   59
+  ],
+  "cost": [
+   61
+  ],
+  "production.": [
+   63
+  ],
+  "Open-air": [
+   64
+  ],
+  "fabrication": [
+   65
+  ],
+  "methods": [
+   66,
+   93,
+   117
+  ],
+  "offer": [
+   67
+  ],
+  "CapEx": [
+   69
+  ],
+  "routes": [
+   70
+  ],
+  "manufacturing,": [
+   72
+  ],
+  "but": [
+   73
+  ],
+  "achieving": [
+   74
+  ],
+  "reproducibility": [
+   75
+  ],
+  "in": [
+   76,
+   114,
+   147
+  ],
+  "ambient": [
+   77
+  ],
+  "conditions": [
+   78
+  ],
+  "varying": [
+   80
+  ],
+  "relative": [
+   81
+  ],
+  "humidity": [
+   82
+  ],
+  "a": [
+   85,
+   155
+  ],
+  "persistent": [
+   86
+  ],
+  "challenge.": [
+   87
+  ],
+  "The": [
+   88
+  ],
+  "use": [
+   89
+  ],
+  "rapid": [
+   91
+  ],
+  "plasma": [
+   95
+  ],
+  "curing": [
+   96
+  ],
+  "convert": [
+   98
+  ],
+  "films": [
+   99
+  ],
+  "from": [
+   100
+  ],
+  "solution-state": [
+   102
+  ],
+  "enables": [
+   103
+  ],
+  "reproducibility,": [
+   104
+  ],
+  "moisture": [
+   105
+  ],
+  "immunity,": [
+   106
+  ],
+  "highest": [
+   109
+  ],
+  "PV": [
+   111,
+   161
+  ],
+  "efficiency": [
+   112
+  ],
+  "produced": [
+   113
+  ],
+  "open-air.": [
+   115
+  ],
+  "These": [
+   116
+  ],
+  "are": [
+   118,
+   126
+  ],
+  "readily": [
+   119
+  ],
+  "translatable": [
+   120
+  ],
+  "in-line": [
+   122
+  ],
+  "where": [
+   124
+  ],
+  "sequentially": [
+   127
+  ],
+  "deposited": [
+   128
+  ],
+  "without": [
+   129
+  ],
+  "need": [
+   131
+  ],
+  "lengthy": [
+   133
+  ],
+  "post-annealing": [
+   134
+  ],
+  "steps": [
+   135
+  ],
+  "reduce": [
+   137
+  ],
+  "involve": [
+   140
+  ],
+  "additional": [
+   141
+  ],
+  "equipment.": [
+   142
+  ],
+  "Significant": [
+   143
+  ],
+  "progress": [
+   144
+  ],
+  "is": [
+   145
+  ],
+  "demonstrated": [
+   146
+  ],
+  "reduced": [
+   148
+  ],
+  "costs": [
+   150
+  ],
+  "as": [
+   151,
+   154
+  ],
+  "perovskites": [
+   152
+  ],
+  "contend": [
+   153
+  ],
+  "commercially": [
+   156
+  ],
+  "viable": [
+   157
+  ],
+  "next-generation": [
+   158
+  ],
+  "thin": [
+   159
+  ],
+  "film": [
+   160
+  ],
+  "technology.": [
+   162
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3168131221",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-22T12:46:00.618207",
+ "created_date": "2021-06-22T00:00:00"
+}

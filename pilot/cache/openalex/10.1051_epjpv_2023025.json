@@ -1,0 +1,1332 @@
+{
+ "id": "https://openalex.org/W4388428830",
+ "doi": "https://doi.org/10.1051/epjpv/2023025",
+ "title": "Architecture of symmetrical bifacial perovskite/Si/perovskite PV modules and LCOE comparison in bifacial applications",
+ "display_name": "Architecture of symmetrical bifacial perovskite/Si/perovskite PV modules and LCOE comparison in bifacial applications",
+ "alternate_titles": [],
+ "publication_year": 2023,
+ "publication_date": "2023-11-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4388428830",
+  "doi": "https://doi.org/10.1051/epjpv/2023025"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1051/epjpv/2023025",
+  "doi": "https://doi.org/10.1051/epjpv/2023025",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1051/epjpv/2023025",
+  "pdf_url": "https://www.epj-pv.org/articles/epjpv/pdf/2023/01/pv230035.pdf",
+  "source": {
+   "id": "https://openalex.org/S4210226363",
+   "display_name": "EPJ Photovoltaics",
+   "issn_l": "2105-0716",
+   "issn": [
+    "2105-0716"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "russia-white-list-2"
+   ],
+   "host_organization": "https://openalex.org/P4310320967",
+   "host_organization_name": "EDP Open",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320967",
+    "https://openalex.org/P4310319748",
+    "https://openalex.org/P4310319982"
+   ],
+   "host_organization_lineage_names": [
+    "EDP Open",
+    "EDP Sciences",
+    "Science Press"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "EPJ Photovoltaics",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4388428830"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.epj-pv.org/articles/epjpv/pdf/2023/01/pv230035.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5113366717",
+    "display_name": "A. Reguilon Martin",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4387155631",
+     "display_name": "Institut Photovoltaïque d’Île-de-France",
+     "ror": "https://ror.org/052jxdr90",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I149758196",
+      "https://openalex.org/I190752583",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I4210128300",
+      "https://openalex.org/I4210145102",
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Amaury Martin",
+   "raw_affiliation_strings": [
+    "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+    "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5111955714",
+    "display_name": "Pierre Philippe Grand",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210143116",
+     "display_name": "Électricité de France (France)",
+     "ror": "https://ror.org/03wb8xz10",
+     "country_code": "FR",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4387155631",
+     "display_name": "Institut Photovoltaïque d’Île-de-France",
+     "ror": "https://ror.org/052jxdr90",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I149758196",
+      "https://openalex.org/I190752583",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I4210128300",
+      "https://openalex.org/I4210145102",
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pierre-Philippe Grand",
+   "raw_affiliation_strings": [
+    "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+    "Électricité de France, R&D center, Boulevard Gaspard Monge, 91120 Palaiseau, France",
+    "EDF R&D - EDF R&D (France)",
+    "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Électricité de France, R&D center, Boulevard Gaspard Monge, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "raw_affiliation_string": "EDF R&D - EDF R&D (France)",
+     "institution_ids": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "raw_affiliation_string": "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102739142",
+    "display_name": "Matthew Hull",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0004-9030-7504",
+    "observed_orcids": [
+     "https://orcid.org/0009-0004-9030-7504"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I103084370",
+     "display_name": "Total (France)",
+     "ror": "https://ror.org/04sk34n56",
+     "country_code": "FR",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I103084370"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4387155631",
+     "display_name": "Institut Photovoltaïque d’Île-de-France",
+     "ror": "https://ror.org/052jxdr90",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I149758196",
+      "https://openalex.org/I190752583",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I4210128300",
+      "https://openalex.org/I4210145102",
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Matthew Hull",
+   "raw_affiliation_strings": [
+    "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+    "TotalEnergies OneTech, 2 Place Jean Millier, 92078 Paris La Défense Cedex, France",
+    "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+    "[Total Energies One Tech] - TotalEnergies OneTech [France] (France)"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "TotalEnergies OneTech, 2 Place Jean Millier, 92078 Paris La Défense Cedex, France",
+     "institution_ids": [
+      "https://openalex.org/I103084370"
+     ]
+    },
+    {
+     "raw_affiliation_string": "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "[Total Energies One Tech] - TotalEnergies OneTech [France] (France)",
+     "institution_ids": [
+      "https://openalex.org/I103084370"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5018702420",
+    "display_name": "Jean Rousset",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7905-441X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7905-441X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210143116",
+     "display_name": "Électricité de France (France)",
+     "ror": "https://ror.org/03wb8xz10",
+     "country_code": "FR",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4387155631",
+     "display_name": "Institut Photovoltaïque d’Île-de-France",
+     "ror": "https://ror.org/052jxdr90",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I149758196",
+      "https://openalex.org/I190752583",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I4210128300",
+      "https://openalex.org/I4210145102",
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jean Rousset",
+   "raw_affiliation_strings": [
+    "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+    "Électricité de France, R&D center, Boulevard Gaspard Monge, 91120 Palaiseau, France",
+    "EDF R&D - EDF R&D (France)",
+    "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Électricité de France, R&D center, Boulevard Gaspard Monge, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "raw_affiliation_string": "EDF R&D - EDF R&D (France)",
+     "institution_ids": [
+      "https://openalex.org/I4210143116"
+     ]
+    },
+    {
+     "raw_affiliation_string": "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5001429131",
+    "display_name": "L. Oberbeck",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I103084370",
+     "display_name": "Total (France)",
+     "ror": "https://ror.org/04sk34n56",
+     "country_code": "FR",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I103084370"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4387155631",
+     "display_name": "Institut Photovoltaïque d’Île-de-France",
+     "ror": "https://ror.org/052jxdr90",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I142476485",
+      "https://openalex.org/I149758196",
+      "https://openalex.org/I190752583",
+      "https://openalex.org/I2746051580",
+      "https://openalex.org/I4210128300",
+      "https://openalex.org/I4210145102",
+      "https://openalex.org/I4387155631"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lars Oberbeck",
+   "raw_affiliation_strings": [
+    "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+    "TotalEnergies OneTech, 2 Place Jean Millier, 92078 Paris La Défense Cedex, France",
+    "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+    "[Total Energies One Tech] - TotalEnergies OneTech [France] (France)"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut Photovoltaïque d'Ile-de-France, 18 Boulevard Thomas Gobert, 91120 Palaiseau, France",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "TotalEnergies OneTech, 2 Place Jean Millier, 92078 Paris La Défense Cedex, France",
+     "institution_ids": [
+      "https://openalex.org/I103084370"
+     ]
+    },
+    {
+     "raw_affiliation_string": "IPVF - Institut Photovoltaïque d’Ile-de-France (ITE) (18, Boulevard Thomas Gobert\r\n 91120 Palaiseau\r\n France - France)",
+     "institution_ids": [
+      "https://openalex.org/I4387155631"
+     ]
+    },
+    {
+     "raw_affiliation_string": "[Total Energies One Tech] - TotalEnergies OneTech [France] (France)",
+     "institution_ids": [
+      "https://openalex.org/I103084370"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5113366717"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I4387155631"
+ ],
+ "apc_list": {
+  "value": 500,
+  "currency": "EUR",
+  "value_usd": 541
+ },
+ "apc_paid": {
+  "value": 500,
+  "currency": "EUR",
+  "value_usd": 541
+ },
+ "fwci": 0.3807,
+ "has_fulltext": true,
+ "cited_by_count": 6,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.4483153,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 78,
+  "max": 80
+ },
+ "biblio": {
+  "volume": "14",
+  "issue": null,
+  "first_page": "33",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10624",
+  "display_name": "Silicon and Solar Cell Technologies",
+  "score": 0.7455999851226807,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.7455999851226807,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.05900000035762787,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.048500001430511475,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-silicon-tandem-solar-cells",
+   "display_name": "perovskite/silicon tandem solar cells",
+   "score": 0.9259999990463257
+  },
+  {
+   "id": "https://openalex.org/keywords/bifacial-photovoltaic-modules",
+   "display_name": "bifacial photovoltaic modules",
+   "score": 0.6919999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9179999828338623
+  },
+  {
+   "id": "https://openalex.org/keywords/energy-yield",
+   "display_name": "energy yield",
+   "score": 0.8669999837875366
+  },
+  {
+   "id": "https://openalex.org/keywords/utility-scale-photovoltaics",
+   "display_name": "utility-scale photovoltaics",
+   "score": 0.7519999742507935
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8467860221862793
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7820860147476196
+  },
+  {
+   "id": "https://openalex.org/C2779667780",
+   "wikidata": "https://www.wikidata.org/wiki/Q18206302",
+   "display_name": "Crystalline silicon",
+   "level": 3,
+   "score": 0.7069590091705322
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.6960467100143433
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.6051468253135681
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6018027067184448
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.5099698305130005
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.44706466794013977
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.4211602807044983
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.4183592200279236
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.35430020093917847
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.30825167894363403
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.25857770442962646
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.18781021237373352
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.12387412786483765
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.0937754213809967
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.08804544806480408
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1051/epjpv/2023025",
+   "doi": "https://doi.org/10.1051/epjpv/2023025",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1051/epjpv/2023025",
+   "pdf_url": "https://www.epj-pv.org/articles/epjpv/pdf/2023/01/pv230035.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210226363",
+    "display_name": "EPJ Photovoltaics",
+    "issn_l": "2105-0716",
+    "issn": [
+     "2105-0716"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320967",
+    "host_organization_name": "EDP Open",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320967",
+     "https://openalex.org/P4310319748",
+     "https://openalex.org/P4310319982"
+    ],
+    "host_organization_lineage_names": [
+     "EDP Open",
+     "EDP Sciences",
+     "Science Press"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "EPJ Photovoltaics",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:HAL:hal-04272907v1",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://hal.science/hal-04272907",
+   "pdf_url": "https://hal.science/hal-04272907/document",
+   "source": {
+    "id": "https://openalex.org/S4306402512",
+    "display_name": "HAL",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4405252976",
+    "host_organization_name": "Centre pour la Communication Scientifique Directe",
+    "host_organization_lineage": [
+     "https://openalex.org/I4405252976"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "EPJ Photovoltaics, 2023, 14, pp.33. &#x27E8;10.1051/epjpv/2023025&#x27E9;",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:1151fc02b6e14089bf3dc7f4cd0c36eb",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/1151fc02b6e14089bf3dc7f4cd0c36eb",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "EPJ Photovoltaics, Vol 14, p 33 (2023)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1051/epjpv/2023025",
+  "doi": "https://doi.org/10.1051/epjpv/2023025",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1051/epjpv/2023025",
+  "pdf_url": "https://www.epj-pv.org/articles/epjpv/pdf/2023/01/pv230035.pdf",
+  "source": {
+   "id": "https://openalex.org/S4210226363",
+   "display_name": "EPJ Photovoltaics",
+   "issn_l": "2105-0716",
+   "issn": [
+    "2105-0716"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "russia-white-list-2"
+   ],
+   "host_organization": "https://openalex.org/P4310320967",
+   "host_organization_name": "EDP Open",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320967",
+    "https://openalex.org/P4310319748",
+    "https://openalex.org/P4310319982"
+   ],
+   "host_organization_lineage_names": [
+    "EDP Open",
+    "EDP Sciences",
+    "Science Press"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "EPJ Photovoltaics",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/13",
+   "score": 0.4399999976158142,
+   "display_name": "Climate action"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320883",
+   "display_name": "Agence Nationale de la Recherche",
+   "ror": "https://ror.org/00rbzpz17"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4388428830.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4388428830.grobid-xml"
+ },
+ "referenced_works_count": 11,
+ "referenced_works": [
+  "https://openalex.org/W2793310082",
+  "https://openalex.org/W2886679582",
+  "https://openalex.org/W2969728873",
+  "https://openalex.org/W3103534082",
+  "https://openalex.org/W3207876586",
+  "https://openalex.org/W3212696160",
+  "https://openalex.org/W4221054413",
+  "https://openalex.org/W4281618977",
+  "https://openalex.org/W4286266571",
+  "https://openalex.org/W4286615142",
+  "https://openalex.org/W7135865958"
+ ],
+ "related_works": [
+  "https://openalex.org/W4378977994",
+  "https://openalex.org/W2997699939",
+  "https://openalex.org/W2938682662",
+  "https://openalex.org/W3014520755",
+  "https://openalex.org/W4281618977",
+  "https://openalex.org/W4406733195",
+  "https://openalex.org/W4390189511",
+  "https://openalex.org/W3103534082",
+  "https://openalex.org/W6891631818",
+  "https://openalex.org/W4224307597"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "on": [
+   1,
+   157
+  ],
+  "silicon": [
+   2,
+   17,
+   65,
+   137
+  ],
+  "tandem": [
+   3,
+   31,
+   59,
+   140
+  ],
+  "technologies": [
+   4
+  ],
+  "offer": [
+   5
+  ],
+  "a": [
+   6,
+   95,
+   106
+  ],
+  "promising": [
+   7
+  ],
+  "way": [
+   8
+  ],
+  "to": [
+   9,
+   46,
+   135
+  ],
+  "overcome": [
+   10
+  ],
+  "the": [
+   11,
+   25,
+   37,
+   51,
+   55,
+   78,
+   82,
+   110,
+   128
+  ],
+  "efficiency": [
+   12
+  ],
+  "limit": [
+   13
+  ],
+  "of": [
+   14,
+   29,
+   39,
+   58,
+   73,
+   81,
+   109,
+   117,
+   124,
+   131
+  ],
+  "single-junction": [
+   15,
+   74
+  ],
+  "crystalline": [
+   16,
+   64,
+   136
+  ],
+  "modules": [
+   18,
+   32,
+   42,
+   61,
+   133,
+   141
+  ],
+  "and": [
+   19,
+   121,
+   138
+  ],
+  "are": [
+   20,
+   148
+  ],
+  "therefore": [
+   21
+  ],
+  "widely": [
+   22
+  ],
+  "studied.": [
+   23
+  ],
+  "Besides": [
+   24
+  ],
+  "cost": [
+   26,
+   123
+  ],
+  "reduction": [
+   27
+  ],
+  "potential": [
+   28
+  ],
+  "using": [
+   30,
+   62
+  ],
+  "in": [
+   33,
+   143
+  ],
+  "utility-scale": [
+   34
+  ],
+  "PV": [
+   35,
+   41,
+   60,
+   100,
+   111,
+   155
+  ],
+  "plants,": [
+   36
+  ],
+  "application": [
+   38
+  ],
+  "bifacial": [
+   40,
+   63,
+   75,
+   97
+  ],
+  "offers": [
+   43
+  ],
+  "additional": [
+   44
+  ],
+  "opportunities": [
+   45
+  ],
+  "reduce": [
+   47
+  ],
+  "costs": [
+   48
+  ],
+  "by": [
+   49
+  ],
+  "increasing": [
+   50
+  ],
+  "energy": [
+   52,
+   119,
+   125
+  ],
+  "yield.": [
+   53
+  ],
+  "However,": [
+   54
+  ],
+  "bifaciality": [
+   56
+  ],
+  "factor": [
+   57
+  ],
+  "solar": [
+   66
+  ],
+  "cells": [
+   67
+  ],
+  "is": [
+   68
+  ],
+  "typically": [
+   69
+  ],
+  "lower": [
+   70
+  ],
+  "than": [
+   71,
+   87
+  ],
+  "that": [
+   72,
+   147
+  ],
+  "modules,": [
+   76
+  ],
+  "considering": [
+   77
+  ],
+  "asymmetric": [
+   79
+  ],
+  "architecture": [
+   80,
+   102
+  ],
+  "module": [
+   83,
+   101,
+   112
+  ],
+  "with": [
+   84
+  ],
+  "higher": [
+   85
+  ],
+  "front-side": [
+   86
+  ],
+  "rear-side": [
+   88
+  ],
+  "efficiency.": [
+   89,
+   115
+  ],
+  "In": [
+   90
+  ],
+  "this": [
+   91
+  ],
+  "study,": [
+   92
+  ],
+  "we": [
+   93
+  ],
+  "assess": [
+   94
+  ],
+  "symmetrical": [
+   96
+  ],
+  "triple-junction": [
+   98
+  ],
+  "perovskite/silicon/perovskite": [
+   99
+  ],
+  "which": [
+   103
+  ],
+  "allows": [
+   104
+  ],
+  "for": [
+   105
+  ],
+  "significant": [
+   107
+  ],
+  "improvement": [
+   108
+  ],
+  "rear": [
+   113
+  ],
+  "side": [
+   114
+  ],
+  "Cost": [
+   116
+  ],
+  "ownership,": [
+   118
+  ],
+  "yield": [
+   120
+  ],
+  "levelized": [
+   122
+  ],
+  "modeling": [
+   126
+  ],
+  "show": [
+   127
+  ],
+  "superior": [
+   129
+  ],
+  "performance": [
+   130
+  ],
+  "such": [
+   132
+  ],
+  "compared": [
+   134
+  ],
+  "perovskite/silicon": [
+   139
+  ],
+  "specifically": [
+   142
+  ],
+  "vertical": [
+   144
+  ],
+  "mounting": [
+   145
+  ],
+  "applications": [
+   146
+  ],
+  "used": [
+   149
+  ],
+  "e.g.in": [
+   150
+  ],
+  "AgriPV": [
+   151
+  ],
+  "or": [
+   152
+  ],
+  "noise": [
+   153
+  ],
+  "protection": [
+   154
+  ],
+  "walls": [
+   156
+  ],
+  "highways.": [
+   158
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4388428830",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-05T11:01:43.913822",
+ "created_date": "2023-11-07T00:00:00"
+}

@@ -1,0 +1,1608 @@
+{
+ "id": "https://openalex.org/W4205508747",
+ "doi": "https://doi.org/10.3390/en15020641",
+ "title": "Strategies towards Cost Reduction in the Manufacture of Printable Perovskite Solar Modules",
+ "display_name": "Strategies towards Cost Reduction in the Manufacture of Printable Perovskite Solar Modules",
+ "alternate_titles": [],
+ "publication_year": 2022,
+ "publication_date": "2022-01-17",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4205508747",
+  "doi": "https://doi.org/10.3390/en15020641"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.3390/en15020641",
+  "doi": "https://doi.org/10.3390/en15020641",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3390/en15020641",
+  "pdf_url": "https://www.mdpi.com/1996-1073/15/2/641/pdf?version=1642418959",
+  "source": {
+   "id": "https://openalex.org/S198098182",
+   "display_name": "Energies",
+   "issn_l": "1996-1073",
+   "issn": [
+    "1996-1073"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310310987",
+   "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310310987"
+   ],
+   "host_organization_lineage_names": [
+    "Multidisciplinary Digital Publishing Institute"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Energies",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4205508747"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.mdpi.com/1996-1073/15/2/641/pdf?version=1642418959",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5003317528",
+    "display_name": "Dena Pourjafari",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0008-4609",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0008-4609"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I68368234",
+     "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+     "ror": "https://ror.org/009eqmr18",
+     "country_code": "MX",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I59361560",
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ],
+   "countries": [
+    "MX"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Dena Pourjafari",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico",
+     "institution_ids": [
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5034155491",
+    "display_name": "Simone M. P. Meroni",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6901-772X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6901-772X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I39586589",
+     "display_name": "Swansea University",
+     "ror": "https://ror.org/053fq8t95",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Simone M. P. Meroni",
+   "raw_affiliation_strings": [
+    "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-6901-772X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK",
+     "institution_ids": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5061881440",
+    "display_name": "Diecenia Peralta-Domínguez",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I68368234",
+     "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+     "ror": "https://ror.org/009eqmr18",
+     "country_code": "MX",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I59361560",
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ],
+   "countries": [
+    "MX"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Diecenia Peralta Domínguez",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico",
+     "institution_ids": [
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088112145",
+    "display_name": "Renán Escalante",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5100-5448",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5100-5448"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I68368234",
+     "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+     "ror": "https://ror.org/009eqmr18",
+     "country_code": "MX",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I59361560",
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ],
+   "countries": [
+    "MX"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Renán Escalante",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico",
+     "institution_ids": [
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5038933946",
+    "display_name": "Jenny Baker",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3530-1957",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3530-1957"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I39586589",
+     "display_name": "Swansea University",
+     "ror": "https://ror.org/053fq8t95",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jenny Baker",
+   "raw_affiliation_strings": [
+    "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK",
+     "institution_ids": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5084178912",
+    "display_name": "Alessary Saadi Monroy",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I68368234",
+     "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+     "ror": "https://ror.org/009eqmr18",
+     "country_code": "MX",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I59361560",
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ],
+   "countries": [
+    "MX"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Alessary Saadi Monroy",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico",
+     "institution_ids": [
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5036709597",
+    "display_name": "A.S. Walters",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I39586589",
+     "display_name": "Swansea University",
+     "ror": "https://ror.org/053fq8t95",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Adrian Walters",
+   "raw_affiliation_strings": [
+    "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK",
+     "institution_ids": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5031689055",
+    "display_name": "Trystan Watson",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8015-1436",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8015-1436"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I39586589",
+     "display_name": "Swansea University",
+     "ror": "https://ror.org/053fq8t95",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Trystan Watson",
+   "raw_affiliation_strings": [
+    "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "SPECIFIC IKC, Materials Research Centre, College of Engineering, Bay Campus, Swansea University, Swansea SA1 8EN, UK",
+     "institution_ids": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5021873488",
+    "display_name": "Gerko Oskam",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2105-5874",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2105-5874"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I68368234",
+     "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+     "ror": "https://ror.org/009eqmr18",
+     "country_code": "MX",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I59361560",
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ],
+   "countries": [
+    "MX"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Gerko Oskam",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada, CINVESTAV-IPN, Mérida 97310, Yucatán, Mexico",
+     "institution_ids": [
+      "https://openalex.org/I68368234"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5003317528",
+  "https://openalex.org/A5021873488",
+  "https://openalex.org/A5034155491"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I39586589",
+  "https://openalex.org/I68368234"
+ ],
+ "apc_list": {
+  "value": 2200,
+  "currency": "CHF",
+  "value_usd": 2303
+ },
+ "apc_paid": {
+  "value": 2200,
+  "currency": "CHF",
+  "value_usd": 2303
+ },
+ "fwci": 1.5143,
+ "has_fulltext": true,
+ "cited_by_count": 28,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.8099173,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 92,
+  "max": 93
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "2",
+  "first_page": "641",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9878000020980835,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9878000020980835,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.0010999999940395355,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0007999999797903001,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9190000295639038
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-based-perovskite-solar-cells",
+   "display_name": "carbon-based perovskite solar cells",
+   "score": 0.8370000123977661
+  },
+  {
+   "id": "https://openalex.org/keywords/production-costs",
+   "display_name": "production costs",
+   "score": 0.6430000066757202
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-reduction",
+   "display_name": "cost reduction",
+   "score": 0.8190000057220459
+  },
+  {
+   "id": "https://openalex.org/keywords/scribing",
+   "display_name": "scribing",
+   "score": 0.656000018119812
+  },
+  {
+   "id": "https://openalex.org/keywords/registration",
+   "display_name": "registration",
+   "score": 0.609000027179718
+  },
+  {
+   "id": "https://openalex.org/keywords/commercialization",
+   "display_name": "commercialization",
+   "score": 0.6359999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/raw-material-costs",
+   "display_name": "raw material costs",
+   "score": 0.7070000171661377
+  },
+  {
+   "id": "https://openalex.org/keywords/upscaling",
+   "display_name": "upscaling",
+   "score": 0.37299999594688416
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2780625559",
+   "wikidata": "https://www.wikidata.org/wiki/Q5152592",
+   "display_name": "Commercialization",
+   "level": 2,
+   "score": 0.8344149589538574
+  },
+  {
+   "id": "https://openalex.org/C2778820799",
+   "wikidata": "https://www.wikidata.org/wiki/Q3454688",
+   "display_name": "Cost reduction",
+   "level": 2,
+   "score": 0.7211371660232544
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.6899294257164001
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.6445813179016113
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.6094762682914734
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.5985918045043945
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5789910554885864
+  },
+  {
+   "id": "https://openalex.org/C206139338",
+   "wikidata": "https://www.wikidata.org/wiki/Q192355",
+   "display_name": "Raw material",
+   "level": 2,
+   "score": 0.565273642539978
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.5282496809959412
+  },
+  {
+   "id": "https://openalex.org/C11644782",
+   "wikidata": "https://www.wikidata.org/wiki/Q15401790",
+   "display_name": "Cost efficiency",
+   "level": 2,
+   "score": 0.47156402468681335
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.45119190216064453
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.42605268955230713
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.3733919560909271
+  },
+  {
+   "id": "https://openalex.org/C117671659",
+   "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+   "display_name": "Manufacturing engineering",
+   "level": 1,
+   "score": 0.3472979962825775
+  },
+  {
+   "id": "https://openalex.org/C78519656",
+   "wikidata": "https://www.wikidata.org/wiki/Q101333",
+   "display_name": "Mechanical engineering",
+   "level": 1,
+   "score": 0.2055342197418213
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.14294004440307617
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.1366996169090271
+  },
+  {
+   "id": "https://openalex.org/C144133560",
+   "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+   "display_name": "Business",
+   "level": 0,
+   "score": 0.07734605669975281
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.07713443040847778
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162853370",
+   "wikidata": "https://www.wikidata.org/wiki/Q39809",
+   "display_name": "Marketing",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.3390/en15020641",
+   "doi": "https://doi.org/10.3390/en15020641",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/en15020641",
+   "pdf_url": "https://www.mdpi.com/1996-1073/15/2/641/pdf?version=1642418959",
+   "source": {
+    "id": "https://openalex.org/S198098182",
+    "display_name": "Energies",
+    "issn_l": "1996-1073",
+    "issn": [
+     "1996-1073"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energies",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:RePEc:gam:jeners:v:15:y:2022:i:2:p:641-:d:726534",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.mdpi.com/1996-1073/15/2/641/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401271",
+    "display_name": "RePEc: Research Papers in Economics",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I77793887",
+    "host_organization_name": "Federal Reserve Bank of St. Louis",
+    "host_organization_lineage": [
+     "https://openalex.org/I77793887"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:4721eb51fa8f4edab79cac05fee412bd",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/4721eb51fa8f4edab79cac05fee412bd",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Energies, Vol 15, Iss 2, p 641 (2022)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.3390/en15020641",
+  "doi": "https://doi.org/10.3390/en15020641",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3390/en15020641",
+  "pdf_url": "https://www.mdpi.com/1996-1073/15/2/641/pdf?version=1642418959",
+  "source": {
+   "id": "https://openalex.org/S198098182",
+   "display_name": "Energies",
+   "issn_l": "1996-1073",
+   "issn": [
+    "1996-1073"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "norway-1",
+    "poland-140",
+    "russia-white-list-2",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310310987",
+   "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310310987"
+   ],
+   "host_organization_lineage_names": [
+    "Multidisciplinary Digital Publishing Institute"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Energies",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy",
+   "score": 0.8485000133514404
+  },
+  {
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.651199996471405
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1342301854",
+   "display_name": null,
+   "funder_award_id": "ICA-R1-191321",
+   "funder_id": "https://openalex.org/F4320320006",
+   "funder_display_name": "Royal Society"
+  },
+  {
+   "id": "https://openalex.org/G3511365164",
+   "display_name": null,
+   "funder_award_id": "EP/P032591/1",
+   "funder_id": "https://openalex.org/F4320314731",
+   "funder_display_name": "UK Research and Innovation"
+  },
+  {
+   "id": "https://openalex.org/G3941486271",
+   "display_name": "Novel Manufacturing for Resource Efficient Electrochemical Storage (NoRESt)",
+   "funder_award_id": "EP/S03711X/1",
+   "funder_id": "https://openalex.org/F4320334627",
+   "funder_display_name": "Engineering and Physical Sciences Research Council"
+  },
+  {
+   "id": "https://openalex.org/G5180312887",
+   "display_name": null,
+   "funder_award_id": "318703",
+   "funder_id": "https://openalex.org/F4320321739",
+   "funder_display_name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación"
+  },
+  {
+   "id": "https://openalex.org/G7843893010",
+   "display_name": null,
+   "funder_award_id": "541128962",
+   "funder_id": "https://openalex.org/F4320312420",
+   "funder_display_name": "Newton Fund"
+  },
+  {
+   "id": "https://openalex.org/G7942113977",
+   "display_name": null,
+   "funder_award_id": "FSE-291504",
+   "funder_id": "https://openalex.org/F4320312420",
+   "funder_display_name": "Newton Fund"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320312420",
+   "display_name": "Newton Fund",
+   "ror": "https://ror.org/009twqt47"
+  },
+  {
+   "id": "https://openalex.org/F4320314731",
+   "display_name": "UK Research and Innovation",
+   "ror": "https://ror.org/001aqnf71"
+  },
+  {
+   "id": "https://openalex.org/F4320320006",
+   "display_name": "Royal Society",
+   "ror": "https://ror.org/03wnrjx87"
+  },
+  {
+   "id": "https://openalex.org/F4320321739",
+   "display_name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+   "ror": "https://ror.org/059ex5q34"
+  },
+  {
+   "id": "https://openalex.org/F4320334627",
+   "display_name": "Engineering and Physical Sciences Research Council",
+   "ror": "https://ror.org/0439y7842"
+  },
+  {
+   "id": "https://openalex.org/F4320335331",
+   "display_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+   "ror": "https://ror.org/009eqmr18"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4205508747.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4205508747.grobid-xml"
+ },
+ "referenced_works_count": 51,
+ "referenced_works": [
+  "https://openalex.org/W639765775",
+  "https://openalex.org/W1912438292",
+  "https://openalex.org/W1926385709",
+  "https://openalex.org/W2022662467",
+  "https://openalex.org/W2028785529",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2067283059",
+  "https://openalex.org/W2067910821",
+  "https://openalex.org/W2076723780",
+  "https://openalex.org/W2253090052",
+  "https://openalex.org/W2307803660",
+  "https://openalex.org/W2313181617",
+  "https://openalex.org/W2469952261",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2552937321",
+  "https://openalex.org/W2555588328",
+  "https://openalex.org/W2557443227",
+  "https://openalex.org/W2585320691",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2592733540",
+  "https://openalex.org/W2611055760",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2621222172",
+  "https://openalex.org/W2625044659",
+  "https://openalex.org/W2744038376",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2761973024",
+  "https://openalex.org/W2772665568",
+  "https://openalex.org/W2790581278",
+  "https://openalex.org/W2792925612",
+  "https://openalex.org/W2799297030",
+  "https://openalex.org/W2880971754",
+  "https://openalex.org/W2886188894",
+  "https://openalex.org/W2891146712",
+  "https://openalex.org/W2902070141",
+  "https://openalex.org/W2902119819",
+  "https://openalex.org/W2913970360",
+  "https://openalex.org/W2915789204",
+  "https://openalex.org/W2948061775",
+  "https://openalex.org/W2981670102",
+  "https://openalex.org/W2995787850",
+  "https://openalex.org/W3006318692",
+  "https://openalex.org/W3014500870",
+  "https://openalex.org/W3034837531",
+  "https://openalex.org/W3092832245",
+  "https://openalex.org/W3119765560",
+  "https://openalex.org/W3137560241",
+  "https://openalex.org/W3147596910",
+  "https://openalex.org/W3158669601",
+  "https://openalex.org/W3198378518",
+  "https://openalex.org/W3215471820"
+ ],
+ "related_works": [
+  "https://openalex.org/W7222935469",
+  "https://openalex.org/W2612054764",
+  "https://openalex.org/W4402447672",
+  "https://openalex.org/W2902041312",
+  "https://openalex.org/W7168023779",
+  "https://openalex.org/W4402596254",
+  "https://openalex.org/W4409471471",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W7124834659",
+  "https://openalex.org/W3210340569"
+ ],
+ "abstract_inverted_index": {
+  "Among": [
+   0
+  ],
+  "different": [
+   1,
+   119
+  ],
+  "perovskite": [
+   2,
+   8,
+   50
+  ],
+  "solar": [
+   3,
+   9,
+   181
+  ],
+  "cell": [
+   4,
+   10,
+   182
+  ],
+  "architectures,": [
+   5
+  ],
+  "the": [
+   6,
+   45,
+   53,
+   59,
+   72,
+   85,
+   98,
+   106,
+   112,
+   132,
+   161,
+   190,
+   194
+  ],
+  "carbon-based": [
+   7
+  ],
+  "(C-PSC)": [
+   11
+  ],
+  "is": [
+   12,
+   62,
+   157
+  ],
+  "a": [
+   13,
+   30,
+   87,
+   93,
+   128,
+   145,
+   170
+  ],
+  "promising": [
+   14
+  ],
+  "candidate": [
+   15
+  ],
+  "for": [
+   16,
+   115,
+   174,
+   193
+  ],
+  "upscaling": [
+   17,
+   29
+  ],
+  "and": [
+   18,
+   24,
+   42,
+   47,
+   111,
+   122,
+   164,
+   186
+  ],
+  "commercialization": [
+   19,
+   99
+  ],
+  "related": [
+   20
+  ],
+  "to": [
+   21,
+   39,
+   68,
+   83,
+   159
+  ],
+  "low-cost": [
+   22
+  ],
+  "components": [
+   23
+  ],
+  "simple": [
+   25
+  ],
+  "manufacturing": [
+   26,
+   73,
+   113,
+   195
+  ],
+  "methods.": [
+   27
+  ],
+  "For": [
+   28
+  ],
+  "PV": [
+   31
+  ],
+  "technology,": [
+   32,
+   103
+  ],
+  "three": [
+   33
+  ],
+  "parameters": [
+   34,
+   91,
+   163
+  ],
+  "must": [
+   35
+  ],
+  "be": [
+   36
+  ],
+  "considered,": [
+   37
+  ],
+  "corresponding": [
+   38
+  ],
+  "efficiency,": [
+   40
+  ],
+  "stability,": [
+   41
+  ],
+  "cost.": [
+   43
+  ],
+  "While": [
+   44
+  ],
+  "efficiency": [
+   46,
+   137,
+   149
+  ],
+  "lifetime": [
+   48
+  ],
+  "of": [
+   49,
+   55,
+   75,
+   90,
+   101,
+   108,
+   127,
+   144,
+   180,
+   196
+  ],
+  "technology": [
+   51
+  ],
+  "are": [
+   52
+  ],
+  "focus": [
+   54
+  ],
+  "many": [
+   56
+  ],
+  "research": [
+   57
+  ],
+  "groups,": [
+   58
+  ],
+  "cost": [
+   60,
+   74,
+   107,
+   126,
+   172
+  ],
+  "parameter": [
+   61
+  ],
+  "less": [
+   63,
+   141
+  ],
+  "studied.": [
+   64
+  ],
+  "This": [
+   65
+  ],
+  "work": [
+   66
+  ],
+  "aims": [
+   67
+  ],
+  "provide": [
+   69
+  ],
+  "information": [
+   70
+  ],
+  "on": [
+   71,
+   78,
+   189
+  ],
+  "C-PSC": [
+   76
+  ],
+  "based": [
+   77,
+   188
+  ],
+  "experimental": [
+   79
+  ],
+  "data": [
+   80
+  ],
+  "in": [
+   81
+  ],
+  "order": [
+   82
+  ],
+  "give": [
+   84
+  ],
+  "readers": [
+   86
+  ],
+  "panoramic": [
+   88
+  ],
+  "overview": [
+   89
+  ],
+  "influencing": [
+   92
+  ],
+  "fabrication": [
+   94,
+   125,
+   184
+  ],
+  "process.": [
+   95
+  ],
+  "To": [
+   96
+  ],
+  "analyze": [
+   97
+  ],
+  "viability": [
+   100
+  ],
+  "this": [
+   102,
+   156
+  ],
+  "we": [
+   104,
+   168
+  ],
+  "estimated": [
+   105
+  ],
+  "raw": [
+   109
+  ],
+  "materials": [
+   110
+  ],
+  "process": [
+   114
+  ],
+  "sub-modules": [
+   116
+  ],
+  "using": [
+   117,
+   131,
+   151
+  ],
+  "two": [
+   118
+  ],
+  "methods:": [
+   120
+  ],
+  "registration": [
+   121,
+   175
+  ],
+  "scribing.": [
+   123
+  ],
+  "The": [
+   124
+  ],
+  "sub-module": [
+   129
+  ],
+  "fabricated": [
+   130
+  ],
+  "scribing": [
+   133
+  ],
+  "method": [
+   134
+  ],
+  "with": [
+   135,
+   147
+  ],
+  "7.9%": [
+   136
+  ],
+  "was": [
+   138
+  ],
+  "approximately": [
+   139
+  ],
+  "44%": [
+   140
+  ],
+  "than": [
+   142
+  ],
+  "that": [
+   143,
+   155
+  ],
+  "device": [
+   146
+  ],
+  "6.8%": [
+   148
+  ],
+  "prepared": [
+   150
+  ],
+  "registration.": [
+   152
+  ],
+  "We": [
+   153
+  ],
+  "demonstrated": [
+   154
+  ],
+  "due": [
+   158
+  ],
+  "both": [
+   160
+  ],
+  "design": [
+   162
+  ],
+  "performance.": [
+   165
+  ],
+  "In": [
+   166
+  ],
+  "addition,": [
+   167
+  ],
+  "showed": [
+   169
+  ],
+  "51%": [
+   171
+  ],
+  "reduction": [
+   173
+  ],
+  "devices": [
+   176
+  ],
+  "by": [
+   177
+  ],
+  "appropriate": [
+   178
+  ],
+  "choice": [
+   179
+  ],
+  "components,": [
+   183
+  ],
+  "steps,": [
+   185
+  ],
+  "equipment": [
+   187
+  ],
+  "existing": [
+   191
+  ],
+  "infrastructures": [
+   192
+  ],
+  "large-scale": [
+   197
+  ],
+  "devices.": [
+   198
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4205508747",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 9
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-05T11:01:43.913822",
+ "created_date": "2022-01-25T00:00:00"
+}

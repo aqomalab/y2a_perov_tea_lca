@@ -1,0 +1,1534 @@
+{
+ "id": "https://openalex.org/W7167817903",
+ "doi": "https://doi.org/10.1016/j.jclepro.2026.148924",
+ "title": "Life cycle and economic assessment of inverted p-i-n perovskite solar cells",
+ "display_name": "Life cycle and economic assessment of inverted p-i-n perovskite solar cells",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-07-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W7167817903",
+  "doi": "https://doi.org/10.1016/j.jclepro.2026.148924"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.jclepro.2026.148924",
+  "doi": "https://doi.org/10.1016/j.jclepro.2026.148924",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.jclepro.2026.148924",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959652626014654/pdf",
+  "source": {
+   "id": "https://openalex.org/S58516903",
+   "display_name": "Journal of Cleaner Production",
+   "issn_l": "0959-6526",
+   "issn": [
+    "0959-6526",
+    "1879-1786"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "abdc-c",
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "fnege-3",
+    "jufo-2",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Journal of Cleaner Production",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7167817903"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0959652626014654/pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5049577471",
+    "display_name": "Joana Príncipe",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4261-8947",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4261-8947"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I182534213",
+     "display_name": "Universidade do Porto",
+     "ror": "https://ror.org/043pwc612",
+     "country_code": "PT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Joana Príncipe",
+   "raw_affiliation_strings": [
+    "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4261-8947",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal",
+     "institution_ids": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5076443421",
+    "display_name": "Luísa Andrade",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5750-1285",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5750-1285"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I182534213",
+     "display_name": "Universidade do Porto",
+     "ror": "https://ror.org/043pwc612",
+     "country_code": "PT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Luísa Andrade",
+   "raw_affiliation_strings": [
+    "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-5750-1285",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal",
+     "institution_ids": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5023607350",
+    "display_name": "Vera C. M. Duarte",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3404-6763",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3404-6763"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I182534213",
+     "display_name": "Universidade do Porto",
+     "ror": "https://ror.org/043pwc612",
+     "country_code": "PT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Vera C.M. Duarte",
+   "raw_affiliation_strings": [
+    "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3404-6763",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "LEPABE - Laboratory for Process Engineering, Environment, Biotechnology and Energy, ALiCE - Associate Laboratory in Chemical Engineering, Faculty of Engineering, University of Porto, Rua Dr. Roberto Frias, Porto, 4200-465, Portugal",
+     "institution_ids": [
+      "https://openalex.org/I182534213"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5066640490",
+    "display_name": "Teresa M. Mata",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8696-8925",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8696-8925"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210121509",
+     "display_name": "Institute of Mechanical Engineering and Industrial Mangement",
+     "ror": "https://ror.org/02pk7c879",
+     "country_code": "PT",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I182534213",
+      "https://openalex.org/I4210121509"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4396570570",
+     "display_name": "Laboratório Associado de Energia, Transportes e Aeronáutica",
+     "ror": "https://ror.org/052rxf585",
+     "country_code": "PT",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4396570570"
+     ]
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Teresa M. Mata",
+   "raw_affiliation_strings": [
+    "LAETA - Associated Laboratory for Energy, Transports and Aerospace, INEGI - Institute of Science and Innovation in Mechanical and Industrial Engineering, Rua Dr. Roberto Frias 400, Porto, 4200-465, Portugal"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-8696-8925",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "LAETA - Associated Laboratory for Energy, Transports and Aerospace, INEGI - Institute of Science and Innovation in Mechanical and Industrial Engineering, Rua Dr. Roberto Frias 400, Porto, 4200-465, Portugal",
+     "institution_ids": [
+      "https://openalex.org/I4210121509",
+      "https://openalex.org/I4396570570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5135473324",
+    "display_name": "António A. Martins",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25169866",
+     "display_name": "Universidade Católica Portuguesa",
+     "ror": "https://ror.org/03b9snr86",
+     "country_code": "PT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25169866"
+     ]
+    }
+   ],
+   "countries": [
+    "PT"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "António A. Martins",
+   "raw_affiliation_strings": [
+    "CBQF - Center for Biotechnology and Fine Chemistry - Associated Laboratory, School of Biotechnology, Portuguese Catholic University, Rua Diogo Botelho 1327, Porto, 4169-005, Portugal"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "CBQF - Center for Biotechnology and Fine Chemistry - Associated Laboratory, School of Biotechnology, Portuguese Catholic University, Rua Diogo Botelho 1327, Porto, 4169-005, Portugal",
+     "institution_ids": [
+      "https://openalex.org/I25169866"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5076443421",
+  "https://openalex.org/A5135473324"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I182534213",
+  "https://openalex.org/I25169866"
+ ],
+ "apc_list": {
+  "value": 4660,
+  "currency": "USD",
+  "value_usd": 4660
+ },
+ "apc_paid": {
+  "value": 4660,
+  "currency": "USD",
+  "value_usd": 4660
+ },
+ "fwci": 0.6284,
+ "has_fulltext": true,
+ "cited_by_count": 1,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.59875127,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 90,
+  "max": 95
+ },
+ "biblio": {
+  "volume": "572",
+  "issue": null,
+  "first_page": "148924",
+  "last_page": "148924"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.9653000235557556,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.9653000235557556,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10435",
+   "display_name": "Environmental Impact and Sustainability",
+   "score": 0.022199999541044235,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2305",
+    "display_name": "Environmental Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/23",
+    "display_name": "Environmental Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.0017000000225380063,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/life-cycle-assessment",
+   "display_name": "life cycle assessment",
+   "score": 0.8330000042915344
+  },
+  {
+   "id": "https://openalex.org/keywords/cradle-to-grave",
+   "display_name": "cradle-to-grave",
+   "score": 0.7639999985694885
+  },
+  {
+   "id": "https://openalex.org/keywords/energy-payback-time",
+   "display_name": "energy payback time",
+   "score": 0.9309999942779541
+  },
+  {
+   "id": "https://openalex.org/keywords/energy-return-on-investment",
+   "display_name": "energy return on investment",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 1.0
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-footprint",
+   "display_name": "carbon footprint",
+   "score": 0.9700000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-cell-degradation",
+   "display_name": "solar cell degradation",
+   "score": 0.4189999997615814
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.8379999995231628
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-irradiance",
+   "display_name": "solar irradiance",
+   "score": 0.652999997138977
+  },
+  {
+   "id": "https://openalex.org/keywords/economic-feasibility",
+   "display_name": "economic feasibility",
+   "score": 0.4779999852180481
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2778706760",
+   "wikidata": "https://www.wikidata.org/wiki/Q581950",
+   "display_name": "Life-cycle assessment",
+   "level": 3,
+   "score": 0.694599986076355
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5824999809265137
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.5144000053405762
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.4767000079154968
+  },
+  {
+   "id": "https://openalex.org/C548081761",
+   "wikidata": "https://www.wikidata.org/wiki/Q180388",
+   "display_name": "Waste management",
+   "level": 1,
+   "score": 0.39259999990463257
+  },
+  {
+   "id": "https://openalex.org/C188897",
+   "wikidata": "https://www.wikidata.org/wiki/Q5333508",
+   "display_name": "Economic impact analysis",
+   "level": 2,
+   "score": 0.37619999051094055
+  },
+  {
+   "id": "https://openalex.org/C2984588014",
+   "wikidata": "https://www.wikidata.org/wiki/Q730675",
+   "display_name": "Quantitative assessment",
+   "level": 2,
+   "score": 0.36910000443458557
+  },
+  {
+   "id": "https://openalex.org/C89702864",
+   "wikidata": "https://www.wikidata.org/wiki/Q746994",
+   "display_name": "Technology assessment",
+   "level": 2,
+   "score": 0.3528999984264374
+  },
+  {
+   "id": "https://openalex.org/C2985697011",
+   "wikidata": "https://www.wikidata.org/wiki/Q8134",
+   "display_name": "Economic analysis",
+   "level": 2,
+   "score": 0.3264000117778778
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.3089999854564667
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.3084999918937683
+  },
+  {
+   "id": "https://openalex.org/C164749845",
+   "wikidata": "https://www.wikidata.org/wiki/Q320389",
+   "display_name": "Environmental impact assessment",
+   "level": 2,
+   "score": 0.30469998717308044
+  },
+  {
+   "id": "https://openalex.org/C175605778",
+   "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+   "display_name": "Natural resource economics",
+   "level": 1,
+   "score": 0.29330000281333923
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.2816999852657318
+  },
+  {
+   "id": "https://openalex.org/C111874474",
+   "wikidata": "https://www.wikidata.org/wiki/Q6005872",
+   "display_name": "Impact assessment",
+   "level": 2,
+   "score": 0.260699987411499
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.jclepro.2026.148924",
+   "doi": "https://doi.org/10.1016/j.jclepro.2026.148924",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.jclepro.2026.148924",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959652626014654/pdf",
+   "source": {
+    "id": "https://openalex.org/S58516903",
+    "display_name": "Journal of Cleaner Production",
+    "issn_l": "0959-6526",
+    "issn": [
+     "0959-6526",
+     "1879-1786"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-c",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-3",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Cleaner Production",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:repositorio.ucp.pt:10400.14/58818",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/10400.14/58818",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402433",
+    "display_name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "research article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.jclepro.2026.148924",
+  "doi": "https://doi.org/10.1016/j.jclepro.2026.148924",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.jclepro.2026.148924",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0959652626014654/pdf",
+  "source": {
+   "id": "https://openalex.org/S58516903",
+   "display_name": "Journal of Cleaner Production",
+   "issn_l": "0959-6526",
+   "issn": [
+    "0959-6526",
+    "1879-1786"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "abdc-c",
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "fnege-3",
+    "jufo-2",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Journal of Cleaner Production",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 1.0,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  },
+  {
+   "score": 0.9786999821662903,
+   "display_name": "Climate action",
+   "id": "https://metadata.un.org/sdg/13"
+  },
+  {
+   "score": 0.7811999917030334,
+   "display_name": "Responsible consumption and production",
+   "id": "https://metadata.un.org/sdg/12"
+  },
+  {
+   "score": 0.7207000255584717,
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1933445882",
+   "display_name": "Study of flexible perovskite solar cells for street furniture",
+   "funder_award_id": "PRT/BD/152838/2021",
+   "funder_id": "https://openalex.org/F4320334779",
+   "funder_display_name": "Fundação para a Ciência e a Tecnologia"
+  },
+  {
+   "id": "https://openalex.org/G4373865524",
+   "display_name": null,
+   "funder_award_id": "UID/50016/2025",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G5088119131",
+   "display_name": null,
+   "funder_award_id": "UIDB/0 0511/2020",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G5538107981",
+   "display_name": null,
+   "funder_award_id": "UIDP/00511/2020",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G6701175450",
+   "display_name": null,
+   "funder_award_id": "LA/P/0045/2020",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G7141525266",
+   "display_name": "Células solares de perovskita invertidas: uma arquitetura disruptiva permitindo elevada eficiência, elevada estabilidade e elevado custo-benefício",
+   "funder_award_id": "PTDC/EQU-EQU/4193/2021",
+   "funder_id": "https://openalex.org/F4320334779",
+   "funder_display_name": "Fundação para a Ciência e a Tecnologia"
+  },
+  {
+   "id": "https://openalex.org/G726921692",
+   "display_name": null,
+   "funder_award_id": "UIDB/50022/2020",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G8349234911",
+   "display_name": null,
+   "funder_award_id": "2023.17945",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G8554872530",
+   "display_name": null,
+   "funder_award_id": "LA/P/0076/2020",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  },
+  {
+   "id": "https://openalex.org/G8759621481",
+   "display_name": null,
+   "funder_award_id": "PTDC/EQU-EQU/4193/2021",
+   "funder_id": "https://openalex.org/F4320323642",
+   "funder_display_name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320323642",
+   "display_name": "Ministério da Ciência, Tecnologia e Ensino Superior",
+   "ror": "https://ror.org/045b9pr88"
+  },
+  {
+   "id": "https://openalex.org/F4320330264",
+   "display_name": "MIT Portugal",
+   "ror": null
+  },
+  {
+   "id": "https://openalex.org/F4320334779",
+   "display_name": "Fundação para a Ciência e a Tecnologia",
+   "ror": "https://ror.org/00snfqn58"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W7167817903.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W7167817903.grobid-xml"
+ },
+ "referenced_works_count": 79,
+ "referenced_works": [
+  "https://openalex.org/W1900060532",
+  "https://openalex.org/W1970810735",
+  "https://openalex.org/W1988740444",
+  "https://openalex.org/W2019997048",
+  "https://openalex.org/W2041623272",
+  "https://openalex.org/W2050212459",
+  "https://openalex.org/W2063700028",
+  "https://openalex.org/W2079525618",
+  "https://openalex.org/W2101108516",
+  "https://openalex.org/W2113914369",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2136487843",
+  "https://openalex.org/W2165414026",
+  "https://openalex.org/W2192508434",
+  "https://openalex.org/W2344155271",
+  "https://openalex.org/W2347124623",
+  "https://openalex.org/W2395956896",
+  "https://openalex.org/W2564630286",
+  "https://openalex.org/W2569300935",
+  "https://openalex.org/W2589672938",
+  "https://openalex.org/W2769342209",
+  "https://openalex.org/W2770802617",
+  "https://openalex.org/W2799938534",
+  "https://openalex.org/W2800382186",
+  "https://openalex.org/W2901880928",
+  "https://openalex.org/W2916882634",
+  "https://openalex.org/W2944557861",
+  "https://openalex.org/W2951571602",
+  "https://openalex.org/W2954187871",
+  "https://openalex.org/W2972126104",
+  "https://openalex.org/W2976963437",
+  "https://openalex.org/W2996012834",
+  "https://openalex.org/W3001203329",
+  "https://openalex.org/W3011924678",
+  "https://openalex.org/W3080257004",
+  "https://openalex.org/W3096127393",
+  "https://openalex.org/W3121460525",
+  "https://openalex.org/W3130843054",
+  "https://openalex.org/W3173767691",
+  "https://openalex.org/W3195725155",
+  "https://openalex.org/W3208421079",
+  "https://openalex.org/W3210709004",
+  "https://openalex.org/W3212858318",
+  "https://openalex.org/W3215652796",
+  "https://openalex.org/W4200193546",
+  "https://openalex.org/W4200557953",
+  "https://openalex.org/W4210832903",
+  "https://openalex.org/W4220771552",
+  "https://openalex.org/W4224247759",
+  "https://openalex.org/W4226466193",
+  "https://openalex.org/W4283369601",
+  "https://openalex.org/W4292396068",
+  "https://openalex.org/W4293692317",
+  "https://openalex.org/W4294052984",
+  "https://openalex.org/W4324346283",
+  "https://openalex.org/W4381885951",
+  "https://openalex.org/W4386597883",
+  "https://openalex.org/W4389475199",
+  "https://openalex.org/W4391030342",
+  "https://openalex.org/W4392128374",
+  "https://openalex.org/W4392173443",
+  "https://openalex.org/W4396780971",
+  "https://openalex.org/W4397006331",
+  "https://openalex.org/W4402805753",
+  "https://openalex.org/W4405065160",
+  "https://openalex.org/W4405783781",
+  "https://openalex.org/W4407684839",
+  "https://openalex.org/W4408624727",
+  "https://openalex.org/W4409260332",
+  "https://openalex.org/W4410345581",
+  "https://openalex.org/W4410884643",
+  "https://openalex.org/W4411164024",
+  "https://openalex.org/W4414034456",
+  "https://openalex.org/W4414088758",
+  "https://openalex.org/W4416440186",
+  "https://openalex.org/W6960150432",
+  "https://openalex.org/W7005453007",
+  "https://openalex.org/W7147465157",
+  "https://openalex.org/W7172254070"
+ ],
+ "related_works": [
+  "https://openalex.org/W3208421079",
+  "https://openalex.org/W4408624727",
+  "https://openalex.org/W6946391690",
+  "https://openalex.org/W3130843054",
+  "https://openalex.org/W2625669580",
+  "https://openalex.org/W7213751333",
+  "https://openalex.org/W4295778224",
+  "https://openalex.org/W4413237118",
+  "https://openalex.org/W6886107716",
+  "https://openalex.org/W6966869387"
+ ],
+ "abstract_inverted_index": {
+  "Photovoltaic": [
+   0
+  ],
+  "technologies": [
+   1
+  ],
+  "hold": [
+   2
+  ],
+  "significant": [
+   3
+  ],
+  "potential": [
+   4
+  ],
+  "for": [
+   5,
+   28,
+   142,
+   209
+  ],
+  "meeting": [
+   6
+  ],
+  "the": [
+   7,
+   39,
+   51,
+   95,
+   135,
+   157,
+   163,
+   170,
+   194,
+   211,
+   243
+  ],
+  "world's": [
+   8
+  ],
+  "growing": [
+   9
+  ],
+  "energy": [
+   10,
+   73,
+   77,
+   116
+  ],
+  "demands.": [
+   11
+  ],
+  "Among": [
+   12
+  ],
+  "emerging": [
+   13,
+   56
+  ],
+  "alternatives": [
+   14
+  ],
+  "to": [
+   15,
+   37,
+   93
+  ],
+  "conventional": [
+   16
+  ],
+  "silicon-based": [
+   17
+  ],
+  "solar": [
+   18,
+   21,
+   183
+  ],
+  "cells,": [
+   19
+  ],
+  "perovskite": [
+   20
+  ],
+  "cells": [
+   22
+  ],
+  "(PSCs)": [
+   23
+  ],
+  "have": [
+   24
+  ],
+  "attracted": [
+   25
+  ],
+  "increasing": [
+   26
+  ],
+  "attention": [
+   27
+  ],
+  "their": [
+   29,
+   249
+  ],
+  "promising": [
+   30
+  ],
+  "efficiency": [
+   31
+  ],
+  "and": [
+   32,
+   69,
+   82,
+   113,
+   129,
+   159,
+   177,
+   185,
+   204,
+   214,
+   232
+  ],
+  "cost-effectiveness.": [
+   33
+  ],
+  "This": [
+   34
+  ],
+  "study": [
+   35
+  ],
+  "aims": [
+   36
+  ],
+  "evaluate": [
+   38
+  ],
+  "sustainability": [
+   40,
+   213
+  ],
+  "performance": [
+   41
+  ],
+  "of": [
+   42,
+   54,
+   85,
+   97,
+   107,
+   118,
+   126,
+   132,
+   166,
+   217,
+   222,
+   236
+  ],
+  "an": [
+   43,
+   124,
+   130
+  ],
+  "inverted": [
+   44,
+   237
+  ],
+  "PSC,": [
+   45
+  ],
+  "addressing": [
+   46
+  ],
+  "a": [
+   47,
+   104,
+   114,
+   143,
+   228
+  ],
+  "critical": [
+   48
+  ],
+  "gap": [
+   49
+  ],
+  "in": [
+   50,
+   200,
+   226
+  ],
+  "integrated": [
+   52
+  ],
+  "assessment": [
+   53,
+   62,
+   235
+  ],
+  "this": [
+   55,
+   223
+  ],
+  "technology.": [
+   57
+  ],
+  "A": [
+   58,
+   88
+  ],
+  "cradle-to-grave": [
+   59
+  ],
+  "life": [
+   60
+  ],
+  "cycle": [
+   61
+  ],
+  "(LCA)": [
+   63
+  ],
+  "was": [
+   64,
+   91
+  ],
+  "conducted,": [
+   65
+  ],
+  "combined": [
+   66
+  ],
+  "with": [
+   67
+  ],
+  "energetic": [
+   68,
+   167
+  ],
+  "economic": [
+   70,
+   215
+  ],
+  "analyses,": [
+   71
+  ],
+  "evaluating": [
+   72
+  ],
+  "payback": [
+   74
+  ],
+  "time": [
+   75
+  ],
+  "(EPBT),": [
+   76
+  ],
+  "return": [
+   78
+  ],
+  "on": [
+   79
+  ],
+  "investment": [
+   80
+  ],
+  "(EROI),": [
+   81
+  ],
+  "levelized": [
+   83
+  ],
+  "cost": [
+   84,
+   146
+  ],
+  "electricity": [
+   86
+  ],
+  "(LCOE).": [
+   87
+  ],
+  "sensitivity": [
+   89,
+   153
+  ],
+  "analysis": [
+   90,
+   154
+  ],
+  "performed": [
+   92
+  ],
+  "assess": [
+   94
+  ],
+  "influence": [
+   96
+  ],
+  "key": [
+   98,
+   244
+  ],
+  "operational": [
+   99,
+   202
+  ],
+  "parameters.": [
+   100
+  ],
+  "The": [
+   101,
+   121,
+   152,
+   219
+  ],
+  "results": [
+   102
+  ],
+  "show": [
+   103
+  ],
+  "carbon": [
+   105
+  ],
+  "footprint": [
+   106
+  ],
+  "0.20": [
+   108
+  ],
+  "kg": [
+   109
+  ],
+  "CO": [
+   110
+  ],
+  "2": [
+   111,
+   150
+  ],
+  "eq./kWh": [
+   112
+  ],
+  "cumulative": [
+   115
+  ],
+  "demand": [
+   117
+  ],
+  "4.88": [
+   119
+  ],
+  "MJ/kWh.": [
+   120
+  ],
+  "system": [
+   122
+  ],
+  "exhibits": [
+   123
+  ],
+  "EPBT": [
+   125,
+   176
+  ],
+  "0.53": [
+   127
+  ],
+  "years": [
+   128
+  ],
+  "EROI": [
+   131,
+   178
+  ],
+  "9.50,": [
+   133
+  ],
+  "while": [
+   134
+  ],
+  "LCOE": [
+   136,
+   171
+  ],
+  "is": [
+   137
+  ],
+  "estimated": [
+   138
+  ],
+  "at": [
+   139,
+   147
+  ],
+  "0.29": [
+   140
+  ],
+  "€/kWh,": [
+   141
+  ],
+  "PSC": [
+   144
+  ],
+  "production": [
+   145
+  ],
+  "0.67": [
+   148
+  ],
+  "€/cm": [
+   149
+  ],
+  ".": [
+   151
+  ],
+  "indicates": [
+   155
+  ],
+  "that": [
+   156,
+   246
+  ],
+  "PCE": [
+   158
+  ],
+  "degradation": [
+   160,
+   205
+  ],
+  "rates": [
+   161,
+   206
+  ],
+  "are": [
+   162,
+   179,
+   207
+  ],
+  "main": [
+   164,
+   220
+  ],
+  "drivers": [
+   165
+  ],
+  "performance,": [
+   168
+  ],
+  "whereas": [
+   169
+  ],
+  "remains": [
+   172
+  ],
+  "relatively": [
+   173,
+   195
+  ],
+  "stable.": [
+   174
+  ],
+  "Additionally,": [
+   175
+  ],
+  "strongly": [
+   180
+  ],
+  "influenced": [
+   181
+  ],
+  "by": [
+   182
+  ],
+  "irradiance": [
+   184
+  ],
+  "local": [
+   186
+  ],
+  "climatic": [
+   187
+  ],
+  "conditions.": [
+   188
+  ],
+  "These": [
+   189
+  ],
+  "findings": [
+   190
+  ],
+  "highlight": [
+   191
+  ],
+  "that,": [
+   192
+  ],
+  "despite": [
+   193
+  ],
+  "low": [
+   196
+  ],
+  "manufacturing": [
+   197
+  ],
+  "impacts,": [
+   198
+  ],
+  "improvements": [
+   199
+  ],
+  "PCE,": [
+   201
+  ],
+  "lifetime,": [
+   203
+  ],
+  "essential": [
+   208
+  ],
+  "enhancing": [
+   210
+  ],
+  "overall": [
+   212
+  ],
+  "viability": [
+   216
+  ],
+  "PSCs.": [
+   218
+  ],
+  "contribution": [
+   221
+  ],
+  "work": [
+   224
+  ],
+  "lies": [
+   225
+  ],
+  "providing": [
+   227
+  ],
+  "multidimensional": [
+   229
+  ],
+  "(environmental,": [
+   230
+  ],
+  "energetic,": [
+   231
+  ],
+  "economic)": [
+   233
+  ],
+  "baseline": [
+   234
+  ],
+  "PSCs,": [
+   238
+  ],
+  "offering": [
+   239
+  ],
+  "novel": [
+   240
+  ],
+  "insights": [
+   241
+  ],
+  "into": [
+   242
+  ],
+  "parameters": [
+   245
+  ],
+  "will": [
+   247
+  ],
+  "determine": [
+   248
+  ],
+  "future": [
+   250
+  ],
+  "commercial": [
+   251
+  ],
+  "competitiveness.": [
+   252
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7167817903",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2026-07-10T00:00:00"
+}

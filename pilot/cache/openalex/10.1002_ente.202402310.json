@@ -1,0 +1,1314 @@
+{
+ "id": "https://openalex.org/W4408762774",
+ "doi": "https://doi.org/10.1002/ente.202402310",
+ "title": "Moisture‐Resistant Thermoplastic Polyurethane Encapsulation for Flexible Perovskite Solar Cells",
+ "display_name": "Moisture‐Resistant Thermoplastic Polyurethane Encapsulation for Flexible Perovskite Solar Cells",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-03-21",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4408762774",
+  "doi": "https://doi.org/10.1002/ente.202402310"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/ente.202402310",
+  "doi": "https://doi.org/10.1002/ente.202402310",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1002/ente.202402310",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S2765059294",
+   "display_name": "Energy Technology",
+   "issn_l": "2194-4288",
+   "issn": [
+    "2194-4288",
+    "2194-4296"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-d",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-2"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Energy Technology",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4408762774"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": false,
+  "oa_status": "closed",
+  "oa_url": null,
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5114119917",
+    "display_name": "Yuqing Yue",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I113940042",
+     "display_name": "Shanghai University",
+     "ror": "https://ror.org/006teas31",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I113940042"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210135349",
+     "display_name": "Shanghai Institute of Optics and Fine Mechanics",
+     "ror": "https://ror.org/03g897070",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuqing Yue",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+    "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Yang Zhang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I16609230",
+     "display_name": "Hunan University",
+     "ror": "https://ror.org/05htk5m33",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I16609230"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210135349",
+     "display_name": "Shanghai Institute of Optics and Fine Mechanics",
+     "ror": "https://ror.org/03g897070",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yang Zhang",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+    "School of Materials Science and Engineering Hunan University  Changsha 410082 China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering Hunan University  Changsha 410082 China",
+     "institution_ids": [
+      "https://openalex.org/I16609230"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5071951636",
+    "display_name": "Yifan Zheng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8439-2245",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8439-2245"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210135349",
+     "display_name": "Shanghai Institute of Optics and Fine Mechanics",
+     "ror": "https://ror.org/03g897070",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Yifan Zheng",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-8439-2245",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008300440",
+    "display_name": "Yuchuan Shao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7155-456X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7155-456X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210135349",
+     "display_name": "Shanghai Institute of Optics and Fine Mechanics",
+     "ror": "https://ror.org/03g897070",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuchuan Shao",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Materials for High‐Power Laser Shanghai Institute of Optics and Fine Mechanics Chinese Academy of Sciences  Shanghai 201800 China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210135349"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Bin Wei",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I113940042",
+     "display_name": "Shanghai University",
+     "ror": "https://ror.org/006teas31",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Bin Wei",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Advanced Display and System Applications Ministry of Education  Shanghai China",
+    "School of Mechatronic Engineering and Automation Shanghai University  Shanghai 200072 P. R. China",
+    "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Advanced Display and System Applications Ministry of Education  Shanghai China",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "School of Mechatronic Engineering and Automation Shanghai University  Shanghai 200072 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5008977864",
+    "display_name": "Wei Min Shi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5427-5216",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5427-5216"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I113940042",
+     "display_name": "Shanghai University",
+     "ror": "https://ror.org/006teas31",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Wei Shi",
+   "raw_affiliation_strings": [
+    "Key Laboratory of Advanced Display and System Applications Ministry of Education  Shanghai China",
+    "School of Mechatronic Engineering and Automation Shanghai University  Shanghai 200072 P. R. China",
+    "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Key Laboratory of Advanced Display and System Applications Ministry of Education  Shanghai China",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "School of Mechatronic Engineering and Automation Shanghai University  Shanghai 200072 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Microelectronics Shanghai University  Shanghai 200444 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I113940042"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5008977864",
+  "https://openalex.org/A5071951636"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I113940042",
+  "https://openalex.org/I19820366",
+  "https://openalex.org/I4210135349"
+ ],
+ "apc_list": {
+  "value": 4050,
+  "currency": "USD",
+  "value_usd": 4050
+ },
+ "apc_paid": null,
+ "fwci": 2.1508,
+ "has_fulltext": false,
+ "cited_by_count": 13,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.87363902,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 96,
+  "max": 97
+ },
+ "biblio": {
+  "volume": "13",
+  "issue": "10",
+  "first_page": "2402310",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9984999895095825,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9984999895095825,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/flexible-perovskite-solar-cells",
+   "display_name": "flexible perovskite solar cells",
+   "score": 0.972000002861023
+  },
+  {
+   "id": "https://openalex.org/keywords/thermoplastic-polyurethane",
+   "display_name": "thermoplastic polyurethane",
+   "score": 0.9470000267028809
+  },
+  {
+   "id": "https://openalex.org/keywords/encapsulation",
+   "display_name": "encapsulation",
+   "score": 0.8539999723434448
+  },
+  {
+   "id": "https://openalex.org/keywords/moisture-resistance",
+   "display_name": "moisture resistance",
+   "score": 0.9359999895095825
+  },
+  {
+   "id": "https://openalex.org/keywords/device-stability",
+   "display_name": "device stability",
+   "score": 0.7549999952316284
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency-retention",
+   "display_name": "power conversion efficiency retention",
+   "score": 0.722000002861023
+  },
+  {
+   "id": "https://openalex.org/keywords/commercialization",
+   "display_name": "commercialization",
+   "score": 0.4830000102519989
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C81147070",
+   "wikidata": "https://www.wikidata.org/wiki/Q1172449",
+   "display_name": "Encapsulation (networking)",
+   "level": 2,
+   "score": 0.8184916973114014
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7318249344825745
+  },
+  {
+   "id": "https://openalex.org/C176864760",
+   "wikidata": "https://www.wikidata.org/wiki/Q217651",
+   "display_name": "Moisture",
+   "level": 2,
+   "score": 0.6938213109970093
+  },
+  {
+   "id": "https://openalex.org/C2777069470",
+   "wikidata": "https://www.wikidata.org/wiki/Q7783228",
+   "display_name": "Thermoplastic polyurethane",
+   "level": 3,
+   "score": 0.6548048257827759
+  },
+  {
+   "id": "https://openalex.org/C2779578285",
+   "wikidata": "https://www.wikidata.org/wiki/Q146322",
+   "display_name": "Polyurethane",
+   "level": 2,
+   "score": 0.6517210006713867
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.5256779789924622
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.4741615355014801
+  },
+  {
+   "id": "https://openalex.org/C2781247691",
+   "wikidata": "https://www.wikidata.org/wiki/Q380677",
+   "display_name": "Thermoplastic",
+   "level": 2,
+   "score": 0.46665382385253906
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.06171172857284546
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.053064703941345215
+  },
+  {
+   "id": "https://openalex.org/C38052585",
+   "wikidata": "https://www.wikidata.org/wiki/Q252266",
+   "display_name": "Elastomer",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C31258907",
+   "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+   "display_name": "Computer network",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1002/ente.202402310",
+   "doi": "https://doi.org/10.1002/ente.202402310",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/ente.202402310",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2765059294",
+    "display_name": "Energy Technology",
+    "issn_l": "2194-4288",
+    "issn": [
+     "2194-4288",
+     "2194-4296"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Energy Technology",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": null,
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.4943999946117401,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  },
+  {
+   "score": 0.4399999976158142,
+   "id": "https://metadata.un.org/sdg/13",
+   "display_name": "Climate action"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1997595006",
+   "display_name": null,
+   "funder_award_id": "5210130388",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G400059890",
+   "display_name": null,
+   "funder_award_id": "62104234",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G5692668498",
+   "display_name": null,
+   "funder_award_id": "52103279",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8461834781",
+   "display_name": null,
+   "funder_award_id": "62304127",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  }
+ ],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 38,
+ "referenced_works": [
+  "https://openalex.org/W4329784",
+  "https://openalex.org/W1801274152",
+  "https://openalex.org/W2062880605",
+  "https://openalex.org/W2169328609",
+  "https://openalex.org/W2190169384",
+  "https://openalex.org/W2197620748",
+  "https://openalex.org/W2529985710",
+  "https://openalex.org/W2734466138",
+  "https://openalex.org/W2765164742",
+  "https://openalex.org/W2791546769",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2807916864",
+  "https://openalex.org/W2883005615",
+  "https://openalex.org/W2906057310",
+  "https://openalex.org/W2938214169",
+  "https://openalex.org/W2945421852",
+  "https://openalex.org/W2947358302",
+  "https://openalex.org/W2954968898",
+  "https://openalex.org/W2958700153",
+  "https://openalex.org/W3007966543",
+  "https://openalex.org/W3045685804",
+  "https://openalex.org/W3092817874",
+  "https://openalex.org/W3178619423",
+  "https://openalex.org/W3209526646",
+  "https://openalex.org/W4226056177",
+  "https://openalex.org/W4313563563",
+  "https://openalex.org/W4378715749",
+  "https://openalex.org/W4380869646",
+  "https://openalex.org/W4383710709",
+  "https://openalex.org/W4383823309",
+  "https://openalex.org/W4386306201",
+  "https://openalex.org/W4386769676",
+  "https://openalex.org/W4388448679",
+  "https://openalex.org/W4390986386",
+  "https://openalex.org/W4393022130",
+  "https://openalex.org/W4399129613",
+  "https://openalex.org/W4402202469",
+  "https://openalex.org/W4408011979"
+ ],
+ "related_works": [
+  "https://openalex.org/W4407902017",
+  "https://openalex.org/W4313494433",
+  "https://openalex.org/W4388448679",
+  "https://openalex.org/W4396508355",
+  "https://openalex.org/W3108386665",
+  "https://openalex.org/W2779192001",
+  "https://openalex.org/W7161239009",
+  "https://openalex.org/W2212480046",
+  "https://openalex.org/W2970177788",
+  "https://openalex.org/W4286500327"
+ ],
+ "abstract_inverted_index": {
+  "With": [
+   0
+  ],
+  "increasing": [
+   1
+  ],
+  "global": [
+   2
+  ],
+  "energy": [
+   3,
+   13
+  ],
+  "demand": [
+   4
+  ],
+  "and": [
+   5,
+   10,
+   37,
+   48,
+   74,
+   96,
+   128,
+   154,
+   159
+  ],
+  "environmental": [
+   6
+  ],
+  "challenges,": [
+   7
+  ],
+  "advancing": [
+   8
+  ],
+  "efficient": [
+   9
+  ],
+  "stable": [
+   11
+  ],
+  "renewable": [
+   12
+  ],
+  "technologies": [
+   14
+  ],
+  "is": [
+   15,
+   80,
+   87,
+   112,
+   174
+  ],
+  "critical.": [
+   16
+  ],
+  "Flexible": [
+   17
+  ],
+  "perovskite": [
+   18,
+   44,
+   91,
+   126
+  ],
+  "solar": [
+   19,
+   92
+  ],
+  "cells": [
+   20,
+   93
+  ],
+  "(FPSCs)": [
+   21
+  ],
+  "have": [
+   22
+  ],
+  "emerged": [
+   23
+  ],
+  "as": [
+   24
+  ],
+  "a": [
+   25,
+   57,
+   181
+  ],
+  "prominent": [
+   26
+  ],
+  "research": [
+   27
+  ],
+  "focus": [
+   28
+  ],
+  "due": [
+   29
+  ],
+  "to": [
+   30,
+   46,
+   70,
+   192
+  ],
+  "their": [
+   31,
+   51,
+   145
+  ],
+  "exceptional": [
+   32
+  ],
+  "power": [
+   33
+  ],
+  "conversion": [
+   34
+  ],
+  "efficiency": [
+   35,
+   165
+  ],
+  "(PCE)": [
+   36
+  ],
+  "cost": [
+   38
+  ],
+  "effectiveness.": [
+   39
+  ],
+  "However,": [
+   40
+  ],
+  "the": [
+   41,
+   72,
+   83,
+   90,
+   123,
+   130,
+   133,
+   163,
+   177,
+   193
+  ],
+  "susceptibility": [
+   42
+  ],
+  "of": [
+   43,
+   76,
+   125,
+   132,
+   144,
+   162,
+   169,
+   186,
+   195
+  ],
+  "materials": [
+   45
+  ],
+  "moisture": [
+   47,
+   68
+  ],
+  "oxygen": [
+   49
+  ],
+  "hinders": [
+   50
+  ],
+  "commercial": [
+   52
+  ],
+  "viability.": [
+   53
+  ],
+  "This": [
+   54
+  ],
+  "study": [
+   55
+  ],
+  "proposes": [
+   56
+  ],
+  "novel": [
+   58
+  ],
+  "encapsulation": [
+   59,
+   85,
+   98,
+   116,
+   179
+  ],
+  "technique": [
+   60
+  ],
+  "using": [
+   61
+  ],
+  "transparent": [
+   62
+  ],
+  "thermoplastic": [
+   63
+  ],
+  "polyurethane": [
+   64
+  ],
+  "(TPU)": [
+   65
+  ],
+  "with": [
+   66,
+   89
+  ],
+  "low": [
+   67
+  ],
+  "permeability": [
+   69
+  ],
+  "enhance": [
+   71
+  ],
+  "stability": [
+   73,
+   131
+  ],
+  "durability": [
+   75
+  ],
+  "FPSC.": [
+   77
+  ],
+  "First,": [
+   78
+  ],
+  "it": [
+   79,
+   111,
+   173
+  ],
+  "demonstrated": [
+   81,
+   175
+  ],
+  "that": [
+   82,
+   114,
+   139,
+   176
+  ],
+  "TPU": [
+   84,
+   115,
+   178
+  ],
+  "process": [
+   86
+  ],
+  "compatible": [
+   88
+  ],
+  "(PSC)": [
+   94
+  ],
+  "module": [
+   95
+  ],
+  "lossless": [
+   97
+  ],
+  "can": [
+   99,
+   117
+  ],
+  "be": [
+   100
+  ],
+  "achieved": [
+   101
+  ],
+  "without": [
+   102
+  ],
+  "degradation": [
+   103
+  ],
+  "in": [
+   104,
+   184
+  ],
+  "efficiency.": [
+   105
+  ],
+  "Second,": [
+   106
+  ],
+  "through": [
+   107
+  ],
+  "micromorphological": [
+   108
+  ],
+  "characterization": [
+   109
+  ],
+  "analysis,": [
+   110
+  ],
+  "confirmed": [
+   113
+  ],
+  "effectively": [
+   118
+  ],
+  "prevent": [
+   119
+  ],
+  "water–oxygen": [
+   120
+  ],
+  "ingress,": [
+   121
+  ],
+  "retard": [
+   122
+  ],
+  "decomposition": [
+   124
+  ],
+  "materials,": [
+   127
+  ],
+  "improve": [
+   129
+  ],
+  "film.": [
+   134
+  ],
+  "The": [
+   135
+  ],
+  "experimental": [
+   136
+  ],
+  "results": [
+   137
+  ],
+  "demonstrate": [
+   138
+  ],
+  "TPU‐encapsulated": [
+   140
+  ],
+  "PSCs": [
+   141
+  ],
+  "retain": [
+   142
+  ],
+  "95%": [
+   143
+  ],
+  "original": [
+   146,
+   164
+  ],
+  "PCE": [
+   147
+  ],
+  "after": [
+   148,
+   166
+  ],
+  "1000": [
+   149
+  ],
+  "h": [
+   150,
+   168
+  ],
+  "at": [
+   151
+  ],
+  "25": [
+   152
+  ],
+  "°C": [
+   153
+  ],
+  "50%": [
+   155
+  ],
+  "relative": [
+   156
+  ],
+  "humidity": [
+   157
+  ],
+  "(RH)": [
+   158
+  ],
+  "sustain": [
+   160
+  ],
+  "80%": [
+   161
+  ],
+  "200": [
+   167
+  ],
+  "underwater": [
+   170
+  ],
+  "immersion.": [
+   171
+  ],
+  "Finally,": [
+   172
+  ],
+  "has": [
+   180
+  ],
+  "significant": [
+   182
+  ],
+  "advantage": [
+   183
+  ],
+  "terms": [
+   185
+  ],
+  "manufacture": [
+   187
+  ],
+  "cost,": [
+   188
+  ],
+  "which": [
+   189
+  ],
+  "positively": [
+   190
+  ],
+  "contributes": [
+   191
+  ],
+  "commercialization": [
+   194
+  ],
+  "PSC.": [
+   196
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408762774",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2025-03-24T00:00:00"
+}

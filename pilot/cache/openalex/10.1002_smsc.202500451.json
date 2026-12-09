@@ -1,0 +1,1958 @@
+{
+ "id": "https://openalex.org/W7124834659",
+ "doi": "https://doi.org/10.1002/smsc.202500451",
+ "title": "Economical Perovskite Solar Cell Enabled by Triple Cost‐Reduction Strategies",
+ "display_name": "Economical Perovskite Solar Cell Enabled by Triple Cost‐Reduction Strategies",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-01-01",
+ "publication_date_precision": "month",
+ "ids": {
+  "openalex": "https://openalex.org/W7124834659",
+  "doi": "https://doi.org/10.1002/smsc.202500451",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/41613255",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12850025"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/smsc.202500451",
+  "doi": "https://doi.org/10.1002/smsc.202500451",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/smsc.202500451",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210233464",
+   "display_name": "Small Science",
+   "issn_l": "2688-4046",
+   "issn": [
+    "2688-4046"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "russia-white-list-4"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Small Science",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7124834659"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://doi.org/10.1002/smsc.202500451",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5092725228",
+    "display_name": "Kanokwan Choodam",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-2672-4005",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-2672-4005"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kanokwan Choodam",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5106279470",
+    "display_name": "Nattawut kamjam",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nattawut Kamjam",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5123315884",
+    "display_name": "Noppawit Sukpan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Noppawit Sukpan",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009283498",
+    "display_name": "Chaowaphat Seriwattanachai",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2511-0340",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2511-0340"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chaowaphat Seriwattanachai",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5092414605",
+    "display_name": "Anuchytt Inna",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Anuchytt Inna",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5035126595",
+    "display_name": "Ko Ko Shin Thant",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9262-4475",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9262-4475"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "KoKo Shin Thant",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5039664412",
+    "display_name": "Ladda Srathongsian",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7676-868X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7676-868X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ladda Srathongsian",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5021542251",
+    "display_name": "Ratchadaporn Supruangnet",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1903-9696",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1903-9696"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210090246",
+     "display_name": "Synchrotron Light Research Institute",
+     "ror": "https://ror.org/00ckxt310",
+     "country_code": "TH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210090246"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ratchadaporn Supruangnet",
+   "raw_affiliation_strings": [
+    "Synchrotron Light Research Institute  111 University Avenue Nakhon Ratchasima 30000 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Synchrotron Light Research Institute  111 University Avenue Nakhon Ratchasima 30000 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I4210090246"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5046066167",
+    "display_name": "Hideki Nakajima",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9167-1288",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9167-1288"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210090246",
+     "display_name": "Synchrotron Light Research Institute",
+     "ror": "https://ror.org/00ckxt310",
+     "country_code": "TH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210090246"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hideki Nakajima",
+   "raw_affiliation_strings": [
+    "Synchrotron Light Research Institute  111 University Avenue Nakhon Ratchasima 30000 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Synchrotron Light Research Institute  111 University Avenue Nakhon Ratchasima 30000 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I4210090246"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5053854063",
+    "display_name": "Anusit Kaewprajak",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7843-1930",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7843-1930"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1332092204",
+     "display_name": "National Science and Technology Development Agency",
+     "ror": "https://ror.org/04vy95b61",
+     "country_code": "TH",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1332092204"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210107674",
+     "display_name": "National Nanotechnology Center",
+     "ror": "https://ror.org/01neh8064",
+     "country_code": "TH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1332092204",
+      "https://openalex.org/I4210107674"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Anusit Kaewprajak",
+   "raw_affiliation_strings": [
+    "National Nanotechnology Center National Science and Technology Development Agency  114 Thailand Science Park, Phahonyothin Road Khlong Luang Pathum Thani 12120 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "National Nanotechnology Center National Science and Technology Development Agency  114 Thailand Science Park, Phahonyothin Road Khlong Luang Pathum Thani 12120 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I1332092204",
+      "https://openalex.org/I4210107674"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5064334254",
+    "display_name": "Pisist Kumnorkaew",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2305-088X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2305-088X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1332092204",
+     "display_name": "National Science and Technology Development Agency",
+     "ror": "https://ror.org/04vy95b61",
+     "country_code": "TH",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1332092204"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210107674",
+     "display_name": "National Nanotechnology Center",
+     "ror": "https://ror.org/01neh8064",
+     "country_code": "TH",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1332092204",
+      "https://openalex.org/I4210107674"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pisist Kumnorkaew",
+   "raw_affiliation_strings": [
+    "National Nanotechnology Center National Science and Technology Development Agency  114 Thailand Science Park, Phahonyothin Road Khlong Luang Pathum Thani 12120 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "National Nanotechnology Center National Science and Technology Development Agency  114 Thailand Science Park, Phahonyothin Road Khlong Luang Pathum Thani 12120 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I1332092204",
+      "https://openalex.org/I4210107674"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5068774878",
+    "display_name": "Duangmanee Wongratanaphisan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8186-0560",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8186-0560"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I48076826",
+     "display_name": "Chiang Mai University",
+     "ror": "https://ror.org/05m2fqn25",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I48076826"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Duangmanee Wongratanaphisan",
+   "raw_affiliation_strings": [
+    "Department of Physics and Materials Science Faculty of Science Chiang Mai University  Chiang Mai 50200 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Materials Science Faculty of Science Chiang Mai University  Chiang Mai 50200 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I48076826"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5072801570",
+    "display_name": "Pipat Ruankham",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6672-4648",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6672-4648"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I48076826",
+     "display_name": "Chiang Mai University",
+     "ror": "https://ror.org/05m2fqn25",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I48076826"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pipat Ruankham",
+   "raw_affiliation_strings": [
+    "Department of Physics and Materials Science Faculty of Science Chiang Mai University  Chiang Mai 50200 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Materials Science Faculty of Science Chiang Mai University  Chiang Mai 50200 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I48076826"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5018623278",
+    "display_name": "Pasit Pakawatpanurut",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7657-4161",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7657-4161"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pasit Pakawatpanurut",
+   "raw_affiliation_strings": [
+    "Department of Chemistry, Faculty of Science Mahidol University  Bangkok 10400 Thailand"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Chemistry, Faculty of Science Mahidol University  Bangkok 10400 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5058472380",
+    "display_name": "Pongsakorn Kanjanaboos",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4854-1733",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4854-1733"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I25399158",
+     "display_name": "Mahidol University",
+     "ror": "https://ror.org/01znkr924",
+     "country_code": "TH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ],
+   "countries": [
+    "TH"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Pongsakorn Kanjanaboos",
+   "raw_affiliation_strings": [
+    "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+    "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4854-1733",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Cooling and Energy‐saving Materials Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Innovation Faculty of Science Mahidol University  Nakhon Pathom 73170 Thailand",
+     "institution_ids": [
+      "https://openalex.org/I25399158"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 5,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5058472380"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I25399158"
+ ],
+ "apc_list": {
+  "value": 6350,
+  "currency": "USD",
+  "value_usd": 6350
+ },
+ "apc_paid": {
+  "value": 6350,
+  "currency": "USD",
+  "value_usd": 6350
+ },
+ "fwci": 3.8926,
+ "has_fulltext": true,
+ "cited_by_count": 4,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.92439316,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "6",
+  "issue": "1",
+  "first_page": "e202500451",
+  "last_page": "e202500451"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9980000257492065,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 1.0
+  },
+  {
+   "id": "https://openalex.org/keywords/indoor-photovoltaics",
+   "display_name": "indoor photovoltaics",
+   "score": 0.8479999899864197
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-reduction",
+   "display_name": "cost reduction",
+   "score": 0.8130000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/defect-passivation",
+   "display_name": "defect passivation",
+   "score": 0.8130000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/spray-coating",
+   "display_name": "spray coating",
+   "score": 0.8029999732971191
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-electrodes",
+   "display_name": "carbon electrodes",
+   "score": 0.9229999780654907
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9269999861717224
+  },
+  {
+   "id": "https://openalex.org/keywords/internet-of-things-power-supply",
+   "display_name": "Internet of Things power supply",
+   "score": 0.7139999866485596
+  },
+  {
+   "id": "https://openalex.org/keywords/indoor-lighting",
+   "display_name": "indoor lighting",
+   "score": 0.5149999856948853
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7996000051498413
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6692000031471252
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.6128000020980835
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.5877000093460083
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.4977000057697296
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.46070000529289246
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.4115000069141388
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.4059000015258789
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3779999911785126
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.35530000925064087
+  },
+  {
+   "id": "https://openalex.org/C64297162",
+   "wikidata": "https://www.wikidata.org/wiki/Q1987070",
+   "display_name": "Deposition (geology)",
+   "level": 3,
+   "score": 0.34360000491142273
+  },
+  {
+   "id": "https://openalex.org/C555008776",
+   "wikidata": "https://www.wikidata.org/wiki/Q267298",
+   "display_name": "Battery (electricity)",
+   "level": 3,
+   "score": 0.34130001068115234
+  },
+  {
+   "id": "https://openalex.org/C2778357024",
+   "wikidata": "https://www.wikidata.org/wiki/Q15229906",
+   "display_name": "Solution process",
+   "level": 2,
+   "score": 0.33820000290870667
+  },
+  {
+   "id": "https://openalex.org/C17525397",
+   "wikidata": "https://www.wikidata.org/wiki/Q176140",
+   "display_name": "Electrode",
+   "level": 2,
+   "score": 0.32600000500679016
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.32359999418258667
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.31349998712539673
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.29829999804496765
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.29190000891685486
+  },
+  {
+   "id": "https://openalex.org/C2780991303",
+   "wikidata": "https://www.wikidata.org/wiki/Q7187707",
+   "display_name": "Photoactive layer",
+   "level": 4,
+   "score": 0.2851000130176544
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.2727000117301941
+  },
+  {
+   "id": "https://openalex.org/C158960510",
+   "wikidata": "https://www.wikidata.org/wiki/Q180600",
+   "display_name": "Relative humidity",
+   "level": 2,
+   "score": 0.26969999074935913
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.25679999589920044
+  }
+ ],
+ "mesh": [],
+ "locations_count": 4,
+ "locations": [
+  {
+   "id": "doi:10.1002/smsc.202500451",
+   "doi": "https://doi.org/10.1002/smsc.202500451",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/smsc.202500451",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210233464",
+    "display_name": "Small Science",
+    "issn_l": "2688-4046",
+    "issn": [
+     "2688-4046"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-20",
+     "russia-white-list-4"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Small Science",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:12850025",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12850025/",
+   "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12850025/pdf/",
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Small Sci",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:41613255",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41613255",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Small science",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:3ceb16a7d903463b873ed47f63b26bc2",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/3ceb16a7d903463b873ed47f63b26bc2",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Small Science, Vol 6, Iss 1, Pp n/a-n/a (2026)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/smsc.202500451",
+  "doi": "https://doi.org/10.1002/smsc.202500451",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/smsc.202500451",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210233464",
+   "display_name": "Small Science",
+   "issn_l": "2688-4046",
+   "issn": [
+    "2688-4046"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "russia-white-list-4"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Small Science",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "score": 0.8970999717712402,
+   "id": "https://metadata.un.org/sdg/9",
+   "display_name": "Industry, innovation and infrastructure"
+  },
+  {
+   "score": 0.4399999976158142,
+   "id": "https://metadata.un.org/sdg/13",
+   "display_name": "Climate action"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5727650489",
+   "display_name": null,
+   "funder_award_id": "N42A680232",
+   "funder_id": "https://openalex.org/F4320322817",
+   "funder_display_name": "National Research Council of Thailand"
+  },
+  {
+   "id": "https://openalex.org/G8183962570",
+   "display_name": null,
+   "funder_award_id": "JSM-7610FPlus",
+   "funder_id": "https://openalex.org/F4320335210",
+   "funder_display_name": "Faculty of Science, Mahidol University"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320322401",
+   "display_name": "Mahidol University",
+   "ror": "https://ror.org/01znkr924"
+  },
+  {
+   "id": "https://openalex.org/F4320322817",
+   "display_name": "National Research Council of Thailand",
+   "ror": "https://ror.org/018wfhg78"
+  },
+  {
+   "id": "https://openalex.org/F4320335210",
+   "display_name": "Faculty of Science, Mahidol University",
+   "ror": "https://ror.org/01znkr924"
+  },
+  {
+   "id": "https://openalex.org/F4320336192",
+   "display_name": "Center of Excellence for Innovation in Chemistry",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W7124834659.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W7124834659.grobid-xml"
+ },
+ "referenced_works_count": 90,
+ "referenced_works": [
+  "https://openalex.org/W1982346731",
+  "https://openalex.org/W2006736200",
+  "https://openalex.org/W2397919288",
+  "https://openalex.org/W2478666656",
+  "https://openalex.org/W2489689175",
+  "https://openalex.org/W2519266090",
+  "https://openalex.org/W2529359635",
+  "https://openalex.org/W2549976854",
+  "https://openalex.org/W2564952559",
+  "https://openalex.org/W2613831236",
+  "https://openalex.org/W2733462420",
+  "https://openalex.org/W2738699358",
+  "https://openalex.org/W2750060605",
+  "https://openalex.org/W2764308793",
+  "https://openalex.org/W2774550213",
+  "https://openalex.org/W2783212788",
+  "https://openalex.org/W2787536052",
+  "https://openalex.org/W2795711651",
+  "https://openalex.org/W2803753748",
+  "https://openalex.org/W2806627754",
+  "https://openalex.org/W2810716737",
+  "https://openalex.org/W2888124329",
+  "https://openalex.org/W2945663398",
+  "https://openalex.org/W2955953428",
+  "https://openalex.org/W2981435081",
+  "https://openalex.org/W2997902256",
+  "https://openalex.org/W3002058265",
+  "https://openalex.org/W3010609070",
+  "https://openalex.org/W3014054965",
+  "https://openalex.org/W3014698795",
+  "https://openalex.org/W3016719418",
+  "https://openalex.org/W3016877771",
+  "https://openalex.org/W3023957677",
+  "https://openalex.org/W3028376158",
+  "https://openalex.org/W3033211360",
+  "https://openalex.org/W3041717223",
+  "https://openalex.org/W3080491460",
+  "https://openalex.org/W3083438519",
+  "https://openalex.org/W3085818653",
+  "https://openalex.org/W3087463297",
+  "https://openalex.org/W3089066281",
+  "https://openalex.org/W3096980574",
+  "https://openalex.org/W3123663092",
+  "https://openalex.org/W3132965489",
+  "https://openalex.org/W3138516066",
+  "https://openalex.org/W3186043279",
+  "https://openalex.org/W3203681900",
+  "https://openalex.org/W4200430219",
+  "https://openalex.org/W4200467877",
+  "https://openalex.org/W4200605096",
+  "https://openalex.org/W4213060386",
+  "https://openalex.org/W4213455842",
+  "https://openalex.org/W4223935526",
+  "https://openalex.org/W4225134134",
+  "https://openalex.org/W4235579249",
+  "https://openalex.org/W4239574994",
+  "https://openalex.org/W4283731630",
+  "https://openalex.org/W4288033852",
+  "https://openalex.org/W4292813680",
+  "https://openalex.org/W4295309152",
+  "https://openalex.org/W4296041722",
+  "https://openalex.org/W4296628142",
+  "https://openalex.org/W4306178567",
+  "https://openalex.org/W4308454161",
+  "https://openalex.org/W4309382152",
+  "https://openalex.org/W4310718299",
+  "https://openalex.org/W4312192968",
+  "https://openalex.org/W4322709973",
+  "https://openalex.org/W4380875590",
+  "https://openalex.org/W4382369700",
+  "https://openalex.org/W4382937345",
+  "https://openalex.org/W4385161666",
+  "https://openalex.org/W4385759182",
+  "https://openalex.org/W4387238320",
+  "https://openalex.org/W4390511624",
+  "https://openalex.org/W4392078250",
+  "https://openalex.org/W4392545156",
+  "https://openalex.org/W4392589673",
+  "https://openalex.org/W4400748201",
+  "https://openalex.org/W4400899350",
+  "https://openalex.org/W4402404585",
+  "https://openalex.org/W4402944006",
+  "https://openalex.org/W4403836320",
+  "https://openalex.org/W4403885652",
+  "https://openalex.org/W4404214200",
+  "https://openalex.org/W4405083512",
+  "https://openalex.org/W4406420349",
+  "https://openalex.org/W4413466279",
+  "https://openalex.org/W4414040636",
+  "https://openalex.org/W4414079178"
+ ],
+ "related_works": [
+  "https://openalex.org/W7148246513",
+  "https://openalex.org/W4392704429",
+  "https://openalex.org/W2974648389",
+  "https://openalex.org/W7172254930",
+  "https://openalex.org/W3006504926",
+  "https://openalex.org/W3196856737",
+  "https://openalex.org/W3195094370",
+  "https://openalex.org/W3113086924",
+  "https://openalex.org/W2534444542"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "solar": [
+   1
+  ],
+  "cells": [
+   2
+  ],
+  "(PSCs)": [
+   3
+  ],
+  "are": [
+   4,
+   26,
+   168
+  ],
+  "emerging": [
+   5
+  ],
+  "as": [
+   6,
+   36,
+   109
+  ],
+  "a": [
+   7,
+   176
+  ],
+  "promising": [
+   8
+  ],
+  "technology": [
+   9
+  ],
+  "for": [
+   10,
+   39,
+   66,
+   140,
+   174
+  ],
+  "indoor": [
+   11,
+   40,
+   141
+  ],
+  "photovoltaics": [
+   12
+  ],
+  "due": [
+   13
+  ],
+  "to": [
+   14,
+   28,
+   54,
+   170
+  ],
+  "their": [
+   15
+  ],
+  "high": [
+   16
+  ],
+  "efficiency": [
+   17
+  ],
+  "and": [
+   18,
+   31,
+   59,
+   77,
+   119,
+   133
+  ],
+  "cost-effective": [
+   19
+  ],
+  "manufacturing.": [
+   20
+  ],
+  "In": [
+   21
+  ],
+  "this": [
+   22
+  ],
+  "article,": [
+   23
+  ],
+  "three": [
+   24
+  ],
+  "strategies": [
+   25
+  ],
+  "explored": [
+   27
+  ],
+  "reduce": [
+   29
+  ],
+  "costs": [
+   30
+  ],
+  "enable": [
+   32
+  ],
+  "perovskite": [
+   33,
+   48,
+   67
+  ],
+  "materials": [
+   34
+  ],
+  "(PSK)": [
+   35
+  ],
+  "power": [
+   37,
+   171
+  ],
+  "sources": [
+   38
+  ],
+  "internet": [
+   41
+  ],
+  "of": [
+   42,
+   107,
+   138,
+   144,
+   160
+  ],
+  "things": [
+   43
+  ],
+  "(IoTs):": [
+   44
+  ],
+  "1)": [
+   45
+  ],
+  "using": [
+   46
+  ],
+  "dual": [
+   47,
+   86
+  ],
+  "absorber": [
+   49,
+   58,
+   87
+  ],
+  "layer": [
+   50,
+   88
+  ],
+  "(PSK1/polyethylene": [
+   51
+  ],
+  "glycol": [
+   52
+  ],
+  "(PEG)/PSK2)": [
+   53
+  ],
+  "replace": [
+   55
+  ],
+  "both": [
+   56
+  ],
+  "the": [
+   57,
+   93,
+   105,
+   127,
+   134,
+   157
+  ],
+  "hole": [
+   60
+  ],
+  "transport": [
+   61,
+   118
+  ],
+  "layers,": [
+   62
+  ],
+  "2)": [
+   63
+  ],
+  "utilizing": [
+   64
+  ],
+  "spray-coating": [
+   65,
+   94
+  ],
+  "deposition": [
+   68
+  ],
+  "under": [
+   69,
+   178
+  ],
+  "ambient": [
+   70
+  ],
+  "conditions": [
+   71,
+   182
+  ],
+  "with": [
+   72,
+   82,
+   155
+  ],
+  "45%-65%": [
+   73
+  ],
+  "relative": [
+   74
+  ],
+  "humidity": [
+   75
+  ],
+  "(RH),": [
+   76
+  ],
+  "3)": [
+   78
+  ],
+  "replacing": [
+   79
+  ],
+  "metal": [
+   80
+  ],
+  "electrodes": [
+   81
+  ],
+  "carbon": [
+   83,
+   152
+  ],
+  "electrodes.": [
+   84
+  ],
+  "The": [
+   85,
+   121
+  ],
+  "improves": [
+   89
+  ],
+  "charge": [
+   90,
+   117
+  ],
+  "transport,": [
+   91
+  ],
+  "while": [
+   92
+  ],
+  "process": [
+   95
+  ],
+  "minimizes": [
+   96
+  ],
+  "solution": [
+   97
+  ],
+  "waste,": [
+   98
+  ],
+  "making": [
+   99
+  ],
+  "large-scale": [
+   100
+  ],
+  "production": [
+   101
+  ],
+  "more": [
+   102
+  ],
+  "feasible.": [
+   103
+  ],
+  "Additionally,": [
+   104
+  ],
+  "use": [
+   106
+  ],
+  "PEG": [
+   108
+  ],
+  "an": [
+   110
+  ],
+  "interlayer": [
+   111
+  ],
+  "effectively": [
+   112
+  ],
+  "enhances": [
+   113
+  ],
+  "defect": [
+   114
+  ],
+  "passivation,": [
+   115
+  ],
+  "improving": [
+   116
+  ],
+  "stability.": [
+   120
+  ],
+  "proposed": [
+   122
+  ],
+  "carbon-based": [
+   123
+  ],
+  "device": [
+   124
+  ],
+  "architecture": [
+   125
+  ],
+  "offers": [
+   126
+  ],
+  "lowest": [
+   128
+  ],
+  "material": [
+   129
+  ],
+  "cost": [
+   130,
+   137
+  ],
+  "($11.98": [
+   131
+  ],
+  "m-2)": [
+   132
+  ],
+  "modified": [
+   135
+  ],
+  "levelized": [
+   136
+  ],
+  "electricity": [
+   139
+  ],
+  "light": [
+   142
+  ],
+  "(m-LCOE-i)": [
+   143
+  ],
+  "1.54": [
+   145
+  ],
+  "¢": [
+   146
+  ],
+  "Wh-1,": [
+   147
+  ],
+  "outperforming": [
+   148
+  ],
+  "traditional": [
+   149
+  ],
+  "Spiro-OMeTAD/Au": [
+   150
+  ],
+  "or": [
+   151
+  ],
+  "designs": [
+   153
+  ],
+  "along": [
+   154
+  ],
+  "enhancing": [
+   156
+  ],
+  "commercial": [
+   158
+  ],
+  "viability": [
+   159
+  ],
+  "PSCs.": [
+   161
+  ],
+  "To": [
+   162
+  ],
+  "demonstrate": [
+   163
+  ],
+  "its": [
+   164
+  ],
+  "practicality,": [
+   165
+  ],
+  "connected": [
+   166
+  ],
+  "PSCs": [
+   167
+  ],
+  "utilized": [
+   169
+  ],
+  "IoT": [
+   172
+  ],
+  "devices": [
+   173
+  ],
+  "over": [
+   175
+  ],
+  "month": [
+   177
+  ],
+  "typical": [
+   179
+  ],
+  "laboratory": [
+   180
+  ],
+  "lighting": [
+   181
+  ],
+  "(300-400": [
+   183
+  ],
+  "lux)": [
+   184
+  ],
+  "at": [
+   185
+  ],
+  "40%-65%": [
+   186
+  ],
+  "RH.": [
+   187
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7124834659",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2026-01-20T00:00:00"
+}
