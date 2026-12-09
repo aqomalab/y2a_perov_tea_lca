@@ -1,0 +1,13 @@
+{
+ "study_id": "raju2025a",
+ "record_id": "R0029",
+ "decision": "exclude",
+ "reason_code": "E3",
+ "quote": "For a tandem design with 25 % ef ciency, the minimum sustainable price is $0.428/W DC, and it drops to $0.357/W DC at 30% ef ciency and $0.306/W DC at 35% ef ciency [414,417–419]",
+ "page": 34,
+ "note": "Review article; its 'techno-economic outlook' (section 5.4, p. 34) only repeats cost numbers from cited studies (LCOE 4.52-6.11 c$/kWh, $0.7/Wp from ref. 416, minimum sustainable prices $0.428-0.306/W DC, TCO glass $6.92/m2 and encapsulation $1.38/m2 from ref. 414), each with a reference; no own cost model. E4 does not fit because nothing is computed. No E5 overlap: it cites McCalmont et al. (ref. 425) but does not reuse its cost data.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "other"
+}

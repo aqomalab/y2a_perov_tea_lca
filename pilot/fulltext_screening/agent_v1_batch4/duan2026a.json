@@ -1,0 +1,13 @@
+{
+ "study_id": "duan2026a",
+ "record_id": "R0457",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "All routes are economically viable, with treatment costs of €3.4–5.4 per module and recovered material values of €7.5–8.5 per module.",
+ "page": 1,
+ "note": "IPVF TEA and LCA of end-of-life recycling routes for perovskite-silicon tandem modules: the only own costs are recycling treatment costs (EUR per module, Fig. 3-4) and recovered material values (Table 2), not a cost of making the cell or module. The manufacturing cost of tandems is only cited from refs 8-9 (Hull 2023, Cordell 2025). Not E5: no overlap with the martin2023a or Castillo IPVF cost data.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "factory",
+ "device": "perovskite-silicon tandem"
+}

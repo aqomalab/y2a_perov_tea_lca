@@ -1,0 +1,13 @@
+{
+ "study_id": "okia2026a",
+ "record_id": "R0248",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "is a transparent, user-defined operating-cost proxy rather than a validated plant-level cost model.",
+ "page": 7,
+ "note": "Lab-scale rolling lamination and Bayesian optimisation; the 'manufacturing cost' is a unitless weighted proxy (weights from actuator and heater power in W), not a monetary cost per m2 or per W. This accepted manuscript has no supplementary information; the main text points to the SI only for a sensitivity of process conditions to the weights (Table S10), not for any money cost result.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

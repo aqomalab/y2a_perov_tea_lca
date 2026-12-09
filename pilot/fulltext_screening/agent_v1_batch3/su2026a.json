@@ -1,0 +1,13 @@
+{
+ "study_id": "su2026a",
+ "record_id": "R0287",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Air processing is essential for reducing the manufacturing cost and process complexity of perovskite solar cells",
+ "page": 1,
+ "note": "Lab device paper (0.04 cm2 FAPbI3 cells spin-coated in humid air, PCE 21.01 %); cost is only mentioned in words as a motivation, and no cost number, cost model or cost table appears anywhere in the text. Supplementary information is not in the file, but the main text never refers to a cost analysis in it.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

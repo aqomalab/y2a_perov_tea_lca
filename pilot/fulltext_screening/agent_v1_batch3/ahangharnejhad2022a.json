@@ -1,0 +1,29 @@
+{
+ "study_id": "ahangharnejhad2022a",
+ "record_id": "R0013",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Manufacturing steps and costs were used to determine the minimum sustainable price (MSP) of each PV technology.",
+ "page": 2,
+ "note": "LCOE is the main aim, but the authors build their own bottom-up manufacturing cost and MSP (500 MW per year, US) for single-junction perovskite and perovskite/CIGS 2T and 4T tandems; device is 'other' because the tandems are perovskite/CIGS. The single-junction perovskite cost follows Song 2017 (ref. 46, same group), so it may overlap that paper's data (E5 if both are included); step costs are in ESI Tables S2-S5, which are not in the file.",
+ "cost_evidence": [
+  {
+   "quote": "The total manufacturing costs were $50.91 per m2 and $34.02 per m2 for the SJ CIGS and PK devices, and $56.05 per m2 and $67.36 per m2 for the 2T and 4T tandems, respectively.",
+   "page": 2,
+   "what": "total manufacturing cost, USD per m2: SJ perovskite 34.02, 2T perovskite/CIGS 56.05, 4T perovskite/CIGS 67.36 (SJ CIGS 50.91 for comparison)"
+  },
+  {
+   "quote": "Dollar-per- watt values were determined to be $0.204 per W, $0.137 per W, $0.170 per W, and $0.200 per W, respectively.",
+   "page": 3,
+   "what": "manufacturing cost per W, USD per W, in the order SJ CIGS, SJ perovskite, 2T tandem, 4T tandem (at iSQ-limited efficiencies)"
+  },
+  {
+   "quote": "Our results show, MSPs of 44.3, 75.8, 79.6 and 94.6 $ per m2 for PK, CIGS, and 2T and 4T tandems, respectively.",
+   "page": 3,
+   "what": "minimum sustainable price, USD per m2, at 500 MW per year: perovskite 44.3, CIGS 75.8, 2T 79.6, 4T 94.6"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "other"
+}

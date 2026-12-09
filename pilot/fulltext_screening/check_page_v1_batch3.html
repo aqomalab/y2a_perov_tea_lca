@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full-text check v1_batch3</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+select { font:inherit; padding:6px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+#fix { display:none; margin:8px 0; gap:10px; flex-wrap:wrap; align-items:center; }
+#fix.show { display:flex; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Full-text check &middot; prompt v1_batch3</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <button id="btn-criteria">Criteria 标准</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>Include 纳入（INC）</h2>
+<p>论文<b>自己算出</b>了钙钛矿电池或组件的<b>制造成本数字</b>，带单位（例如 $/m2、$/W），可以是成本模型、材料和工艺成本、
+最低可持续价格等。单结或含钙钛矿的叠层都算。</p>
+<h2>Exclude 排除</h2>
+<ul>
+<li><b>E1</b> 不是钙钛矿光伏</li>
+<li><b>E2</b> 是钙钛矿光伏，但没有自己算的制造成本数字（只说 low cost、只有 LCA、器件或材料研究）</li>
+<li><b>E3</b> 综述，只汇总别人的成本</li>
+<li><b>E4</b> 只有 LCOE、系统或项目成本，组件成本引用别人的</li>
+<li><b>E5</b> 和另一篇是同一套成本数据（保留更完整的那篇）</li>
+<li><b>E8</b> 不是论文</li>
+</ul>
+<p class="warn">我们算的是<b>出厂成本</b>，不是 LCOE。LCOE 论文只有自己建了组件成本模型才纳入。<br>
+UNC（待定）= agent 判断不了，由你决定。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <p><a id="pdf" target="_blank">打开 PDF（第 1 页）</a></p>
+    <div class="box"><b>Agent 的判断</b><span id="decision"></span></div>
+    <div class="box"><b>理由和引用</b><span id="why"></span></div>
+    <div class="box"><b>成本证据（点页码打开 PDF 那一页）</b><span id="evidence"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>Agent 的判断对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="choices">
+      <button class="y" data-v="correct">Y &middot; 对 correct</button>
+      <button class="n" data-v="wrong">N &middot; 错 wrong</button>
+    </div>
+    <div id="fix">正确的应该是：
+      <select id="final">
+        <option value="">选择</option>
+        <option>INC</option><option>E1</option><option>E2</option><option>E3</option>
+        <option>E4</option><option>E5</option><option>E8</option>
+      </select>
+    </div>
+    <textarea id="note" placeholder="Why (optional) 理由（可不填；判错时请写）"></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>N</kbd> wrong &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move.
+  Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"study_id": "ahangharnejhad2022a", "record_id": "R0013", "decision": "include", "reason_code": "INC", "quote": "Manufacturing steps and costs were used to determine the minimum sustainable price (MSP) of each PV technology.", "page": "2", "note": "LCOE is the main aim, but the authors build their own bottom-up manufacturing cost and MSP (500 MW per year, US) for single-junction perovskite and perovskite/CIGS 2T and 4T tandems; device is 'other' because the tandems are perovskite/CIGS. The single-junction perovskite cost follows Song 2017 (ref. 46, same group), so it may overlap that paper's data (E5 if both are included); step costs are in ESI Tables S2-S5, which are not in the file.", "cost_basis": "per m2", "scale": "factory", "device": "other", "gate_notes": "", "doi": "10.1039/d2se00029f", "short_title": "Ahangharnejhad et al. 2022: Impact of lifetime on the levelized cost of electricity from perovskite single junction and tandem solar cells", "pdf": "../fulltext/R0013.pdf", "cost_evidence": [{"quote": "The total manufacturing costs were $50.91 per m2 and $34.02 per m2 for the SJ CIGS and PK devices, and $56.05 per m2 and $67.36 per m2 for the 2T and 4T tandems, respectively.", "page": 2, "what": "total manufacturing cost, USD per m2: SJ perovskite 34.02, 2T perovskite/CIGS 56.05, 4T perovskite/CIGS 67.36 (SJ CIGS 50.91 for comparison)"}, {"quote": "Dollar-per- watt values were determined to be $0.204 per W, $0.137 per W, $0.170 per W, and $0.200 per W, respectively.", "page": 3, "what": "manufacturing cost per W, USD per W, in the order SJ CIGS, SJ perovskite, 2T tandem, 4T tandem (at iSQ-limited efficiencies)"}, {"quote": "Our results show, MSPs of 44.3, 75.8, 79.6 and 94.6 $ per m2 for PK, CIGS, and 2T and 4T tandems, respectively.", "page": 3, "what": "minimum sustainable price, USD per m2, at 500 MW per year: perovskite 44.3, CIGS 75.8, 2T 79.6, 4T 94.6"}]}, {"study_id": "chen2021a", "record_id": "R0018", "decision": "include", "reason_code": "INC", "quote": "the calculated total material cost for perovskite solar module based on structure in Fig. 2a was ~$24.8 /m2", "page": "6", "note": "Mainly a recycling paper, but Table 1 builds its own materials-only cost for a p-i-n perovskite module (glass, layers, encapsulant, back glass), with no labour, utilities or depreciation. Several layer prices are supplier catalogue prices (Sigma-Aldrich and others), so the scale is unclear; the recycling costs (4.24 and 1.35 USD per m2) are not manufacturing costs.", "cost_basis": "per m2", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1038/s41467-021-26121-1", "short_title": "Chen et al. 2021: Recycling lead and transparent conductors from perovskite solar modules", "pdf": "../fulltext/R0018.pdf", "cost_evidence": [{"quote": "the calculated total material cost for perovskite solar module based on structure in Fig. 2a was ~$24.8 /m2", "page": 6, "what": "total material cost of the perovskite module, USD per m2"}, {"quote": "Total materials 24.8", "page": 8, "what": "Table 1 row: total module materials cost, USD per m2 (column header Cost($/m2))"}]}, {"study_id": "martin2023a", "record_id": "R0436", "decision": "include", "reason_code": "INC", "quote": "We combine a bottom-up module cost assessment based on perovskite process ows developed at IPVF", "page": "3", "note": "Main aim is LCOE, but the authors build their own cost of ownership (COO) for a new perovskite/Si/perovskite triple-junction module in a 1 GW factory (Table 1, Fig. 6-7). Caveats: the perovskite-stack COO is built on an earlier IPVF tandem cost study (ref. 18, Castillo 2021), the tandem and SHJ costs in Table 1 are taken from ref. 18 and ITRPV, the step-by-step breakdown is only in figures, and the Table 1 text is scrambled, so the student should confirm in the PDF that 29.9 belongs to the triple-junction column. If only ref. 18 cost data count, E4 could apply.", "cost_basis": "per W", "scale": "factory", "device": "other", "gate_notes": "", "doi": "10.1051/epjpv/2023025", "short_title": "Martin et al. 2023: Architecture of symmetrical bifacial perovskite/Si/perovskite PV modules and LCOE comparison in bifacial applications", "pdf": "../fulltext/R0436.pdf", "cost_evidence": [{"quote": "Cost (€cent/Wp) 27.4 26.9 SHJ Tandem perovskite/SHJ Triple juncon perovskite/SHJ/perovskite 29.9", "page": 7, "what": "module cost (COO), euro cent per Wp on front-side efficiency, Table 1: 29.9 for the triple-junction module (own); 27.4 SHJ and 26.9 tandem are taken from refs 16 and 18"}]}, {"study_id": "mccalmont2023a", "record_id": "R0032", "decision": "exclude", "reason_code": "E2", "quote": "The system boundary is the end-of-life phase to assess the cost of the recovery of materials in the PSCs.", "page": "3", "note": "Life cycle cost of recycling only (10.70 USD per m2 module for the cheapest route); no cost of making a cell or module. The text looks like a manuscript or preprint, but it is a full paper, so E8 does not apply.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1557/s43580-023-00542-0", "short_title": "McCalmont et al. 2023: Life cycle cost assessment of material recovery from perovskite solar cells", "pdf": "../fulltext/R0032.pdf", "cost_evidence": []}, {"study_id": "okia2026a", "record_id": "R0248", "decision": "exclude", "reason_code": "E2", "quote": "is a transparent, user-defined operating-cost proxy rather than a validated plant-level cost model.", "page": "7", "note": "Lab-scale rolling lamination and Bayesian optimisation; the 'manufacturing cost' is a unitless weighted proxy (weights from actuator and heater power in W), not a monetary cost per m2 or per W. This accepted manuscript has no supplementary information; the main text points to the SI only for a sensitivity of process conditions to the weights (Table S10), not for any money cost result.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1038/s44334-026-00121-9", "short_title": "Okia et al. 2026: Towards scalable manufacturing of laminated Perovskite solar cells through automated rolling and Bayesian optimization", "pdf": "../fulltext/R0248.pdf", "cost_evidence": []}, {"study_id": "raju2025a", "record_id": "R0029", "decision": "exclude", "reason_code": "E3", "quote": "For a tandem design with 25 % ef ciency, the minimum sustainable price is $0.428/W DC, and it drops to $0.357/W DC at 30% ef ciency and $0.306/W DC at 35% ef ciency [414,417–419]", "page": "34", "note": "Review article; its 'techno-economic outlook' (section 5.4, p. 34) only repeats cost numbers from cited studies (LCOE 4.52-6.11 c$/kWh, $0.7/Wp from ref. 416, minimum sustainable prices $0.428-0.306/W DC, TCO glass $6.92/m2 and encapsulation $1.38/m2 from ref. 414), each with a reference; no own cost model. E4 does not fit because nothing is computed. No E5 overlap: it cites McCalmont et al. (ref. 425) but does not reuse its cost data.", "cost_basis": "none", "scale": "not stated", "device": "other", "gate_notes": "", "doi": "10.1016/j.apmate.2025.100275", "short_title": "Raju et al. 2025: Advancements in perovskites for solar cell commercialization: A review", "pdf": "../fulltext/R0029.pdf", "cost_evidence": []}, {"study_id": "su2026a", "record_id": "R0287", "decision": "exclude", "reason_code": "E2", "quote": "Air processing is essential for reducing the manufacturing cost and process complexity of perovskite solar cells", "page": "1", "note": "Lab device paper (0.04 cm2 FAPbI3 cells spin-coated in humid air, PCE 21.01 %); cost is only mentioned in words as a motivation, and no cost number, cost model or cost table appears anywhere in the text. Supplementary information is not in the file, but the main text never refers to a cost analysis in it.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.solener.2026.115240", "short_title": "Su et al. 2026: Propionic acid-regulated one-step perovskite deposition for FAPbI3 solar cells under humid air", "pdf": "../fulltext/R0287.pdf", "cost_evidence": []}, {"study_id": "yue2025a", "record_id": "R0161", "decision": "include", "reason_code": "INC", "quote": "the MSP of the TPU-encapsulated module decreases from 1.618 $ W 2 (for conventional encapsulation) to 1.60 $ W 2", "page": "8", "note": "Mainly a device paper on TPU encapsulation, but section 2.5 computes its own minimum sustainable price (MSP) for the module (MC = materials, utilities, labour, maintenance, depreciation; OH and WACC taken from Li 2018). Borderline: the unit prints as '$ W 2' (probably USD per W), the Mi values are called encapsulation raw materials yet are about 30 USD per m2, and the inputs are only in SI Tables S1-S2, which are not in the file; the student should check the SI.", "cost_basis": "per W", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1002/ente.202402310", "short_title": "Yue et al. 2025: Moisture‐Resistant Thermoplastic Polyurethane Encapsulation for Flexible Perovskite Solar Cells", "pdf": "../fulltext/R0161.pdf", "cost_evidence": [{"quote": "the MSP of the TPU-encapsulated module decreases from 1.618 $ W 2 (for conventional encapsulation) to 1.60 $ W 2", "page": 8, "what": "minimum sustainable price of the module, USD per W (unit printed as '$ W 2'), conventional encapsulation 1.618 and TPU encapsulation 1.60"}, {"quote": "the Mi of TPU is 30.392 $ m 2, com- pared with the Mi of traditional encapsulation of 31.932 $ m 2", "page": 8, "what": "raw material cost Mi, USD per m2 (unit printed as '$ m 2'), TPU 30.392 and conventional 31.932; the text says encapsulation raw materials only"}]}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const VERSION = "v1_batch3", KEY = "fulltext-check-" + VERSION;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function pg(r, p) { return `<a target="_blank" href="${esc(r.pdf)}#page=${p}">PDF 第 ${p} 页</a>`; }
+function done() { return ITEMS.filter(r => (answers[r.study_id] || {}).verdict).length; }
+function show() {
+  const r = ITEMS[i], a = answers[r.study_id] || {};
+  $("meta").textContent = `Paper ${i + 1} of ${ITEMS.length} · ${r.study_id} · ${r.record_id} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("pdf").href = r.pdf + "#page=1";
+  $("decision").innerHTML = `${esc(r.decision)} · <b style="display:inline">${esc(r.reason_code)}</b> · 基准 ${esc(r.cost_basis)} · 规模 ${esc(r.scale)} · 器件 ${esc(r.device)}`;
+  $("why").innerHTML = `${esc(r.note)}<br>引用（${pg(r, r.page)}）：<span class="q">${esc(r.quote)}</span>`;
+  $("evidence").innerHTML = r.cost_evidence.length ? r.cost_evidence.map((e, n) =>
+    `${n + 1}. ${esc(e.what)}（${pg(r, e.page)}）<br><span class="q">${esc(e.quote)}</span>`).join("<br>") : "无（不是纳入）";
+  $("gates").innerHTML = r.gate_notes ? `<span class="fail">没通过：${esc(r.gate_notes)}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll(".choices button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", a.verdict === "wrong");
+  $("final").value = a.final_code || "";
+  $("note").value = a.note || "";
+  $("count").textContent = `${done()}/${ITEMS.length}`;
+  $("bar").style.width = (100 * done() / ITEMS.length) + "%";
+}
+function setField(k, v) { const id = ITEMS[i].study_id; answers[id] = { ...(answers[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+document.querySelectorAll(".choices button").forEach(b => b.onclick = () => { setField("verdict", b.dataset.v); show(); });
+$("final").onchange = e => setField("final_code", e.target.value);
+$("note").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < ITEMS.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === "y") { setField("verdict", "correct"); show(); } else if (k === "n") { setField("verdict", "wrong"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = ITEMS.length - done();
+  if (missing && !confirm(`${missing} are not checked yet. Export anyway?`)) return;
+  const bad = ITEMS.filter(r => (answers[r.study_id] || {}).verdict === "wrong" && !(answers[r.study_id] || {}).final_code);
+  if (bad.length && !confirm(`${bad.map(r => r.study_id).join(", ")}: marked wrong without the right code. Export anyway?`)) return;
+  const lines = ["study_id,record_id,agent_code,verdict,final_code,note,checked_at"];
+  ITEMS.forEach(r => { const a = answers[r.study_id] || {};
+    const final = a.verdict === "correct" ? r.reason_code : (a.final_code || "");
+    lines.push([r.study_id, r.record_id, r.reason_code, a.verdict || "", final, a.note || "", a.at || ""].map(cell).join(",")); });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `fulltext_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

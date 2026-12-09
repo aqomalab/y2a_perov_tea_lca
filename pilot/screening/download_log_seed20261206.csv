@@ -28,3 +28,28 @@ order,record_id,doi,type,status,reason,date
 37,R0377,10.66816/tp6712117,report,obtained,,2026-12-09
 38,R0106,10.2172/2280684,report,obtained,,2026-12-09
 39,R0065,10.1016/j.solener.2024.112602,article,obtained,,2026-12-09
+40,R0008,10.1002/solr.202400540,article,E6,"Solar RRL 2024: no XMU subscription through WebVPN (redirects to abstract), no open copy found; same as orders 17 and 29",2026-12-09
+41,R0436,10.1051/epjpv/2023025,article,obtained,,2026-12-09
+42,R0018,10.1038/s41467-021-26121-1,article,obtained,,2026-12-09
+43,R0287,10.1016/j.solener.2026.115240,article,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
+44,R0248,10.1038/s44334-026-00121-9,article,obtained,,2026-12-09
+45,R0290,10.1002/solr.202100809,article,read_online_only,"Wiley marks it Free to Read but 'Downloading and printing are disabled'; not downloaded; the student decides (read online, or E6)",2026-12-09
+46,R0372,10.25911/5f2158a03d1ec,dissertation,skipped_dissertation,deviation 2026-12-08 (README),2026-12-09
+47,R0418,10.1149/ma2024-02191749mtgabs,conference-abstract,abstract_only,"ECS meeting abstract; E8 proposed, the student decides",2026-12-09
+48,R0161,10.1002/ente.202402310,article,obtained,,2026-12-09
+49,R0013,10.1039/d2se00029f,article,obtained,,2026-12-09
+50,R0032,10.1557/s43580-023-00542-0,article,obtained,,2026-12-09
+51,R0040,,dissertation,skipped_dissertation,deviation 2026-12-08 (README),2026-12-09
+52,R0029,10.1016/j.apmate.2025.100275,review,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
+53,R0507,,dissertation,skipped_dissertation,deviation 2026-12-08 (README),2026-12-09
+54,R0103,10.1016/j.jclepro.2024.143017,article,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
+55,R0140,10.29363/nanoge.iperop.2026.016,conference-paper,abstract_only,"nanoGe conference contribution (abstract page), as R0412; E8 proposed, the student decides",2026-12-09
+56,R0350,10.1016/j.jclepro.2021.126117,article,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
+57,R0095,10.5281/zenodo.23367536,software,not_a_paper,"Zenodo code and data record, not a paper; E8 proposed, the student decides",2026-12-09
+58,R0457,10.1016/j.solmat.2026.114519,article,obtained,,2026-12-09
+59,R0217,10.1016/b978-0-323-88522-5.00011-9,book-chapter,E6,ScienceDirect: 'Xiamen University does not subscribe to this content'; no open copy found,2026-12-09
+60,R0224,10.2172/1766656,report,obtained,,2026-12-09
+61,R0383,10.1002/aenm.201600738,article,obtained,,2026-12-09
+62,R0231,10.1002/solr.202100984,article,obtained,,2026-12-09
+63,R0205,10.1016/j.jclepro.2026.148924,article,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
+64,R0011,10.1039/d3se00828b,article,obtained,,2026-12-09

@@ -1,0 +1,13 @@
+{
+ "study_id": "hsu2021a",
+ "record_id": "R0224",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "the cost of making solar modules will be less than half the cost per watt of existing solar panel manufacturing methods",
+ "page": 4,
+ "note": "DOE final technical report on photonic curing of flexible perovskite cells (process and device work). A cost analysis is listed as a milestone (MP-B, EOP-B, p. 7), but the report gives no cost numbers; cost appears only in words and as a forecast from Energy Materials Corporation. If the separate cost analysis sent to DOE can be found, the student may want to check it.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

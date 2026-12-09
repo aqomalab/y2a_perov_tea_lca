@@ -1,0 +1,24 @@
+{
+ "study_id": "yue2025a",
+ "record_id": "R0161",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "the MSP of the TPU-encapsulated module decreases from 1.618 $ W 2 (for conventional encapsulation) to 1.60 $ W 2",
+ "page": 8,
+ "note": "Mainly a device paper on TPU encapsulation, but section 2.5 computes its own minimum sustainable price (MSP) for the module (MC = materials, utilities, labour, maintenance, depreciation; OH and WACC taken from Li 2018). Borderline: the unit prints as '$ W 2' (probably USD per W), the Mi values are called encapsulation raw materials yet are about 30 USD per m2, and the inputs are only in SI Tables S1-S2, which are not in the file; the student should check the SI.",
+ "cost_evidence": [
+  {
+   "quote": "the MSP of the TPU-encapsulated module decreases from 1.618 $ W 2 (for conventional encapsulation) to 1.60 $ W 2",
+   "page": 8,
+   "what": "minimum sustainable price of the module, USD per W (unit printed as '$ W 2'), conventional encapsulation 1.618 and TPU encapsulation 1.60"
+  },
+  {
+   "quote": "the Mi of TPU is 30.392 $ m 2, com- pared with the Mi of traditional encapsulation of 31.932 $ m 2",
+   "page": 8,
+   "what": "raw material cost Mi, USD per m2 (unit printed as '$ m 2'), TPU 30.392 and conventional 31.932; the text says encapsulation raw materials only"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "not stated",
+ "device": "single junction"
+}

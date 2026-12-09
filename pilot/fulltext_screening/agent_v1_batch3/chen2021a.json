@@ -1,0 +1,24 @@
+{
+ "study_id": "chen2021a",
+ "record_id": "R0018",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "the calculated total material cost for perovskite solar module based on structure in Fig. 2a was ~$24.8 /m2",
+ "page": 6,
+ "note": "Mainly a recycling paper, but Table 1 builds its own materials-only cost for a p-i-n perovskite module (glass, layers, encapsulant, back glass), with no labour, utilities or depreciation. Several layer prices are supplier catalogue prices (Sigma-Aldrich and others), so the scale is unclear; the recycling costs (4.24 and 1.35 USD per m2) are not manufacturing costs.",
+ "cost_evidence": [
+  {
+   "quote": "the calculated total material cost for perovskite solar module based on structure in Fig. 2a was ~$24.8 /m2",
+   "page": 6,
+   "what": "total material cost of the perovskite module, USD per m2"
+  },
+  {
+   "quote": "Total materials 24.8",
+   "page": 8,
+   "what": "Table 1 row: total module materials cost, USD per m2 (column header Cost($/m2))"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "not stated",
+ "device": "single junction"
+}

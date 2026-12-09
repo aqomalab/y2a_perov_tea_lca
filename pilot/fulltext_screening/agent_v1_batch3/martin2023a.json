@@ -1,0 +1,19 @@
+{
+ "study_id": "martin2023a",
+ "record_id": "R0436",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "We combine a bottom-up module cost assessment based on perovskite process ows developed at IPVF",
+ "page": 3,
+ "note": "Main aim is LCOE, but the authors build their own cost of ownership (COO) for a new perovskite/Si/perovskite triple-junction module in a 1 GW factory (Table 1, Fig. 6-7). Caveats: the perovskite-stack COO is built on an earlier IPVF tandem cost study (ref. 18, Castillo 2021), the tandem and SHJ costs in Table 1 are taken from ref. 18 and ITRPV, the step-by-step breakdown is only in figures, and the Table 1 text is scrambled, so the student should confirm in the PDF that 29.9 belongs to the triple-junction column. If only ref. 18 cost data count, E4 could apply.",
+ "cost_evidence": [
+  {
+   "quote": "Cost (€cent/Wp) 27.4 26.9 SHJ Tandem perovskite/SHJ Triple juncon perovskite/SHJ/perovskite 29.9",
+   "page": 7,
+   "what": "module cost (COO), euro cent per Wp on front-side efficiency, Table 1: 29.9 for the triple-junction module (own); 27.4 SHJ and 26.9 tandem are taken from refs 16 and 18"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "other"
+}

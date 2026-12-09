@@ -1,0 +1,13 @@
+{
+ "study_id": "zhou2021a",
+ "record_id": "R0231",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "the costs of a single junction silicon module and our estimated cost for the tandem modules incorporating MeO5PECz, our best performing HTM",
+ "page": 9,
+ "note": "Mainly a new hole-transport material; the text gives its own HTM synthesis cost (7.83 and 10.33 USD per g, Tables S4-S5 in the SI) and says the authors estimated a perovskite-silicon tandem module cost with this HTM, but the module cost numbers appear only in SI Fig. S19 and Fig. 4d, and the estimate swaps one material in the Chang et al. 2021 model (ref. 39). Missing: the SI with the module cost number and unit. If the module cost is judged to be Chang's cost with one input changed, E4 could apply; if no module cost number exists, E2.",
+ "cost_evidence": [],
+ "cost_basis": "other",
+ "scale": "not stated",
+ "device": "perovskite-silicon tandem"
+}

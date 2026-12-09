@@ -1,0 +1,24 @@
+{
+ "study_id": "principe2026a",
+ "record_id": "R0205",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The initial investment cost includes material and energy costs. Material costs were estimated based on 2024 retail prices and the required material quantities for producing a single PSC at lab-scale.",
+ "page": 9,
+ "note": "Own lab-scale production cost (materials at 2024 retail prices plus electricity at 0.10 EUR/kWh) of one inverted p-i-n cell (glass/FTO/PTAA/.../PCBM/BCP/Ag), used for an LCOE of 0.29 EUR/kWh; no equipment, labour, encapsulation or wiring (p. 15); method on p. 9, basis is per cm2 of active area. Same group and same inverted device as Principe et al. 2025 (cradle-to-gate LCA, described here on p. 3 without cost data); that paper is not in pilot/papers.csv, so no E5.",
+ "cost_evidence": [
+  {
+   "quote": "The total material and energy costs for producing the inverted PSC with the studied structure were determined to be 0.66 €/cm2 and 0.01 €/cm2 , respectively, resulting in a total production cost of 0.67 €/cm2",
+   "page": 14,
+   "what": "lab-scale production cost of the inverted PSC, EUR (2024) per cm2 of active area: materials 0.66, energy 0.01, total 0.67"
+  },
+  {
+   "quote": "Retail prices in 2024 and quantity of materials required to produce an inverted PSC with 1 cm2 of active area.",
+   "page": 15,
+   "what": "Table 9 caption: material inventory with retail prices (EUR per pack) and amounts per 1 cm2 cell, the inputs of the 0.66 EUR/cm2 material cost"
+  }
+ ],
+ "cost_basis": "per cell",
+ "scale": "lab",
+ "device": "single junction"
+}

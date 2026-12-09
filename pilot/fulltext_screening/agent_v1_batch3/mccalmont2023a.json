@@ -1,0 +1,13 @@
+{
+ "study_id": "mccalmont2023a",
+ "record_id": "R0032",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "The system boundary is the end-of-life phase to assess the cost of the recovery of materials in the PSCs.",
+ "page": 3,
+ "note": "Life cycle cost of recycling only (10.70 USD per m2 module for the cheapest route); no cost of making a cell or module. The text looks like a manuscript or preprint, but it is a full paper, so E8 does not apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

@@ -1,0 +1,13 @@
+{
+ "study_id": "mcgovern2023a",
+ "record_id": "R0011",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "We compare published data on manufacturing costs of single-junction perovskite modules",
+ "page": 2,
+ "note": "LCOE study: the module costs are a literature review of refs 23-33 (Fig. 1-2) and four assumed scenarios (12.5 to 100 EUR per m2, shown as 'V per m2' in the text); the learning-curve module CAPEX starts from assumed initial costs, not from an own bottom-up cost. E3 could also apply for the literature-review part. PDF page 1 is the repository cover sheet.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

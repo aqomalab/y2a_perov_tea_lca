@@ -1,0 +1,13 @@
+{
+ "study_id": "hadi2021a",
+ "record_id": "R0350",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "To determine the initial investment cost, the amount of raw material and energy required to construct one m2 solar system, including cells, frames, structures, wires",
+ "page": 5,
+ "note": "LCA plus life cycle cost of 1 m2 of facade PV (CdTe, DSS, perovskite); Table 3 (p. 11) gives a perovskite 'Total PV module cost' of 282 USD with 6 module replacements, but how this cost was built (own raw-material and energy costing vs. a market price) is only in supplementary Tables S1 and S2, which are not in the file, and it is unclear whether 282 USD per m2 is one module or the sum over the 30-year life. If it is an own bottom-up module cost it is INC; if the module price is taken from elsewhere it is E4.",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "not stated",
+ "device": "single junction"
+}

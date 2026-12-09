@@ -1,0 +1,13 @@
+{
+ "study_id": "li2024a",
+ "record_id": "R0103",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "Since there are currently no commercial PSC panels on the market, the cost of PSCs is based on the selling price forecast from literature (NREL, 2022).",
+ "page": 4,
+ "note": "Life cycle cost analysis (NPV, LCOE, payback) of a perovskite BIPV facade in Norway, the Netherlands and Italy; the PSC panel cost is an assumed purchase price of 1 USD per W (10.6 NOK/W; 0.73 EUR in Table 6) taken from literature, not an own manufacturing cost. Table 2 lists material prices per m2 only to value recycling, not as a module cost model; E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

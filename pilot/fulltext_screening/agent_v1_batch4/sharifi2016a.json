@@ -1,0 +1,29 @@
+{
+ "study_id": "sharifi2016a",
+ "record_id": "R0383",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The breakdown of the material costs for our current lab-scale fabrication is displayed in Tables S2 and S3",
+ "page": 6,
+ "note": "Own materials cost of the perovskite PV that drives an artificial-leaf (water-splitting) device, for lab-scale fabrication and a projected high-volume roll-to-roll scenario (different stack: PET, Ag instead of ITO). Caveats: materials only (no equipment or labour, p. 7), the per-item breakdown is in SI Tables S3 and S5, which are not in the file, and the 289,000 USD per m2 value is per active area (GFF 1.8%). If a materials-only cost is judged not to be a manufacturing cost, E2 could apply.",
+ "cost_evidence": [
+  {
+   "quote": "high at: $1 800 m −2 for the catalyst electrode and $5 200 m −2 for the perovskite PV",
+   "page": 6,
+   "what": "material cost per substrate area of the perovskite PV, USD per m2, current lab-scale fabrication: 5,200 (1,800 is the catalyst electrode, not PV)"
+  },
+  {
+   "quote": "while the perovskite PV features a very high CPA PV = $289 000 m −2 , due to the low GFF (= 1.8%) of our employed PV architecture",
+   "page": 6,
+   "what": "material cost per active PV area (after geometric fill factor 1.8%), USD per m2, lab scale"
+  },
+  {
+   "quote": "PV has dropped even more signifi cantly to $15.6 m −2",
+   "page": 7,
+   "what": "projected areal material cost of the perovskite PV, USD per m2, future high-volume fabrication scenario (GFF 95%)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "lab",
+ "device": "single junction"
+}
