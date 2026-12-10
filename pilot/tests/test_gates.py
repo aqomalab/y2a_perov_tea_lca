@@ -202,6 +202,20 @@ class MeaningGateTest(unittest.TestCase):
         song = ["We calculate the direct manufacturing cost ($0.21 per m2) and the minimum sustainable price (MSP)"]
         self.assertEqual(gates.meaning_problems(r, song), [])
 
+    def test_label_nearest_the_number_decides(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "57.2", "unit": "USD/m2", "case": "base",
+             "source_loc": "p. 6",
+             "quote": "material costs are 60 % of the total; the module manufacturing cost is 57.2 USD/m2"}
+        self.assertEqual(gates.meaning_problems(r), [])
+        r["quote"] = "the module manufacturing cost is high; the material cost is 57.2 USD/m2"
+        self.assertTrue(any("materials" in p for p in gates.meaning_problems(r)))
+
+    def test_table_with_cost_and_msp_columns_is_not_a_pure_price_context(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "0.326", "unit": "USD/Wp", "case": "A 2T",
+             "source_loc": "Table 3", "quote": "A 0.326 0.338 0.411 0.426"}
+        table = ["Manufacturing cost MSP Cell design 2T($/Wp) 4T($/Wp) 2T($/Wp) 4T($/Wp) A 0.326 0.338 0.411"]
+        self.assertEqual(gates.meaning_problems(r, table), [])
+
     def test_agent_note_is_not_read(self):
         r = {"field": "module_cost", "evidence": "quoted", "value": "36.6", "unit": "USD/m2",
              "quote": "the module manufacturing cost is $36.60/m2", "case": "9-step", "source_loc": "p. 5",

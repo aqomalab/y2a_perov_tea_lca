@@ -10,8 +10,8 @@ v2,bhati2025a,3,architecture,correct,False,True,True,True,
 v2,bhati2025a,7,back_contact,correct,False,True,True,True,
 v2,bhati2025a,21,cost_items_included,correct,False,True,True,True,
 v2,bhati2025a,22,efficiency_type,correct,False,True,False,False,
-v2,bhati2025a,23,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 6: check it is a manufacturing cost"
-v2,bhati2025a,24,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 6: check it is a manufacturing cost"
+v2,bhati2025a,23,module_cost,correct,False,False,False,False,
+v2,bhati2025a,24,module_cost,correct,False,False,False,False,
 v2,bhati2025a,25,module_cost,correct,False,False,False,False,
 v2,bhati2025a,26,module_cost,correct,False,False,False,False,
 v2,bhati2025b,4,architecture,correct,False,True,True,True,
@@ -19,12 +19,12 @@ v2,bhati2025b,10,back_contact,not_supported,True,True,False,False,
 v2,bhati2025b,14,tco,correct,False,True,False,False,
 v2,bhati2025b,15,tco,correct,False,True,True,True,
 v2,bhati2025b,17,substrate,wrong_case,True,False,False,False,
-v2,bhati2025b,26,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
-v2,bhati2025b,27,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
-v2,bhati2025b,28,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
-v2,bhati2025b,29,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
-v2,bhati2025b,30,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
-v2,bhati2025b,31,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
+v2,bhati2025b,26,module_cost,correct,False,False,False,False,
+v2,bhati2025b,27,module_cost,correct,False,False,False,False,
+v2,bhati2025b,28,module_cost,correct,False,False,False,False,
+v2,bhati2025b,29,module_cost,correct,False,False,False,False,
+v2,bhati2025b,30,module_cost,correct,False,False,False,False,
+v2,bhati2025b,31,module_cost,correct,False,False,False,False,
 v2,bhati2025b,32,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
 v2,bhati2025b,33,module_cost,correct,False,False,False,True,"the same number is called a price (MSP, selling or market price) on PDF page(s) 3: check it is a manufacturing cost"
 v2,bhati2025b,34,module_cost,correct,False,True,False,False,
@@ -49,7 +49,7 @@ v2,chang2017b,29,efficiency,correct,False,False,True,True,
 v2_set2,chang2020a,13,production_volume,correct,False,False,True,True,
 v2_set2,chang2020a,18,module_cost,correct,False,True,False,False,
 v2_set2,chang2020a,20,efficiency,correct,False,True,False,False,
-v2_set2,chen2021a,15,module_cost,should_be_not_reported,True,True,False,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
+v2_set2,chen2021a,15,module_cost,should_be_not_reported,True,True,False,True,"module_cost quote or case labels the number as a materials cost: check it is the whole module cost, not a materials subtotal"
 v2_set2,chen2021a,16,efficiency,correct,False,False,False,False,
 v2_set2,choodam2026a,3,architecture,correct,False,False,False,False,
 v2_set2,choodam2026a,15,module_cost,correct,False,True,False,False,
@@ -77,10 +77,10 @@ v2,dauskardt2026a,38,efficiency,correct,False,True,False,False,
 v2,gao2026a,5,architecture,correct,False,False,False,False,
 v2,gao2026a,6,deposition,correct,False,False,False,False,
 v2,gao2026a,14,scale,correct,False,False,False,False,
-v2,gao2026a,24,module_cost,correct,False,False,False,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
+v2,gao2026a,24,module_cost,correct,False,False,False,False,
 v2,gao2026a,25,module_cost,correct,False,False,False,False,
 v2,gao2026a,26,module_cost,correct,False,False,False,False,
-v2,gao2026a,27,module_cost,correct,False,False,False,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
+v2,gao2026a,27,module_cost,correct,False,False,False,False,
 v2,gao2026a,28,module_cost,correct,False,False,False,False,
 v2,gao2026a,29,efficiency,correct,False,False,False,False,
 v2,gao2026a,32,efficiency,correct,False,True,False,False,
@@ -105,7 +105,7 @@ v2,liu2025a,16,module_cost,correct,False,False,False,False,
 v2,liu2025a,17,module_cost,correct,False,False,False,False,
 v2,liu2025a,18,module_cost,correct,False,False,False,False,
 v2,liu2025a,19,module_cost,correct,False,True,False,False,
-v2,liu2025a,20,module_cost,correct,False,False,False,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
+v2,liu2025a,20,module_cost,correct,False,False,False,True,"module_cost quote or case labels the number as a materials cost: check it is the whole module cost, not a materials subtotal"
 v2,liu2025a,21,module_cost,correct,False,False,False,False,
 v2_set2,liu2026a,4,deposition,correct,False,True,True,True,
 v2_set2,liu2026a,8,tco,correct,False,False,False,False,
@@ -160,8 +160,8 @@ v2_set2,rolston2021a,20,module_cost,correct,False,True,False,False,
 v2_set2,rolston2021a,21,module_cost,correct,False,True,False,False,
 v2_set2,sharifi2016a,7,back_contact,correct,False,True,False,False,
 v2_set2,sharifi2016a,19,efficiency_type,correct,False,False,False,False,
-v2_set2,sharifi2016a,20,module_cost,should_be_not_reported,True,True,True,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
-v2_set2,sharifi2016a,21,module_cost,should_be_not_reported,True,True,False,True,"module_cost quote or case names a materials cost: check it is the whole module cost, not a materials subtotal"
+v2_set2,sharifi2016a,20,module_cost,should_be_not_reported,True,True,True,True,"module_cost quote or case labels the number as a materials cost: check it is the whole module cost, not a materials subtotal"
+v2_set2,sharifi2016a,21,module_cost,should_be_not_reported,True,True,False,True,"module_cost quote or case labels the number as a materials cost: check it is the whole module cost, not a materials subtotal"
 v2_set2,sofia2020a,5,back_contact,correct,False,False,False,False,
 v2_set2,sofia2020a,11,currency,correct,False,False,True,True,
 v2_set2,sofia2020a,15,module_cost,correct,False,True,False,False,

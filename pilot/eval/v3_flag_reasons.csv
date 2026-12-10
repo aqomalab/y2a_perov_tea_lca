@@ -1,0 +1,58 @@
+label,study_id,row_id,field,student_verdict,reason_group,effect_of_v3_proposal_1
+v2,bhati2025a,22,efficiency_type,correct,1a not given,removed by 1a
+v2,bhati2025b,10,back_contact,not_supported,real doubt (two readings),kept
+v2,bhati2025b,14,tco,correct,real doubt about this row (rule 8),kept
+v2,bhati2025b,17,substrate,wrong_case,not flagged,no flag before or after
+v2,bhati2025b,34,module_cost,correct,real doubt about this row (rule 8),kept
+v2,bhati2025b,35,module_cost,correct,repeat of another row's doubt,kept
+v2,dauskardt2026a,12,scale,correct,repeat of another row's doubt,kept
+v2,dauskardt2026a,24,module_cost,correct,1a not given (scale),removed by 1a
+v2,dauskardt2026a,25,module_cost,correct,1a not given (scale),removed by 1a
+v2,dauskardt2026a,26,module_cost,wrong_case,scale doubt (two scales),LOST under 1f; kept if 1f is rejected or proposal 7 is accepted
+v2,dauskardt2026a,27,module_cost,correct,1f doubt belongs to scale row (also 1d),removed by 1f
+v2,dauskardt2026a,38,efficiency,correct,repeat of another row's doubt,kept
+v2,gao2026a,32,efficiency,correct,real doubt about this row (rule 8),kept
+v2,liu2025a,12,cost_year,should_be_reported,real doubt (candidate year),kept; proposal 5 would make it right
+v2,liu2025a,19,module_cost,correct,1d hypothetical case,removed by 1d
+v2,luu2025a,8,scale,correct,real doubt about this row (rule 8),kept
+v2,luu2025a,15,module_cost,should_be_not_reported,meaning: LCOE,kept; proposal 3a would make it right
+v2,luu2025a,16,module_cost,should_be_not_reported,meaning: LCOE,kept; proposal 3a would make it right
+v2,luu2025a,17,module_cost,should_be_not_reported,meaning: LCOE,kept; proposal 3a would make it right
+v2,luu2025a,18,module_cost,should_be_not_reported,meaning: LCOE,kept; proposal 3a would make it right
+v2,song2017a,3,architecture,correct,real doubt about this row (rule 8),kept
+v2_set2,ahangharnejhad2022a,18,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,ahangharnejhad2022a,20,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,ahangharnejhad2022a,22,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,chang2020a,18,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,chang2020a,20,efficiency,correct,repeat of another row's doubt,kept
+v2_set2,chen2021a,15,module_cost,should_be_not_reported,meaning: materials only,kept; proposal 3b would make it right
+v2_set2,choodam2026a,15,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,choodam2026a,17,efficiency,correct,1a no doubt stated,removed by 1a
+v2_set2,kajal2021a,17,module_cost,should_be_not_reported,meaning: MSP,kept; proposal 2 would make it right
+v2_set2,kajal2021a,18,module_cost,should_be_not_reported,meaning: MSP,kept; proposal 2 would make it right
+v2_set2,li2018a,15,cost_items_included,correct,real doubt about this row (rule 8),kept
+v2_set2,li2018a,17,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,18,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,19,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,20,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,21,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,22,module_cost,correct,1f doubt belongs to cost_items_included row (also 1b/1c),removed by 1f
+v2_set2,li2018a,23,efficiency,correct,1a not given,removed by 1a
+v2_set2,messmer2020a,18,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,messmer2020a,19,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,messmer2020a,23,efficiency,correct,real doubt about this row (rule 8),kept
+v2_set2,pourjafari2022a,16,module_cost,wrong_unit,unit: per module,kept; proposal 4 would make it right
+v2_set2,pourjafari2022a,17,module_cost,wrong_unit,unit: per module,kept; proposal 4 would make it right
+v2_set2,pourjafari2022a,18,module_cost,wrong_unit,unit: per module,kept; proposal 4 would make it right
+v2_set2,pourjafari2022a,19,module_cost,wrong_unit,unit: per module,kept; proposal 4 would make it right
+v2_set2,rolston2020a,16,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,rolston2020a,18,module_cost,correct,1b PDF text,removed by 1b
+v2_set2,rolston2021a,18,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,rolston2021a,19,module_cost,correct,repeat of another row's doubt,kept
+v2_set2,rolston2021a,20,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,rolston2021a,21,module_cost,correct,repeat of another row's doubt,kept
+v2_set2,sharifi2016a,7,back_contact,correct,1e mapped to other,removed by 1e
+v2_set2,sharifi2016a,20,module_cost,should_be_not_reported,meaning: materials only,kept; proposal 3b would make it right
+v2_set2,sharifi2016a,21,module_cost,should_be_not_reported,meaning: materials only,kept; proposal 3b would make it right
+v2_set2,sofia2020a,15,module_cost,correct,real doubt about this row (rule 8),kept
+v2_set2,song2018a,19,efficiency_type,correct,1a not given,removed by 1a

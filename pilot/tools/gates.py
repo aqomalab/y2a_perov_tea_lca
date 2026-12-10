@@ -16,7 +16,7 @@ Every row the agent extracts goes through three gates:
                  (MSP, selling or market price) instead of a manufacturing cost, names a materials cost
                  (it may be a materials subtotal, not the whole module), or has a unit with no basis
                  (no per m2, per W, per cell) or a per-energy unit (an LCOE). It is also failed when the
-                 same number is printed anywhere in the paper with a price word as its nearest label. These checks read only the
+                 same number is printed anywhere in the paper in a pure price context (a price word and no cost word before it). These checks read only the
                  paper's words, so they work even when the agent does not flag the row itself.
 
 A row that fails any gate gets check_status = needs_human_check, with the reasons in gate_notes.
@@ -240,51 +240,77 @@ COST_WORDS = re.compile(r"manufacturing\s+costs?|production\s+costs?|module\s+co
                         r"|cost\s+of\s+ownership", re.I)
 
 
-def value_called_a_price(value, pages):
-    """PDF pages (1-based) where the same number is printed and the nearest label before it is a price word.
+LABELS = (("price", PRICE_WORDS), ("materials", MATERIAL_WORDS), ("cost", COST_WORDS))
 
-    The nearest label is the last price word or cost word in the PRICE_WINDOW characters before the number,
-    so "manufacturing cost ($31.7 per m2) and the MSP" does not count, but "an MSP of US$ 0.21" does.
+
+def number_pattern(value):
+    return re.compile(r"(?<![\d.])" + re.escape(value.strip()) + r"(?![\d])")
+
+
+def label_near(text, start, end):
+    """The kind of the cost or price label nearest to the number at text[start:end].
+
+    The last label before the number wins; if there is none before it, the first label after it.
+    Returns "price", "materials", "cost" or None.
+    """
+    before = [(m.end(), kind) for kind, rx in LABELS for m in rx.finditer(text[:start])]
+    if before:
+        return max(before)[1]
+    after = [(m.start(), kind) for kind, rx in LABELS for m in rx.finditer(text[end:])]
+    return min(after)[1] if after else None
+
+
+def value_called_a_price(value, pages):
+    """PDF pages (1-based) where the same number is printed in a pure price context.
+
+    Pure price context: in the PRICE_WINDOW characters before the number there is a price word and no cost or
+    materials word at all. So "an MSP of US$ 0.21" counts, "manufacturing cost ($31.7 per m2) and the MSP" does
+    not, and a table that has both "Manufacturing cost" and "MSP" columns does not (the quote check and the
+    agent's own flag deal with tables).
     """
     if not value or not is_number(value) or not pages:
         return []
-    pattern = re.compile(r"(?<![\d.])" + re.escape(value.strip()) + r"(?![\d])")
     hits = []
     for n, text in enumerate(pages, start=1):
-        for m in pattern.finditer(text):
+        for m in number_pattern(value).finditer(text):
             before = text[max(0, m.start() - PRICE_WINDOW): m.start()]
-            price = [x.end() for x in PRICE_WORDS.finditer(before)]
-            cost = [x.end() for x in COST_WORDS.finditer(before)]
-            if price and (not cost or price[-1] > cost[-1]):
+            if PRICE_WORDS.search(before) and not COST_WORDS.search(before) and not MATERIAL_WORDS.search(before):
                 hits.append(n)
                 break
     return hits
 
 
 def meaning_problems(row, pages=None):
-    """Gate 4: problems with what a module_cost value means, read from the paper's words only.
+    """Gate 4: problems with what a module_cost value means, read from the paper's words.
 
     Returns None when the gate does not apply (not a module_cost row with a value), else a list (empty = pass).
-    It reads quote, case and source_loc, never the agent's own note, so it does not depend on the agent
-    knowing it is unsure.
+    In the quote, the label nearest to the number decides (price, materials or cost), so a sentence that names
+    a materials cost and then the whole module cost is not failed. If the number is not found in the quote, any
+    label in the quote counts. The case name is read too. The agent's own note is never read.
     """
     if (row.get("field", "").strip() != "module_cost" or row.get("evidence", "").strip() == "not_reported"
             or not row.get("value", "").strip()):
         return None
-    text = " ".join(row.get(c, "") for c in ("quote", "case", "source_loc"))
+    quote, case, value = row.get("quote", ""), row.get("case", ""), row.get("value", "").strip()
     unit = row.get("unit", "").strip()
+    m = number_pattern(value).search(quote) if is_number(value) else None
+    if m:
+        kinds = {label_near(quote, m.start(), m.end())}
+    else:
+        kinds = {kind for kind, rx in LABELS if rx.search(quote)}
+    kinds |= {kind for kind, rx in LABELS[:2] if rx.search(case)}
     problems = []
-    if PRICE_WORDS.search(text):
-        problems.append("module_cost quote or case names a price (MSP, selling or market price), "
+    if "price" in kinds:
+        problems.append("module_cost quote or case labels the number as a price (MSP, selling or market price), "
                         "not a manufacturing cost")
     else:
-        hits = value_called_a_price(row.get("value", ""), pages)
+        hits = value_called_a_price(value, pages)
         if hits:
             problems.append(f"the same number is called a price (MSP, selling or market price) on PDF page(s) "
                             f"{', '.join(map(str, hits))}: check it is a manufacturing cost")
-    if MATERIAL_WORDS.search(text):
-        problems.append("module_cost quote or case names a materials cost: check it is the whole module cost, "
-                        "not a materials subtotal")
+    if "materials" in kinds:
+        problems.append("module_cost quote or case labels the number as a materials cost: check it is the whole "
+                        "module cost, not a materials subtotal")
     if unit and "/" not in unit and " per " not in f" {unit.lower()} ":
         problems.append(f"module_cost unit '{unit}' has no basis (per m2, per W or per cell)")
     if PER_ENERGY.search(unit):
