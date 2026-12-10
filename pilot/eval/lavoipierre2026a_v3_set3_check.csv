@@ -1,0 +1,13 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+1,lavoipierre2026a,study_type,all,both,,,,5,Introduction,this study also establishes the first integrated techno-economic analysis (TEA) and life-cycle assessment (LCA) of an electrodeposited perovskite recycling process,quoted,agent_only,,correct,,,2026-12-10 (chat)
+2,lavoipierre2026a,device,all,single junction,,,,7,"Results, Recycling Process",The photoactive layer is composed of the electrodeposited perovskite film,inferred,needs_human_check,inferred value: a person must confirm it,correct,,,2026-12-10 (chat)
+4,lavoipierre2026a,deposition,all,other,,,,7,"Results, Recycling Process",the preparation of perovskite films by electrodeposition involves a three-step sequence,quoted,needs_human_check,value ['other'] is not on the allowed list for deposition; the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+5,lavoipierre2026a,back_contact,all,carbon,,,,7,"Results, Recycling Process","A carbon electrode completes the device architecture, providing a stable and low-cost top contact.",quoted,agent_only,,correct,,,2026-12-10 (chat)
+6,lavoipierre2026a,tco,all,ITO,,,,7,"Results, Recycling Process",consisting of a transparent conducting tin oxide (ITO) electrode deposited on glass,quoted,agent_only,,correct,,,2026-12-10 (chat)
+7,lavoipierre2026a,substrate,all,glass,,,,7,"Results, Recycling Process",consisting of a transparent conducting tin oxide (ITO) electrode deposited on glass,quoted,agent_only,,correct,,,2026-12-10 (chat)
+11,lavoipierre2026a,production_volume,all,,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+16,lavoipierre2026a,efficiency,all,,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+17,lavoipierre2026a,module_cost,"fresh, 1 m2 module (industrial scale)",,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+18,lavoipierre2026a,module_cost,"recycled, 1 m2 module (industrial scale), high substrate recovery yield",,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+19,lavoipierre2026a,module_cost,"fresh, 4.25 cm2 substrate (lab scale)",,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+20,lavoipierre2026a,module_cost,"recycled, 4.25 cm2 substrate (lab scale)",,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)

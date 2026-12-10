@@ -1,0 +1,12 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+1,bartie2023a,study_type,all,both,,,,1,Abstract,we simultaneously assess the environmental and techno-economic performance of three photovoltaic life cycles,quoted,agent_only,,correct,,,2026-12-10 (chat)
+3,bartie2023a,device,four-terminal perovskite/silicon tandem module (Figure 1c),perovskite-silicon tandem,,,,3,Figure 1 caption,(c) perovskite/silicon tandem (four-terminal) module configurations,quoted,agent_only,,correct,,,2026-12-10 (chat)
+8,bartie2023a,back_contact,four-terminal perovskite/silicon tandem module (Figure 1c),Al,,,,3,Figure 1 caption,"FIGURE 1 (a) Perovskite (single-junction), (b) Silicon (passivated emitter rear cell architecture), and (c) perovskite/silicon tandem (four-terminal) module configurations.",figure_label,needs_human_check,number read from a figure image: code cannot check it,correct,,,2026-12-10 (chat)
+9,bartie2023a,tco,perovskite single-junction module (Figure 1a),ITO,,,,3,Figure 1 caption,"FIGURE 1 (a) Perovskite (single-junction), (b) Silicon (passivated emitter rear cell architecture), and (c) perovskite/silicon tandem (four-terminal) module configurations.",figure_label,needs_human_check,number read from a figure image: code cannot check it,correct,,,2026-12-10 (chat)
+14,bartie2023a,factory_location,all,not stated,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+17,bartie2023a,cost_year,all,,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+18,bartie2023a,cost_items_included,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+19,bartie2023a,efficiency_type,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+21,bartie2023a,efficiency,"four-terminal perovskite/silicon tandem module (Figure 1c), reference PCE used for MSP ($/Watt) and LCOE",27.3,,,%,3,Figure 1 caption,"We assume reference power conversion efficienciess of 18%, 21.7%, and 27.3% for perovskite, silicon, and tandem modules, respectively",quoted,agent_only,,correct,,,2026-12-10 (chat)
+22,bartie2023a,module_cost,perovskite single-junction module (Figure 1a),,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+23,bartie2023a,module_cost,four-terminal perovskite/silicon tandem module (Figure 1c),,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
