@@ -15,9 +15,11 @@ EVAL = PILOT / "eval"
 OUT = PILOT / "demo" / "accuracy_figure.svg"
 
 # (label of evaluate.py, x-axis name, second line). Test set 1 is v2 on 9 papers, set 2 is v2 on 19 new papers.
-SETS = [("v2", "Test set 1", "prompt v2, 9 papers"),
-        ("v2_set2", "Test set 2", "prompt v2, 19 papers"),
-        ("v3_set3", "Test set 3", "prompt v3")]
+# Sets 1 and 2: every module_cost row plus 40 other rows drawn at random (deviation from CLAUDE.md 1.8, see README);
+# set 3: every row of its 5 papers (sample plus rest, evaluate.py v3_set3_all).
+SETS = [("v2", "Test set 1", "prompt v2, 9 papers, sample"),
+        ("v2_set2", "Test set 2", "prompt v2, 19 papers, sample"),
+        ("v3_set3_all", "Test set 3", "prompt v3, 5 papers, every row")]
 PASS_LEVEL = 95.0   # Havid, meeting 2026-12-01 (pilot/README.md)
 
 # Reference palette, categorical slots 1 and 2 (light surface); text in text inks, never the series colour.

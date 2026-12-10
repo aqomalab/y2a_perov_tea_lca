@@ -91,8 +91,9 @@ def step3_injected():
 
 def step4_accuracy():
     heading(4, "Accuracy from the student's hand checks")
-    for label, name in (("v2", "Test set 1 (prompt v2, 9 papers)"), ("v2_set2", "Test set 2 (prompt v2, 19 papers)"),
-                        ("v3_set3", "Test set 3 (prompt v3)")):
+    for label, name in (("v2", "Test set 1 (prompt v2, 9 papers, sample)"),
+                        ("v2_set2", "Test set 2 (prompt v2, 19 papers, sample)"),
+                        ("v3_set3_all", "Test set 3 (prompt v3, 5 papers, every row)")):
         path = PILOT / "eval" / f"accuracy_{label}.csv"
         if not path.exists():
             print(f"  {name}: not yet checked")

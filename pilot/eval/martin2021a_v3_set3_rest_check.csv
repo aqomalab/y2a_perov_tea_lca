@@ -1,0 +1,12 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+1,martin2021a,study_type,all,TEA,,,,1,Abstract,"In this techno-economic analysis, the opportunity to scale at this production throughput is considered",quoted,agent_only,,correct,,,2026-12-10 (chat)
+4,martin2021a,deposition,all,slot-die,,,,2,Section 1,The deposition is a solution phase deposition by slot die,quoted,agent_only,,correct,,,2026-12-10 (chat)
+5,martin2021a,back_contact,all,Cu,,,,3,Figure 1 caption,"post-processing using IPL of the four layers (SnO2, perovskite, NiO and Cu)",quoted,agent_only,,correct,,,2026-12-10 (chat)
+6,martin2021a,tco,all,ITO,,,,5,Section 2.3,ITO coated PET is used in this analysis to set the baseline of the COGS,quoted,agent_only,,correct,,,2026-12-10 (chat)
+8,martin2021a,scale,all,factory,,,,2,Section 1,Data is presented for production throughputs of several GWs of yearly production in a single factory,quoted,agent_only,,correct,,,2026-12-10 (chat)
+9,martin2021a,factory_location,all,not stated,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+11,martin2021a,production_volume,Fig. 5B cost breakdown,2,,,GW/yr,8,Figure 5 caption,Contribution to overall costs at 2 GW production using the average learning rate applied to the ITO coated PET,quoted,agent_only,,correct,,,2026-12-10 (chat)
+12,martin2021a,production_volume,one roll-to-roll line (equipment and labour basis),1,,,GW/yr,8,Table 5 caption,Equipment requirements for the Roll-to-Roll line per 1 GW production used in this techno-economic analysis.,quoted,agent_only,,correct,,,2026-12-10 (chat)
+14,martin2021a,cost_year,all,,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+15,martin2021a,cost_items_included,film COGS (all cases),materials; labour; utilities; maintenance; depreciation,,,,5,Section 3,"The simulation discretely calculated costs for each component in ink formulations (PbI2, ethanol, DMF, chlorobenzene, etc.), ITO/PET substrate, labor, utilities, maintenance, and depreciation.",quoted,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+16,martin2021a,efficiency_type,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)

@@ -1,0 +1,9 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+3,lavoipierre2026a,architecture,all,n-i-p,,,,7,"Results, Recycling Process",The solar cells investigated in this work adopt a conventional n–i–p configuration,quoted,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+8,lavoipierre2026a,scale,lab cost: 4.25 cm2 substrate (Figure 7c),lab,,,,20,Figure 7 caption,(c) Material cost per substrate of 4.25 cm2 (lab scale),quoted,agent_only,,correct,,,2026-12-10 (chat)
+9,lavoipierre2026a,scale,industrial cost: 1 m2 module (Figure 7d),factory,,,,20,Figure 7 caption,(d) Material cost per solar device of 1 m2 (industrial scale),quoted,agent_only,,correct,,,2026-12-10 (chat)
+10,lavoipierre2026a,factory_location,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+12,lavoipierre2026a,currency,all,USD,,,,21,Techno-economic analysis & life cycle assessment,the estimated production cost of 1 m² of fresh electrodeposited PSCs is ≈ $302,quoted,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10 (chat)
+13,lavoipierre2026a,cost_year,all,,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
+14,lavoipierre2026a,cost_items_included,all,materials,,,,20,Techno-economic analysis & life cycle assessment,"The TEA analysis focused exclusively on material costs, excluding labor, energy and equipment depreciation",quoted,agent_only,,correct,,,2026-12-10 (chat)
+15,lavoipierre2026a,efficiency_type,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10 (chat)
