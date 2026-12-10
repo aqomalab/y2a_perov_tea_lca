@@ -1,0 +1,2 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+15,martin2023a,module_cost,"Triple-junction perovskite/Si HJ/perovskite module, 1 GW factory, Table 1",29.9,,,€cent/Wp,7,Table 1,Triple juncon perovskite/SHJ/perovskite 29.9,quoted,needs_human_check,unit '€cent/Wp' is not on the allowed list in units.csv; the agent flagged this row itself (see note),correct,,,2026-12-09T03:40:07.487Z

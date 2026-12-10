@@ -11,6 +11,14 @@ Every row the agent extracts goes through three gates:
                  is inside the plausible range there. Categories and lists: every value is on
                  the allowed list (pilot/agent/fields.csv).
 
+  Gate 4  meaning  (added 2026-12-10, from the errors found in the student's checks of test sets 1 and 2)
+                 A module_cost row with a value is failed when its quote, case or source names a price
+                 (MSP, selling or market price) instead of a manufacturing cost, names a materials cost
+                 (it may be a materials subtotal, not the whole module), or has a unit with no basis
+                 (no per m2, per W, per cell) or a per-energy unit (an LCOE). It is also failed when the
+                 same number is printed anywhere in the paper with a price word as its nearest label. These checks read only the
+                 paper's words, so they work even when the agent does not flag the row itself.
+
 A row that fails any gate gets check_status = needs_human_check, with the reasons in gate_notes.
 Rows the code cannot verify also go to needs_human_check: evidence = inferred (a judgement)
 and evidence = figure_label (a number inside a figure image).
@@ -46,7 +54,16 @@ OPENALEX_CACHE = PILOT / "cache" / "openalex"
 EVIDENCE_TYPES = {"quoted", "inferred", "figure_label", "not_reported"}
 MIN_QUOTE_CHARS = 15   # shorter quotes (counted without spaces) could match almost anywhere
 MAX_QUOTE_CHARS = 400  # the prompt asks for at most 300; some slack for spaces and line breaks
-GATE_COLUMNS = ["gate_doi", "gate_quote", "gate_unit", "quote_found_page", "gate_notes"]
+GATE_COLUMNS = ["gate_doi", "gate_quote", "gate_unit", "gate_meaning", "quote_found_page", "gate_notes"]
+
+# Gate 4 word lists (added 2026-12-10). Each comes from an error the student found:
+# MSP read as a module cost (kajal2021a, bhati2025b), a materials subtotal read as a module cost (chen2021a,
+# sharifi2016a), a cost per module with no area (pourjafari2022a), an LCOE in EUR per kWh (luu2025a).
+PRICE_WORDS = re.compile(r"\bMSPs?\b|minimum\s+sustainabl\w*\s+(?:selling\s+)?price|selling\s+price|sales?\s+price"
+                         r"|market\s+price|module\s+price", re.I)
+MATERIAL_WORDS = re.compile(r"materials?\s+costs?|costs?\s+of\s+(?:the\s+)?(?:raw\s+)?materials?|raw\s+materials?"
+                            r"|materials?\s+only|bill\s+of\s+materials?|\bBOM\b", re.I)
+PER_ENERGY = re.compile(r"[kmg]wh", re.I)
 
 # ------------------------------------------------------------------ text helpers
 
@@ -218,6 +235,63 @@ def check_category(value, spec):
 
 # ------------------------------------------------------------------ one row, all gates
 
+PRICE_WINDOW = 150  # characters before the value in which the nearest cost or price label is looked for
+COST_WORDS = re.compile(r"manufacturing\s+costs?|production\s+costs?|module\s+costs?|direct\s+costs?|\bMC\b"
+                        r"|cost\s+of\s+ownership", re.I)
+
+
+def value_called_a_price(value, pages):
+    """PDF pages (1-based) where the same number is printed and the nearest label before it is a price word.
+
+    The nearest label is the last price word or cost word in the PRICE_WINDOW characters before the number,
+    so "manufacturing cost ($31.7 per m2) and the MSP" does not count, but "an MSP of US$ 0.21" does.
+    """
+    if not value or not is_number(value) or not pages:
+        return []
+    pattern = re.compile(r"(?<![\d.])" + re.escape(value.strip()) + r"(?![\d])")
+    hits = []
+    for n, text in enumerate(pages, start=1):
+        for m in pattern.finditer(text):
+            before = text[max(0, m.start() - PRICE_WINDOW): m.start()]
+            price = [x.end() for x in PRICE_WORDS.finditer(before)]
+            cost = [x.end() for x in COST_WORDS.finditer(before)]
+            if price and (not cost or price[-1] > cost[-1]):
+                hits.append(n)
+                break
+    return hits
+
+
+def meaning_problems(row, pages=None):
+    """Gate 4: problems with what a module_cost value means, read from the paper's words only.
+
+    Returns None when the gate does not apply (not a module_cost row with a value), else a list (empty = pass).
+    It reads quote, case and source_loc, never the agent's own note, so it does not depend on the agent
+    knowing it is unsure.
+    """
+    if (row.get("field", "").strip() != "module_cost" or row.get("evidence", "").strip() == "not_reported"
+            or not row.get("value", "").strip()):
+        return None
+    text = " ".join(row.get(c, "") for c in ("quote", "case", "source_loc"))
+    unit = row.get("unit", "").strip()
+    problems = []
+    if PRICE_WORDS.search(text):
+        problems.append("module_cost quote or case names a price (MSP, selling or market price), "
+                        "not a manufacturing cost")
+    else:
+        hits = value_called_a_price(row.get("value", ""), pages)
+        if hits:
+            problems.append(f"the same number is called a price (MSP, selling or market price) on PDF page(s) "
+                            f"{', '.join(map(str, hits))}: check it is a manufacturing cost")
+    if MATERIAL_WORDS.search(text):
+        problems.append("module_cost quote or case names a materials cost: check it is the whole module cost, "
+                        "not a materials subtotal")
+    if unit and "/" not in unit and " per " not in f" {unit.lower()} ":
+        problems.append(f"module_cost unit '{unit}' has no basis (per m2, per W or per cell)")
+    if PER_ENERGY.search(unit):
+        problems.append(f"module_cost unit '{unit}' is per unit of energy (an LCOE), not a manufacturing cost")
+    return problems
+
+
 def check_row(row, fields, units, pages, doi_info, expected_doi):
     """Run the three gates on one extracted row. Returns the new columns as a dict.
 
@@ -305,6 +379,11 @@ def check_row(row, fields, units, pages, doi_info, expected_doi):
         if not value:
             notes.append("value is empty")
 
+    # Gate 4: meaning of a module_cost value
+    meaning = meaning_problems(row, pages)
+    gate_meaning = "skip" if meaning is None else ("fail" if meaning else "pass")
+    notes += meaning or []
+
     # Rows the code cannot verify always go to a person.
     if evidence == "inferred":
         notes.append("inferred value: a person must confirm it")
@@ -314,12 +393,13 @@ def check_row(row, fields, units, pages, doi_info, expected_doi):
     if agent_flag:
         notes.append("the agent flagged this row itself (see note)")
 
-    failed = "fail" in (gate_doi, gate_quote, gate_unit)
+    failed = "fail" in (gate_doi, gate_quote, gate_unit, gate_meaning)
     needs_human = failed or agent_flag or evidence in ("inferred", "figure_label")
     return {
         "gate_doi": gate_doi,
         "gate_quote": gate_quote,
         "gate_unit": gate_unit,
+        "gate_meaning": gate_meaning,
         "quote_found_page": found_page,
         "gate_notes": "; ".join(notes),
         "check_status": "needs_human_check" if needs_human else "agent_only",

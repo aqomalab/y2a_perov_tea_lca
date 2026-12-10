@@ -1,0 +1,13 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+4,liu2026a,deposition,2T module,mixed,,,,10,Methods 3.2,"slot-die coating of organic salts (e.g., FAI). Then, a LiF",inferred,needs_human_check,inferred value: a person must confirm it; the agent flagged this row itself (see note),correct,,,2026-12-09T03:39:18.404Z
+8,liu2026a,tco,4T module,FTO,,,,2,Section 1.1,through a fluorine-doped tin oxide (FTO) glass substrate,quoted,agent_only,,correct,,,2026-12-09T03:39:20.270Z
+10,liu2026a,substrate,4T module,glass,,,,10,Methods 3.2,"fabricated on a FTO glass substrate,",quoted,agent_only,,correct,,,2026-12-09T03:39:22.555Z
+11,liu2026a,scale,all,factory,,,,10,Methods 3.1,"economic model at a 1-GW scale production line, rep-",quoted,agent_only,,correct,,,2026-12-09T03:39:28.471Z
+17,liu2026a,cost_items_included,all,materials; depreciation; utilities; labour; other,,,,10,Methods 3.5,"ming up the material cost (Mi), equipment depreciation",inferred,needs_human_check,inferred value: a person must confirm it; the agent flagged this row itself (see note),correct,,,2026-12-09T03:39:30.087Z
+19,liu2026a,module_cost,"2T module, 1 GW/yr, China, at 24% efficiency (hypothetical: same efficiency as silicon)",0.190,,,USD/W,3,Section 1.2,"estimated to be 0.190 $/W, indicating a 90% increase over",quoted,agent_only,,correct,,,2026-12-09T03:39:32.520Z
+20,liu2026a,module_cost,"2T module, 1 GW/yr, China, practical target efficiency 35%",0.131,,,USD/W,9,Conclusions,at scale of 1 GW to be 0.131 $/W for 2T modules and,quoted,agent_only,,correct,,,2026-12-09T03:39:34.120Z
+21,liu2026a,module_cost,"4T module, 1 GW/yr, China, practical target efficiency 33%",0.164,,,USD/W,9,Conclusions,"0.164 $/W for 4T modules, indicating that 2T modules",quoted,agent_only,,correct,,,2026-12-09T03:39:45.987Z
+22,liu2026a,module_cost,"2T module, 10 GW/yr, China, 35%",0.108,,,USD/W,5,Section 1.3,"from 0.131 $/W to 0.108 $/W, approaching that of crys-",quoted,agent_only,,correct,,,2026-12-09T03:39:48.354Z
+23,liu2026a,module_cost,"4T module, 10 GW/yr, China, 33%",0.131,,,USD/W,5,Section 1.3,1 GW and 0.131 $/W at 10 GW,quoted,agent_only,,correct,,,2026-12-09T03:39:50.003Z
+24,liu2026a,module_cost,"2T module, 10 GW/yr, China, 35%, with technological innovation (hypothetical)",0.093,,,USD/W,7,Section 1.3,decreases from 0.131 $/W to 0.093 $/W at a 10-GW,quoted,agent_only,,correct,,,2026-12-09T03:39:52.221Z
+25,liu2026a,module_cost,"4T module, 10 GW/yr, China, 33%, with technological innovation (hypothetical)",0.114,,,USD/W,7,Section 1.3,"0.114 $/W at the same scale, approaching that of silicon",quoted,agent_only,,correct,,,2026-12-09T03:40:01.470Z

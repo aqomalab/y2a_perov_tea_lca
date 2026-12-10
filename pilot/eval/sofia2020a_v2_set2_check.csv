@@ -1,0 +1,4 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+5,sofia2020a,back_contact,all,not stated,,,,,,,not_reported,agent_only,,correct,,,2026-12-10T07:30:29.662Z
+11,sofia2020a,currency,all,USD,,,,4,Table 2 caption,"Table 2 Device manufacturing minimum sustainable prices, in U.S.",inferred,needs_human_check,inferred value: a person must confirm it,correct,,,2026-12-10T07:30:31.228Z
+15,sofia2020a,module_cost,all,,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10T07:30:32.945Z

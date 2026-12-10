@@ -162,5 +162,52 @@ class EvidenceAndStatusTests(unittest.TestCase):
         self.assertEqual(check(row(check_status="needs_human_check"))["check_status"], "needs_human_check")
 
 
+class MeaningGateTest(unittest.TestCase):
+    """Gate 4 (2026-12-10): module_cost rows whose words show a price, a materials subtotal or a unit with no basis."""
+
+    def test_plain_module_cost_passes(self):
+        out = check(row())
+        self.assertEqual((out["gate_meaning"], out["check_status"]), ("pass", "agent_only"))
+
+    def test_msp_is_flagged_without_agent_flag(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "0.21", "unit": "USD/W",
+             "quote": "the calculated MSP of Module A is 21.07 cents per W", "case": "Module A", "source_loc": "p. 7"}
+        self.assertTrue(gates.meaning_problems(r))
+        r["quote"] = "the minimum sustainable selling price is 0.32 USD/Wp"
+        self.assertTrue(gates.meaning_problems(r))
+
+    def test_materials_subtotal_is_flagged(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "24.8", "unit": "USD/m2",
+             "quote": "the total material cost of the module is $24.8 /m2", "case": "Table 1", "source_loc": "p. 8"}
+        self.assertTrue(gates.meaning_problems(r))
+
+    def test_unit_without_basis_or_per_energy_is_flagged(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "18", "unit": "$",
+             "quote": "the cost is 18 $ per unit area of device", "case": "S2", "source_loc": "p. 9"}
+        self.assertTrue(any("no basis" in p for p in gates.meaning_problems(r)))
+        r["unit"] = "EUR/kWh"
+        self.assertTrue(any("energy" in p for p in gates.meaning_problems(r)))
+
+    def test_only_module_cost_rows_with_a_value(self):
+        self.assertIsNone(gates.meaning_problems({"field": "efficiency", "value": "20", "quote": "MSP"}))
+        self.assertIsNone(gates.meaning_problems({"field": "module_cost", "evidence": "not_reported", "value": ""}))
+
+    def test_same_number_called_msp_elsewhere_is_flagged(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "0.21", "unit": "USD/W",
+             "quote": "The average production cost for Module A is US$ 0.21 per W", "case": "Module A",
+             "source_loc": "p. 7"}
+        pages = ["are expected to offer minimum sustainable prices (MSPs) of $ 0.21 W-1", "no price here 0.21"]
+        self.assertTrue(any("page(s) 1" in p for p in gates.meaning_problems(r, pages)))
+        self.assertEqual(gates.meaning_problems(r, ["the production cost is 0.21 per W", "0.215 MSP"]), [])
+        song = ["We calculate the direct manufacturing cost ($0.21 per m2) and the minimum sustainable price (MSP)"]
+        self.assertEqual(gates.meaning_problems(r, song), [])
+
+    def test_agent_note_is_not_read(self):
+        r = {"field": "module_cost", "evidence": "quoted", "value": "36.6", "unit": "USD/m2",
+             "quote": "the module manufacturing cost is $36.60/m2", "case": "9-step", "source_loc": "p. 5",
+             "note": "this might be an MSP or a materials cost"}
+        self.assertEqual(gates.meaning_problems(r), [])
+
+
 if __name__ == "__main__":
     unittest.main()

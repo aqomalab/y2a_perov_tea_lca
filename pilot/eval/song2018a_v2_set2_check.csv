@@ -1,0 +1,9 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+9,song2018a,tco,"Reference single-junction module (MAPbI3, NiO/ZnO, ITO, Al)",ITO,,,,2,Section II.A,"an indium tin oxide (ITO) front contact, and a Al back contact",quoted,agent_only,,correct,,,2026-12-10T07:30:37.462Z
+15,song2018a,production_volume,all,200,,,MW/yr,1,Section II,high- volume manufacturing (200 MWp per year) of perovskite PV modules,quoted,agent_only,,correct,,,2026-12-10T07:30:40.728Z
+16,song2018a,currency,all,USD,,,,2,Section II.B,other organizations (updated to 2018 US$),quoted,agent_only,,correct,,,2026-12-10T07:30:42.229Z
+19,song2018a,efficiency_type,all,not stated,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-10T07:30:43.828Z
+20,song2018a,module_cost,"Reference single-junction module (MAPbI3, NiO/ZnO, ITO, Al), 200 MWp/yr US factory",28.7,,,USD/m2,1,Abstract,"the direct manufacturing costs are 28.7, 33.8, and 42.3 $/m2 for single-junction, two-terminal tandem, and four-",quoted,agent_only,,correct,,,2026-12-10T07:30:45.728Z
+21,song2018a,module_cost,2T all-perovskite tandem module,33.8,,,USD/m2,1,Abstract,"the direct manufacturing costs are 28.7, 33.8, and 42.3 $/m2 for single-junction, two-terminal tandem, and four-",quoted,agent_only,,correct,,,2026-12-10T07:30:48.128Z
+22,song2018a,module_cost,4T all-perovskite tandem module,42.3,,,USD/m2,1,Abstract,"the direct manufacturing costs are 28.7, 33.8, and 42.3 $/m2 for single-junction, two-terminal tandem, and four-",quoted,agent_only,,correct,,,2026-12-10T07:30:57.329Z
+24,song2018a,efficiency,"2T all-perovskite tandem module, used for MSP per Wp",20,,,%,3,Section III.B,"Assuming module efficiencies are 20% and 23% for 2T- and 4T-tandem modules,",quoted,agent_only,,correct,,,2026-12-10T07:31:00.012Z

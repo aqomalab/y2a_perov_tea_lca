@@ -1,0 +1,4 @@
+row_id,study_id,field,case,value,value_low,value_high,unit,pdf_page,source_loc,quote,evidence,check_status,gate_notes,student_verdict,correct_value,student_note,checked_at
+3,choodam2026a,architecture,"This work, PSK1/PEG/PSK2/Carbon, spray-coated",n-i-p,,,,2,Results and Discussion,"using an n-i-p device stack, Fluorine-doped Tin Oxide glass (FTO)/Sol-gel-SnO2/SnO2-nanoparticle/PSK/Carbon paste",quoted,agent_only,,correct,,,2026-12-09T03:37:53.022Z
+15,choodam2026a,module_cost,"all, material cost per m2 only",,,,,,,,not_reported,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-09T03:37:58.088Z
+17,choodam2026a,efficiency,"This work, spray-coated 1 cm2 device, actual-efficiency scenario",21,,,%,11,Section 2,our spray-coated device (1 cm2) achieves a PCE of 21% with the low-,quoted,needs_human_check,the agent flagged this row itself (see note),correct,,,2026-12-09T03:38:00.355Z
