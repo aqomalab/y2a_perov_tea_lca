@@ -1,0 +1,5 @@
+{"study_id": "basnet2026a", "record_id": "R0130", "decision": "exclude", "reason_code": "E4",
+ "quote": "top cell is explored as an unknown variable to check for sensitivity to this parameter.", "page": 33,
+ "note": "Decisive evidence is in the SI (Table S2, S5 and the text below S5): silicon cell and module costs are Infolink spot prices and the perovskite top-cell cost is an assumed 1-20 US$/m2 sensitivity range feeding an LCOE; the 9 USD/m2 example calculator is only an illustration. E3 could also apply, as the paper is labelled a review.",
+ "cost_evidence": [],
+ "cost_basis": "per m2", "scale": "not stated", "device": "perovskite-silicon tandem"}

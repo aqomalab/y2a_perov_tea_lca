@@ -1,0 +1,1424 @@
+{
+ "id": "https://openalex.org/W7155100388",
+ "doi": "https://doi.org/10.1021/acssusresmgt.6c00034",
+ "title": "Circular Electrodeposited Perovskite Solar Cells: Reuse Instead of Remake",
+ "display_name": "Circular Electrodeposited Perovskite Solar Cells: Reuse Instead of Remake",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-04-21",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W7155100388",
+  "doi": "https://doi.org/10.1021/acssusresmgt.6c00034"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1021/acssusresmgt.6c00034",
+  "doi": "https://doi.org/10.1021/acssusresmgt.6c00034",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1021/acssusresmgt.6c00034",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4389158299",
+   "display_name": "ACS Sustainable Resource Management",
+   "issn_l": "2837-1445",
+   "issn": [
+    "2837-1445"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320006",
+   "host_organization_name": "American Chemical Society",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320006"
+   ],
+   "host_organization_lineage_names": [
+    "American Chemical Society"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "ACS Sustainable Resource Management",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7155100388"
+ ],
+ "child_works_count": 1,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://hal.science/hal-05607036v1/file/lavoipierre_acs_sustainable_res_management.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5093073307",
+    "display_name": "Romain Lavoipierre",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-4802-3613",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-4802-3613"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I106785703",
+     "display_name": "Institut polytechnique de Grenoble",
+     "ror": "https://ror.org/05sbt2524",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I899635006"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I70900168",
+     "display_name": "Université Savoie Mont Blanc",
+     "ror": "https://ror.org/04gqg1a07",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I70900168"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I899635006",
+     "display_name": "Université Grenoble Alpes",
+     "ror": "https://ror.org/02rx3b187",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Romain Lavoipierre",
+   "raw_affiliation_strings": [
+    "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0000-4802-3613",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000",
+     "institution_ids": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I70900168",
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5083362256",
+    "display_name": "Émilie Planès",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2555-8206",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2555-8206"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I106785703",
+     "display_name": "Institut polytechnique de Grenoble",
+     "ror": "https://ror.org/05sbt2524",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I899635006"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I70900168",
+     "display_name": "Université Savoie Mont Blanc",
+     "ror": "https://ror.org/04gqg1a07",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I70900168"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I899635006",
+     "display_name": "Université Grenoble Alpes",
+     "ror": "https://ror.org/02rx3b187",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Emilie Planes",
+   "raw_affiliation_strings": [
+    "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-2555-8206",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000",
+     "institution_ids": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I70900168",
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5077273557",
+    "display_name": "Johann Ravaux",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2432-8265",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2432-8265"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I106785703",
+     "display_name": "Institut polytechnique de Grenoble",
+     "ror": "https://ror.org/05sbt2524",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I899635006"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I70900168",
+     "display_name": "Université Savoie Mont Blanc",
+     "ror": "https://ror.org/04gqg1a07",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I70900168"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I899635006",
+     "display_name": "Université Grenoble Alpes",
+     "ror": "https://ror.org/02rx3b187",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Johann Ravaux",
+   "raw_affiliation_strings": [
+    "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000",
+     "institution_ids": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I70900168",
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5044308174",
+    "display_name": "Lara Perrin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9048-9908",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9048-9908"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I106785703",
+     "display_name": "Institut polytechnique de Grenoble",
+     "ror": "https://ror.org/05sbt2524",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I899635006"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I70900168",
+     "display_name": "Université Savoie Mont Blanc",
+     "ror": "https://ror.org/04gqg1a07",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I70900168"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I899635006",
+     "display_name": "Université Grenoble Alpes",
+     "ror": "https://ror.org/02rx3b187",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lara Perrin",
+   "raw_affiliation_strings": [
+    "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9048-9908",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000",
+     "institution_ids": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I70900168",
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5075607815",
+    "display_name": "Lionel Flandin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3582-7705",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3582-7705"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I106785703",
+     "display_name": "Institut polytechnique de Grenoble",
+     "ror": "https://ror.org/05sbt2524",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I899635006"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I70900168",
+     "display_name": "Université Savoie Mont Blanc",
+     "ror": "https://ror.org/04gqg1a07",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I70900168"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I899635006",
+     "display_name": "Université Grenoble Alpes",
+     "ror": "https://ror.org/02rx3b187",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lionel Flandin",
+   "raw_affiliation_strings": [
+    "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3582-7705",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Univ. Grenoble Alpes, Univ. Savoie Mont Blanc, CNRS, Grenoble INP, LEPMI, Grenoble, France, 38000",
+     "institution_ids": [
+      "https://openalex.org/I106785703",
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I70900168",
+      "https://openalex.org/I899635006"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": {
+  "value": 4500,
+  "currency": "USD",
+  "value_usd": 4500
+ },
+ "apc_paid": null,
+ "fwci": 0.0,
+ "has_fulltext": false,
+ "cited_by_count": 0,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.0,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": "3",
+  "issue": "5",
+  "first_page": "1601",
+  "last_page": "1616"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.5932999849319458,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.5932999849319458,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.3458999991416931,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11091",
+   "display_name": "Extraction and Separation Processes",
+   "score": 0.016699999570846558,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2506",
+    "display_name": "Metals and Alloys"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9950000047683716
+  },
+  {
+   "id": "https://openalex.org/keywords/electrodeposition",
+   "display_name": "electrodeposition",
+   "score": 0.5299999713897705
+  },
+  {
+   "id": "https://openalex.org/keywords/recycling",
+   "display_name": "recycling",
+   "score": 0.6549999713897705
+  },
+  {
+   "id": "https://openalex.org/keywords/methylammonium-lead-iodide",
+   "display_name": "methylammonium lead iodide",
+   "score": 0.6420000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/solvent-immersion",
+   "display_name": "solvent immersion",
+   "score": 0.7820000052452087
+  },
+  {
+   "id": "https://openalex.org/keywords/hole-transport-layer",
+   "display_name": "hole transport layer",
+   "score": 0.6869999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-electrodes",
+   "display_name": "carbon electrodes",
+   "score": 0.6959999799728394
+  },
+  {
+   "id": "https://openalex.org/keywords/end-of-life-management",
+   "display_name": "end-of-life management",
+   "score": 0.7300000190734863
+  },
+  {
+   "id": "https://openalex.org/keywords/circular-economy",
+   "display_name": "circular economy",
+   "score": 0.7739999890327454
+  },
+  {
+   "id": "https://openalex.org/keywords/life-cycle-assessment",
+   "display_name": "life cycle assessment",
+   "score": 0.8970000147819519
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.8379999995231628
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6876999735832214
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6309999823570251
+  },
+  {
+   "id": "https://openalex.org/C206588197",
+   "wikidata": "https://www.wikidata.org/wiki/Q846574",
+   "display_name": "Reuse",
+   "level": 2,
+   "score": 0.4569999873638153
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.32440000772476196
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3163999915122986
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.2892000079154968
+  },
+  {
+   "id": "https://openalex.org/C541104983",
+   "wikidata": "https://www.wikidata.org/wiki/Q40015",
+   "display_name": "Solar energy",
+   "level": 2,
+   "score": 0.26980000734329224
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.26829999685287476
+  },
+  {
+   "id": "https://openalex.org/C168167062",
+   "wikidata": "https://www.wikidata.org/wiki/Q1117970",
+   "display_name": "Component (thermodynamics)",
+   "level": 2,
+   "score": 0.25859999656677246
+  },
+  {
+   "id": "https://openalex.org/C107814960",
+   "wikidata": "https://www.wikidata.org/wiki/Q611957",
+   "display_name": "Solid-state",
+   "level": 2,
+   "score": 0.24250000715255737
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1021/acssusresmgt.6c00034",
+   "doi": "https://doi.org/10.1021/acssusresmgt.6c00034",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1021/acssusresmgt.6c00034",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4389158299",
+    "display_name": "ACS Sustainable Resource Management",
+    "issn_l": "2837-1445",
+    "issn": [
+     "2837-1445"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320006",
+    "host_organization_name": "American Chemical Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320006"
+    ],
+    "host_organization_lineage_names": [
+     "American Chemical Society"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ACS Sustainable Resource Management",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:HAL:hal-05607036v1",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://hal.science/hal-05607036",
+   "pdf_url": "https://hal.science/hal-05607036v1/file/lavoipierre_acs_sustainable_res_management.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306402512",
+    "display_name": "HAL",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4405252976",
+    "host_organization_name": "Centre pour la Communication Scientifique Directe",
+    "host_organization_lineage": [
+     "https://openalex.org/I4405252976"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "ACS Sustainable Resource Management, 2026, &#x27E8;10.1021/acssusresmgt.6c00034&#x27E9;",
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:HAL:hal-05607036v1",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "https://hal.science/hal-05607036",
+  "pdf_url": "https://hal.science/hal-05607036v1/file/lavoipierre_acs_sustainable_res_management.pdf",
+  "source": {
+   "id": "https://openalex.org/S4306402512",
+   "display_name": "HAL",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I4405252976",
+   "host_organization_name": "Centre pour la Communication Scientifique Directe",
+   "host_organization_lineage": [
+    "https://openalex.org/I4405252976"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": "ACS Sustainable Resource Management, 2026, &#x27E8;10.1021/acssusresmgt.6c00034&#x27E9;",
+  "raw_type": "info:eu-repo/semantics/article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 1.0,
+   "id": "https://metadata.un.org/sdg/12",
+   "display_name": "Responsible consumption and production"
+  },
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5467847070",
+   "display_name": "Approach of Solar Integration in the Built",
+   "funder_award_id": "ANR-18-EURE-0016",
+   "funder_id": "https://openalex.org/F4320320883",
+   "funder_display_name": "Agence Nationale de la Recherche"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320883",
+   "display_name": "Agence Nationale de la Recherche",
+   "ror": "https://ror.org/00rbzpz17"
+  }
+ ],
+ "has_content": {
+  "pdf": false,
+  "grobid_xml": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 72,
+ "referenced_works": [
+  "https://openalex.org/W2047814923",
+  "https://openalex.org/W2056269736",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2123877219",
+  "https://openalex.org/W2177569585",
+  "https://openalex.org/W2221598528",
+  "https://openalex.org/W2341485001",
+  "https://openalex.org/W2398335655",
+  "https://openalex.org/W2407334816",
+  "https://openalex.org/W2483401799",
+  "https://openalex.org/W2584048693",
+  "https://openalex.org/W2589600251",
+  "https://openalex.org/W2589973254",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2733845512",
+  "https://openalex.org/W2753636496",
+  "https://openalex.org/W2787883276",
+  "https://openalex.org/W2792605135",
+  "https://openalex.org/W2794422813",
+  "https://openalex.org/W2801135043",
+  "https://openalex.org/W2889885665",
+  "https://openalex.org/W2900653032",
+  "https://openalex.org/W2908291495",
+  "https://openalex.org/W3012348416",
+  "https://openalex.org/W3016371443",
+  "https://openalex.org/W3046780513",
+  "https://openalex.org/W3098396920",
+  "https://openalex.org/W3100573942",
+  "https://openalex.org/W3104365370",
+  "https://openalex.org/W3120771602",
+  "https://openalex.org/W3155867858",
+  "https://openalex.org/W3176613048",
+  "https://openalex.org/W3217548655",
+  "https://openalex.org/W4206981685",
+  "https://openalex.org/W4212962576",
+  "https://openalex.org/W4220883560",
+  "https://openalex.org/W4236719193",
+  "https://openalex.org/W4295120661",
+  "https://openalex.org/W4307575678",
+  "https://openalex.org/W4321349903",
+  "https://openalex.org/W4321790848",
+  "https://openalex.org/W4384522203",
+  "https://openalex.org/W4385550126",
+  "https://openalex.org/W4388138717",
+  "https://openalex.org/W4389122303",
+  "https://openalex.org/W4391401354",
+  "https://openalex.org/W4391429592",
+  "https://openalex.org/W4392128374",
+  "https://openalex.org/W4396545952",
+  "https://openalex.org/W4398174701",
+  "https://openalex.org/W4399430935",
+  "https://openalex.org/W4400885167",
+  "https://openalex.org/W4400917952",
+  "https://openalex.org/W4401006412",
+  "https://openalex.org/W4401613620",
+  "https://openalex.org/W4403689568",
+  "https://openalex.org/W4403778295",
+  "https://openalex.org/W4403793163",
+  "https://openalex.org/W4403917348",
+  "https://openalex.org/W4405542377",
+  "https://openalex.org/W4406122560",
+  "https://openalex.org/W4407392480",
+  "https://openalex.org/W4408123842",
+  "https://openalex.org/W4408307499",
+  "https://openalex.org/W4409107053",
+  "https://openalex.org/W4409181511",
+  "https://openalex.org/W4410823660",
+  "https://openalex.org/W4410958287",
+  "https://openalex.org/W4411612813",
+  "https://openalex.org/W4412972968",
+  "https://openalex.org/W4413255900",
+  "https://openalex.org/W4416838238"
+ ],
+ "related_works": [
+  "https://openalex.org/W4416917030",
+  "https://openalex.org/W4389122303",
+  "https://openalex.org/W4415504406",
+  "https://openalex.org/W3176613048",
+  "https://openalex.org/W2483401799",
+  "https://openalex.org/W7171327811",
+  "https://openalex.org/W4407392480",
+  "https://openalex.org/W6965143109",
+  "https://openalex.org/W2912854291",
+  "https://openalex.org/W2589973254"
+ ],
+ "abstract_inverted_index": {
+  "Perovskite": [
+   0
+  ],
+  "solar": [
+   1,
+   197
+  ],
+  "cells": [
+   2
+  ],
+  "(PSCs)": [
+   3
+  ],
+  "show": [
+   4
+  ],
+  "great": [
+   5
+  ],
+  "potential": [
+   6
+  ],
+  "as": [
+   7
+  ],
+  "a": [
+   8,
+   34,
+   58,
+   111,
+   140,
+   180
+  ],
+  "cost-effective,": [
+   9
+  ],
+  "high-efficiency": [
+   10
+  ],
+  "photovoltaic": [
+   11,
+   124
+  ],
+  "technology.": [
+   12
+  ],
+  "Yet,": [
+   13
+  ],
+  "their": [
+   14
+  ],
+  "large-scale": [
+   15
+  ],
+  "deployment": [
+   16
+  ],
+  "is": [
+   17,
+   101
+  ],
+  "hindered": [
+   18
+  ],
+  "by": [
+   19
+  ],
+  "stability": [
+   20
+  ],
+  "issues": [
+   21
+  ],
+  "and": [
+   22,
+   45,
+   50,
+   77,
+   107,
+   136,
+   160,
+   176,
+   195
+  ],
+  "the": [
+   23,
+   43,
+   73,
+   86,
+   89,
+   122,
+   132,
+   145,
+   148,
+   157,
+   161,
+   190
+  ],
+  "lack": [
+   24
+  ],
+  "of": [
+   25,
+   47,
+   72,
+   88,
+   99,
+   121,
+   139,
+   153,
+   163,
+   193
+  ],
+  "sustainable": [
+   26,
+   194
+  ],
+  "end-of-life": [
+   27
+  ],
+  "management.": [
+   28
+  ],
+  "In": [
+   29
+  ],
+  "this": [
+   30,
+   129
+  ],
+  "work,": [
+   31
+  ],
+  "we": [
+   32
+  ],
+  "introduce": [
+   33
+  ],
+  "simple": [
+   35
+  ],
+  "yet": [
+   36
+  ],
+  "highly": [
+   37
+  ],
+  "effective": [
+   38
+  ],
+  "recycling": [
+   39,
+   142
+  ],
+  "strategy": [
+   40
+  ],
+  "that": [
+   41,
+   116
+  ],
+  "enables": [
+   42
+  ],
+  "recovery": [
+   44
+  ],
+  "reuse": [
+   46
+  ],
+  "both": [
+   48
+  ],
+  "materials": [
+   49,
+   127
+  ],
+  "substrates": [
+   51
+  ],
+  "from": [
+   52
+  ],
+  "degraded": [
+   53,
+   94
+  ],
+  "MAPbI3": [
+   54,
+   106
+  ],
+  "electrodeposited": [
+   55
+  ],
+  "devices,": [
+   56
+  ],
+  "with": [
+   57,
+   189
+  ],
+  "process": [
+   59,
+   67,
+   146
+  ],
+  "fully": [
+   60,
+   112
+  ],
+  "performed": [
+   61
+  ],
+  "under": [
+   62
+  ],
+  "an": [
+   63
+  ],
+  "ambient": [
+   64
+  ],
+  "atmosphere.": [
+   65
+  ],
+  "The": [
+   66,
+   93
+  ],
+  "relies": [
+   68
+  ],
+  "on": [
+   69
+  ],
+  "selective": [
+   70
+  ],
+  "delamination": [
+   71
+  ],
+  "hole": [
+   74
+  ],
+  "transport": [
+   75
+  ],
+  "(HTL)": [
+   76
+  ],
+  "carbon": [
+   78
+  ],
+  "electrode": [
+   79
+  ],
+  "layers": [
+   80
+  ],
+  "through": [
+   81
+  ],
+  "controlled": [
+   82
+  ],
+  "solvent": [
+   83
+  ],
+  "immersion,": [
+   84
+  ],
+  "preserving": [
+   85
+  ],
+  "integrity": [
+   87
+  ],
+  "underlying": [
+   90
+  ],
+  "ITO/c-TiO2/m-TiO2": [
+   91,
+   149
+  ],
+  "stack.": [
+   92
+  ],
+  "perovskite": [
+   95,
+   141,
+   184
+  ],
+  "(PK),": [
+   96
+  ],
+  "mainly": [
+   97
+  ],
+  "composed": [
+   98
+  ],
+  "PbI2,": [
+   100
+  ],
+  "chemically": [
+   102
+  ],
+  "regenerated": [
+   103
+  ],
+  "into": [
+   104
+  ],
+  "high-quality": [
+   105
+  ],
+  "redeposited": [
+   108
+  ],
+  "to": [
+   109,
+   119
+  ],
+  "form": [
+   110
+  ],
+  "functional": [
+   113
+  ],
+  "recycled": [
+   114
+  ],
+  "device": [
+   115
+  ],
+  "retains": [
+   117
+  ],
+  "up": [
+   118
+  ],
+  "75%": [
+   120
+  ],
+  "initial": [
+   123
+  ],
+  "performance.": [
+   125
+  ],
+  "Beyond": [
+   126
+  ],
+  "recovery,": [
+   128
+  ],
+  "study": [
+   130
+  ],
+  "provides": [
+   131
+  ],
+  "first": [
+   133
+  ],
+  "integrated": [
+   134
+  ],
+  "technoeconomic": [
+   135
+  ],
+  "life-cycle": [
+   137
+  ],
+  "assessment": [
+   138
+  ],
+  "route.": [
+   143
+  ],
+  "Overall,": [
+   144
+  ],
+  "preserves": [
+   147
+  ],
+  "stack,": [
+   150
+  ],
+  "representing": [
+   151
+  ],
+  "∼75%": [
+   152
+  ],
+  "material": [
+   154
+  ],
+  "cost": [
+   155
+  ],
+  "at": [
+   156
+  ],
+  "lab": [
+   158
+  ],
+  "scale": [
+   159
+  ],
+  "majority": [
+   162
+  ],
+  "embodied": [
+   164
+  ],
+  "impacts,": [
+   165
+  ],
+  "thereby": [
+   166
+  ],
+  "enabling": [
+   167
+  ],
+  "high": [
+   168
+  ],
+  "component": [
+   169
+  ],
+  "retention": [
+   170
+  ],
+  "during": [
+   171
+  ],
+  "recycling.": [
+   172
+  ],
+  "This": [
+   173
+  ],
+  "combined": [
+   174
+  ],
+  "experimental": [
+   175
+  ],
+  "analytical": [
+   177
+  ],
+  "approach": [
+   178
+  ],
+  "outlines": [
+   179
+  ],
+  "circular": [
+   181
+  ],
+  "pathway": [
+   182
+  ],
+  "for": [
+   183
+  ],
+  "photovoltaics,": [
+   185
+  ],
+  "bridging": [
+   186
+  ],
+  "laboratory": [
+   187
+  ],
+  "innovation": [
+   188
+  ],
+  "broader": [
+   191
+  ],
+  "goals": [
+   192
+  ],
+  "resource-efficient": [
+   196
+  ],
+  "technology": [
+   198
+  ],
+  "development.": [
+   199
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7155100388",
+ "counts_by_year": [],
+ "updated_date": "2026-12-09T08:50:49.936800",
+ "created_date": "2026-04-22T00:00:00"
+}

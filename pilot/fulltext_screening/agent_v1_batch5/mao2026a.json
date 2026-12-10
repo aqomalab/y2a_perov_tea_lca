@@ -1,0 +1,13 @@
+{
+ "study_id": "mao2026a",
+ "record_id": "R0281",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "production, and costs listed in Table 6 are imported into the LCOE and LCOH",
+ "page": 26,
+ "note": "LCOE and LCOH of a 10 MW PV-hydrogen system; perovskite-silicon tandem and perovskite module costs (0.35 and 0.29 $/W, Table 6, p. 25) are fixed inputs, not built by the authors. Their source is not stated in the text; E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "per W",
+ "scale": "not stated",
+ "device": "perovskite-silicon tandem"
+}

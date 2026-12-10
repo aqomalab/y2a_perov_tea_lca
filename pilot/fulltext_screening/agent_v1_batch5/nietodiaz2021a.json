@@ -1,0 +1,13 @@
+{
+ "study_id": "nietodiaz2021a",
+ "record_id": "R0434",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "It was assumed that the module cost is equal to silicon (0.245 USD/Wp) due to significant variation in the estimated module price for PVK and OPV devices",
+ "page": 7,
+ "note": "LCOE model for a 5.5 MWp plant in Fiji that focuses on burn-in and degradation of perovskite and organic PV. Module cost is an input (0.245 USD/Wp, equal to silicon) or swept over a range; the literature range is in Table A2. No own manufacturing cost.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

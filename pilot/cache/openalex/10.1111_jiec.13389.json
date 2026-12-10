@@ -1,0 +1,1796 @@
+{
+ "id": "https://openalex.org/W4366088081",
+ "doi": "https://doi.org/10.1111/jiec.13389",
+ "title": "Cost versus environment? Combined life cycle, techno‐economic, and circularity assessment of silicon‐ and perovskite‐based photovoltaic systems",
+ "display_name": "Cost versus environment? Combined life cycle, techno‐economic, and circularity assessment of silicon‐ and perovskite‐based photovoltaic systems",
+ "alternate_titles": [],
+ "publication_year": 2023,
+ "publication_date": "2023-04-17",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4366088081",
+  "doi": "https://doi.org/10.1111/jiec.13389"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1111/jiec.13389",
+  "doi": "https://doi.org/10.1111/jiec.13389",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1111/jiec.13389",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13389",
+  "source": {
+   "id": "https://openalex.org/S203731762",
+   "display_name": "Journal of Industrial Ecology",
+   "issn_l": "1088-1980",
+   "issn": [
+    "1088-1980",
+    "1530-9290"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "fnege-3",
+    "jufo-2",
+    "norway-2",
+    "poland-100",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Journal of Industrial Ecology",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4366088081"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13389",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5061132323",
+    "display_name": "Neill Bartie",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4835-9560",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4835-9560"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2801798921",
+     "display_name": "Helmholtz-Zentrum Dresden-Rossendorf",
+     "ror": "https://ror.org/01zy2cs03",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2801798921"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210148560",
+     "display_name": "Helmholtz Institute Freiberg for Resource Technology",
+     "ror": "https://ror.org/04kdb0j04",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2801798921",
+      "https://openalex.org/I4210148560"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I94509681",
+     "display_name": "Technische Universität Braunschweig",
+     "ror": "https://ror.org/010nsgg66",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I94509681"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Neill Bartie",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany",
+    "Helmholtz-Zentrum Dresden-Rossendorf, Helmholtz Institute Freiberg for Resource Technology, Freiberg, Germany",
+    "Institute of Energy and Process Systems Engineering Technische Universität Braunschweig  Braunschweig Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4835-9560",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Helmholtz-Zentrum Dresden-Rossendorf, Helmholtz Institute Freiberg for Resource Technology, Freiberg, Germany",
+     "institution_ids": [
+      "https://openalex.org/I2801798921",
+      "https://openalex.org/I4210148560"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Institute of Energy and Process Systems Engineering Technische Universität Braunschweig  Braunschweig Germany",
+     "institution_ids": [
+      "https://openalex.org/I94509681"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5030584598",
+    "display_name": "Yazmín Lucero Cobos‐Becerra",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4934-9639",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4934-9639"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lucero Cobos‐Becerra",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5088178353",
+    "display_name": "Florian Mathies",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8950-3901",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8950-3901"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Florian Mathies",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5034813258",
+    "display_name": "Janardan Dagar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4102-3818",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4102-3818"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Janardan Dagar",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080790011",
+    "display_name": "Eva Unger",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3343-867X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3343-867X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Eva Unger",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie SE‐ALM  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5034635160",
+    "display_name": "Magnus Fröhling",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5429-1163",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5429-1163"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I62916508",
+     "display_name": "Technical University of Munich",
+     "ror": "https://ror.org/02kkvpp62",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I62916508"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Magnus Fröhling",
+   "raw_affiliation_strings": [
+    "Professorship Circular Economy, Technical University of Munich, Straubing, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Professorship Circular Economy, Technical University of Munich, Straubing, Germany",
+     "institution_ids": [
+      "https://openalex.org/I62916508"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060059978",
+    "display_name": "Markus Andreas Reuter",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0500-4863",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0500-4863"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I61893789",
+     "display_name": "TU Bergakademie Freiberg",
+     "ror": "https://ror.org/031vc2293",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I61893789"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Markus A. Reuter",
+   "raw_affiliation_strings": [
+    "Institut für Nichteisen‐Metallurgie und Reinststoffe Technical University Bergakademie  Freiberg Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institut für Nichteisen‐Metallurgie und Reinststoffe Technical University Bergakademie  Freiberg Germany",
+     "institution_ids": [
+      "https://openalex.org/I61893789"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5038483503",
+    "display_name": "Rutger Schlatmann",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5951-9435",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5951-9435"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I122228004",
+     "display_name": "HTW Berlin - University of Applied Sciences",
+     "ror": "https://ror.org/01xzwj424",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I122228004"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Rutger Schlatmann",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany",
+    "School of Engineering - Energy and Information, HTW Berlin, Berlin, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie PVcomB  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Engineering - Energy and Information, HTW Berlin, Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I122228004"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 7,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5061132323"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I2800795503",
+  "https://openalex.org/I2801798921",
+  "https://openalex.org/I4210148560",
+  "https://openalex.org/I94509681"
+ ],
+ "apc_list": {
+  "value": 3400,
+  "currency": "USD",
+  "value_usd": 3400
+ },
+ "apc_paid": {
+  "value": 3400,
+  "currency": "USD",
+  "value_usd": 3400
+ },
+ "fwci": 1.6306,
+ "has_fulltext": true,
+ "cited_by_count": 36,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.82691441,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 96,
+  "max": 97
+ },
+ "biblio": {
+  "volume": "27",
+  "issue": "3",
+  "first_page": "993",
+  "last_page": "1007"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T12838",
+  "display_name": "Photovoltaic Systems and Sustainability",
+  "score": 0.9789999723434448,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2105",
+   "display_name": "Renewable Energy, Sustainability and the Environment"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/21",
+   "display_name": "Energy"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.9789999723434448,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10435",
+   "display_name": "Environmental Impact and Sustainability",
+   "score": 0.014100000262260437,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2305",
+    "display_name": "Environmental Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/23",
+    "display_name": "Environmental Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12643",
+   "display_name": "Sustainability and Ecological Systems Analysis",
+   "score": 0.0017000000225380063,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2305",
+    "display_name": "Environmental Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/23",
+    "display_name": "Environmental Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/photovoltaic-systems",
+   "display_name": "photovoltaic systems",
+   "score": 0.8479999899864197
+  },
+  {
+   "id": "https://openalex.org/keywords/silicon-solar-cells",
+   "display_name": "silicon solar cells",
+   "score": 0.7360000014305115
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9909999966621399
+  },
+  {
+   "id": "https://openalex.org/keywords/tandem-solar-cells",
+   "display_name": "tandem solar cells",
+   "score": 0.9779999852180481
+  },
+  {
+   "id": "https://openalex.org/keywords/circularity",
+   "display_name": "circularity",
+   "score": 0.8360000252723694
+  },
+  {
+   "id": "https://openalex.org/keywords/life-cycle-assessment",
+   "display_name": "life cycle assessment",
+   "score": 0.8870000243186951
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.9739999771118164
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-footprint",
+   "display_name": "carbon footprint",
+   "score": 0.6340000033378601
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-tax",
+   "display_name": "carbon tax",
+   "score": 0.8790000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/resource-efficiency",
+   "display_name": "resource efficiency",
+   "score": 0.6850000023841858
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2778706760",
+   "wikidata": "https://www.wikidata.org/wiki/Q581950",
+   "display_name": "Life-cycle assessment",
+   "level": 3,
+   "score": 0.7219651341438293
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.7024497389793396
+  },
+  {
+   "id": "https://openalex.org/C66204764",
+   "wikidata": "https://www.wikidata.org/wiki/Q219416",
+   "display_name": "Sustainability",
+   "level": 2,
+   "score": 0.6641045808792114
+  },
+  {
+   "id": "https://openalex.org/C134560507",
+   "wikidata": "https://www.wikidata.org/wiki/Q753291",
+   "display_name": "Environmental economics",
+   "level": 1,
+   "score": 0.6577233076095581
+  },
+  {
+   "id": "https://openalex.org/C70401792",
+   "wikidata": "https://www.wikidata.org/wiki/Q2323664",
+   "display_name": "Industrial ecology",
+   "level": 3,
+   "score": 0.6399292349815369
+  },
+  {
+   "id": "https://openalex.org/C2780936489",
+   "wikidata": "https://www.wikidata.org/wiki/Q310667",
+   "display_name": "Carbon footprint",
+   "level": 3,
+   "score": 0.6196457147598267
+  },
+  {
+   "id": "https://openalex.org/C2777958785",
+   "wikidata": "https://www.wikidata.org/wiki/Q17120940",
+   "display_name": "Resource efficiency",
+   "level": 2,
+   "score": 0.6083514094352722
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.5907980799674988
+  },
+  {
+   "id": "https://openalex.org/C5979214",
+   "wikidata": "https://www.wikidata.org/wiki/Q126932",
+   "display_name": "Cost of electricity by source",
+   "level": 4,
+   "score": 0.5741695165634155
+  },
+  {
+   "id": "https://openalex.org/C206345919",
+   "wikidata": "https://www.wikidata.org/wiki/Q20380951",
+   "display_name": "Resource (disambiguation)",
+   "level": 2,
+   "score": 0.5022900104522705
+  },
+  {
+   "id": "https://openalex.org/C2777448596",
+   "wikidata": "https://www.wikidata.org/wiki/Q497743",
+   "display_name": "Circular economy",
+   "level": 2,
+   "score": 0.49449917674064636
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.4417562782764435
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.41240328550338745
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.3755114674568176
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.3269789218902588
+  },
+  {
+   "id": "https://openalex.org/C2778348673",
+   "wikidata": "https://www.wikidata.org/wiki/Q739302",
+   "display_name": "Production (economics)",
+   "level": 2,
+   "score": 0.3241211175918579
+  },
+  {
+   "id": "https://openalex.org/C162324750",
+   "wikidata": "https://www.wikidata.org/wiki/Q8134",
+   "display_name": "Economics",
+   "level": 0,
+   "score": 0.31724509596824646
+  },
+  {
+   "id": "https://openalex.org/C423512",
+   "wikidata": "https://www.wikidata.org/wiki/Q383973",
+   "display_name": "Electricity generation",
+   "level": 3,
+   "score": 0.3009999692440033
+  },
+  {
+   "id": "https://openalex.org/C47737302",
+   "wikidata": "https://www.wikidata.org/wiki/Q167336",
+   "display_name": "Greenhouse gas",
+   "level": 2,
+   "score": 0.25084540247917175
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.17867061495780945
+  },
+  {
+   "id": "https://openalex.org/C18903297",
+   "wikidata": "https://www.wikidata.org/wiki/Q7150",
+   "display_name": "Ecology",
+   "level": 1,
+   "score": 0.09858503937721252
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C31258907",
+   "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+   "display_name": "Computer network",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C139719470",
+   "wikidata": "https://www.wikidata.org/wiki/Q39680",
+   "display_name": "Macroeconomics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1111/jiec.13389",
+   "doi": "https://doi.org/10.1111/jiec.13389",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1111/jiec.13389",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13389",
+   "source": {
+    "id": "https://openalex.org/S203731762",
+    "display_name": "Journal of Industrial Ecology",
+    "issn_l": "1088-1980",
+    "issn": [
+     "1088-1980",
+     "1530-9290"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "fnege-3",
+     "jufo-2",
+     "norway-2",
+     "poland-100",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Industrial Ecology",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:helmholtz.HZB:109638",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1ID=109638",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402598",
+    "display_name": "HZB Repository (Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB))",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I3018134672",
+    "host_organization_name": "Helmholtz Munich",
+    "host_organization_lineage": [
+     "https://openalex.org/I3018134672"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Journal of Industrial Ecology 27 2023 , p. 993 1007",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:mediatum.ub.tum.de:node/1739148",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://mediatum.ub.tum.de/1739148",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400453",
+    "display_name": "mediaTUM (Technical University of Munich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I62916508",
+    "host_organization_name": "Technical University of Munich",
+    "host_organization_lineage": [
+     "https://openalex.org/I62916508"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1111/jiec.13389",
+  "doi": "https://doi.org/10.1111/jiec.13389",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1111/jiec.13389",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13389",
+  "source": {
+   "id": "https://openalex.org/S203731762",
+   "display_name": "Journal of Industrial Ecology",
+   "issn_l": "1088-1980",
+   "issn": [
+    "1088-1980",
+    "1530-9290"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "fnege-3",
+    "jufo-2",
+    "norway-2",
+    "poland-100",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319900",
+   "host_organization_name": "Springer Science+Business Media",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319900",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Springer Science+Business Media",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Journal of Industrial Ecology",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/12",
+   "score": 1.0,
+   "display_name": "Responsible consumption and production"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9090999960899353,
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/13",
+   "score": 0.821399986743927,
+   "display_name": "Climate action"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/9",
+   "score": 0.5378999710083008,
+   "display_name": "Industry, innovation and infrastructure"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G3657168767",
+   "display_name": "HyPerFORME - Skalierung der Abscheidung qualitativ-hochwertiger Organisch-Metallischen Halogenid-Perowskit Halbleiterschichten für hybride optoelektronische Bauelemente",
+   "funder_award_id": "03XP0091",
+   "funder_id": "https://openalex.org/F4320321114",
+   "funder_display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321114",
+   "display_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror": "https://ror.org/04pz7b180"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4366088081.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4366088081.grobid-xml"
+ },
+ "referenced_works_count": 55,
+ "referenced_works": [
+  "https://openalex.org/W2013518103",
+  "https://openalex.org/W2029197809",
+  "https://openalex.org/W2029637177",
+  "https://openalex.org/W2073601278",
+  "https://openalex.org/W2077152104",
+  "https://openalex.org/W2088500508",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2301656337",
+  "https://openalex.org/W2340972631",
+  "https://openalex.org/W2345595112",
+  "https://openalex.org/W2565277564",
+  "https://openalex.org/W2571200714",
+  "https://openalex.org/W2625669580",
+  "https://openalex.org/W2736219668",
+  "https://openalex.org/W2743803551",
+  "https://openalex.org/W2752089274",
+  "https://openalex.org/W2752994964",
+  "https://openalex.org/W2755647455",
+  "https://openalex.org/W2769254440",
+  "https://openalex.org/W2800402899",
+  "https://openalex.org/W2847347814",
+  "https://openalex.org/W2885738342",
+  "https://openalex.org/W2916391456",
+  "https://openalex.org/W2931945156",
+  "https://openalex.org/W2952612162",
+  "https://openalex.org/W2955457999",
+  "https://openalex.org/W2976056458",
+  "https://openalex.org/W2996534822",
+  "https://openalex.org/W2997142559",
+  "https://openalex.org/W3011341810",
+  "https://openalex.org/W3035967785",
+  "https://openalex.org/W3090972568",
+  "https://openalex.org/W3099723924",
+  "https://openalex.org/W3106737322",
+  "https://openalex.org/W3112696536",
+  "https://openalex.org/W3120771602",
+  "https://openalex.org/W3123899250",
+  "https://openalex.org/W3134890053",
+  "https://openalex.org/W3156735874",
+  "https://openalex.org/W3168610238",
+  "https://openalex.org/W3173767691",
+  "https://openalex.org/W3179688523",
+  "https://openalex.org/W3185381422",
+  "https://openalex.org/W3192417971",
+  "https://openalex.org/W3195895458",
+  "https://openalex.org/W3196727998",
+  "https://openalex.org/W3210709004",
+  "https://openalex.org/W3216466965",
+  "https://openalex.org/W4205098023",
+  "https://openalex.org/W4205478767",
+  "https://openalex.org/W4210766745",
+  "https://openalex.org/W4286698685",
+  "https://openalex.org/W4292995481",
+  "https://openalex.org/W4393504189",
+  "https://openalex.org/W6922640399"
+ ],
+ "related_works": [
+  "https://openalex.org/W7138929480",
+  "https://openalex.org/W4322485574",
+  "https://openalex.org/W6999287419",
+  "https://openalex.org/W3134890053",
+  "https://openalex.org/W3196727998",
+  "https://openalex.org/W7160020986",
+  "https://openalex.org/W6891679953",
+  "https://openalex.org/W7213751333",
+  "https://openalex.org/W7168122252",
+  "https://openalex.org/W4399992332"
+ ],
+ "abstract_inverted_index": {
+  "Photovoltaics": [
+   0
+  ],
+  "will": [
+   1
+  ],
+  "play": [
+   2
+  ],
+  "a": [
+   3,
+   256
+  ],
+  "key": [
+   4
+  ],
+  "role": [
+   5
+  ],
+  "in": [
+   6,
+   77,
+   199
+  ],
+  "future": [
+   7
+  ],
+  "energy": [
+   8,
+   69,
+   149
+  ],
+  "systems,": [
+   9
+  ],
+  "but": [
+   10
+  ],
+  "their": [
+   11,
+   19
+  ],
+  "full": [
+   12
+  ],
+  "potential": [
+   13
+  ],
+  "may": [
+   14
+  ],
+  "not": [
+   15,
+   219
+  ],
+  "be": [
+   16,
+   168
+  ],
+  "realized": [
+   17
+  ],
+  "until": [
+   18
+  ],
+  "life": [
+   20,
+   57,
+   96,
+   120
+  ],
+  "cycles": [
+   21,
+   97
+  ],
+  "are": [
+   22,
+   44
+  ],
+  "optimized": [
+   23
+  ],
+  "for": [
+   24,
+   54,
+   155,
+   255
+  ],
+  "circularity": [
+   25,
+   103,
+   142,
+   166,
+   217
+  ],
+  "and": [
+   26,
+   35,
+   49,
+   52,
+   68,
+   90,
+   98,
+   109,
+   127,
+   133,
+   143,
+   148,
+   151,
+   161,
+   211,
+   238
+  ],
+  "overall": [
+   27
+  ],
+  "sustainability.": [
+   28,
+   144
+  ],
+  "Methods": [
+   29
+  ],
+  "that": [
+   30,
+   182,
+   193,
+   215
+  ],
+  "quantify": [
+   31
+  ],
+  "flows": [
+   32
+  ],
+  "of": [
+   33,
+   93,
+   102,
+   112,
+   158,
+   165,
+   177,
+   189,
+   230,
+   234
+  ],
+  "compound": [
+   34
+  ],
+  "minor": [
+   36
+  ],
+  "element": [
+   37
+  ],
+  "mixtures,": [
+   38
+  ],
+  "rather": [
+   39
+  ],
+  "than": [
+   40
+  ],
+  "non-mixed": [
+   41
+  ],
+  "elemental": [
+   42
+  ],
+  "flows,": [
+   43
+  ],
+  "needed": [
+   45,
+   71
+  ],
+  "to": [
+   46,
+   64,
+   72,
+   122,
+   128,
+   138,
+   167,
+   172
+  ],
+  "prospectively": [
+   47
+  ],
+  "analyze": [
+   48,
+   74
+  ],
+  "predict": [
+   50,
+   99
+  ],
+  "inventory": [
+   51,
+   83,
+   115
+  ],
+  "performance": [
+   53,
+   92,
+   135
+  ],
+  "complex": [
+   55
+  ],
+  "technology": [
+   56
+  ],
+  "cycles.": [
+   58
+  ],
+  "This": [
+   59,
+   250
+  ],
+  "study": [
+   60
+  ],
+  "utilizes": [
+   61
+  ],
+  "process": [
+   62
+  ],
+  "simulation": [
+   63
+  ],
+  "resolve": [
+   65
+  ],
+  "the": [
+   66,
+   88,
+   100,
+   156,
+   162,
+   173,
+   186,
+   205,
+   222,
+   231,
+   246,
+   253
+  ],
+  "mass": [
+   67
+  ],
+  "balances": [
+   70
+  ],
+  "rigorously": [
+   73
+  ],
+  "these": [
+   75
+  ],
+  "complexities": [
+   76
+  ],
+  "circular": [
+   78
+  ],
+  "systems.": [
+   79
+  ],
+  "Using": [
+   80
+  ],
+  "physics-based": [
+   81
+  ],
+  "prospective": [
+   82
+  ],
+  "data,": [
+   84
+  ],
+  "we": [
+   85,
+   180,
+   213
+  ],
+  "simultaneously": [
+   86
+  ],
+  "assess": [
+   87
+  ],
+  "environmental": [
+   89,
+   132,
+   175
+  ],
+  "techno-economic": [
+   91,
+   134,
+   152
+  ],
+  "three": [
+   94
+  ],
+  "photovoltaic": [
+   95,
+   247
+  ],
+  "effects": [
+   101,
+   164
+  ],
+  "on": [
+   104
+  ],
+  "resource": [
+   105,
+   150
+  ],
+  "efficiency,": [
+   106
+  ],
+  "carbon": [
+   107,
+   159
+  ],
+  "footprint,": [
+   108
+  ],
+  "levelized": [
+   110
+  ],
+  "cost": [
+   111,
+   187
+  ],
+  "electricity.": [
+   113
+  ],
+  "One": [
+   114
+  ],
+  "dataset": [
+   116
+  ],
+  "is": [
+   117
+  ],
+  "generated": [
+   118
+  ],
+  "per": [
+   119
+  ],
+  "cycle": [
+   121
+  ],
+  "ensure": [
+   123
+  ],
+  "alignment": [
+   124
+  ],
+  "between": [
+   125,
+   131
+  ],
+  "assessments": [
+   126
+  ],
+  "identify": [
+   129
+  ],
+  "trade-offs": [
+   130
+  ],
+  "with": [
+   136,
+   201
+  ],
+  "respect": [
+   137
+  ],
+  "circularity,": [
+   139,
+   179
+  ],
+  "so": [
+   140
+  ],
+  "linking": [
+   141
+  ],
+  "The": [
+   145,
+   226
+  ],
+  "linked": [
+   146
+  ],
+  "material": [
+   147
+  ],
+  "models": [
+   153
+  ],
+  "allow": [
+   154
+  ],
+  "impacts": [
+   157,
+   233
+  ],
+  "taxation": [
+   160
+  ],
+  "moderating": [
+   163
+  ],
+  "explored.": [
+   169
+  ],
+  "In": [
+   170
+  ],
+  "addition": [
+   171
+  ],
+  "clear": [
+   174
+  ],
+  "benefits": [
+   176
+  ],
+  "increased": [
+   178
+  ],
+  "find": [
+   181
+  ],
+  "it": [
+   183
+  ],
+  "could": [
+   184
+  ],
+  "dampen": [
+   185
+  ],
+  "impact": [
+   188
+  ],
+  "taxation.": [
+   190
+  ],
+  "While": [
+   191
+  ],
+  "confirming": [
+   192
+  ],
+  "perovskite-based": [
+   194
+  ],
+  "modules,": [
+   195
+  ],
+  "single": [
+   196
+  ],
+  "junction": [
+   197
+  ],
+  "or": [
+   198
+  ],
+  "tandem": [
+   200
+  ],
+  "silicon,": [
+   202
+  ],
+  "clearly": [
+   203
+  ],
+  "outperform": [
+   204
+  ],
+  "silicon": [
+   206
+  ],
+  "market": [
+   207
+  ],
+  "standard": [
+   208
+  ],
+  "both": [
+   209
+  ],
+  "techno-economically": [
+   210
+  ],
+  "environmentally,": [
+   212
+  ],
+  "show": [
+   214
+  ],
+  "maximum": [
+   216
+  ],
+  "does": [
+   218
+  ],
+  "automatically": [
+   220
+  ],
+  "deliver": [
+   221
+  ],
+  "most": [
+   223
+  ],
+  "sustainable": [
+   224
+  ],
+  "outcome.": [
+   225
+  ],
+  "approach": [
+   227
+  ],
+  "enables": [
+   228
+  ],
+  "assessment": [
+   229
+  ],
+  "combined": [
+   232
+  ],
+  "specific": [
+   235
+  ],
+  "technological,": [
+   236
+  ],
+  "commercial,": [
+   237
+  ],
+  "policy": [
+   239
+  ],
+  "choices": [
+   240
+  ],
+  "made": [
+   241
+  ],
+  "by": [
+   242
+  ],
+  "different": [
+   243
+  ],
+  "actors": [
+   244
+  ],
+  "along": [
+   245
+  ],
+  "value": [
+   248
+  ],
+  "chain.": [
+   249
+  ],
+  "article": [
+   251
+  ],
+  "met": [
+   252
+  ],
+  "requirements": [
+   254
+  ],
+  "gold–gold": [
+   257
+  ],
+  "JIE": [
+   258
+  ],
+  "data": [
+   259
+  ],
+  "openness": [
+   260
+  ],
+  "badge": [
+   261
+  ],
+  "described": [
+   262
+  ],
+  "at": [
+   263
+  ],
+  "http://jie.click/badges.": [
+   264
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4366088081",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 19
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2023-04-19T00:00:00"
+}

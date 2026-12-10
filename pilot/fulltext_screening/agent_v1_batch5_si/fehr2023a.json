@@ -1,0 +1,5 @@
+{"study_id": "fehr2023a", "record_id": "R0384", "decision": "exclude", "reason_code": "E4",
+ "quote": "perovskite photovoltaic cost was estimated at $40/m2 based on a review of perovskite PV", "page": 22,
+ "note": "Decisive evidence is in the SI Methods: the perovskite PV cost (40 USD/m2) is taken from a review of other TEAs and split by layer using Li et al.; the authors only add assumed barrier and catalyst costs and compute a levelized cost of hydrogen. E1 or E2 could also apply, since the device is a photoelectrochemical hydrogen panel, not a PV module.",
+ "cost_evidence": [],
+ "cost_basis": "per m2", "scale": "not stated", "device": "other"}

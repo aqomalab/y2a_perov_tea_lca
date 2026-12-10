@@ -1,0 +1,25 @@
+study_id,record_id,agent_code,final_code,decision_correct,cost_basis,scale,device
+akbulatov2026a,R0353,E2,E2,True,not judged,not judged,not judged
+anyanwu2026a,R0406,E3,E3,True,not judged,not judged,not judged
+bartie2023a,R0099,INC,INC,True,accepted,"open: agent 'factory', student ''",accepted
+basnet2026a,R0130,UNC,E3,False,not judged,not judged,not judged
+carlson2024a,R0055,E2,E2,True,not judged,not judged,not judged
+celik2020a,R0378,E2,E2,True,not judged,not judged,not judged
+chen2024a,R0184,E2,E2,True,not judged,not judged,not judged
+faujdar2025a,R0168,E2,E2,True,not judged,not judged,not judged
+fehr2023a,R0384,UNC,E4,False,not judged,not judged,not judged
+kawashimahirano2026a,R0272,E4,E4,True,not judged,not judged,not judged
+lavoipierre2026a,R0135,INC,INC,True,accepted,accepted,accepted
+li2024b,R0357,E4,E4,True,not judged,not judged,not judged
+liang2023a,R0122,UNC,E4,False,not judged,not judged,not judged
+liu2026b,R0072,E2,E2,True,not judged,not judged,not judged
+mao2026a,R0281,E4,E4,True,not judged,not judged,not judged
+martin2021a,R0286,INC,INC,True,accepted,accepted,accepted
+nietodiaz2021a,R0434,E4,E4,True,not judged,not judged,not judged
+nietodiaz2022a,R0415,E4,E4,True,not judged,not judged,not judged
+sharma2022a,R0265,E2,E2,True,not judged,not judged,not judged
+wang2025a,R0216,INC,INC,True,accepted,accepted,accepted
+wang2025b,R0368,UNC,E4,False,not judged,not judged,not judged
+wang2026a,R0285,INC,INC,True,accepted,accepted,accepted
+wu2024a,R0105,E3,E3,True,not judged,not judged,not judged
+zhao2020a,R0445,E2,E2,True,not judged,not judged,not judged

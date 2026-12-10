@@ -1,0 +1,13 @@
+{
+ "study_id": "celik2020a",
+ "record_id": "R0378",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "This question was addressed by assessing the CO2 emissions and cost of each alternative layer.",
+ "page": 3,
+ "note": "Inventories of GWP and material plus deposition cost per layer (per m2, 100 nm film) for many emerging PV materials, including the perovskite absorber; costs are shown only in figures and are never added up into a cell or module manufacturing cost, and part of the cost data comes from the group's earlier papers (refs 26, 32). UNC could apply if the student counts per-layer costs.",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "other"
+}

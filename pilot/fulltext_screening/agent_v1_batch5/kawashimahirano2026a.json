@@ -1,0 +1,13 @@
+{
+ "study_id": "kawashimahirano2026a",
+ "record_id": "R0272",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "was then calculated using these capacity factors, degradation rates, and other parameters adopted from the working group's assumptions",
+ "page": 7,
+ "note": "Energy-yield simulation of perovskite modules on Tokyo buildings with a preliminary 2040 LCOE. The only cost input is an installation cost of 204 thousand yen per kW (Table 6) taken from the Japanese government working group; no own module or cell manufacturing cost is built. E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

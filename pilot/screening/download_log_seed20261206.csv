@@ -53,3 +53,31 @@ order,record_id,doi,type,status,reason,date
 62,R0231,10.1002/solr.202100984,article,obtained,,2026-12-09
 63,R0205,10.1016/j.jclepro.2026.148924,article,obtained,saved by the student (ScienceDirect via WebVPN),2026-12-09
 64,R0011,10.1039/d3se00828b,article,obtained,,2026-12-09
+65,R0285,10.1002/aenm.71693,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+66,R0168,10.1007/978-3-031-93444-5_135,conference-paper,obtained,"Springer via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+67,R0265,10.1016/j.optmat.2022.112221,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+68,R0184,10.1016/j.matchemphys.2024.129432,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+69,R0055,10.2172/2377007,report,obtained,open access (OSTI final technical report),2026-12-10
+70,R0378,10.3390/en13164131,article,obtained,open access,2026-12-10
+71,R0216,10.1002/cnl2.70035,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+72,R0135,10.1021/acssusresmgt.6c00034,article,obtained,open access (HAL),2026-12-10
+73,R0226,10.5281/zenodo.23128001,peer-review,E6,Zenodo record holds only a supplementary zip; no full text found in OpenAlex,2026-12-10
+74,R0219,10.3866/pku.whxb201803131,article,pending,journal site (whxb.pku.edu.cn) shows a CAPTCHA; the student saves it by hand,2026-12-10
+75,R0406,10.1007/s11696-026-05957-1,article,obtained,"Springer via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+76,R0130,10.1016/j.joule.2026.102396,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+77,R0434,10.1016/j.apenergy.2021.117302,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+78,R0356,10.29363/nanoge.hopv.2023.004,conference-paper,abstract_only,nanoGe HOPV23 conference abstract page only; full-text decision (E8 proposed) is the student's,2026-12-10
+79,R0415,10.1002/ente.202101012,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+80,R0353,10.1016/j.synthmet.2026.118309,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+81,R0445,10.1007/978-981-15-6637-0_8,book-chapter,obtained,"Springer book chapter via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+82,R0384,10.1021/acsenergylett.3c01865,article,obtained,open access,2026-12-10
+83,R0073,10.1016/b978-0-443-19134-3.00012-3,book-chapter,E6,"Elsevier book chapter: not in XMU subscription (WebVPN shows ""Access options""); no open copy in OpenAlex",2026-12-10
+84,R0368,10.1021/acs.est.5c00121,article,obtained,open access,2026-12-10
+85,R0072,10.1016/j.solener.2026.115166,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+86,R0281,10.2139/ssrn.7096699,preprint,obtained,"SSRN preprint (free download); downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+87,R0272,10.1016/j.jobe.2026.117536,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+88,R0357,10.1016/j.apenergy.2024.124760,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+89,R0099,10.1111/jiec.13389,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+90,R0105,10.1002/adfm.202316500,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+91,R0122,10.1016/j.joule.2023.10.007,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
+92,R0286,10.1016/j.apenergy.2021.118200,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10

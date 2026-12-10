@@ -1,0 +1,29 @@
+{
+ "study_id": "martin2021a",
+ "record_id": "R0286",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "A detailed, bottom-up techno economic model was developed which calculates the COGS for roll-to-roll solar cell manufacturing only.",
+ "page": 5,
+ "note": "Own bottom-up COGS model (materials, equipment, utilities, labour, depreciation) of roll-to-roll perovskite solar film with intense pulsed light annealing, at 1 to 4 GW per year. The main result is for the interconnected cell film without encapsulation, framing or junction box; the module value adds an assumed c-Si balance-of-module cost of 0.10 USD per W (flag boundary at extraction).",
+ "cost_evidence": [
+  {
+   "quote": "at very large-scale operations of several gigawatts, the costs to produce the solar films range between $0.04 and $0.10 per watt",
+   "page": 1,
+   "what": "cost of goods sold of the roll-to-roll perovskite solar film (no encapsulation or frame), USD per W, several GW per year"
+  },
+  {
+   "quote": "perovskite module cost of $0.14 to $0.20 per watt",
+   "page": 10,
+   "what": "finished perovskite module cost, USD per W, film COGS plus an assumed 0.10 USD per W balance-of-module cost"
+  },
+  {
+   "quote": "It is estimated that the equipment cost per one GW production line is $14 M",
+   "page": 8,
+   "what": "equipment cost, million USD per 1 GW roll-to-roll line"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

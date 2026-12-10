@@ -59,6 +59,26 @@ def load_pages(pdf_path):
     return json.loads(out.read_text(encoding="utf-8"))["pages"]
 
 
+def si_pages_file(pdf_path):
+    """Where the page texts of a paper's supplementary information are saved:
+    pilot/fulltext/R0130.pdf -> pilot/fulltext/R0130_SI.pages.json (made from R0130_SI.pdf)."""
+    p = Path(pdf_path)
+    return p.with_name(p.stem + "_SI.pages.json")
+
+
+def load_pages_with_si(pdf_path):
+    """Main-text pages, then the SI pages if a saved SI text exists.
+
+    Page numbers go on counting: if the main text has n pages, SI page 1 is page n + 1.
+    The agent is told the same numbering, so the quote gates can check SI quotes too.
+    Papers without an _SI.pages.json file get exactly what load_pages gives."""
+    pages = load_pages(pdf_path)
+    si = si_pages_file(pdf_path)
+    if si.exists():
+        pages = pages + json.loads(si.read_text(encoding="utf-8"))["pages"]
+    return pages
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit("usage: python3 -I pilot/tools/pdftext.py <file.pdf> [more.pdf ...]")

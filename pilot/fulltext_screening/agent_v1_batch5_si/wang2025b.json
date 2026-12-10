@@ -1,0 +1,5 @@
+{"study_id": "wang2025b", "record_id": "R0368", "decision": "unclear", "reason_code": "UNC",
+ "quote": "Supplementary Fig. 33. Cost Breakdown and labor cost influence on the LCOE of all-", "page": 82,
+ "note": "The SI does not settle it: Supplementary Fig. 33 is an image with no numbers in the text, and no page states the module cost values or where they come from (the paper is an LCA plus LCOE study). Missing: read the Fig. S33 image (and the GitHub model files) to see whether a module cost is built by the authors (INC) or taken from other studies (E4).",
+ "cost_evidence": [],
+ "cost_basis": "none", "scale": "not stated", "device": "other"}

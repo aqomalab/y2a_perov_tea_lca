@@ -69,6 +69,13 @@ python3 -I pilot/tools/evaluate.py
 python3 -I -m unittest discover -s pilot/tests -v
 ```
 
+**Demo in one command** (agent code, Claude, 2026-12-10): `python3 -I pilot/run_demo.py`. It does not call the
+model; it shows the pipeline counts, the gates on one real agent output (song2017a), planted mistakes
+(`tools/demo_injected_errors.py` -> `demo/injected_errors.csv`: 8 of 9 caught, 0 false alarms on 3 unchanged rows,
+and one planted mistake the code cannot catch: a category value that contradicts its own quote), the accuracy of
+the student's hand checks, and the figure (`tools/make_accuracy_figure.py` -> `demo/accuracy_figure.svg`). The
+planted mistakes show what kind of error the code catches; they are not an accuracy measure.
+
 ## Design choices (be ready to explain these to the judges)
 
 - **No packages added** (CLAUDE.md 1.4.7): only the Python standard library. PDF text comes from the PDF
@@ -164,6 +171,7 @@ Still open: how many papers to check by hand (question 7); how judges use the ag
 | 2026-11-30 | Hand check in progress. Started `agent/v2_changes.md` (item 1: a `maintenance` cost item). Listed the open questions for Havid |
 | 2026-11-30 | The student committed v1 (53339cc). v2 draft started: `maintenance` added to `cost_items_included` in `fields.csv` |
 | 2026-11-30 | Hand check of `chang2017a` v1 finished: 26 of 26 rows correct, 1 rule gap (development paper, not a fair test). Added `tools/evaluate.py` and its tests |
+| 2026-12-10 | SI pages: `pdftext.load_pages_with_si` reads `<file>_SI.pages.json` after the main text (SI page k = page n + k); used by `gates.py` and `fulltext_gates.py`; earlier gate outputs unchanged. Demo: `run_demo.py`, `tools/demo_injected_errors.py`, `tools/make_accuracy_figure.py` |
 
 ## AI use
 

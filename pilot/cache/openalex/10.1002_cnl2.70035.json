@@ -1,0 +1,1492 @@
+{
+ "id": "https://openalex.org/W4413761145",
+ "doi": "https://doi.org/10.1002/cnl2.70035",
+ "title": "Optical Coupling Optimization Enables Cost‐Effective Planar Silicon‐Perovskite Tandem Solar Cells",
+ "display_name": "Optical Coupling Optimization Enables Cost‐Effective Planar Silicon‐Perovskite Tandem Solar Cells",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-08-27",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4413761145",
+  "doi": "https://doi.org/10.1002/cnl2.70035"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/cnl2.70035",
+  "doi": "https://doi.org/10.1002/cnl2.70035",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/cnl2.70035",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnl2.70035",
+  "source": {
+   "id": "https://openalex.org/S4387281792",
+   "display_name": "Carbon Neutralization",
+   "issn_l": "2769-3325",
+   "issn": [
+    "2769-3325",
+    "2769-3333"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "norway-1",
+    "oarl"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Carbon Neutralization",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4413761145"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnl2.70035",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5024636700",
+    "display_name": "Zishuo Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1122-4769",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1122-4769"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zishuo Wang",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5005121291",
+    "display_name": "Xianggang Chen",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xianggang Chen",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5114080207",
+    "display_name": "Xuzheng Feng",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xuzheng Feng",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5046741724",
+    "display_name": "Shuyi Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-7282-5962",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-7282-5962"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shuyi Liu",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5103402624",
+    "display_name": "Jixiang Tang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210119392",
+     "display_name": "Institute of Microelectronics",
+     "ror": "https://ror.org/02s6gs133",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210119392"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jixiang Tang",
+   "raw_affiliation_strings": [
+    "Institute of Microelectronics of the Chinese Academy of Sciences Beijing China",
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Microelectronics of the Chinese Academy of Sciences Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I4210119392"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101481725",
+    "display_name": "Yuhang Xie",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-7792-1142",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-7792-1142",
+     "https://orcid.org/0009-0004-4239-9213"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuhang Xie",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5011440149",
+    "display_name": "Xiaoxu Sun",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2640-2369",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2640-2369"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiaoxu Sun",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101187741",
+    "display_name": "Shuyuan Fan",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-8311-5608",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-8311-5608"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shuyuan Fan",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100548155",
+    "display_name": "Longfei Yan",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0009-2366-3994",
+    "observed_orcids": [
+     "https://orcid.org/0009-0009-2366-3994"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Longfei Yan",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100608648",
+    "display_name": "Xing Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1928-4774",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1928-4774"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210119392",
+     "display_name": "Institute of Microelectronics",
+     "ror": "https://ror.org/02s6gs133",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210119392"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Xing Li",
+   "raw_affiliation_strings": [
+    "Institute of Microelectronics of the Chinese Academy of Sciences Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Microelectronics of the Chinese Academy of Sciences Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I4210119392"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5074656316",
+    "display_name": "Molang Cai",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8568-6897",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8568-6897"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153473198",
+     "display_name": "North China Electric Power University",
+     "ror": "https://ror.org/04qr5t414",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Molang Cai",
+   "raw_affiliation_strings": [
+    "School of New Energy North China Electric Power University Beijing China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of New Energy North China Electric Power University Beijing China",
+     "institution_ids": [
+      "https://openalex.org/I153473198"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5074656316",
+  "https://openalex.org/A5100608648"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I153473198",
+  "https://openalex.org/I4210119392"
+ ],
+ "apc_list": {
+  "value": 0,
+  "currency": "USD",
+  "value_usd": 0
+ },
+ "apc_paid": {
+  "value": 0,
+  "currency": "USD",
+  "value_usd": 0
+ },
+ "fwci": 0.988,
+ "has_fulltext": true,
+ "cited_by_count": 6,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.70270135,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 91,
+  "max": 92
+ },
+ "biblio": {
+  "volume": "4",
+  "issue": "5",
+  "first_page": "e70035",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10624",
+  "display_name": "Silicon and Solar Cell Technologies",
+  "score": 0.6791999936103821,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 0.6791999936103821,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.20100000500679016,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10623",
+   "display_name": "Thin-Film Transistor Technologies",
+   "score": 0.02710000053048134,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/optical-loss-mechanisms",
+   "display_name": "optical loss mechanisms",
+   "score": 0.7710000276565552
+  },
+  {
+   "id": "https://openalex.org/keywords/current-matching",
+   "display_name": "current matching",
+   "score": 0.9179999828338623
+  },
+  {
+   "id": "https://openalex.org/keywords/hole-transport-layer-thickness",
+   "display_name": "hole transport layer thickness",
+   "score": 0.9850000143051147
+  },
+  {
+   "id": "https://openalex.org/keywords/parasitic-absorption",
+   "display_name": "parasitic absorption",
+   "score": 0.847000002861023
+  },
+  {
+   "id": "https://openalex.org/keywords/semitransparent-solar-cells",
+   "display_name": "semitransparent solar cells",
+   "score": 0.6919999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/bandgap-optimization",
+   "display_name": "bandgap optimization",
+   "score": 0.8799999952316284
+  },
+  {
+   "id": "https://openalex.org/keywords/levelized-cost-of-electricity",
+   "display_name": "levelized cost of electricity",
+   "score": 0.8309999704360962
+  },
+  {
+   "id": "https://openalex.org/keywords/cost-analysis",
+   "display_name": "cost analysis",
+   "score": 0.5609999895095825
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-simulation",
+   "display_name": "optical simulation",
+   "score": 0.5839999914169312
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2777814067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1752317",
+   "display_name": "Tandem",
+   "level": 2,
+   "score": 0.8804714679718018
+  },
+  {
+   "id": "https://openalex.org/C134786449",
+   "wikidata": "https://www.wikidata.org/wiki/Q3391255",
+   "display_name": "Planar",
+   "level": 2,
+   "score": 0.8163861036300659
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7029820680618286
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6601479649543762
+  },
+  {
+   "id": "https://openalex.org/C544956773",
+   "wikidata": "https://www.wikidata.org/wiki/Q670",
+   "display_name": "Silicon",
+   "level": 2,
+   "score": 0.629960298538208
+  },
+  {
+   "id": "https://openalex.org/C131584629",
+   "wikidata": "https://www.wikidata.org/wiki/Q4308705",
+   "display_name": "Coupling (piping)",
+   "level": 2,
+   "score": 0.5809597373008728
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.5608775615692139
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.23941722512245178
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.11173632740974426
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.09983175992965698
+  },
+  {
+   "id": "https://openalex.org/C8010536",
+   "wikidata": "https://www.wikidata.org/wiki/Q160398",
+   "display_name": "Crystallography",
+   "level": 1,
+   "score": 0.059615910053253174
+  },
+  {
+   "id": "https://openalex.org/C121684516",
+   "wikidata": "https://www.wikidata.org/wiki/Q7600677",
+   "display_name": "Computer graphics (images)",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.1002/cnl2.70035",
+   "doi": "https://doi.org/10.1002/cnl2.70035",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/cnl2.70035",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnl2.70035",
+   "source": {
+    "id": "https://openalex.org/S4387281792",
+    "display_name": "Carbon Neutralization",
+    "issn_l": "2769-3325",
+    "issn": [
+     "2769-3325",
+     "2769-3333"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "norway-1",
+     "oarl"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Carbon Neutralization",
+   "raw_type": "journal-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/cnl2.70035",
+  "doi": "https://doi.org/10.1002/cnl2.70035",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/cnl2.70035",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnl2.70035",
+  "source": {
+   "id": "https://openalex.org/S4387281792",
+   "display_name": "Carbon Neutralization",
+   "issn_l": "2769-3325",
+   "issn": [
+    "2769-3325",
+    "2769-3333"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "norway-1",
+    "oarl"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Carbon Neutralization",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5420766767",
+   "display_name": null,
+   "funder_award_id": "52202169",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G7890315382",
+   "display_name": null,
+   "funder_award_id": "20230484298",
+   "funder_id": "https://openalex.org/F4320334978",
+   "funder_display_name": "Beijing Nova Program"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320321605",
+   "display_name": "Government of Jiangsu Province",
+   "ror": "https://ror.org/004svx814"
+  },
+  {
+   "id": "https://openalex.org/F4320334978",
+   "display_name": "Beijing Nova Program",
+   "ror": "https://ror.org/034k14f91"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4413761145.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4413761145.grobid-xml"
+ },
+ "referenced_works_count": 29,
+ "referenced_works": [
+  "https://openalex.org/W2507307358",
+  "https://openalex.org/W2509127596",
+  "https://openalex.org/W2803389731",
+  "https://openalex.org/W2890234062",
+  "https://openalex.org/W2899981598",
+  "https://openalex.org/W2914053211",
+  "https://openalex.org/W2934047558",
+  "https://openalex.org/W3090846206",
+  "https://openalex.org/W3126007778",
+  "https://openalex.org/W3155121984",
+  "https://openalex.org/W3201331293",
+  "https://openalex.org/W3213666651",
+  "https://openalex.org/W4282832769",
+  "https://openalex.org/W4285010782",
+  "https://openalex.org/W4297960478",
+  "https://openalex.org/W4307167599",
+  "https://openalex.org/W4319660755",
+  "https://openalex.org/W4366501396",
+  "https://openalex.org/W4376273364",
+  "https://openalex.org/W4381742988",
+  "https://openalex.org/W4388961804",
+  "https://openalex.org/W4393094313",
+  "https://openalex.org/W4395669982",
+  "https://openalex.org/W4400516414",
+  "https://openalex.org/W4402447672",
+  "https://openalex.org/W4402640709",
+  "https://openalex.org/W4404395692",
+  "https://openalex.org/W4406242964",
+  "https://openalex.org/W4409236276"
+ ],
+ "related_works": [
+  "https://openalex.org/W2924050007",
+  "https://openalex.org/W4391774902",
+  "https://openalex.org/W2358109723",
+  "https://openalex.org/W3137988582",
+  "https://openalex.org/W2605725071",
+  "https://openalex.org/W2771267380",
+  "https://openalex.org/W4400414828",
+  "https://openalex.org/W3014640518",
+  "https://openalex.org/W2906668475"
+ ],
+ "abstract_inverted_index": {
+  "Planar": [
+   0
+  ],
+  "silicon/perovskite": [
+   1,
+   40
+  ],
+  "tandem": [
+   2,
+   41,
+   113,
+   187
+  ],
+  "solar": [
+   3
+  ],
+  "cells": [
+   4
+  ],
+  "exhibit": [
+   5
+  ],
+  "significant": [
+   6
+  ],
+  "advantages": [
+   7
+  ],
+  "over": [
+   8
+  ],
+  "textured": [
+   9
+  ],
+  "architectures,": [
+   10
+  ],
+  "including": [
+   11
+  ],
+  "simplified": [
+   12
+  ],
+  "fabrication,": [
+   13
+  ],
+  "reduced": [
+   14
+  ],
+  "cost,": [
+   15
+  ],
+  "and": [
+   16,
+   43,
+   70,
+   90,
+   121,
+   176
+  ],
+  "scalability": [
+   17
+  ],
+  "for": [
+   18,
+   111,
+   182
+  ],
+  "industrial": [
+   19
+  ],
+  "production.": [
+   20
+  ],
+  "However,": [
+   21
+  ],
+  "their": [
+   22
+  ],
+  "planar": [
+   23,
+   39
+  ],
+  "configuration": [
+   24
+  ],
+  "inherently": [
+   25
+  ],
+  "leads": [
+   26
+  ],
+  "to": [
+   27,
+   49,
+   103,
+   154,
+   164
+  ],
+  "substantial": [
+   28
+  ],
+  "optical": [
+   29,
+   35,
+   46,
+   98,
+   173
+  ],
+  "losses.": [
+   30
+  ],
+  "Here,": [
+   31
+  ],
+  "we": [
+   32,
+   63
+  ],
+  "systematically": [
+   33
+  ],
+  "analyze": [
+   34
+  ],
+  "loss": [
+   36
+  ],
+  "mechanisms": [
+   37
+  ],
+  "in": [
+   38,
+   72
+  ],
+  "devices": [
+   42,
+   147
+  ],
+  "develop": [
+   44
+  ],
+  "an": [
+   45
+  ],
+  "simulation": [
+   47
+  ],
+  "framework": [
+   48
+  ],
+  "address": [
+   50
+  ],
+  "current‐matching": [
+   51
+  ],
+  "challenges": [
+   52
+  ],
+  "between": [
+   53
+  ],
+  "sub‐cells.": [
+   54
+  ],
+  "Through": [
+   55
+  ],
+  "precise": [
+   56
+  ],
+  "manipulation": [
+   57
+  ],
+  "of": [
+   58,
+   67,
+   87,
+   95,
+   152
+  ],
+  "hole": [
+   59
+  ],
+  "transport": [
+   60
+  ],
+  "layer": [
+   61,
+   106,
+   119,
+   134
+  ],
+  "thickness,": [
+   62
+  ],
+  "demonstrate": [
+   64
+  ],
+  "synergistic": [
+   65
+  ],
+  "optimization": [
+   66
+  ],
+  "parasitic": [
+   68
+  ],
+  "absorption": [
+   69
+  ],
+  "reflection": [
+   71
+  ],
+  "the": [
+   73,
+   149
+  ],
+  "top": [
+   74
+  ],
+  "cell.": [
+   75
+  ],
+  "This": [
+   76,
+   168
+  ],
+  "approach": [
+   77
+  ],
+  "yields": [
+   78
+  ],
+  "a": [
+   79,
+   83,
+   91,
+   112,
+   129,
+   160,
+   171
+  ],
+  "semi‐transparent": [
+   80
+  ],
+  "device": [
+   81
+  ],
+  "with": [
+   82
+  ],
+  "short‐circuit": [
+   84
+  ],
+  "current": [
+   85
+  ],
+  "density": [
+   86
+  ],
+  "19.48": [
+   88
+  ],
+  "mA/cm²": [
+   89
+  ],
+  "power": [
+   92
+  ],
+  "conversion": [
+   93
+  ],
+  "efficiency": [
+   94,
+   139
+  ],
+  "20.37%.": [
+   96
+  ],
+  "An": [
+   97
+  ],
+  "coupling": [
+   99
+  ],
+  "model": [
+   100
+  ],
+  "is": [
+   101
+  ],
+  "established": [
+   102
+  ],
+  "determine": [
+   104
+  ],
+  "optimal": [
+   105
+  ],
+  "thicknesses": [
+   107
+  ],
+  "under": [
+   108
+  ],
+  "current‐matched": [
+   109
+  ],
+  "conditions": [
+   110
+  ],
+  "device.": [
+   114
+  ],
+  "For": [
+   115
+  ],
+  "bifacial": [
+   116,
+   146
+  ],
+  "configurations,": [
+   117
+  ],
+  "active": [
+   118
+  ],
+  "thickness": [
+   120
+  ],
+  "bandgap": [
+   122,
+   132
+  ],
+  "are": [
+   123
+  ],
+  "co‐optimized.": [
+   124
+  ],
+  "Simulation": [
+   125
+  ],
+  "results": [
+   126
+  ],
+  "reveal": [
+   127
+  ],
+  "that": [
+   128
+  ],
+  "1.56": [
+   130
+  ],
+  "eV": [
+   131
+  ],
+  "perovskite": [
+   133
+  ],
+  "(800": [
+   135
+  ],
+  "nm)": [
+   136
+  ],
+  "achieves": [
+   137
+  ],
+  "35.40%": [
+   138
+  ],
+  "at": [
+   140,
+   156
+  ],
+  "0.3": [
+   141,
+   157
+  ],
+  "albedo.": [
+   142
+  ],
+  "Cost": [
+   143
+  ],
+  "analysis": [
+   144
+  ],
+  "shows": [
+   145
+  ],
+  "reduce": [
+   148
+  ],
+  "levelized": [
+   150
+  ],
+  "cost": [
+   151
+  ],
+  "energy": [
+   153
+  ],
+  "$0.258/W": [
+   155
+  ],
+  "albedo,": [
+   158
+  ],
+  "representing": [
+   159
+  ],
+  "12.8%": [
+   161
+  ],
+  "reduction": [
+   162
+  ],
+  "compared": [
+   163
+  ],
+  "single‐sided": [
+   165
+  ],
+  "Ag‐coated": [
+   166
+  ],
+  "counterparts.": [
+   167
+  ],
+  "study": [
+   169
+  ],
+  "provides": [
+   170
+  ],
+  "comprehensive": [
+   172
+  ],
+  "design": [
+   174
+  ],
+  "strategy": [
+   175
+  ],
+  "cost‐performance": [
+   177
+  ],
+  "evaluation,": [
+   178
+  ],
+  "offering": [
+   179
+  ],
+  "critical": [
+   180
+  ],
+  "insights": [
+   181
+  ],
+  "developing": [
+   183
+  ],
+  "next‐generation": [
+   184
+  ],
+  "low‐cost,": [
+   185
+  ],
+  "high‐efficiency": [
+   186
+  ],
+  "photovoltaic": [
+   188
+  ],
+  "architectures.": [
+   189
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413761145",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2025-10-10T00:00:00"
+}

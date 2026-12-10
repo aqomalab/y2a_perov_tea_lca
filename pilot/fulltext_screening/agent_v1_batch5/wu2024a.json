@@ -1,0 +1,13 @@
+{
+ "study_id": "wu2024a",
+ "record_id": "R0105",
+ "decision": "exclude",
+ "reason_code": "E3",
+ "quote": "According to the previous report, the 2PACz SAM shows a much lower unit material cost (0.041 USD) than that of the PTAA (2.424 USD)",
+ "page": 19,
+ "note": "Review of self-assembled monolayer hole contacts for inverted perovskite cells. Its cost section (Table 4, Fig. 14) gives only the material cost of hole-selective layers per 2x2 cm2 lab device, taken from ref. 119; no own cell or module manufacturing cost. E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

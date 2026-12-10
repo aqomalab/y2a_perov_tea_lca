@@ -1,0 +1,13 @@
+{
+ "study_id": "zhao2020a",
+ "record_id": "R0445",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "In this Chapter, we summarized the use of various types of perovskites and different",
+ "page": 19,
+ "note": "Book chapter reviewing perovskite quantum dots as emitters in luminescent solar concentrators; no manufacturing cost number at all. E3 (review) or E1 (perovskite is the emitter, the PV cells are silicon) could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "other"
+}

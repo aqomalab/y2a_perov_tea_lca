@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full-text check v1_batch5</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+select { font:inherit; padding:6px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+#fix { display:none; margin:8px 0; gap:10px; flex-wrap:wrap; align-items:center; }
+#fix.show { display:flex; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Full-text check &middot; prompt v1_batch5</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <button id="btn-criteria">Criteria 标准</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>Include 纳入（INC）</h2>
+<p>论文<b>自己算出</b>了钙钛矿电池或组件的<b>制造成本数字</b>，带单位（例如 $/m2、$/W），可以是成本模型、材料和工艺成本、
+最低可持续价格等。单结或含钙钛矿的叠层都算。</p>
+<h2>Exclude 排除</h2>
+<ul>
+<li><b>E1</b> 不是钙钛矿光伏</li>
+<li><b>E2</b> 是钙钛矿光伏，但没有自己算的制造成本数字（只说 low cost、只有 LCA、器件或材料研究）</li>
+<li><b>E3</b> 综述，只汇总别人的成本</li>
+<li><b>E4</b> 只有 LCOE、系统或项目成本，组件成本引用别人的</li>
+<li><b>E5</b> 和另一篇是同一套成本数据（保留更完整的那篇）</li>
+<li><b>E8</b> 不是论文</li>
+</ul>
+<p class="warn">我们算的是<b>出厂成本</b>，不是 LCOE。LCOE 论文只有自己建了组件成本模型才纳入。<br>
+UNC（待定）= agent 判断不了，由你决定。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <p><a id="pdf" target="_blank">打开 PDF（第 1 页）</a></p>
+    <div class="box"><b>Agent 的判断</b><span id="decision"></span></div>
+    <div class="box"><b>理由和引用</b><span id="why"></span></div>
+    <div class="box"><b>成本证据（点页码打开 PDF 那一页）</b><span id="evidence"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>Agent 的判断对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="choices">
+      <button class="y" data-v="correct">Y &middot; 对 correct</button>
+      <button class="n" data-v="wrong">N &middot; 错 wrong</button>
+    </div>
+    <div id="fix">正确的应该是：
+      <select id="final">
+        <option value="">选择</option>
+        <option>INC</option><option>E1</option><option>E2</option><option>E3</option>
+        <option>E4</option><option>E5</option><option>E8</option>
+      </select>
+    </div>
+    <textarea id="note" placeholder="Why (optional) 理由（可不填；判错时请写）"></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>N</kbd> wrong &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move.
+  Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"study_id": "akbulatov2026a", "record_id": "R0353", "decision": "exclude", "reason_code": "E2", "quote": "device efficiency, but compromises stability and leads to substantial increase in the manufacturing cost.", "page": "1", "note": "Materials and device paper on new polymer electron transport layers for p-i-n perovskite cells. Cost is only mentioned in words; no cost number anywhere in the text.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.synthmet.2026.118309", "short_title": "Akbulatov et al. 2026: Comparative study of perylenediimide-based copolymers with diverse linkers for efficient electron transport in p-i-n perovskite solar cells", "pdf": "../fulltext/R0353.pdf", "cost_evidence": []}, {"study_id": "anyanwu2026a", "record_id": "R0406", "decision": "exclude", "reason_code": "E3", "quote": "Matched layer-manufacturing costs are compared directly, and a separate assumption-transparent PbI2 component-cost conversion demonstrates a conditional functional-unit bridge without claiming a full techno-economic assessment.", "page": "1", "note": "Review proposing a sustainability scorecard for green solvents and precursors. Its layer and module manufacturing costs are reproduced from Bae et al. (2025); its only own cost is a PbI2 precursor cost per lifetime kWh (US$0.00181 and US$0.00417), which the authors say is not a layer or module cost. E2 could also apply.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1007/s11696-026-05957-1", "short_title": "Anyanwu et al. 2026: A multi-criteria screening framework for evaluating bio-derived solvents and precursors in perovskite photovoltaics: supporting cleaner production through waste-derived lead and green solvents", "pdf": "../fulltext/R0406.pdf", "cost_evidence": []}, {"study_id": "bartie2023a", "record_id": "R0099", "decision": "include", "reason_code": "INC", "quote": "Discounted cash flow and net present value (NPV) analyses are used to estimate the minimum sustainable module price (MSP, expressed as $/Watt)", "page": "6", "note": "Combined LCA, TEA and circularity study built on the authors' own process-simulation inventory; they compute their own minimum sustainable module price for perovskite single-junction and four-terminal perovskite/silicon tandem modules, then LCOE. The authors say their MSPs agree with Liu 2020 and Sofia 2020 because assumptions are closely aligned: check at extraction that the MSP is really their own (cost details are in SI S1, not in this file).", "cost_basis": "per W", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1111/jiec.13389", "short_title": "Bartie et al. 2023: Cost versus environment? Combined life cycle, techno‐economic, and circularity assessment of silicon‐ and perovskite‐based photovoltaic systems", "pdf": "../fulltext/R0099.pdf", "cost_evidence": [{"quote": "The associated MSPs are 0.20, 0.31, and 0.38 $/Watt, respectively.", "page": 9, "what": "minimum sustainable module price, USD per W, for perovskite single junction (0.20), silicon PERC (0.31) and perovskite/silicon 4T tandem (0.38), no recycling"}]}, {"study_id": "basnet2026a", "record_id": "R0130", "decision": "unclear", "reason_code": "UNC", "quote": "In Table S5, the methods needed to calculate the top cell cost (including the impact of process yield loss) are explained.", "page": "9", "note": "Review of TOPCon bottom cells with an own LCOE model; it assumes hypothetical tandem fabrication costs of US$20.25/m2 (TOPCon) and US$22.75/m2 (SHJ), where the silicon bottom-cell cost is a PV Infolink spot price and the perovskite top cell is US$10/m2. Missing: Table S5 (SI, not in the file), which should show whether the US$10/m2 top-cell cost is the authors' own estimate (then INC) or an assumed or cited number (then E4, or E3 as a review).", "cost_basis": "per m2", "scale": "factory", "device": "perovskite-silicon tandem", "gate_notes": "", "doi": "10.1016/j.joule.2026.102396", "short_title": "Basnet et al. 2026: TOPCon-based bottom cells for perovskite/silicon tandem solar cells", "pdf": "../fulltext/R0130.pdf", "cost_evidence": []}, {"study_id": "carlson2024a", "record_id": "R0055", "decision": "exclude", "reason_code": "E2", "quote": "As a result, the net cost of the perovskite recycling is around -$7 per 1 m2 of perovskite PV module", "page": "3", "note": "DOE final technical report on recycling perovskite modules (KI leaching); its own costs are recycling process and net recycling costs (USD per m2, Table 2, Figs. 3-4), not a cost of making the cell or module. It is a grant report rather than a journal paper (E8 could be argued), and its cost model seems to be the one published in McCalmont 2023 (not given here).", "cost_basis": "none", "scale": "pilot", "device": "single junction", "gate_notes": "", "doi": "10.2172/2377007", "short_title": "Carlson 2024: Remanufacturable \"Net-Zero Pb\" Perovskite Solar Modules", "pdf": "../fulltext/R0055.pdf", "cost_evidence": []}, {"study_id": "celik2020a", "record_id": "R0378", "decision": "exclude", "reason_code": "E2", "quote": "This question was addressed by assessing the CO2 emissions and cost of each alternative layer.", "page": "3", "note": "Inventories of GWP and material plus deposition cost per layer (per m2, 100 nm film) for many emerging PV materials, including the perovskite absorber; costs are shown only in figures and are never added up into a cell or module manufacturing cost, and part of the cost data comes from the group's earlier papers (refs 26, 32). UNC could apply if the student counts per-layer costs.", "cost_basis": "per m2", "scale": "factory", "device": "other", "gate_notes": "", "doi": "10.3390/en13164131", "short_title": "Celik et al. 2020: Emerging Photovoltaic (PV) Materials for a Low Carbon Economy", "pdf": "../fulltext/R0378.pdf", "cost_evidence": []}, {"study_id": "chen2024a", "record_id": "R0184", "decision": "exclude", "reason_code": "E2", "quote": "This provides an economical and effective strategy for the industrialization of PSCs.", "page": "1", "note": "Lab device paper on a sodium glycinate additive (19.32 % PCE); 'economical' and 'low-cost' only in words, no cost estimate.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.matchemphys.2024.129432", "short_title": "Chen et al. 2024: Highly efficient and stable perovskite solar cell with sodium glycinate additive", "pdf": "../fulltext/R0184.pdf", "cost_evidence": []}, {"study_id": "faujdar2025a", "record_id": "R0168", "decision": "exclude", "reason_code": "E2", "quote": "The goal of the simulation is to confirm that the results from the simulation performed using the information available in the paper will follow trend of the results in the paper, through qualitative analysis.", "page": "10", "note": "GPVDM device simulation of a perovskite/Si tandem cell (Voc, Jsc, FF, efficiency); cost appears only in words, no cost number anywhere.", "cost_basis": "none", "scale": "not stated", "device": "perovskite-silicon tandem", "gate_notes": "", "doi": "10.1007/978-3-031-93444-5_135", "short_title": "Faujdar et al. 2025: Simulation of Tandem Si Perovskite Solar Cells Using GPVDM Software", "pdf": "../fulltext/R0168.pdf", "cost_evidence": []}, {"study_id": "fehr2023a", "record_id": "R0384", "decision": "unclear", "reason_code": "UNC", "quote": "using perovskite solar cell panel costs to help derive the base-case PEC panel cost, and using PEC", "page": "9", "note": "Hydrogen (LCOH) TEA of perovskite photoelectrochemical panels; base panel cost $50/m2 includes a perovskite-perovskite tandem at $40/m2 and a component breakdown (Fig. 2B, p. 10-11), but the text does not say whether these were costed by the authors or taken from refs 30-33; the Methods in the SI are not in the file. If taken from the literature, E4.", "cost_basis": "per m2", "scale": "not stated", "device": "all-perovskite tandem", "gate_notes": "", "doi": "10.1021/acsenergylett.3c01865", "short_title": "Fehr et al. 2023: Technoeconomic Model and Pathway to <$2/kg Green Hydrogen Using Integrated Halide Perovskite Photoelectrochemical Cells", "pdf": "../fulltext/R0384.pdf", "cost_evidence": []}, {"study_id": "kawashimahirano2026a", "record_id": "R0272", "decision": "exclude", "reason_code": "E4", "quote": "was then calculated using these capacity factors, degradation rates, and other parameters adopted from the working group's assumptions", "page": "7", "note": "Energy-yield simulation of perovskite modules on Tokyo buildings with a preliminary 2040 LCOE. The only cost input is an installation cost of 204 thousand yen per kW (Table 6) taken from the Japanese government working group; no own module or cell manufacturing cost is built. E2 could also apply.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.jobe.2026.117536", "short_title": "Kawashima-Hirano et al. 2026: Unlocking the superior potential of perovskite solar cells in urban built environments: A high-resolution numerical study in Tokyo", "pdf": "../fulltext/R0272.pdf", "cost_evidence": []}, {"study_id": "lavoipierre2026a", "record_id": "R0135", "decision": "include", "reason_code": "INC", "quote": "The TEA analysis focused exclusively on material costs, excluding labor, energy and equipment depreciation, as these factors are minor compared to material expenses", "page": "20", "note": "Recycling paper for electrodeposited carbon-electrode cells with an own materials-only cost estimate for fresh and recycled devices, at lab scale (4.25 cm2 substrate) and extrapolated to a 1 m2 industrial module using published cost models (Tables S3-S4, SI not in the file). Materials only, so flag boundary_mixed; it also has an own LCA (148 kg CO2 eq per fresh 1 m2 module).", "cost_basis": "per m2", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1021/acssusresmgt.6c00034", "short_title": "Lavoipierre et al. 2026: Circular Electrodeposited Perovskite Solar Cells: Reuse Instead of Remake", "pdf": "../fulltext/R0135.pdf", "cost_evidence": [{"quote": "For a 4.25 cm2 device, the production cost of a fresh cell is approximately $6.30, while that of recycled cell costs only $1.33", "page": 21, "what": "materials cost per 4.25 cm2 lab substrate, USD per device, fresh (6.30) and recycled (1.33)"}, {"quote": "the estimated production cost of 1 m² of fresh electrodeposited PSCs is ≈ $302, compared to ≈ $3 for recycled ones", "page": 21, "what": "materials cost of a 1 m2 module (70 % active area), USD per m2, fresh (302) and recycled (3), industrial-scale extrapolation"}]}, {"study_id": "li2024b", "record_id": "R0357", "decision": "exclude", "reason_code": "E4", "quote": "the price for the PSC is intricately linked to the purchasing quantity of PSC and adheres to the model outlined in existing literature [51]", "page": "8", "note": "UAV and 3D-modelling framework for building-integrated PV with a life cycle cost (NPV) component; the perovskite module price comes from ref. 51 (Mathews et al. 2020, Joule), so there is no own manufacturing cost. E2 could also apply.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.apenergy.2024.124760", "short_title": "Li et al. 2024: Autonomous design framework for deploying building integrated photovoltaics", "pdf": "../fulltext/R0357.pdf", "cost_evidence": []}, {"study_id": "liang2023a", "record_id": "R0122", "decision": "unclear", "reason_code": "UNC", "quote": "the module manufacturing costs with respect to different technologies were estimated with the approach provided by Sofia et al.", "page": "9", "note": "Device paper (29.9 % perovskite/CIS 4T tandem) with an LCOE study that uses module manufacturing costs of 38.69 (perovskite single junction) and 92.40 (perovskite/CIS 4T tandem) USD per m2. The text does not show whether the authors ran Sofia's cost model with their own inputs (INC) or took the values from Sofia et al. 2018 (E4); the supplementary information is not in the file. The student should check the SI.", "cost_basis": "per m2", "scale": "not stated", "device": "other", "gate_notes": "", "doi": "10.1016/j.joule.2023.10.007", "short_title": "Liang et al. 2023: 29.9%-efficient, commercially viable perovskite/CuInSe2 thin-film tandem solar cells", "pdf": "../fulltext/R0122.pdf", "cost_evidence": []}, {"study_id": "liu2026b", "record_id": "R0072", "decision": "exclude", "reason_code": "E2", "quote": "In summary, this work presents a simulation-guided design strategy", "page": "8", "note": "Optical and electrical simulation of an angle-robust perovskite cell design; cost appears only in words (tracking systems, low cost). No cost number.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.solener.2026.115166", "short_title": "Liu et al. 2026: Angle-robust photovoltaics via Mie resonance hybridization for stable power output in perovskite solar cells", "pdf": "../fulltext/R0072.pdf", "cost_evidence": []}, {"study_id": "mao2026a", "record_id": "R0281", "decision": "exclude", "reason_code": "E4", "quote": "production, and costs listed in Table 6 are imported into the LCOE and LCOH", "page": "26", "note": "LCOE and LCOH of a 10 MW PV-hydrogen system; perovskite-silicon tandem and perovskite module costs (0.35 and 0.29 $/W, Table 6, p. 25) are fixed inputs, not built by the authors. Their source is not stated in the text; E2 could also apply.", "cost_basis": "per W", "scale": "not stated", "device": "perovskite-silicon tandem", "gate_notes": "", "doi": "10.2139/ssrn.7096699", "short_title": "Mao et al. 2026: Deep Learning Assisted Silicon/Perovskite Tandem Photovoltaic Hydrogen Production Technical and Economic Prediction", "pdf": "../fulltext/R0281.pdf", "cost_evidence": []}, {"study_id": "martin2021a", "record_id": "R0286", "decision": "include", "reason_code": "INC", "quote": "A detailed, bottom-up techno economic model was developed which calculates the COGS for roll-to-roll solar cell manufacturing only.", "page": "5", "note": "Own bottom-up COGS model (materials, equipment, utilities, labour, depreciation) of roll-to-roll perovskite solar film with intense pulsed light annealing, at 1 to 4 GW per year. The main result is for the interconnected cell film without encapsulation, framing or junction box; the module value adds an assumed c-Si balance-of-module cost of 0.10 USD per W (flag boundary at extraction).", "cost_basis": "per W", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.apenergy.2021.118200", "short_title": "Martin et al. 2021: Techno-economic analysis of roll-to-roll production of perovskite modules using radiation thermal processes", "pdf": "../fulltext/R0286.pdf", "cost_evidence": [{"quote": "at very large-scale operations of several gigawatts, the costs to produce the solar films range between $0.04 and $0.10 per watt", "page": 1, "what": "cost of goods sold of the roll-to-roll perovskite solar film (no encapsulation or frame), USD per W, several GW per year"}, {"quote": "perovskite module cost of $0.14 to $0.20 per watt", "page": 10, "what": "finished perovskite module cost, USD per W, film COGS plus an assumed 0.10 USD per W balance-of-module cost"}, {"quote": "It is estimated that the equipment cost per one GW production line is $14 M", "page": 8, "what": "equipment cost, million USD per 1 GW roll-to-roll line"}]}, {"study_id": "nietodiaz2021a", "record_id": "R0434", "decision": "exclude", "reason_code": "E4", "quote": "It was assumed that the module cost is equal to silicon (0.245 USD/Wp) due to significant variation in the estimated module price for PVK and OPV devices", "page": "7", "note": "LCOE model for a 5.5 MWp plant in Fiji that focuses on burn-in and degradation of perovskite and organic PV. Module cost is an input (0.245 USD/Wp, equal to silicon) or swept over a range; the literature range is in Table A2. No own manufacturing cost.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.apenergy.2021.117302", "short_title": "Nieto-Díaz et al. 2021: A levelized cost of energy approach to select and optimise emerging PV technologies: The relative impact of degradation, cost and initial efficiency", "pdf": "../fulltext/R0434.pdf", "cost_evidence": []}, {"study_id": "nietodiaz2022a", "record_id": "R0415", "decision": "exclude", "reason_code": "E4", "quote": "Unless otherwise specified, the module cost for emerging PV reflects an average of various literature studies,[8–11] but we note that we consider the influence of different module costs in Section 2.4.", "page": "2", "note": "LCOE of emerging PV (perovskite and organic) in eight countries, using the LCOE model of nietodiaz2021a. Module cost (0.245 USD/Wp) is an average of literature values and is varied as an input; no own manufacturing cost.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1002/ente.202101012", "short_title": "Nieto-Díaz et al. 2022: How Does Location Determine the Economic Competitiveness of Grid‐Scale Emerging Photovoltaics?", "pdf": "../fulltext/R0415.pdf", "cost_evidence": []}, {"study_id": "sharma2022a", "record_id": "R0265", "decision": "exclude", "reason_code": "E2", "quote": "In this work, SCAPS 1D simulator, designed by Marc Burgelman (Belgium), is used for design simulation of mixed halide PSC", "page": "2", "note": "SCAPS-1D simulation comparing CuO and CuSCN hole transport layers; 'low processing cost' is stated only in words, no cost number.", "cost_basis": "none", "scale": "not stated", "device": "single junction", "gate_notes": "", "doi": "10.1016/j.optmat.2022.112221", "short_title": "Sharma et al. 2022: Design and comparative analysis of various planar perovskite solar cells through numerical simulation using different HTLs to improve efficiency", "pdf": "../fulltext/R0265.pdf", "cost_evidence": []}, {"study_id": "wang2025a", "record_id": "R0216", "decision": "include", "reason_code": "INC", "quote": "Table S5 presents the cost data required for the preparation of tandem device modules. The cost data are cited from the latest literature and reports [29–31].", "page": "10", "note": "Optical simulation paper with a short own cost analysis: the authors combine cost data for each part of the tandem module (Table S5, SI not in the file, inputs cited from refs 29-31) with their own simulated output power to get a cost per W, with a cost composition in Fig. 5b. Borderline: the cost inputs all come from other studies and the abstract calls the result a 'levelized cost of energy' of $0.258/W, which does not match the $0.238/W in the text; UNC (needs Table S5) is the other possible code.", "cost_basis": "per W", "scale": "not stated", "device": "perovskite-silicon tandem", "gate_notes": "", "doi": "10.1002/cnl2.70035", "short_title": "Wang et al. 2025: Optical Coupling Optimization Enables Cost‐Effective Planar Silicon‐Perovskite Tandem Solar Cells", "pdf": "../fulltext/R0216.pdf", "cost_evidence": [{"quote": "although introducing metal electrodes increases material costs, the cost decreases due to the increase in PGD, reducing from $0.276/W to $0.273/W", "page": 10, "what": "tandem module cost, USD per W: bifacial device at zero albedo (0.276) and single-sided Ag-electrode device (0.273)"}, {"quote": "The cost of bifacial devices is lower, reaching $0.238/W at an albedo of 0.3, which is 12.8% lower than the cost of single‐sided Ag‐coated devices.", "page": 10, "what": "bifacial tandem module cost, USD per W, at albedo 0.3"}]}, {"study_id": "wang2025b", "record_id": "R0368", "decision": "unclear", "reason_code": "UNC", "quote": "The cost composition and the influence of labor cost analysis is shown in Supplementary Fig. 33.", "page": "10", "note": "Mainly a prospective LCA of perovskite tandems with an LCOE (cents/kWh); the main text gives no module cost number or its source, and the SI (Supplementary Fig. 33) is not in the file. If the module cost is taken from other studies, E4.", "cost_basis": "other", "scale": "not stated", "device": "other", "gate_notes": "", "doi": "10.1021/acs.est.5c00121", "short_title": "Wang et al. 2025: Transitioning Photovoltaics to All-Perovskite Tandems Reduces 2050 Climate Change Impacts of PV Sector by 16%", "pdf": "../fulltext/R0368.pdf", "cost_evidence": []}, {"study_id": "wang2026a", "record_id": "R0285", "decision": "include", "reason_code": "INC", "quote": "IntheassumptionsofPath 2 scenario and under cradle-to-gate approach, thanks to the reductioninthesolventsandnickelprecursorinthesynthesisof theSAMlayer,thenetmaterialcostdecreasesbyapproximately 96.5% (Figure 8a)", "page": "9", "note": "Device paper (Ni-free SAM p-i-n cells) with its own coupled LCA and TEA: material and process costs from its own lab-derived inventories give a total device cost per m2 (Fig. 8e), then an LCOE. The only cost stated in the text is an upper bound (below 200 EUR per m2 for Path 2, 57.7 % below the NiOx baseline); exact values are in Fig. 8 and the SI workbook, not in the file, so UNC could also apply. Flag boundary_mixed and lab_scale_linear_scaleup.", "cost_basis": "per m2", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1002/aenm.71693", "short_title": "Wang et al. 2026: Nickel‐Free Perovskite Solar Cells Enabled by Self‐Assembled Monolayers: A Pathway to Efficient and Recyclable Devices", "pdf": "../fulltext/R0285.pdf", "cost_evidence": [{"quote": "Within this new design pathway (Path 2), the net device cost fell below 200€m−2 (Figure 8e), corresponding to a reduction ofapproximately57.7%.", "page": 9, "what": "total device cost, EUR per m2, Ph-5PACz Path 2 (recycled ITO): below 200, a 57.7 % reduction from the NiOx/Me-4PACz baseline"}]}, {"study_id": "wu2024a", "record_id": "R0105", "decision": "exclude", "reason_code": "E3", "quote": "According to the previous report, the 2PACz SAM shows a much lower unit material cost (0.041 USD) than that of the PTAA (2.424 USD)", "page": "19", "note": "Review of self-assembled monolayer hole contacts for inverted perovskite cells. Its cost section (Table 4, Fig. 14) gives only the material cost of hole-selective layers per 2x2 cm2 lab device, taken from ref. 119; no own cell or module manufacturing cost. E2 could also apply.", "cost_basis": "none", "scale": "lab", "device": "single junction", "gate_notes": "", "doi": "10.1002/adfm.202316500", "short_title": "Wu et al. 2024: Self‐Assembled Monolayer Hole‐Selective Contact for Up‐Scalable and Cost‐Effective Inverted Perovskite Solar Cells", "pdf": "../fulltext/R0105.pdf", "cost_evidence": []}, {"study_id": "zhao2020a", "record_id": "R0445", "decision": "exclude", "reason_code": "E2", "quote": "In this Chapter, we summarized the use of various types of perovskites and different", "page": "19", "note": "Book chapter reviewing perovskite quantum dots as emitters in luminescent solar concentrators; no manufacturing cost number at all. E3 (review) or E1 (perovskite is the emitter, the PV cells are silicon) could also apply.", "cost_basis": "none", "scale": "lab", "device": "other", "gate_notes": "", "doi": "10.1007/978-981-15-6637-0_8", "short_title": "Zhao 2020: Perovskite Quantum Dots Based Luminescent Solar Concentrators", "pdf": "../fulltext/R0445.pdf", "cost_evidence": []}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const VERSION = "v1_batch5", KEY = "fulltext-check-" + VERSION;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function pg(r, p) { return `<a target="_blank" href="${esc(r.pdf)}#page=${p}">PDF 第 ${p} 页</a>`; }
+function done() { return ITEMS.filter(r => (answers[r.study_id] || {}).verdict).length; }
+function show() {
+  const r = ITEMS[i], a = answers[r.study_id] || {};
+  $("meta").textContent = `Paper ${i + 1} of ${ITEMS.length} · ${r.study_id} · ${r.record_id} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("pdf").href = r.pdf + "#page=1";
+  $("decision").innerHTML = `${esc(r.decision)} · <b style="display:inline">${esc(r.reason_code)}</b> · 基准 ${esc(r.cost_basis)} · 规模 ${esc(r.scale)} · 器件 ${esc(r.device)}`;
+  $("why").innerHTML = `${esc(r.note)}<br>引用（${pg(r, r.page)}）：<span class="q">${esc(r.quote)}</span>`;
+  $("evidence").innerHTML = r.cost_evidence.length ? r.cost_evidence.map((e, n) =>
+    `${n + 1}. ${esc(e.what)}（${pg(r, e.page)}）<br><span class="q">${esc(e.quote)}</span>`).join("<br>") : "无（不是纳入）";
+  $("gates").innerHTML = r.gate_notes ? `<span class="fail">没通过：${esc(r.gate_notes)}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll(".choices button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", a.verdict === "wrong");
+  $("final").value = a.final_code || "";
+  $("note").value = a.note || "";
+  $("count").textContent = `${done()}/${ITEMS.length}`;
+  $("bar").style.width = (100 * done() / ITEMS.length) + "%";
+}
+function setField(k, v) { const id = ITEMS[i].study_id; answers[id] = { ...(answers[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+document.querySelectorAll(".choices button").forEach(b => b.onclick = () => { setField("verdict", b.dataset.v); show(); });
+$("final").onchange = e => setField("final_code", e.target.value);
+$("note").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < ITEMS.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === "y") { setField("verdict", "correct"); show(); } else if (k === "n") { setField("verdict", "wrong"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = ITEMS.length - done();
+  if (missing && !confirm(`${missing} are not checked yet. Export anyway?`)) return;
+  const bad = ITEMS.filter(r => (answers[r.study_id] || {}).verdict === "wrong" && !(answers[r.study_id] || {}).final_code);
+  if (bad.length && !confirm(`${bad.map(r => r.study_id).join(", ")}: marked wrong without the right code. Export anyway?`)) return;
+  const lines = ["study_id,record_id,agent_code,verdict,final_code,note,checked_at"];
+  ITEMS.forEach(r => { const a = answers[r.study_id] || {};
+    const final = a.verdict === "correct" ? r.reason_code : (a.final_code || "");
+    lines.push([r.study_id, r.record_id, r.reason_code, a.verdict || "", final, a.note || "", a.at || ""].map(cell).join(",")); });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `fulltext_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

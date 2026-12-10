@@ -1,0 +1,13 @@
+{
+ "study_id": "nietodiaz2022a",
+ "record_id": "R0415",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "Unless otherwise specified, the module cost for emerging PV reflects an average of various literature studies,[8–11] but we note that we consider the influence of different module costs in Section 2.4.",
+ "page": 2,
+ "note": "LCOE of emerging PV (perovskite and organic) in eight countries, using the LCOE model of nietodiaz2021a. Module cost (0.245 USD/Wp) is an average of literature values and is varied as an input; no own manufacturing cost.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

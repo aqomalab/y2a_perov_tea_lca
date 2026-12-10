@@ -1,0 +1,4 @@
+study_id,item,agent_value,student_value,status,source
+wang2025a,decision,INC,INC,settled_by_student,"Export (19:50 local) says verdict wrong, final code empty, note 'UNC, pending Table S5'. After the SI (Word file with Table S5) was downloaded at the student's request, the student wrote in chat 2026-12-10: 'wang2025判Y' (read as: wang2025a, agent's INC is right). Original export unchanged"
+bartie2023a,decision,INC,INC,settled_by_student,Export says verdict wrong with final code INC. Student in chat 2026-12-10: the code INC is right (agent correct); 'wrong' was only because the scale field is wrong. Original export unchanged
+bartie2023a,scale,factory,,open,Student in chat 2026-12-10: the scale field is wrong; the right value is not yet given

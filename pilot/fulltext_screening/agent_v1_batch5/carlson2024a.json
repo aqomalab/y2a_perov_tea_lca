@@ -1,0 +1,13 @@
+{
+ "study_id": "carlson2024a",
+ "record_id": "R0055",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "As a result, the net cost of the perovskite recycling is around -$7 per 1 m2 of perovskite PV module",
+ "page": 3,
+ "note": "DOE final technical report on recycling perovskite modules (KI leaching); its own costs are recycling process and net recycling costs (USD per m2, Table 2, Figs. 3-4), not a cost of making the cell or module. It is a grant report rather than a journal paper (E8 could be argued), and its cost model seems to be the one published in McCalmont 2023 (not given here).",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "pilot",
+ "device": "single junction"
+}

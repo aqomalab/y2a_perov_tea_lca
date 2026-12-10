@@ -25,6 +25,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
 from gates import compact  # noqa: E402
+import pdftext  # noqa: E402
 
 PILOT = TOOLS.parent
 CODES = {"include": {"INC"}, "unclear": {"UNC"}, "exclude": {"E1", "E2", "E3", "E4", "E5", "E8"}}
@@ -97,8 +98,8 @@ def main(argv):
     for path in sorted(folder.glob("*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         sid = d.get("study_id", path.stem)
-        pages_file = PILOT / Path(papers[sid]["fulltext_file"]).with_suffix(".pages.json")
-        pages = json.loads(pages_file.read_text(encoding="utf-8"))["pages"]
+        # main text, then the SI pages if pilot/fulltext/<file>_SI.pages.json exists (numbering goes on)
+        pages = pdftext.load_pages_with_si(PILOT / papers[sid]["fulltext_file"])
         gates, problems = check(d, pages)
         ev = d.get("cost_evidence") or []
         row = {"study_id": sid, "record_id": d.get("record_id", ""), "decision": d.get("decision", ""),

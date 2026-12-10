@@ -1,0 +1,24 @@
+{
+ "study_id": "lavoipierre2026a",
+ "record_id": "R0135",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The TEA analysis focused exclusively on material costs, excluding labor, energy and equipment depreciation, as these factors are minor compared to material expenses",
+ "page": 20,
+ "note": "Recycling paper for electrodeposited carbon-electrode cells with an own materials-only cost estimate for fresh and recycled devices, at lab scale (4.25 cm2 substrate) and extrapolated to a 1 m2 industrial module using published cost models (Tables S3-S4, SI not in the file). Materials only, so flag boundary_mixed; it also has an own LCA (148 kg CO2 eq per fresh 1 m2 module).",
+ "cost_evidence": [
+  {
+   "quote": "For a 4.25 cm2 device, the production cost of a fresh cell is approximately $6.30, while that of recycled cell costs only $1.33",
+   "page": 21,
+   "what": "materials cost per 4.25 cm2 lab substrate, USD per device, fresh (6.30) and recycled (1.33)"
+  },
+  {
+   "quote": "the estimated production cost of 1 m² of fresh electrodeposited PSCs is ≈ $302, compared to ≈ $3 for recycled ones",
+   "page": 21,
+   "what": "materials cost of a 1 m2 module (70 % active area), USD per m2, fresh (302) and recycled (3), industrial-scale extrapolation"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "lab",
+ "device": "single junction"
+}

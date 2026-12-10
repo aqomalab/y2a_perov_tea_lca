@@ -516,7 +516,7 @@ def main(argv):
     for study_id in sorted({r["study_id"] for r in rows}):
         paper = papers.get(study_id, {})
         pdf = PILOT / paper["fulltext_file"] if paper.get("fulltext_file") else None
-        pages_by_study[study_id] = pdftext.load_pages(pdf) if pdf and pdf.exists() else None
+        pages_by_study[study_id] = pdftext.load_pages_with_si(pdf) if pdf and pdf.exists() else None
 
     out_rows = []
     for row in rows:

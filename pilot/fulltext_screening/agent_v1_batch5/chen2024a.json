@@ -1,0 +1,13 @@
+{
+ "study_id": "chen2024a",
+ "record_id": "R0184",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "This provides an economical and effective strategy for the industrialization of PSCs.",
+ "page": 1,
+ "note": "Lab device paper on a sodium glycinate additive (19.32 % PCE); 'economical' and 'low-cost' only in words, no cost estimate.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

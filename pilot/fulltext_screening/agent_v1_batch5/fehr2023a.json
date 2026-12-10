@@ -1,0 +1,13 @@
+{
+ "study_id": "fehr2023a",
+ "record_id": "R0384",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "using perovskite solar cell panel costs to help derive the base-case PEC panel cost, and using PEC",
+ "page": 9,
+ "note": "Hydrogen (LCOH) TEA of perovskite photoelectrochemical panels; base panel cost $50/m2 includes a perovskite-perovskite tandem at $40/m2 and a component breakdown (Fig. 2B, p. 10-11), but the text does not say whether these were costed by the authors or taken from refs 30-33; the Methods in the SI are not in the file. If taken from the literature, E4.",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "not stated",
+ "device": "all-perovskite tandem"
+}

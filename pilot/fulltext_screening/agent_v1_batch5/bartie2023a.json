@@ -1,0 +1,19 @@
+{
+ "study_id": "bartie2023a",
+ "record_id": "R0099",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Discounted cash flow and net present value (NPV) analyses are used to estimate the minimum sustainable module price (MSP, expressed as $/Watt)",
+ "page": 6,
+ "note": "Combined LCA, TEA and circularity study built on the authors' own process-simulation inventory; they compute their own minimum sustainable module price for perovskite single-junction and four-terminal perovskite/silicon tandem modules, then LCOE. The authors say their MSPs agree with Liu 2020 and Sofia 2020 because assumptions are closely aligned: check at extraction that the MSP is really their own (cost details are in SI S1, not in this file).",
+ "cost_evidence": [
+  {
+   "quote": "The associated MSPs are 0.20, 0.31, and 0.38 $/Watt, respectively.",
+   "page": 9,
+   "what": "minimum sustainable module price, USD per W, for perovskite single junction (0.20), silicon PERC (0.31) and perovskite/silicon 4T tandem (0.38), no recycling"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

@@ -20,7 +20,7 @@ from pathlib import Path
 PILOT = Path(__file__).resolve().parent.parent
 SEED = 20261207
 N_SAMPLE = 40
-SET_SEEDS = {"set2": 20261209}  # the seed of each later test set, written before the draw
+SET_SEEDS = {"set2": 20261209, "set3": 20261210}  # the seed of each later test set, written before the draw
 
 
 def study_list(label):

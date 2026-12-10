@@ -1,0 +1,13 @@
+{
+ "study_id": "liang2023a",
+ "record_id": "R0122",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "the module manufacturing costs with respect to different technologies were estimated with the approach provided by Sofia et al.",
+ "page": 9,
+ "note": "Device paper (29.9 % perovskite/CIS 4T tandem) with an LCOE study that uses module manufacturing costs of 38.69 (perovskite single junction) and 92.40 (perovskite/CIS 4T tandem) USD per m2. The text does not show whether the authors ran Sofia's cost model with their own inputs (INC) or took the values from Sofia et al. 2018 (E4); the supplementary information is not in the file. The student should check the SI.",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "not stated",
+ "device": "other"
+}

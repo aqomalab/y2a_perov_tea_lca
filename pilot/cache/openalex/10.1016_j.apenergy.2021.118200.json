@@ -1,0 +1,994 @@
+{
+ "id": "https://openalex.org/W3216606919",
+ "doi": "https://doi.org/10.1016/j.apenergy.2021.118200",
+ "title": "Techno-economic analysis of roll-to-roll production of perovskite modules using radiation thermal processes",
+ "display_name": "Techno-economic analysis of roll-to-roll production of perovskite modules using radiation thermal processes",
+ "alternate_titles": [],
+ "publication_year": 2021,
+ "publication_date": "2021-11-21",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3216606919",
+  "doi": "https://doi.org/10.1016/j.apenergy.2021.118200",
+  "mag": "3216606919"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.apenergy.2021.118200",
+  "doi": "https://doi.org/10.1016/j.apenergy.2021.118200",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.apenergy.2021.118200",
+  "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261921014689",
+  "source": {
+   "id": "https://openalex.org/S109565702",
+   "display_name": "Applied Energy",
+   "issn_l": "0306-2619",
+   "issn": [
+    "0306-2619",
+    "1872-9118"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "abdc-a",
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-1",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "acceptedVersion",
+  "is_accepted": true,
+  "is_published": false,
+  "raw_source_name": "Applied Energy",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3216606919"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261921014689",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5056458105",
+    "display_name": "Blake Martin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9622-7490",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9622-7490"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I142740786",
+     "display_name": "University of Louisville",
+     "ror": "https://ror.org/01ckdn478",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Blake Martin",
+   "raw_affiliation_strings": [
+    "University of Louisville, Conn Center for Renewable Energy Research, Louisville, KY 40208, USA",
+    "University of Louisville, Department of Chemical Engineering, Louisville, KY 40208, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Louisville, Conn Center for Renewable Energy Research, Louisville, KY 40208, USA",
+     "institution_ids": [
+      "https://openalex.org/I142740786"
+     ]
+    },
+    {
+     "raw_affiliation_string": "University of Louisville, Department of Chemical Engineering, Louisville, KY 40208, USA",
+     "institution_ids": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5002016676",
+    "display_name": "Delaina A. Amos",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5599-1567",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5599-1567"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I142740786",
+     "display_name": "University of Louisville",
+     "ror": "https://ror.org/01ckdn478",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Delaina Amos",
+   "raw_affiliation_strings": [
+    "University of Louisville, Department of Chemical Engineering, Louisville, KY 40208, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Louisville, Department of Chemical Engineering, Louisville, KY 40208, USA",
+     "institution_ids": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5007638349",
+    "display_name": "Ellen G. Brehob",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I142740786",
+     "display_name": "University of Louisville",
+     "ror": "https://ror.org/01ckdn478",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ellen Brehob",
+   "raw_affiliation_strings": [
+    "University of Louisville, Department of Mechanical Engineering, Louisville, KY 40208, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Louisville, Department of Mechanical Engineering, Louisville, KY 40208, USA",
+     "institution_ids": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5005734496",
+    "display_name": "Maikel F. A. M. van Hest",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7391-1751",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7391-1751"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1297288678",
+     "display_name": "National Laboratory of the Rockies",
+     "ror": "https://ror.org/036266993",
+     "country_code": "US",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1297288678",
+      "https://openalex.org/I1330989302",
+      "https://openalex.org/I2800842121"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Maikel F.A.M. van Hest",
+   "raw_affiliation_strings": [
+    "Materials Science Center, National Renewable Energy Laboratory, Golden, CO 80401, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Materials Science Center, National Renewable Energy Laboratory, Golden, CO 80401, USA",
+     "institution_ids": [
+      "https://openalex.org/I1297288678"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5086415191",
+    "display_name": "Thad Druffel",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1412-3023",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1412-3023"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I142740786",
+     "display_name": "University of Louisville",
+     "ror": "https://ror.org/01ckdn478",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Thad Druffel",
+   "raw_affiliation_strings": [
+    "University of Louisville, Conn Center for Renewable Energy Research, Louisville, KY 40208, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "University of Louisville, Conn Center for Renewable Energy Research, Louisville, KY 40208, USA",
+     "institution_ids": [
+      "https://openalex.org/I142740786"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5086415191"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I142740786"
+ ],
+ "apc_list": {
+  "value": 4020,
+  "currency": "USD",
+  "value_usd": 4020
+ },
+ "apc_paid": null,
+ "fwci": 1.6723,
+ "has_fulltext": false,
+ "cited_by_count": 48,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.83152307,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 95,
+  "max": 96
+ },
+ "biblio": {
+  "volume": "307",
+  "issue": null,
+  "first_page": "118200",
+  "last_page": "118200"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.8490999937057495,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.8490999937057495,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12838",
+   "display_name": "Photovoltaic Systems and Sustainability",
+   "score": 0.06350000202655792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12309",
+   "display_name": "solar cell performance optimization",
+   "score": 0.004999999888241291,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-modules",
+   "display_name": "perovskite solar modules",
+   "score": 0.9449999928474426
+  },
+  {
+   "id": "https://openalex.org/keywords/roll-to-roll-manufacturing",
+   "display_name": "roll-to-roll processing",
+   "score": 0.9359999895095825
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.7459999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/intense-pulsed-light",
+   "display_name": "intense pulsed light",
+   "score": 0.9259999990463257
+  },
+  {
+   "id": "https://openalex.org/keywords/large-scale-manufacturing",
+   "display_name": "large-scale manufacturing",
+   "score": 0.46000000834465027
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C130230600",
+   "wikidata": "https://www.wikidata.org/wiki/Q4400004",
+   "display_name": "Roll-to-roll processing",
+   "level": 2,
+   "score": 0.694368839263916
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.6796296834945679
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.667823314666748
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.5854636430740356
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.5492527484893799
+  },
+  {
+   "id": "https://openalex.org/C2778348673",
+   "wikidata": "https://www.wikidata.org/wiki/Q739302",
+   "display_name": "Production (economics)",
+   "level": 2,
+   "score": 0.5479507446289062
+  },
+  {
+   "id": "https://openalex.org/C64297162",
+   "wikidata": "https://www.wikidata.org/wiki/Q1987070",
+   "display_name": "Deposition (geology)",
+   "level": 3,
+   "score": 0.4922420084476471
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.487884521484375
+  },
+  {
+   "id": "https://openalex.org/C157764524",
+   "wikidata": "https://www.wikidata.org/wiki/Q1383412",
+   "display_name": "Throughput",
+   "level": 3,
+   "score": 0.4728306233882904
+  },
+  {
+   "id": "https://openalex.org/C2778337023",
+   "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+   "display_name": "Manufacturing cost",
+   "level": 2,
+   "score": 0.4648292064666748
+  },
+  {
+   "id": "https://openalex.org/C39432304",
+   "wikidata": "https://www.wikidata.org/wiki/Q188847",
+   "display_name": "Environmental science",
+   "level": 0,
+   "score": 0.4255460202693939
+  },
+  {
+   "id": "https://openalex.org/C171146098",
+   "wikidata": "https://www.wikidata.org/wiki/Q124192",
+   "display_name": "Automotive engineering",
+   "level": 1,
+   "score": 0.37624749541282654
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.3720594644546509
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.3196353018283844
+  },
+  {
+   "id": "https://openalex.org/C78519656",
+   "wikidata": "https://www.wikidata.org/wiki/Q101333",
+   "display_name": "Mechanical engineering",
+   "level": 1,
+   "score": 0.2511633038520813
+  },
+  {
+   "id": "https://openalex.org/C76155785",
+   "wikidata": "https://www.wikidata.org/wiki/Q418",
+   "display_name": "Telecommunications",
+   "level": 1,
+   "score": 0.12355595827102661
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C139719470",
+   "wikidata": "https://www.wikidata.org/wiki/Q39680",
+   "display_name": "Macroeconomics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C2816523",
+   "wikidata": "https://www.wikidata.org/wiki/Q180184",
+   "display_name": "Sediment",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C162324750",
+   "wikidata": "https://www.wikidata.org/wiki/Q8134",
+   "display_name": "Economics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C555944384",
+   "wikidata": "https://www.wikidata.org/wiki/Q249",
+   "display_name": "Wireless",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C151730666",
+   "wikidata": "https://www.wikidata.org/wiki/Q7205",
+   "display_name": "Paleontology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 5,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.apenergy.2021.118200",
+   "doi": "https://doi.org/10.1016/j.apenergy.2021.118200",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.apenergy.2021.118200",
+   "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261921014689",
+   "source": {
+    "id": "https://openalex.org/S109565702",
+    "display_name": "Applied Energy",
+    "issn_l": "0306-2619",
+    "issn": [
+     "0306-2619",
+     "1872-9118"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "acceptedVersion",
+   "is_accepted": true,
+   "is_published": false,
+   "raw_source_name": "Applied Energy",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:RePEc:eee:appene:v:307:y:2022:i:c:s0306261921014689",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0306261921014689",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401271",
+    "display_name": "RePEc: Research Papers in Economics",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I77793887",
+    "host_organization_name": "Federal Reserve Bank of St. Louis",
+    "host_organization_lineage": [
+     "https://openalex.org/I77793887"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:osti.gov:1832022",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1832022",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1835543",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/biblio/1835543",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  {
+   "id": "pmh:oai:osti.gov:1839181",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.osti.gov/servlets/purl/1832022",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402487",
+    "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I139351228",
+    "host_organization_name": "Office of Scientific and Technical Information",
+    "host_organization_lineage": [
+     "https://openalex.org/I139351228"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.apenergy.2021.118200",
+  "doi": "https://doi.org/10.1016/j.apenergy.2021.118200",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.apenergy.2021.118200",
+  "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0306261921014689",
+  "source": {
+   "id": "https://openalex.org/S109565702",
+   "display_name": "Applied Energy",
+   "issn_l": "0306-2619",
+   "issn": [
+    "0306-2619",
+    "1872-9118"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "abdc-a",
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-1",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "acceptedVersion",
+  "is_accepted": true,
+  "is_published": false,
+  "raw_source_name": "Applied Energy",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  },
+  {
+   "score": 0.8970999717712402,
+   "display_name": "Industry, innovation and infrastructure",
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G6656147442",
+   "display_name": null,
+   "funder_award_id": "DE-EE0008752",
+   "funder_id": "https://openalex.org/F4320337712",
+   "funder_display_name": "Solar Energy Technologies Office"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306084",
+   "display_name": "U.S. Department of Energy",
+   "ror": "https://ror.org/01bj3aw27"
+  },
+  {
+   "id": "https://openalex.org/F4320337712",
+   "display_name": "Solar Energy Technologies Office",
+   "ror": "https://ror.org/033jmdj81"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 55,
+ "referenced_works": [
+  "https://openalex.org/W637417004",
+  "https://openalex.org/W1799600387",
+  "https://openalex.org/W1827617813",
+  "https://openalex.org/W1881566192",
+  "https://openalex.org/W1980975853",
+  "https://openalex.org/W2007690310",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2063837158",
+  "https://openalex.org/W2081526588",
+  "https://openalex.org/W2087984729",
+  "https://openalex.org/W2114608954",
+  "https://openalex.org/W2167029698",
+  "https://openalex.org/W2170115338",
+  "https://openalex.org/W2256532103",
+  "https://openalex.org/W2267622614",
+  "https://openalex.org/W2289137680",
+  "https://openalex.org/W2290607482",
+  "https://openalex.org/W2328609770",
+  "https://openalex.org/W2416684140",
+  "https://openalex.org/W2435694377",
+  "https://openalex.org/W2465152201",
+  "https://openalex.org/W2524345617",
+  "https://openalex.org/W2560343913",
+  "https://openalex.org/W2562697310",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2741648694",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2756549186",
+  "https://openalex.org/W2758371236",
+  "https://openalex.org/W2761132949",
+  "https://openalex.org/W2766242514",
+  "https://openalex.org/W2766337275",
+  "https://openalex.org/W2767432659",
+  "https://openalex.org/W2770951799",
+  "https://openalex.org/W2782219842",
+  "https://openalex.org/W2788834320",
+  "https://openalex.org/W2792550615",
+  "https://openalex.org/W2793743444",
+  "https://openalex.org/W2793838614",
+  "https://openalex.org/W2801315954",
+  "https://openalex.org/W2808700292",
+  "https://openalex.org/W2852164233",
+  "https://openalex.org/W2885088646",
+  "https://openalex.org/W2916391456",
+  "https://openalex.org/W2945520830",
+  "https://openalex.org/W2971101245",
+  "https://openalex.org/W2979321236",
+  "https://openalex.org/W2996719222",
+  "https://openalex.org/W3005205500",
+  "https://openalex.org/W3009281351",
+  "https://openalex.org/W3033174003",
+  "https://openalex.org/W3038004742",
+  "https://openalex.org/W3049590040",
+  "https://openalex.org/W3092176741",
+  "https://openalex.org/W4239438016"
+ ],
+ "related_works": [
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W4411593047",
+  "https://openalex.org/W3212964834",
+  "https://openalex.org/W3174823882",
+  "https://openalex.org/W2790131079",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W7106389195",
+  "https://openalex.org/W3005098970",
+  "https://openalex.org/W4250208960",
+  "https://openalex.org/W4402061977"
+ ],
+ "abstract_inverted_index": null,
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3216606919",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-11-25T09:40:18.809321",
+ "created_date": "2021-12-06T00:00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "study_id": "wang2026a",
+ "record_id": "R0285",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "IntheassumptionsofPath 2 scenario and under cradle-to-gate approach, thanks to the reductioninthesolventsandnickelprecursorinthesynthesisof theSAMlayer,thenetmaterialcostdecreasesbyapproximately 96.5% (Figure 8a)",
+ "page": 9,
+ "note": "Device paper (Ni-free SAM p-i-n cells) with its own coupled LCA and TEA: material and process costs from its own lab-derived inventories give a total device cost per m2 (Fig. 8e), then an LCOE. The only cost stated in the text is an upper bound (below 200 EUR per m2 for Path 2, 57.7 % below the NiOx baseline); exact values are in Fig. 8 and the SI workbook, not in the file, so UNC could also apply. Flag boundary_mixed and lab_scale_linear_scaleup.",
+ "cost_evidence": [
+  {
+   "quote": "Within this new design pathway (Path 2), the net device cost fell below 200€m−2 (Figure 8e), corresponding to a reduction ofapproximately57.7%.",
+   "page": 9,
+   "what": "total device cost, EUR per m2, Ph-5PACz Path 2 (recycled ITO): below 200, a 57.7 % reduction from the NiOx/Me-4PACz baseline"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "lab",
+ "device": "single junction"
+}

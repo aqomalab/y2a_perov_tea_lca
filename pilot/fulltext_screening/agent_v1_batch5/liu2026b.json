@@ -1,0 +1,13 @@
+{
+ "study_id": "liu2026b",
+ "record_id": "R0072",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "In summary, this work presents a simulation-guided design strategy",
+ "page": 8,
+ "note": "Optical and electrical simulation of an angle-robust perovskite cell design; cost appears only in words (tracking systems, low cost). No cost number.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

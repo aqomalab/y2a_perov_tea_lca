@@ -1,0 +1,2254 @@
+{
+ "id": "https://openalex.org/W7221560200",
+ "doi": "https://doi.org/10.1002/aenm.71693",
+ "title": "Nickel‐Free Perovskite Solar Cells Enabled by Self‐Assembled Monolayers: A Pathway to Efficient and Recyclable Devices",
+ "display_name": "Nickel‐Free Perovskite Solar Cells Enabled by Self‐Assembled Monolayers: A Pathway to Efficient and Recyclable Devices",
+ "alternate_titles": [],
+ "publication_year": 2026,
+ "publication_date": "2026-10-12",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W7221560200",
+  "doi": "https://doi.org/10.1002/aenm.71693"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/aenm.71693",
+  "doi": "https://doi.org/10.1002/aenm.71693",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.71693",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71693",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W7221560200"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "datacite"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71693",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5038571415",
+    "display_name": "Yanxue Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0006-5523-5351",
+    "observed_orcids": [
+     "https://orcid.org/0009-0006-5523-5351"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Yanxue Wang",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0006-5523-5351",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5158452004",
+    "display_name": "Roman Kučera",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210090782",
+     "display_name": "Max-Planck-Institut für Kohlenforschung",
+     "ror": "https://ror.org/00a7vgh58",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I149899117",
+      "https://openalex.org/I4210090782"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Roman Kučera",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Max‐Planck‐Institut für Kohlenforschung  Mülheim an der Ruhr Nordrhein‐Westfalen Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Max‐Planck‐Institut für Kohlenforschung  Mülheim an der Ruhr Nordrhein‐Westfalen Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210090782"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5012850059",
+    "display_name": "Sinuhé Perea‐Puente",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5869-5701",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5869-5701"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210092306",
+     "display_name": "Max Planck Institute of Colloids and Interfaces",
+     "ror": "https://ror.org/00pwgnh47",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I149899117",
+      "https://openalex.org/I4210092306"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I46176106",
+     "display_name": "Universidad de Burgos",
+     "ror": "https://ror.org/049da5t36",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I46176106"
+     ]
+    }
+   ],
+   "countries": [
+    "DE",
+    "ES"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sinuhé Perea‐Puente",
+   "raw_affiliation_strings": [
+    "Max Planck Institute of Colloids and Interfaces  Potsdam Germany",
+    "University of Burgos (Universidad de Burgos)  Burgos Spain"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5869-5701",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Max Planck Institute of Colloids and Interfaces  Potsdam Germany",
+     "institution_ids": [
+      "https://openalex.org/I4210092306"
+     ]
+    },
+    {
+     "raw_affiliation_string": "University of Burgos (Universidad de Burgos)  Burgos Spain",
+     "institution_ids": [
+      "https://openalex.org/I46176106"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056035997",
+    "display_name": "Mykhailo Sytnyk",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7309-2979",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7309-2979"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mykhailo Sytnyk",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074901536",
+    "display_name": "Andrew S. Hainer",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7197-920X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7197-920X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Andrew Hainer",
+   "raw_affiliation_strings": [
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie  Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-7197-920X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5059965711",
+    "display_name": "Zijian Peng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3678-6538",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3678-6538"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zijian Peng",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5117518271",
+    "display_name": "Savannah Bennett",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-4816-6282",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-4816-6282"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Savannah Bennett",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0005-4816-6282",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008335502",
+    "display_name": "Juan S. Rocha‐Ortiz",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5022-9562",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5022-9562"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Juan S. Rocha‐Ortiz",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5022-9562",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5032968130",
+    "display_name": "Albert These",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6058-1191",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6058-1191"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Albert These",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5123954590",
+    "display_name": "Hakan U. Dag",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0008-8319-9962",
+    "observed_orcids": [
+     "https://orcid.org/0009-0008-8319-9962"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hakan U Dag",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0008-8319-9962",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102121036",
+    "display_name": "Qi Fan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3591-3363",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3591-3363",
+     "https://orcid.org/0009-0008-6127-9574"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qi Fan",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0008-6127-9574",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5040234202",
+    "display_name": "Anastasia Barabash",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1732-1233",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1732-1233"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Anastasia Barabash",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-1732-1233",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5087070030",
+    "display_name": "Zhenni Wu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5808-8194",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5808-8194",
+     "https://orcid.org/0009-0002-1572-1583"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zhenni Wu",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5808-8194",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5106444222",
+    "display_name": "Chaohui Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8399-4244",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8399-4244"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chaohui Li",
+   "raw_affiliation_strings": [
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-8399-4244",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5067790571",
+    "display_name": "Jens Hauch",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4384-2112",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4384-2112"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jens Hauch",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-4384-2112",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5077398710",
+    "display_name": "Olga I. Kasian",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6315-0637",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6315-0637"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Olga Kasian",
+   "raw_affiliation_strings": [
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+    "Helmholtz‐Zentrum Berlin für Materialien und Energie  Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-6315-0637",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Helmholtz‐Zentrum Berlin für Materialien und Energie  Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5002468615",
+    "display_name": "Christoph Josef Brabec",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9440-0253",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9440-0253"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I181369854",
+     "display_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "ror": "https://ror.org/00f7hpc57",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I181369854"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christoph J. Brabec",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+    "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-9440-0253",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Friedrich‐Alexander‐University Erlangen‐Nuremberg (FAU) Faculty of Engineering Department of Materials Science Institute of Materials for Electronics and Energy Technology (i‐MEET)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I181369854"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5061704673",
+    "display_name": "Ian Marius Peters",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1725-0909",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1725-0909"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I171892758",
+     "display_name": "Forschungszentrum Jülich",
+     "ror": "https://ror.org/02nv7yv05",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210109708",
+     "display_name": "Helmholtz Institute Erlangen-Nürnberg",
+     "ror": "https://ror.org/01vs6se76",
+     "country_code": "DE",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ian Marius Peters",
+   "raw_affiliation_strings": [
+    "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1725-0909",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Forschungszentrum Jülich GmbH Helmholtz‐Institute Erlangen‐Nürnberg (HI ERN)  Erlangen Germany",
+     "institution_ids": [
+      "https://openalex.org/I171892758",
+      "https://openalex.org/I4210109708"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 7,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5038571415"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I171892758",
+  "https://openalex.org/I181369854",
+  "https://openalex.org/I4210109708"
+ ],
+ "apc_list": {
+  "value": 6080,
+  "currency": "USD",
+  "value_usd": 6080
+ },
+ "apc_paid": {
+  "value": 6080,
+  "currency": "USD",
+  "value_usd": 6080
+ },
+ "fwci": 0.0,
+ "has_fulltext": true,
+ "cited_by_count": 0,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.0,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": null,
+ "biblio": {
+  "volume": "16",
+  "issue": "43",
+  "first_page": "e71693",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9922000169754028,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9922000169754028,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0012000000569969416,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/self-assembled-monolayers",
+   "display_name": "self-assembled monolayers",
+   "score": 0.8880000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/closed-loop-recycling",
+   "display_name": "closed-loop recycling",
+   "score": 0.796999990940094
+  },
+  {
+   "id": "https://openalex.org/keywords/interfacial-wettability",
+   "display_name": "interfacial wettability",
+   "score": 0.8410000205039978
+  },
+  {
+   "id": "https://openalex.org/keywords/life-cycle-assessment",
+   "display_name": "life cycle assessment",
+   "score": 0.9049999713897705
+  },
+  {
+   "id": "https://openalex.org/keywords/techno-economic-analysis",
+   "display_name": "techno-economic analysis",
+   "score": 0.9800000190734863
+  },
+  {
+   "id": "https://openalex.org/keywords/end-of-life-processing",
+   "display_name": "end-of-life processing",
+   "score": 0.6110000014305115
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.8813999891281128
+  },
+  {
+   "id": "https://openalex.org/C137981799",
+   "wikidata": "https://www.wikidata.org/wiki/Q1369184",
+   "display_name": "Reusability",
+   "level": 3,
+   "score": 0.6607999801635742
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6481000185012817
+  },
+  {
+   "id": "https://openalex.org/C2776127813",
+   "wikidata": "https://www.wikidata.org/wiki/Q424003",
+   "display_name": "Carbazole",
+   "level": 2,
+   "score": 0.6348000168800354
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.5659000277519226
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.4738999903202057
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.47189998626708984
+  },
+  {
+   "id": "https://openalex.org/C206139338",
+   "wikidata": "https://www.wikidata.org/wiki/Q192355",
+   "display_name": "Raw material",
+   "level": 2,
+   "score": 0.41819998621940613
+  },
+  {
+   "id": "https://openalex.org/C171534860",
+   "wikidata": "https://www.wikidata.org/wiki/Q655870",
+   "display_name": "Environmentally friendly",
+   "level": 2,
+   "score": 0.37940001487731934
+  },
+  {
+   "id": "https://openalex.org/C63479239",
+   "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+   "display_name": "Robustness (evolution)",
+   "level": 3,
+   "score": 0.37310001254081726
+  },
+  {
+   "id": "https://openalex.org/C134514944",
+   "wikidata": "https://www.wikidata.org/wiki/Q817136",
+   "display_name": "Wetting",
+   "level": 2,
+   "score": 0.34540000557899475
+  },
+  {
+   "id": "https://openalex.org/C7070889",
+   "wikidata": "https://www.wikidata.org/wiki/Q902488",
+   "display_name": "Monolayer",
+   "level": 2,
+   "score": 0.3434000015258789
+  },
+  {
+   "id": "https://openalex.org/C113843644",
+   "wikidata": "https://www.wikidata.org/wiki/Q901882",
+   "display_name": "Interface (matter)",
+   "level": 4,
+   "score": 0.31150001287460327
+  },
+  {
+   "id": "https://openalex.org/C2742236",
+   "wikidata": "https://www.wikidata.org/wiki/Q924713",
+   "display_name": "Efficient energy use",
+   "level": 2,
+   "score": 0.2924000024795532
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.2903999984264374
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.28119999170303345
+  },
+  {
+   "id": "https://openalex.org/C144822601",
+   "wikidata": "https://www.wikidata.org/wiki/Q11271324",
+   "display_name": "Energy transformation",
+   "level": 2,
+   "score": 0.27129998803138733
+  },
+  {
+   "id": "https://openalex.org/C186399102",
+   "wikidata": "https://www.wikidata.org/wiki/Q903517",
+   "display_name": "Chemical stability",
+   "level": 2,
+   "score": 0.26499998569488525
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.2648000121116638
+  },
+  {
+   "id": "https://openalex.org/C53105671",
+   "wikidata": "https://www.wikidata.org/wiki/Q14777816",
+   "display_name": "Rational design",
+   "level": 2,
+   "score": 0.2526000142097473
+  },
+  {
+   "id": "https://openalex.org/C544153396",
+   "wikidata": "https://www.wikidata.org/wiki/Q11426",
+   "display_name": "Metal",
+   "level": 2,
+   "score": 0.25119999051094055
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1002/aenm.71693",
+   "doi": "https://doi.org/10.1002/aenm.71693",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/aenm.71693",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71693",
+   "source": {
+    "id": "https://openalex.org/S2502627819",
+    "display_name": "Advanced Energy Materials",
+    "issn_l": "1614-6832",
+    "issn": [
+     "1614-6832",
+     "1614-6840"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Energy Materials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:juser.fz-juelich.de:1064546",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://juser.fz-juelich.de/search?p=id:%22FZJ-2026-05395%22",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401090",
+    "display_name": "JuSER (Forschungszentrum Jülich)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I171892758",
+    "host_organization_name": "Forschungszentrum Jülich",
+    "host_organization_lineage": [
+     "https://openalex.org/I171892758"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced energy materials 16(43), e71693 (2026). doi:10.1002/aenm.71693",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "doi:10.34734/fzj-2026-05395",
+   "doi": "https://doi.org/10.34734/fzj-2026-05395",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.34734/fzj-2026-05395",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407051455",
+    "display_name": "JuSER Publikationsportal",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I171892758",
+    "host_organization_name": "Forschungszentrum Jülich",
+    "host_organization_lineage": [
+     "https://openalex.org/I171892758"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/aenm.71693",
+  "doi": "https://doi.org/10.1002/aenm.71693",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.71693",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.71693",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy"
+  },
+  {
+   "id": "https://metadata.un.org/sdg/12",
+   "score": 0.8799999952316284,
+   "display_name": "Responsible consumption and production"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1768073623",
+   "display_name": null,
+   "funder_award_id": "CRC 1719",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G4810719484",
+   "display_name": "Cradle-to-Cradle Design of Photovoltaic Modules",
+   "funder_award_id": "101088359",
+   "funder_id": "https://openalex.org/F4320338453",
+   "funder_display_name": "HORIZON EUROPE European Research Council"
+  },
+  {
+   "id": "https://openalex.org/G5054293854",
+   "display_name": null,
+   "funder_award_id": "538767711",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G7402850630",
+   "display_name": null,
+   "funder_award_id": "project 538767711",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320300",
+   "display_name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320320879",
+   "display_name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64"
+  },
+  {
+   "id": "https://openalex.org/F4320338453",
+   "display_name": "HORIZON EUROPE European Research Council",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W7221560200.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W7221560200.grobid-xml"
+ },
+ "referenced_works_count": 49,
+ "referenced_works": [
+  "https://openalex.org/W1517854909",
+  "https://openalex.org/W1896329329",
+  "https://openalex.org/W2057548783",
+  "https://openalex.org/W2120011710",
+  "https://openalex.org/W2134819724",
+  "https://openalex.org/W2395125574",
+  "https://openalex.org/W2407334816",
+  "https://openalex.org/W2564630286",
+  "https://openalex.org/W2722187952",
+  "https://openalex.org/W2810716737",
+  "https://openalex.org/W2903798086",
+  "https://openalex.org/W2973950562",
+  "https://openalex.org/W2983220202",
+  "https://openalex.org/W3024294854",
+  "https://openalex.org/W3041458416",
+  "https://openalex.org/W3092980705",
+  "https://openalex.org/W3116783152",
+  "https://openalex.org/W3118099077",
+  "https://openalex.org/W3173767691",
+  "https://openalex.org/W3210709004",
+  "https://openalex.org/W4210365207",
+  "https://openalex.org/W4220691854",
+  "https://openalex.org/W4283392296",
+  "https://openalex.org/W4285276996",
+  "https://openalex.org/W4295778224",
+  "https://openalex.org/W4296880058",
+  "https://openalex.org/W4309149091",
+  "https://openalex.org/W4313595564",
+  "https://openalex.org/W4378556458",
+  "https://openalex.org/W4387770902",
+  "https://openalex.org/W4388144195",
+  "https://openalex.org/W4389573800",
+  "https://openalex.org/W4395010444",
+  "https://openalex.org/W4398174701",
+  "https://openalex.org/W4401689524",
+  "https://openalex.org/W4404919724",
+  "https://openalex.org/W4405181194",
+  "https://openalex.org/W4406104388",
+  "https://openalex.org/W4407009293",
+  "https://openalex.org/W4407392480",
+  "https://openalex.org/W4408624727",
+  "https://openalex.org/W4409471471",
+  "https://openalex.org/W4411128810",
+  "https://openalex.org/W4411612813",
+  "https://openalex.org/W4412138924",
+  "https://openalex.org/W4413965083",
+  "https://openalex.org/W4415023529",
+  "https://openalex.org/W4416440186",
+  "https://openalex.org/W4416767814"
+ ],
+ "related_works": [
+  "https://openalex.org/W4414515960",
+  "https://openalex.org/W4310722164",
+  "https://openalex.org/W7212040811",
+  "https://openalex.org/W4414572177",
+  "https://openalex.org/W7212071508",
+  "https://openalex.org/W4401957840",
+  "https://openalex.org/W7119675579",
+  "https://openalex.org/W7164896681",
+  "https://openalex.org/W3217364399",
+  "https://openalex.org/W2939205000"
+ ],
+ "abstract_inverted_index": {
+  "High": [
+   0
+  ],
+  "efficiency": [
+   1,
+   105
+  ],
+  "inverted": [
+   2
+  ],
+  "perovskite": [
+   3
+  ],
+  "solar": [
+   4
+  ],
+  "cells": [
+   5
+  ],
+  "often": [
+   6
+  ],
+  "rely": [
+   7
+  ],
+  "on": [
+   8,
+   49
+  ],
+  "nickel‐containing": [
+   9
+  ],
+  "hole‐selective": [
+   10,
+   45
+  ],
+  "interfaces": [
+   11
+  ],
+  "such": [
+   12
+  ],
+  "as": [
+   13,
+   23
+  ],
+  "NiOx.": [
+   14
+  ],
+  "However,": [
+   15
+  ],
+  "the": [
+   16,
+   24,
+   65,
+   68,
+   81,
+   95,
+   112,
+   128
+  ],
+  "use": [
+   17
+  ],
+  "of": [
+   18,
+   64,
+   67,
+   106,
+   127,
+   147,
+   177
+  ],
+  "nickel": [
+   19
+  ],
+  "presents": [
+   20
+  ],
+  "sustainability": [
+   21,
+   159
+  ],
+  "challenges,": [
+   22
+  ],
+  "material": [
+   25,
+   36,
+   47
+  ],
+  "is": [
+   26
+  ],
+  "inherently": [
+   27
+  ],
+  "toxic": [
+   28
+  ],
+  "and": [
+   29,
+   38,
+   73,
+   89,
+   120,
+   153,
+   170,
+   173
+  ],
+  "cross‐contamination": [
+   30
+  ],
+  "during": [
+   31
+  ],
+  "end‐of‐life": [
+   32
+  ],
+  "processing": [
+   33
+  ],
+  "can": [
+   34
+  ],
+  "compromise": [
+   35
+  ],
+  "recovery": [
+   37
+  ],
+  "recyclability.": [
+   39
+  ],
+  "Here,": [
+   40
+  ],
+  "we": [
+   41
+  ],
+  "develop": [
+   42
+  ],
+  "a": [
+   43,
+   102,
+   116,
+   132,
+   174
+  ],
+  "nickel‐free": [
+   44,
+   129
+  ],
+  "interface": [
+   46,
+   130
+  ],
+  "based": [
+   48
+  ],
+  "phenyl‐substituted": [
+   50
+  ],
+  "phosphonic‐acid": [
+   51
+  ],
+  "carbazole": [
+   52,
+   69
+  ],
+  "self‐assembled": [
+   53
+  ],
+  "monolayers": [
+   54
+  ],
+  "(Ph‐nPACz).": [
+   55
+  ],
+  "Candidate": [
+   56
+  ],
+  "molecules": [
+   57
+  ],
+  "were": [
+   58
+  ],
+  "identified": [
+   59
+  ],
+  "through": [
+   60
+  ],
+  "rational": [
+   61
+  ],
+  "structure‐property": [
+   62
+  ],
+  "screening": [
+   63
+  ],
+  "substituents": [
+   66
+  ],
+  "core,": [
+   70
+  ],
+  "anchoring": [
+   71
+  ],
+  "groups": [
+   72
+  ],
+  "linkers.": [
+   74
+  ],
+  "Among": [
+   75
+  ],
+  "this": [
+   76
+  ],
+  "molecular": [
+   77
+  ],
+  "family,": [
+   78
+  ],
+  "Ph‐5PACz": [
+   79,
+   100
+  ],
+  "delivers": [
+   80
+  ],
+  "best": [
+   82
+  ],
+  "overall": [
+   83
+  ],
+  "performance,": [
+   84
+  ],
+  "offering": [
+   85
+  ],
+  "improved": [
+   86
+  ],
+  "interfacial": [
+   87
+  ],
+  "wettability": [
+   88
+  ],
+  "enhanced": [
+   90
+  ],
+  "buried‐interface": [
+   91
+  ],
+  "stability": [
+   92
+  ],
+  "compared": [
+   93,
+   108
+  ],
+  "to": [
+   94,
+   109,
+   137,
+   145,
+   179
+  ],
+  "NiOx/Me‐4PACz": [
+   96
+  ],
+  "reference.": [
+   97
+  ],
+  "Devices": [
+   98
+  ],
+  "incorporating": [
+   99
+  ],
+  "achieve": [
+   101
+  ],
+  "power": [
+   103
+  ],
+  "conversion": [
+   104
+  ],
+  "25.3%,": [
+   107
+  ],
+  "21.7%": [
+   110
+  ],
+  "for": [
+   111
+  ],
+  "control,": [
+   113
+  ],
+  "driven": [
+   114
+  ],
+  "by": [
+   115
+  ],
+  "higher": [
+   117
+  ],
+  "fill": [
+   118
+  ],
+  "factor": [
+   119
+  ],
+  "efficient": [
+   121
+  ],
+  "charge": [
+   122
+  ],
+  "extraction.": [
+   123
+  ],
+  "The": [
+   124
+  ],
+  "chemical": [
+   125
+  ],
+  "robustness": [
+   126
+  ],
+  "enables": [
+   131
+  ],
+  "closed‐loop": [
+   133
+  ],
+  "recycling": [
+   134
+  ],
+  "route": [
+   135
+  ],
+  "unavailable": [
+   136
+  ],
+  "nickel‐based": [
+   138
+  ],
+  "devices,": [
+   139
+  ],
+  "with": [
+   140
+  ],
+  "recycled‐ITO": [
+   141
+  ],
+  "devices": [
+   142
+  ],
+  "retaining": [
+   143
+  ],
+  "close": [
+   144
+  ],
+  "98%": [
+   146
+  ],
+  "their": [
+   148
+  ],
+  "initial": [
+   149
+  ],
+  "performance.": [
+   150
+  ],
+  "Coupled": [
+   151
+  ],
+  "life‐cycle": [
+   152
+  ],
+  "techno‐economic": [
+   154
+  ],
+  "analyses": [
+   155
+  ],
+  "further": [
+   156
+  ],
+  "indicate": [
+   157
+  ],
+  "substantial": [
+   158
+  ],
+  "gains,": [
+   160
+  ],
+  "including": [
+   161
+  ],
+  "reduced": [
+   162
+  ],
+  "energy": [
+   163
+  ],
+  "demand,": [
+   164
+  ],
+  "markedly": [
+   165
+  ],
+  "lower": [
+   166
+  ],
+  "raw": [
+   167
+  ],
+  "metal": [
+   168
+  ],
+  "usage": [
+   169
+  ],
+  "toxicity‐related": [
+   171
+  ],
+  "impacts,": [
+   172
+  ],
+  "generalized": [
+   175
+  ],
+  "reduction": [
+   176
+  ],
+  "up": [
+   178
+  ],
+  "29%": [
+   180
+  ],
+  "across": [
+   181
+  ],
+  "ReCiPe": [
+   182
+  ],
+  "endpoint": [
+   183
+  ],
+  "indicators.": [
+   184
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7221560200",
+ "counts_by_year": [],
+ "updated_date": "2026-12-09T08:50:49.936800",
+ "created_date": "2026-10-13T00:00:00"
+}

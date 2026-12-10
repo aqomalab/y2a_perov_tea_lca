@@ -1,0 +1,13 @@
+{
+ "study_id": "anyanwu2026a",
+ "record_id": "R0406",
+ "decision": "exclude",
+ "reason_code": "E3",
+ "quote": "Matched layer-manufacturing costs are compared directly, and a separate assumption-transparent PbI2 component-cost conversion demonstrates a conditional functional-unit bridge without claiming a full techno-economic assessment.",
+ "page": 1,
+ "note": "Review proposing a sustainability scorecard for green solvents and precursors. Its layer and module manufacturing costs are reproduced from Bae et al. (2025); its only own cost is a PbI2 precursor cost per lifetime kWh (US$0.00181 and US$0.00417), which the authors say is not a layer or module cost. E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

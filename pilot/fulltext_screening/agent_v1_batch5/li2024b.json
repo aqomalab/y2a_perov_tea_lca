@@ -1,0 +1,13 @@
+{
+ "study_id": "li2024b",
+ "record_id": "R0357",
+ "decision": "exclude",
+ "reason_code": "E4",
+ "quote": "the price for the PSC is intricately linked to the purchasing quantity of PSC and adheres to the model outlined in existing literature [51]",
+ "page": 8,
+ "note": "UAV and 3D-modelling framework for building-integrated PV with a life cycle cost (NPV) component; the perovskite module price comes from ref. 51 (Mathews et al. 2020, Joule), so there is no own manufacturing cost. E2 could also apply.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

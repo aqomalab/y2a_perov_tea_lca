@@ -1,0 +1,13 @@
+{
+ "study_id": "faujdar2025a",
+ "record_id": "R0168",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "The goal of the simulation is to confirm that the results from the simulation performed using the information available in the paper will follow trend of the results in the paper, through qualitative analysis.",
+ "page": 10,
+ "note": "GPVDM device simulation of a perovskite/Si tandem cell (Voc, Jsc, FF, efficiency); cost appears only in words, no cost number anywhere.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "perovskite-silicon tandem"
+}

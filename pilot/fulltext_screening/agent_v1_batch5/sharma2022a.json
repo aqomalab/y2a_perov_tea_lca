@@ -1,0 +1,13 @@
+{
+ "study_id": "sharma2022a",
+ "record_id": "R0265",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "In this work, SCAPS 1D simulator, designed by Marc Burgelman (Belgium), is used for design simulation of mixed halide PSC",
+ "page": 2,
+ "note": "SCAPS-1D simulation comparing CuO and CuSCN hole transport layers; 'low processing cost' is stated only in words, no cost number.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "not stated",
+ "device": "single junction"
+}

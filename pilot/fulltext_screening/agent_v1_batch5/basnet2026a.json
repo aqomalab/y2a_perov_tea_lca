@@ -1,0 +1,13 @@
+{
+ "study_id": "basnet2026a",
+ "record_id": "R0130",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "In Table S5, the methods needed to calculate the top cell cost (including the impact of process yield loss) are explained.",
+ "page": 9,
+ "note": "Review of TOPCon bottom cells with an own LCOE model; it assumes hypothetical tandem fabrication costs of US$20.25/m2 (TOPCon) and US$22.75/m2 (SHJ), where the silicon bottom-cell cost is a PV Infolink spot price and the perovskite top cell is US$10/m2. Missing: Table S5 (SI, not in the file), which should show whether the US$10/m2 top-cell cost is the authors' own estimate (then INC) or an assumed or cited number (then E4, or E3 as a review).",
+ "cost_evidence": [],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "perovskite-silicon tandem"
+}

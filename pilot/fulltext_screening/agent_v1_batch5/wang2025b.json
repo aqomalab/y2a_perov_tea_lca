@@ -1,0 +1,13 @@
+{
+ "study_id": "wang2025b",
+ "record_id": "R0368",
+ "decision": "unclear",
+ "reason_code": "UNC",
+ "quote": "The cost composition and the influence of labor cost analysis is shown in Supplementary Fig. 33.",
+ "page": 10,
+ "note": "Mainly a prospective LCA of perovskite tandems with an LCOE (cents/kWh); the main text gives no module cost number or its source, and the SI (Supplementary Fig. 33) is not in the file. If the module cost is taken from other studies, E4.",
+ "cost_evidence": [],
+ "cost_basis": "other",
+ "scale": "not stated",
+ "device": "other"
+}

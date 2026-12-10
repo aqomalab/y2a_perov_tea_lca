@@ -1,0 +1,13 @@
+{
+ "study_id": "akbulatov2026a",
+ "record_id": "R0353",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "device efficiency, but compromises stability and leads to substantial increase in the manufacturing cost.",
+ "page": 1,
+ "note": "Materials and device paper on new polymer electron transport layers for p-i-n perovskite cells. Cost is only mentioned in words; no cost number anywhere in the text.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

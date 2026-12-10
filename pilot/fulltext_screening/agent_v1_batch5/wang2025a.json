@@ -1,0 +1,24 @@
+{
+ "study_id": "wang2025a",
+ "record_id": "R0216",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Table S5 presents the cost data required for the preparation of tandem device modules. The cost data are cited from the latest literature and reports [29–31].",
+ "page": 10,
+ "note": "Optical simulation paper with a short own cost analysis: the authors combine cost data for each part of the tandem module (Table S5, SI not in the file, inputs cited from refs 29-31) with their own simulated output power to get a cost per W, with a cost composition in Fig. 5b. Borderline: the cost inputs all come from other studies and the abstract calls the result a 'levelized cost of energy' of $0.258/W, which does not match the $0.238/W in the text; UNC (needs Table S5) is the other possible code.",
+ "cost_evidence": [
+  {
+   "quote": "although introducing metal electrodes increases material costs, the cost decreases due to the increase in PGD, reducing from $0.276/W to $0.273/W",
+   "page": 10,
+   "what": "tandem module cost, USD per W: bifacial device at zero albedo (0.276) and single-sided Ag-electrode device (0.273)"
+  },
+  {
+   "quote": "The cost of bifacial devices is lower, reaching $0.238/W at an albedo of 0.3, which is 12.8% lower than the cost of single‐sided Ag‐coated devices.",
+   "page": 10,
+   "what": "bifacial tandem module cost, USD per W, at albedo 0.3"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "not stated",
+ "device": "perovskite-silicon tandem"
+}
