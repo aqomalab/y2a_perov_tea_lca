@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full-text check v1_set90</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+select { font:inherit; padding:6px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+#fix { display:none; margin:8px 0; gap:10px; flex-wrap:wrap; align-items:center; }
+#fix.show { display:flex; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Full-text check &middot; prompt v1_set90</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <button id="btn-criteria">Criteria 标准</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>Include 纳入（INC）</h2>
+<p>论文<b>自己算出</b>了钙钛矿电池或组件的<b>制造成本数字</b>，带单位（例如 $/m2、$/W），可以是成本模型、材料和工艺成本、
+最低可持续价格等。单结或含钙钛矿的叠层都算。</p>
+<h2>Exclude 排除</h2>
+<ul>
+<li><b>E1</b> 不是钙钛矿光伏</li>
+<li><b>E2</b> 是钙钛矿光伏，但没有自己算的制造成本数字（只说 low cost、只有 LCA、器件或材料研究）</li>
+<li><b>E3</b> 综述，只汇总别人的成本</li>
+<li><b>E4</b> 只有 LCOE、系统或项目成本，组件成本引用别人的</li>
+<li><b>E5</b> 和另一篇是同一套成本数据（保留更完整的那篇）</li>
+<li><b>E8</b> 不是论文</li>
+</ul>
+<p class="warn">我们算的是<b>出厂成本</b>，不是 LCOE。LCOE 论文只有自己建了组件成本模型才纳入。<br>
+UNC（待定）= agent 判断不了，由你决定。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <p><a id="pdf" target="_blank">打开 PDF（第 1 页）</a></p>
+    <div class="box"><b>Agent 的判断</b><span id="decision"></span></div>
+    <div class="box"><b>理由和引用</b><span id="why"></span></div>
+    <div class="box"><b>成本证据（点页码打开 PDF 那一页）</b><span id="evidence"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>Agent 的判断对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="choices">
+      <button class="y" data-v="correct">Y &middot; 对 correct</button>
+      <button class="n" data-v="wrong">N &middot; 错 wrong</button>
+    </div>
+    <div id="fix">正确的应该是：
+      <select id="final">
+        <option value="">选择</option>
+        <option>INC</option><option>E1</option><option>E2</option><option>E3</option>
+        <option>E4</option><option>E5</option><option>E8</option>
+      </select>
+    </div>
+    <textarea id="note" placeholder="Why (optional) 理由（可不填；判错时请写）"></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>N</kbd> wrong &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move.
+  Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"study_id": "song2017a", "record_id": "R0002", "decision": "include", "reason_code": "INC", "quote": "bottom-up cost model for perovskite PV modules fabricated using feasible low-cost materials and", "page": "1", "note": "The authors built their own bottom-up manufacturing cost model for a p-i-n perovskite glass-glass module made in a hypothetical 200 MWp per year US factory. It gives a direct manufacturing cost per m2 and a minimum sustainable price per Wp. It also computes an LCOE, but from its own module cost, so E4 does not apply.", "cost_basis": "per m2", "scale": "factory", "device": "single junction", "gate_notes": "", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "cost_evidence": [{"quote": "We calculate the direct manufacturing cost ($31.7 per m2) and the minimum sustainable price", "page": 1, "what": "direct manufacturing cost of the reference perovskite module, USD per m2"}, {"quote": "(c) materials cost breakdown of the reference module with a total manufacturing cost of $31.7 per m2", "page": 5, "what": "total direct manufacturing cost of the reference module (Fig. 3), USD per m2"}, {"quote": "U.S. can achieve an MSP of $0.41 per Wp for perovskite PV", "page": 5, "what": "minimum sustainable price of the module at 16 % module efficiency, USD per Wp"}]}]</script>
+<script>
+const ITEMS = JSON.parse(document.getElementById("data").textContent);
+const VERSION = "v1_set90", KEY = "fulltext-check-" + VERSION;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function pg(r, p) { return `<a target="_blank" href="${esc(r.pdf)}#page=${p}">PDF 第 ${p} 页</a>`; }
+function done() { return ITEMS.filter(r => (answers[r.study_id] || {}).verdict).length; }
+function show() {
+  const r = ITEMS[i], a = answers[r.study_id] || {};
+  $("meta").textContent = `Paper ${i + 1} of ${ITEMS.length} · ${r.study_id} · ${r.record_id} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("pdf").href = r.pdf + "#page=1";
+  $("decision").innerHTML = `${esc(r.decision)} · <b style="display:inline">${esc(r.reason_code)}</b> · 基准 ${esc(r.cost_basis)} · 规模 ${esc(r.scale)} · 器件 ${esc(r.device)}`;
+  $("why").innerHTML = `${esc(r.note)}<br>引用（${pg(r, r.page)}）：<span class="q">${esc(r.quote)}</span>`;
+  $("evidence").innerHTML = r.cost_evidence.length ? r.cost_evidence.map((e, n) =>
+    `${n + 1}. ${esc(e.what)}（${pg(r, e.page)}）<br><span class="q">${esc(e.quote)}</span>`).join("<br>") : "无（不是纳入）";
+  $("gates").innerHTML = r.gate_notes ? `<span class="fail">没通过：${esc(r.gate_notes)}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll(".choices button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", a.verdict === "wrong");
+  $("final").value = a.final_code || "";
+  $("note").value = a.note || "";
+  $("count").textContent = `${done()}/${ITEMS.length}`;
+  $("bar").style.width = (100 * done() / ITEMS.length) + "%";
+}
+function setField(k, v) { const id = ITEMS[i].study_id; answers[id] = { ...(answers[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+document.querySelectorAll(".choices button").forEach(b => b.onclick = () => { setField("verdict", b.dataset.v); show(); });
+$("final").onchange = e => setField("final_code", e.target.value);
+$("note").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < ITEMS.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === "y") { setField("verdict", "correct"); show(); } else if (k === "n") { setField("verdict", "wrong"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = ITEMS.length - done();
+  if (missing && !confirm(`${missing} are not checked yet. Export anyway?`)) return;
+  const bad = ITEMS.filter(r => (answers[r.study_id] || {}).verdict === "wrong" && !(answers[r.study_id] || {}).final_code);
+  if (bad.length && !confirm(`${bad.map(r => r.study_id).join(", ")}: marked wrong without the right code. Export anyway?`)) return;
+  const lines = ["study_id,record_id,agent_code,verdict,final_code,note,checked_at"];
+  ITEMS.forEach(r => { const a = answers[r.study_id] || {};
+    const final = a.verdict === "correct" ? r.reason_code : (a.final_code || "");
+    lines.push([r.study_id, r.record_id, r.reason_code, a.verdict || "", final, a.note || "", a.at || ""].map(cell).join(",")); });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `fulltext_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

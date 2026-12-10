@@ -62,7 +62,7 @@ order,record_id,doi,type,status,reason,date
 71,R0216,10.1002/cnl2.70035,article,obtained,"Wiley via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
 72,R0135,10.1021/acssusresmgt.6c00034,article,obtained,open access (HAL),2026-12-10
 73,R0226,10.5281/zenodo.23128001,peer-review,E6,Zenodo record holds only a supplementary zip; no full text found in OpenAlex,2026-12-10
-74,R0219,10.3866/pku.whxb201803131,article,pending,journal site (whxb.pku.edu.cn) shows a CAPTCHA; the student saves it by hand,2026-12-10
+74,R0219,10.3866/pku.whxb201803131,article,obtained,"journal site (whxb.pku.edu.cn) shows a CAPTCHA: first pending; the student passed the CAPTCHA in Chrome, then Claude downloaded the PDF in that browser (student asked in chat, 2026-12-10); SI (WHXB20181213SI.pdf, linked on the article page) downloaded directly",2026-12-10
 75,R0406,10.1007/s11696-026-05957-1,article,obtained,"Springer via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
 76,R0130,10.1016/j.joule.2026.102396,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10
 77,R0434,10.1016/j.apenergy.2021.117302,article,obtained,"ScienceDirect via WebVPN; downloaded by Claude through the student's WebVPN session (student approved in chat, 2026-12-10)",2026-12-10

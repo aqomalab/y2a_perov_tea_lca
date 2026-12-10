@@ -168,6 +168,16 @@ when both per W and per m2 appear (proposed: the unit of the total manufacturing
 |---|---|
 | Classmate as checker | "请学生做检查当然可以" (a classmate may do checks). Not yet clear whether a classmate's check may replace the student's own evaluation (CLAUDE.md 1.8) or is an extra blind check; until Havid says, the student's own check stays the official one and a classmate's check is reported separately |
 
+### Answers from Havid (WeChat, 2026-12-10, screenshot sent by the student)
+
+| Question | Answer |
+|---|---|
+| Materials-only papers (16) | "You can include, but not only that kind of paper... Our Agentic Scientist should can do TEA (techno economic analysis) from normal perovskite solar cell paper, with reliable assumed cost" |
+| Top-down cost estimate (12) | "If the paper contain the cost, the Agentic Scientist will compared that cost in the paper with other reliable sources, and make a range of cost, then do the Monte Carlo simulation." |
+| PhD check before 16 Dec | Not answered yet |
+
+What this changes (Claude's reading, to confirm with Havid): the agent should also (a) build a cost estimate for a normal device paper that reports no cost, from its device stack and sourced material prices (every assumed price with a source and the label [A], CLAUDE.md 3.1), and (b) compare a paper's own cost with other sources, set a cost range and run a Monte Carlo. This goes beyond extraction (prompts v1 to v3) and is close to the year-3 field map of CLAUDE.md A17; CLAUDE.md is not changed by this note.
+
 ### Student's decisions (chat, 2026-12-10)
 
 | Question | Decision |
@@ -188,6 +198,7 @@ Still open: how many papers to check by hand (question 7); how judges use the ag
 | 2026-11-30 | Hand check of `chang2017a` v1 finished: 26 of 26 rows correct, 1 rule gap (development paper, not a fair test). Added `tools/evaluate.py` and its tests |
 | 2026-12-10 | SI pages: `pdftext.load_pages_with_si` reads `<file>_SI.pages.json` after the main text (SI page k = page n + k); used by `gates.py` and `fulltext_gates.py`; earlier gate outputs unchanged. Demo: `run_demo.py`, `tools/demo_injected_errors.py`, `tools/make_accuracy_figure.py` |
 | 2026-12-10 | Completing a test set (CLAUDE.md 1.8, every field of the sampled studies): `make_extract_check_page.py <label>_rest` shows every row not in the committed sample (test set 3: 48 of 100 rows, page `out/extract_check_page_v3_set3_rest.html`); `import_extract_check.py` writes `eval/<study>_<label>_rest_check.csv`; `evaluate.py <label>_all` counts the sample and the rest together. 3 new tests (75 OK) |
+| 2026-12-10 | `run_pipeline.py`: one command from page text to check pages (full-text screening with frozen prompt_fulltext_v1, extraction of the agent's includes, gates, check pages of every row, log rows). The model runs as `claude -p` (Claude Code CLI, Team plan) with read-only tools and returns structured output; the script writes the files. First runs: set 4 chen2019a (R0219) E2 in 14 s; set 90 song2017a (runner test only) INC in 15 s, then 17 extracted rows in 89 s, 4 needs_human_check. Tests: `tests/test_run_pipeline.py` (79 OK) |
 
 ## AI use
 

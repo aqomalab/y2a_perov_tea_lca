@@ -1,0 +1,13 @@
+{
+ "study_id": "chen2019a",
+ "record_id": "R0219",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "grade solvents, resulting in one-fourth of the manufacturing cost",
+ "page": 3,
+ "note": "Device and materials paper: a new fullerene electron transport layer (NMPFP) replaces PCBM in lab cells. The only cost statement is a relative one (\"one-fourth of the manufacturing cost\" of PCBM at 1 g lab synthesis). It gives no own manufacturing cost for the cell or module with a unit, and the SI has only figures (SEM, AFM, UV-Vis, J–V).",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}
