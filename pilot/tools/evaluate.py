@@ -3,6 +3,8 @@
 Usage (from the repo folder):
     python3 -I pilot/tools/evaluate.py          every prompt version found in pilot/eval/
     python3 -I pilot/tools/evaluate.py v2       only the check sheets of prompt version v2
+    python3 -I pilot/tools/evaluate.py v3_set3_all   a completed test set: its sample sheets plus its _rest sheets
+                                                     (every extracted field checked, CLAUDE.md 1.8; added 2026-12-10)
 For each version it prints a summary and writes pilot/eval/accuracy_<version>.csv
 (one row per field, then one row per evidence type, then a TOTAL row).
 
@@ -24,7 +26,7 @@ from pathlib import Path
 
 PILOT = Path(__file__).resolve().parent.parent
 EVAL_DIR = PILOT / "eval"
-SHEET_NAME = re.compile(r"^(?P<study>.+)_(?P<version>v\d+(?:_set\d+)?)_check\.csv$")
+SHEET_NAME = re.compile(r"^(?P<study>.+?)_(?P<version>v\d+(?:_set\d+(?:_rest)?)?)_check\.csv$")
 VERDICTS = {"correct", "wrong_value", "wrong_unit", "wrong_case", "wrong_location", "not_supported",
             "should_be_not_reported", "should_be_reported", "missed"}
 OUT_COLUMNS = ["version", "group", "name", "rows_judged", "rows_missed", "correct", "accuracy_pct",
@@ -87,7 +89,15 @@ def summarise(rows):
 
 def main(argv):
     version = argv[1] if len(argv) > 1 else None
-    by_version = load_sheets(EVAL_DIR, version)
+    if version and version.endswith("_all"):
+        # A completed test set: its sample sheets and its _rest sheets together (every field checked, CLAUDE.md 1.8)
+        base = version[: -len("_all")]
+        sheets = load_sheets(EVAL_DIR)
+        by_version = {version: sheets.get(base, []) + sheets.get(base + "_rest", [])}
+        if not sheets.get(base + "_rest"):
+            sys.exit(f"no {base}_rest check sheets yet")
+    else:
+        by_version = load_sheets(EVAL_DIR, version)
     if not by_version:
         sys.exit("no check sheets found" + (f" for {version}" if version else ""))
     for ver, rows in sorted(by_version.items()):

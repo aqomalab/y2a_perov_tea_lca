@@ -12,7 +12,10 @@ Two extra steps (added 2026-12-08):
 - Sample. If pilot/eval/extract_sample_<version>_seed*.csv exists, only the sampled rows (and rows the student
   added as missed) go into the check sheets, so the accuracy is computed on the seeded sample. Judged rows
   outside the sample are written to pilot/eval/extract_check_<version>_outside_sample.csv and not counted.
-Then run: python3 -I pilot/tools/evaluate.py v2
+- Rest (added 2026-12-10). An export named extract_check_<label>_rest.csv holds the rows of a test set that are NOT
+  in its sample (make_extract_check_page.py <label>_rest). Only those rows are kept; they go to
+  pilot/eval/<study_id>_<label>_rest_check.csv, so the sample's own sheets are never touched.
+Then run: python3 -I pilot/tools/evaluate.py v2   (or <label>_all for the sample and the rest together)
 """
 import csv
 import re
@@ -57,11 +60,17 @@ def in_sample(rows, sample_keys):
     return keep, outside
 
 
+def rest_rows(rows, sample_keys):
+    """Rows of a _rest export: everything not in the sample (missed rows always count)."""
+    return [r for r in rows if r["row_id"].startswith("missed") or (r["study_id"], r["row_id"]) not in sample_keys]
+
+
 def main(argv):
     if len(argv) != 2:
         sys.exit(__doc__)
     export = Path(argv[1])
-    version = re.search(r"_(v\d+(?:_set\d+)?)", export.name).group(1)  # a later test set is labelled v2_set2
+    version = re.search(r"_(v\d+(?:_set\d+(?:_rest)?)?)", export.name).group(1)  # a later test set is labelled v2_set2
+    rest = version.endswith("_rest")
     with open(export, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     fixes_path = PILOT / "eval" / f"extract_check_{version}_fixes.csv"
@@ -70,8 +79,17 @@ def main(argv):
             fixes = list(csv.DictReader(f))
         rows = apply_fixes(rows, fixes)
         print(f"{len(fixes)} fixes applied from {fixes_path.relative_to(PILOT.parent)}")
-    samples = sorted((PILOT / "eval").glob(f"extract_sample_{version}_seed*.csv"))
-    if samples:
+    samples = sorted((PILOT / "eval").glob(f"extract_sample_{version.removesuffix('_rest')}_seed*.csv"))
+    if rest:
+        if not samples:
+            sys.exit("a _rest export needs the committed sample of its test set")
+        with open(samples[-1], newline="", encoding="utf-8") as f:
+            sample_keys = {(r["study_id"], r["row_id"]) for r in csv.DictReader(f)}
+        before = len(rows)
+        rows = rest_rows(rows, sample_keys)
+        print(f"rest of {samples[-1].name}: {len(rows)} rows kept, {before - len(rows)} sample rows left out "
+              f"(they are counted in the sample's own sheets)")
+    elif samples:
         with open(samples[-1], newline="", encoding="utf-8") as f:
             sample_keys = {(r["study_id"], r["row_id"]) for r in csv.DictReader(f)}
         rows, outside = in_sample(rows, sample_keys)

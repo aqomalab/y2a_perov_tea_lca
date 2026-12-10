@@ -3,6 +3,10 @@
 Usage (from the repo folder), after gates.py has run on each paper:
     python3 -I pilot/tools/make_extract_check_page.py v2
     python3 -I pilot/tools/make_extract_check_page.py v2_set2    a later test set (studies listed in pilot/eval/extract_v2_set2_studies.txt)
+    python3 -I pilot/tools/make_extract_check_page.py v3_set3_rest   the rows of that set NOT in its committed sample
+The "_rest" page (added 2026-12-10) completes a test set so that every extracted field of its studies is checked
+(CLAUDE.md 1.8): it shows every row that is not in extract_sample_<label>_seed*.csv, and its answers are kept apart
+(own browser key, own export extract_check_<label>_rest.csv).
 Reads every pilot/out/<study_id>_<version>_gated.csv and writes pilot/out/extract_check_page_<version>.html.
 If pilot/eval/extract_sample_<version>_seed<seed>.csv exists (draw_extract_sample.py), only the sampled rows are
 to be checked: they are shown first and counted; the export holds the sampled rows and any other row judged.
@@ -223,14 +227,18 @@ show();
 
 
 def build_rows(label):
-    version = label.split("_set")[0]
+    rest = label.endswith("_rest")
+    base = label[: -len("_rest")] if rest else label
+    version = base.split("_set")[0]
     studies = None
-    if "_set" in label:
-        studies = {x.strip() for x in open(PILOT / "eval" / f"extract_{label}_studies.txt", encoding="utf-8") if x.strip()}
+    if "_set" in base:
+        studies = {x.strip() for x in open(PILOT / "eval" / f"extract_{base}_studies.txt", encoding="utf-8") if x.strip()}
     sample = None
-    found = sorted((PILOT / "eval").glob(f"extract_sample_{label}_seed*.csv"))
+    found = sorted((PILOT / "eval").glob(f"extract_sample_{base}_seed*.csv"))
     if found:
         sample = {(r["study_id"], int(r["row_id"])) for r in csv.DictReader(open(found[-1], encoding="utf-8"))}
+    elif rest:
+        sys.exit(f"no committed sample for {base}: nothing to complete")
     papers = {r["study_id"]: r for r in csv.DictReader(open(PILOT / "papers.csv", encoding="utf-8"))}
     rows = []
     for gated in sorted((PILOT / "out").glob(f"*_{version}_gated.csv")):
@@ -238,13 +246,13 @@ def build_rows(label):
             continue
         for n, r in enumerate(csv.DictReader(open(gated, encoding="utf-8")), start=1):
             p = papers[r["study_id"]]
-            rows.append({"row_id": n, "in_sample": sample is None or (r["study_id"], n) in sample, "study_id": r["study_id"], "doi": p["doi"], "short_title": p["short_title"],
+            rows.append({"row_id": n, "in_sample": sample is None or (((r["study_id"], n) in sample) != rest), "study_id": r["study_id"], "doi": p["doi"], "short_title": p["short_title"],
                          "pdf": "../" + p["fulltext_file"], **{k: r.get(k, "") for k in SHOW}})
     return rows
 
 
 def main(argv):
-    if len(argv) != 2 or not re.fullmatch(r"v\d+(_set\d+)?", argv[1]):
+    if len(argv) != 2 or not re.fullmatch(r"v\d+(_set\d+(_rest)?)?", argv[1]):
         sys.exit(__doc__)
     version = argv[1]  # the label; the prompt version is the part before "_set"
     rows = build_rows(version)

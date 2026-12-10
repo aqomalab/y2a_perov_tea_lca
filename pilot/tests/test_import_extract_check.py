@@ -80,3 +80,27 @@ class TestSetLabelTest(unittest.TestCase):
         some = d.population("v2", {"song2018a"})
         self.assertTrue(some and {r["study_id"] for r in some} == {"song2018a"})
         self.assertGreater(len(everyone), len(some))
+
+
+class RestOfTestSetTest(unittest.TestCase):
+    """The _rest page completes a test set: every row not in the sample, and only those (added 2026-12-10)."""
+
+    def test_sheet_name_with_rest(self):
+        m = evaluate.SHEET_NAME.match("wang2025a_v3_set3_rest_check.csv")
+        self.assertEqual((m["study"], m["version"]), ("wang2025a", "v3_set3_rest"))
+
+    def test_rest_rows_leave_out_the_sample(self):
+        rows = [{"study_id": "a", "row_id": "1"}, {"study_id": "a", "row_id": "2"},
+                {"study_id": "b", "row_id": "1"}, {"study_id": "a", "row_id": "missed-1"}]
+        kept = imp.rest_rows(rows, {("a", "1")})
+        self.assertEqual([(r["study_id"], r["row_id"]) for r in kept], [("a", "2"), ("b", "1"), ("a", "missed-1")])
+
+    def test_sample_and_rest_pages_split_every_row_once(self):
+        sample = page.build_rows("v3_set3")
+        rest = page.build_rows("v3_set3_rest")
+        key = lambda r: (r["study_id"], r["row_id"])  # noqa: E731
+        self.assertEqual([key(r) for r in sample], [key(r) for r in rest])   # same rows, same order
+        in_s = {key(r) for r in sample if r["in_sample"]}
+        in_r = {key(r) for r in rest if r["in_sample"]}
+        self.assertFalse(in_s & in_r)                                        # no row checked twice
+        self.assertEqual(in_s | in_r, {key(r) for r in sample})             # every row checked once

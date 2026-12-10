@@ -115,6 +115,8 @@ is left out because prompt v1 was written on it. The student downloads in this o
 30 to 40 papers pass the full-text check. A paper that cannot be obtained is E6 and the next one takes its place;
 no other skipping.
 
+**Deviation from CLAUDE.md 1.8 (found 2026-12-10, recorded late by Claude):** 1.8 asks for a seeded random sample of studies and a check of every extracted field of the sampled studies. The extraction checks instead used all module_cost rows plus 40 other rows per test set drawn at random (student's decision 2026-12-07, to fit the deadline). Rows checked / all rows: test set 1 (v2) 93 / 261, test set 2 (v2_set2) 96 / 413, test set 3 (v3_set3) 52 / 100; every module_cost row was checked. So: (1) module_cost accuracy covers all its rows; (2) the accuracy of other fields rests on few rows each (often 1 to 5); (3) the "all sampled rows" percentage mixes a full module_cost check with a small sample of the rest, so it is not the accuracy of all rows and must be reported per field, as 1.8 asks. Claude should have marked this as a deviation when the sample script was written on 2026-12-07 and did not.
+
 **Deviation (student, 2026-12-08, decided before any of these full texts was opened):** records of type `dissertation` in the download order are skipped, because a thesis of 100+ pages does not fit the competition time. The rule goes by the OpenAlex `type` only, never by content, and is logged. In orders 11 to 30 it skips R0239 (18), R0060 (19), R0034 (20) and R0260 (25); R0259 (32) is skipped too. Their places go to the next records: R0425 (31), R0003 (33), R0051 (34), R0150 (35). 11 of the 183 records are dissertations. Limitation: the pilot's sample has no theses.
 
 **Full texts 11 to 39 (batch 2, 2026-12-08/09):** 18 obtained (`papers.csv`; log of every order in `screening/download_log_seed20261206.csv`: 5 dissertations skipped, 4 E6, 1 abstract only, R0324 pending). The agent's full-text check (`prompt_fulltext_v1`, `fulltext_screening/fulltext_v1_batch2.csv`): include 15, E5 1, unclear 2; all gates pass. Check of the 18 (`fulltext_check_v1_batch2.csv`, final codes in `fulltext_check_v1_batch2_fixes.csv`): decision right 14 of 18, agent includes confirmed 13 of 15 (`eval/fulltext_eval_v1_batch2.csv`). **This check is AI-assisted, not an independent student check** (student's decision 2026-12-09): the verdicts come from the pre-filled script `fulltext_screening/fill_fulltext_check_v1_batch2.js`, which the student reviewed and accepted. 13 papers go on to extraction.
@@ -160,6 +162,19 @@ when both per W and per m2 appear (proposed: the unit of the total manufacturing
 | 6 Papers | Prefer subscription papers, obtained through XMU WebVPN, not only open-access ones |
 | Gates | Havid described the gate idea: an agent output that meets the conditions passes; some cases must be checked by the student (the student will confirm which cases) |
 
+### Answers from Havid (reported by the student in chat, 2026-12-10)
+
+| Question | Answer |
+|---|---|
+| Classmate as checker | "请学生做检查当然可以" (a classmate may do checks). Not yet clear whether a classmate's check may replace the student's own evaluation (CLAUDE.md 1.8) or is an extra blind check; until Havid says, the student's own check stays the official one and a classmate's check is reported separately |
+
+### Student's decisions (chat, 2026-12-10)
+
+| Question | Decision |
+|---|---|
+| 2 Team | Enters alone, not with Student B |
+| Checker | The student alone judges whether the agent is right; no classmate check is used |
+
 Still open: how many papers to check by hand (question 7); how judges use the agent (question 8); whether
 "add what is needed" also covers `maintenance` in CLAUDE.md A8 (question 5); questions 2 (team), 9 and 10.
 
@@ -172,6 +187,7 @@ Still open: how many papers to check by hand (question 7); how judges use the ag
 | 2026-11-30 | The student committed v1 (53339cc). v2 draft started: `maintenance` added to `cost_items_included` in `fields.csv` |
 | 2026-11-30 | Hand check of `chang2017a` v1 finished: 26 of 26 rows correct, 1 rule gap (development paper, not a fair test). Added `tools/evaluate.py` and its tests |
 | 2026-12-10 | SI pages: `pdftext.load_pages_with_si` reads `<file>_SI.pages.json` after the main text (SI page k = page n + k); used by `gates.py` and `fulltext_gates.py`; earlier gate outputs unchanged. Demo: `run_demo.py`, `tools/demo_injected_errors.py`, `tools/make_accuracy_figure.py` |
+| 2026-12-10 | Completing a test set (CLAUDE.md 1.8, every field of the sampled studies): `make_extract_check_page.py <label>_rest` shows every row not in the committed sample (test set 3: 48 of 100 rows, page `out/extract_check_page_v3_set3_rest.html`); `import_extract_check.py` writes `eval/<study>_<label>_rest_check.csv`; `evaluate.py <label>_all` counts the sample and the rest together. 3 new tests (75 OK) |
 
 ## AI use
 
