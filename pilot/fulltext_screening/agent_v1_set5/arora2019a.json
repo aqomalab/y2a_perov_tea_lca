@@ -1,0 +1,13 @@
+{
+ "study_id": "arora2019a",
+ "record_id": "arora2019a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Here, a simple and low-cost PSC architecture",
+ "page": 1,
+ "note": "Device paper (CuSCN hole conductor, room-temperature carbon back contact) on efficiency and stability; \"low cost\" is stated only in words, with no own cost model or cost number with a unit anywhere in the text. The supplementary information is not in the file, but the main text never refers to a cost analysis in it.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

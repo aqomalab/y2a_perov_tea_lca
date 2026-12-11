@@ -19,7 +19,8 @@ Steps:
    quote   - every source quote is on its stated page (same normalisation as gates.py);
    numbers - every number of a new line appears in one of the row's quotes, or the row is labelled [C] with a
              formula in 'why' (then 'computed');
-   range   - low <= nominal <= high, none missing.
+   range   - low <= nominal <= high, none missing;
+   unit    - price in USD/<unit> and usage in the same <unit> (added after the first unseen papers).
    A row that fails a gate, or that the agent flagged, is needs_human_check; the others are agent_only.
 4. Cost per case (run_swap.cost_case: 2025 USD, Monte Carlo 5000) if every number is present.
 5. Evaluation against the student-checked swap table pilot/tea/swaps/<id>_v1.csv, when it exists: which actions
@@ -49,6 +50,7 @@ import model  # noqa: E402
 import pdftext  # noqa: E402
 import run_chang_validation as ref  # noqa: E402
 import run_swap  # noqa: E402
+import fx  # noqa: E402
 
 MODEL = "claude-opus-5-5"
 VERSION = "swap_v1"
@@ -60,7 +62,10 @@ SWAP_COLUMNS = ["case", "action", "step", "item", "new_line_id", "new_step", "ne
                 "new_price_low", "new_price_high", "new_price_unit", "new_price_year", "new_source_loc", "new_flags",
                 "why", "source_study", "source_pdf", "source_page", "source_quote"]
 EXTRA_COLUMNS = ["label", "needs_human_check", "check_reason", "gate_names", "gate_quote", "gate_numbers",
-                 "gate_range", "check_status", "extractor"]
+                 "gate_range", "gate_unit", "check_status", "extractor"]
+FX = fx.load()
+EFFICIENCY_PCT = 12.0  # Chang Seq C module efficiency (Table 5, PDF p11) used for USD/W [A: the device's own
+                       # efficiency is a lab cell value, not a module value]
 NUM_FIELDS = ["new_usage_nominal", "new_usage_low", "new_usage_high", "new_price_nominal", "new_price_low",
               "new_price_high"]
 
@@ -235,8 +240,30 @@ def gate_rows(rows, library_pages):
                 ok = all(vals[f"new_{s}_low"] <= vals[f"new_{s}_nominal"] <= vals[f"new_{s}_high"]
                          for s in ("usage", "price")) and r["new_price_year"]
                 r["gate_range"] = "pass" if ok else "fail: low <= nominal <= high or price year"
+            # currency (added 2026-12-11): a price in a currency with a World Bank rate is converted to USD of
+            # the same year by code (CLAUDE.md A5 formula 1), after the numbers gate has checked the quoted values
+            pu = (r["new_price_unit"] or "").strip()
+            cur = pu.split("/")[0].strip().upper()
+            year = r.get("new_price_year")
+            if cur in FX and year and int(year) in FX[cur] and all(r[k] is not None for k in NUM_FIELDS):
+                rate = FX[cur][int(year)]
+                for lvl in ("nominal", "low", "high"):
+                    r[f"new_price_{lvl}"] = float(f"{r[f'new_price_{lvl}'] / rate:.6g}")
+                r["new_price_unit"] = "USD/" + pu.split("/", 1)[1].strip()
+                r["new_flags"] = "; ".join(x for x in [r["new_flags"], f"fx_{cur}_to_USD"] if x)
+                r["why"] += (f" [C] Code converted the price from {cur} to USD at {rate:.4f} {cur} per USD "
+                             f"(World Bank PA.NUS.FCRF, {year} average, pilot/tea/fx_annual.csv).")
+            # unit gate (added 2026-12-11 after the first 4 unseen papers: the cost model reads every price as
+            # USD of its price year, so a EUR price was costed as USD; and usage x price needs matching units)
+            pu, uu = (r["new_price_unit"] or "").strip(), (r["new_usage_unit"] or "").strip()
+            if not pu.upper().startswith("USD/"):
+                r["gate_unit"] = f"fail: price unit '{pu}' is not USD (convert at the year's exchange rate first)"
+            elif pu[4:].strip().lower() != uu.lower():
+                r["gate_unit"] = f"fail: price per '{pu[4:]}' but usage in '{uu}'"
+            else:
+                r["gate_unit"] = "pass"
         else:
-            r["gate_numbers"] = r["gate_range"] = "n/a"
+            r["gate_numbers"] = r["gate_range"] = r["gate_unit"] = "n/a"
         by_case.setdefault(r["case"], []).append(r)
     # names gate: apply the rows one by one, per case (rows of case 'both' go into every case)
     cases = [c for c in by_case if c != "both"] or ["both"]
@@ -251,7 +278,8 @@ def gate_rows(rows, library_pages):
             except Exception as e:  # noqa: BLE001  (any failure is a gate failure, shown to the student)
                 r["gate_names"] = f"fail: {e}"
     for r in rows:
-        gate_fail = any(str(r[g]).startswith("fail") for g in ("gate_names", "gate_quote", "gate_numbers", "gate_range"))
+        gate_fail = any(str(r[g]).startswith("fail")
+                        for g in ("gate_names", "gate_quote", "gate_numbers", "gate_range", "gate_unit"))
         r["check_status"] = "needs_human_check" if (gate_fail or r["needs_human_check"]) else "agent_only"
     return rows
 
@@ -292,15 +320,43 @@ def write_table(path, rows):
 # ---------------------------------------------------------------- 4. cost, 5. evaluation
 
 def costs(rows, table):
+    """Cost per case. A new line with a missing number is not costed (replace_item -> the old item is still
+    removed; add_line -> left out), and a row that cannot be applied is left out; both are listed in
+    'not_costed' and the result is then a LOWER BOUND (added 2026-12-11)."""
     cases = sorted({r["case"] for r in rows} - {"both"}) or ["both"]
     out = {}
     for c in cases:
-        sw = [to_swap(r) for r in rows if r["case"] in ("both", c) and r["action"] != "note"]
-        try:
-            out[c] = run_swap.cost_case(sw, table)[0]
-        except Exception as e:  # noqa: BLE001
-            out[c] = f"not computed: {e}"
+        usable, not_costed, cur = [], [], [dict(x) for x in ref.material_lines()]
+        for r in [x for x in rows if x["case"] in ("both", c) and x["action"] != "note"]:
+            sw = to_swap(r)
+            name = r.get("new_item") or r.get("item") or r["step"]
+            if r["action"] in ("replace_item", "add_line") and any(
+                    r.get(k) is None for k in NUM_FIELDS + ["new_price_year"]):
+                not_costed.append(f"{name} (number missing)")
+                if r["action"] == "add_line":
+                    continue
+                sw = {**sw, "action": "remove_item"}
+            try:
+                cur, _ = model.apply_swaps(cur, [sw])
+                usable.append(sw)
+            except Exception as e:  # noqa: BLE001
+                not_costed.append(f"{name} (not applied: {e})")
+        res = run_swap.cost_case(usable, table)[0]
+        res["not_costed"] = not_costed
+        res["usd_per_W"] = model.per_watt(res["nominal"], EFFICIENCY_PCT)
+        out[c] = res
     return out
+
+
+def write_costs(study_id, agent_costs):
+    path = OUT / f"{study_id}_{VERSION}_cost.csv"
+    rows = [{"case": c, "nominal_USD2025_per_m2": round(r["nominal"], 2), "p10": round(r["p10"], 2),
+             "median": round(r["median"], 2), "p90": round(r["p90"], 2),
+             f"nominal_USD2025_per_W_at_{EFFICIENCY_PCT:g}pct": round(r["usd_per_W"], 3),
+             "lower_bound": "yes" if r["not_costed"] else "no", "not_costed": "; ".join(r["not_costed"])}
+            for c, r in agent_costs.items()]
+    write_csv(path, rows, list(rows[0]))
+    return path
 
 
 def key(action, step, item, new_item):
@@ -441,17 +497,16 @@ def main(argv):
     n_check = sum(r["check_status"] == "needs_human_check" for r in rows)
     print(f"gates: {len(rows)} rows, {n_check} needs_human_check -> {table_path.name}")
     for r in rows:
-        g = [f"{g[5:]} {r[g][:40]}" for g in ("gate_names", "gate_quote", "gate_numbers", "gate_range")
+        g = [f"{g[5:]} {r[g][:40]}" for g in ("gate_names", "gate_quote", "gate_numbers", "gate_range", "gate_unit")
              if str(r[g]).startswith(("fail", "computed"))]
         print(f"  {r['case'][:10]:10s} {r['action']:12s} {(r['step'] or r['new_step'])[:28]:28s} "
               f"{(r['new_item'] or r['item'])[:28]:28s} {r['check_status']:17s} {'; '.join(g)}")
     agent_costs = costs(rows, table)
     for c, res in agent_costs.items():
-        if isinstance(res, dict):
-            print(f"cost {c}: nominal {res['nominal']:.1f}, P10 {res['p10']:.1f}, median {res['median']:.1f}, "
-                  f"P90 {res['p90']:.1f} USD2025/m2")
-        else:
-            print(f"cost {c}: {res}")
+        lb = f"  LOWER BOUND, not costed: {'; '.join(res['not_costed'])}" if res["not_costed"] else ""
+        print(f"cost {c}: nominal {res['nominal']:.1f}, P10 {res['p10']:.1f}, median {res['median']:.1f}, "
+              f"P90 {res['p90']:.1f} USD2025/m2; {res['usd_per_W']:.2f} USD2025/W at {EFFICIENCY_PCT:g} %{lb}")
+    print(f"-> {write_costs(study_id, agent_costs).name}")
     ev = evaluate(study_id, rows, agent_costs, table)
     if ev:
         path, items = ev

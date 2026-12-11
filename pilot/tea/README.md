@@ -18,6 +18,7 @@ perovskite solar cell paper"). Agent code (Claude); the student reviews every fi
 |---|---|---|---|
 | `raw/2026-12-11/bls_cpiu_CUUR0000SA0_2015_2024_post.json` | BLS public API v1, POST `{"seriesid":["CUUR0000SA0"],"startyear":"2015","endyear":"2024"}` to `https://api.bls.gov/publicAPI/v1/timeseries/data/` | 2026-12-11 | 70797af63f8c3a3ff5b12b4735fb86acf4266193d81a7c37ac9cb6bbc625b3be |
 | `raw/2026-12-11/bls_cpiu_CUUR0000SA0_2024_2026_post.json` | same, 2024 to 2026 | 2026-12-11 | 4c45ae677b3f1ce74a25b815a4b6ec51d69ab068fb9bc29e3c00815a276a9e03 |
+| `raw/2026-12-11/worldbank_EMU_PA.NUS.FCRF.json` | World Bank API, `https://api.worldbank.org/v2/country/EMU/indicator/PA.NUS.FCRF?format=json&per_page=100&date=2010:2025` (euro area, EUR per USD, period average; CLAUDE.md A5); read by `fx.py` into `fx_annual.csv`. Licence CC BY 4.0 [A, CLAUDE.md A6: to confirm] | 2026-12-11 | aaeed6ee8d57960468f6ae9a554e0478ed7ef40695a4fa238c0c7a9609bbc543 |
 | `../fulltext/R0031_SI.pdf` (chang2017b supplementary material) | `https://ars.els-cdn.com/content/image/1-s2.0-S0927024817304865-mmc1.pdf` (doi 10.1016/j.solmat.2017.08.038, mmc1); text in `R0031_SI.pages.json` (SI page k = page 11 + k) | 2026-12-11 | c382fdea64f3c655865ebba176e67763759543fd0987cb8f18eef38b17b948dc |
 
 Licence: US government data, public domain [A, confirm] (CLAUDE.md A6).
@@ -198,3 +199,41 @@ Result [C, `pilot/out/chen2019a_swap_v1*.{csv,json}`]: 10 rows in 125 s (23 tool
 
 The agent also found a source we had not used (li2018a) and flagged both solvent differences on its own. One run
 on one paper is not an accuracy estimate; the next papers are the test.
+
+## Four unseen device papers, and the changes they led to (2026-12-11)
+
+Papers found by `pilot/tools/search_devices.py` (OpenAlex; shortlist in `pilot/search/README.md`), downloaded with the
+student's approval: liang2020a (n-i-p, MoS2 buffer, spiro, Au), arora2019a (carbon, CuSCN), weerasinghe2024a
+(roll-to-roll, carbon), remec2025a (p-i-n, 2PACz, C60, SnO2, Cu). Device stacks by `run_pipeline.py 5 ... --stack`,
+swap tables by `run_swap_agent.py` (prompt_swap_v1, unchanged). No tool call left the workspace.
+
+Changes to the code after these runs (agent code (Claude); prompt unchanged, so the saved agent outputs were
+re-gated and re-costed with `--eval-only`, not re-run):
+
+1. Unit gate: price must be USD/<unit> with usage in the same <unit>. The first runs had EUR prices that the cost
+   model read as USD.
+2. Currency: a EUR price is converted by code at the World Bank rate of its price year (`fx.py`), flag
+   `fx_EUR_to_USD`, after the numbers gate has checked the quoted EUR values.
+3. Lower bound: a new line with a missing number is not costed (a replaced item is still removed); the cost is
+   then marked LOWER BOUND and the missing lines are listed. weerasinghe2024a now gets a number.
+4. One command: `python3 -I pilot/tea/run_paper_tea.py <study_id>` (stack, swaps, gates, cost, and
+   `pilot/out/<study_id>_tea_summary.md`).
+
+Cost by the agent (2025 USD, nominal; USD/W at Chang's 12 % module efficiency) [C, `pilot/out/<id>_swap_v1_cost.csv`];
+agent outputs, not yet checked by the student:
+
+| Paper, case | USD/m2 nominal (P10-P90) | USD/W | Lower bound |
+|---|---|---|---|
+| remec2025a | 88.8 (85.9-124.6) | 0.74 | no |
+| arora2019a, CuSCN + carbon | 72.1 (75.4-98.6) | 0.60 | no |
+| liang2020a, without MoS2 | 157.5 (147.7-259.8) | 1.31 | no (MoS2 case: yes, usage missing) |
+| weerasinghe2024a, P3HT + carbon | 90.2 (82.7-143.9) | 0.75 | yes (HTAB price missing) |
+| weerasinghe2024a, Au | 413.4 (317.3-826.6) | 3.44 | yes; gold 5 g/m2 to check |
+
+External check: weerasinghe2024a's own model gives about 0.7 USD/W for its devices at 1,000,000 m2 per year, and
+below 1 USD/W for the carbon Seq. B (abstract and section "Towards ultra-low-cost manufacturing"; extraction rows not
+yet checked; their price year not stated). The agent's 0.75 USD/W (a lower bound, Chang's glass factory, 12 %) is the
+same order; it is not a like-for-like comparison (different factory, efficiency 15.5 % in their Seq. B).
+
+Known gap: new process steps (carbon screen printing, ALD SnO2, roll-to-roll) are put into Chang's existing steps,
+so their equipment cost is missing and those costs are underestimated. The model cannot add a process step yet.

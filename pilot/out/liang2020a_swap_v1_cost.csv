@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+FK209_lab_scenario,249.32,239.56,276.34,351.68,2.078,no,
+MoS2,157.46,147.7,184.48,259.82,1.312,yes,"MoS2 nanoflakes (liquid-phase exfoliated, IPA dispersion) (number missing)"
+no_buffer,157.46,147.7,184.48,259.82,1.312,no,

@@ -1,0 +1,29 @@
+{
+ "study_id": "weerasinghe2024a",
+ "record_id": "weerasinghe2024a",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Therefore, we developed a cost model based on our previous",
+ "page": 7,
+ "note": "The authors ran their own cost model of roll-to-roll flexible perovskite modules for Sequences A, B and C, with costs per m2 and per Wp at 1,000,000 m2 per year in Australia. The model builds on an earlier cost model of their own (ref 47, Chang 2018), but this paper applies it to new materials and processes. The exact per-m2 and per-W values are only in Fig. 6d,e and in Supplementary Note 4, which is not in the file. The text gives only rounded values (~0.7, below 1 and below 0.5 USD per W).",
+ "cost_evidence": [
+  {
+   "quote": "~0.7 USD W−1 is predicted for a production rate of 1,000,000 m² per year in",
+   "page": 1,
+   "what": "predicted module manufacturing cost, about 0.7 USD per W, at 1,000,000 m2 per year production in Australia (abstract)"
+  },
+  {
+   "quote": "likely to be lower than 1 USD W−1, and Seq. C could be lower than 0.5",
+   "page": 7,
+   "what": "module production cost per W: Seq. B below 1 USD per W, Seq. C below 0.5 USD per W (exact values only in Fig. 6e)"
+  },
+  {
+   "quote": "predicts the projected manufacturing cost of modules likely to be ~0.7",
+   "page": 8,
+   "what": "projected module manufacturing cost, about 0.7 USD per Wp (conclusion)"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

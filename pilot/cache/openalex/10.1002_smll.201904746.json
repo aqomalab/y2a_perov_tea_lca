@@ -1,0 +1,1500 @@
+{
+ "id": "https://openalex.org/W2982463232",
+ "doi": "https://doi.org/10.1002/smll.201904746",
+ "title": "Low‐Cost and Highly Efficient Carbon‐Based Perovskite Solar Cells Exhibiting Excellent Long‐Term Operational and UV Stability",
+ "display_name": "Low‐Cost and Highly Efficient Carbon‐Based Perovskite Solar Cells Exhibiting Excellent Long‐Term Operational and UV Stability",
+ "alternate_titles": [],
+ "publication_year": 2019,
+ "publication_date": "2019-10-31",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2982463232",
+  "doi": "https://doi.org/10.1002/smll.201904746",
+  "mag": "2982463232",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/31670469"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/smll.201904746",
+  "doi": "https://doi.org/10.1002/smll.201904746",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1002/smll.201904746",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S94619837",
+   "display_name": "Small",
+   "issn_l": "1613-6810",
+   "issn": [
+    "1613-6810",
+    "1613-6829"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-c",
+    "jufo-3",
+    "ki-jl-2",
+    "medline",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Small",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2982463232"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://infoscience.epfl.ch/bitstreams/53736889-55ce-47c4-8c36-f826f5aec9ae/download",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5015109905",
+    "display_name": "Neha Arora",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4068-3574",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4068-3574"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Neha Arora",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5023940655",
+    "display_name": "M. Ibrahim Dar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9489-8365",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9489-8365"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "M. Ibrahim Dar",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9489-8365",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5078644731",
+    "display_name": "Seçkin Akın",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9852-7246",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9852-7246"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I46464968",
+     "display_name": "Karamanoğlu Mehmetbey University",
+     "ror": "https://ror.org/037vvf096",
+     "country_code": "TR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I46464968"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH",
+    "TR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Seckin Akin",
+   "raw_affiliation_strings": [
+    "Department of Metallurgical and Materials Engineering Karamanoglu Mehmetbey University  Karaman 70100 Turkey",
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Metallurgical and Materials Engineering Karamanoglu Mehmetbey University  Karaman 70100 Turkey",
+     "institution_ids": [
+      "https://openalex.org/I46464968"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5028667146",
+    "display_name": "Ryusuke Uchida",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5254-9108",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5254-9108"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1283155146",
+     "display_name": "Panasonic Holdings Corporation (Japan)",
+     "ror": "https://ror.org/011tm7n37",
+     "country_code": "JP",
+     "type": "company",
+     "lineage": [
+      "https://openalex.org/I1283155146"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH",
+    "JP"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ryusuke Uchida",
+   "raw_affiliation_strings": [
+    "Institute for Energy and Material Food Resources, Technology Innovation Division, Panasonic Corporation, 3-1-1 Yagumo-naka-machi, Moriguchi, Osaka, 570-8501 Japan",
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute for Energy and Material Food Resources, Technology Innovation Division, Panasonic Corporation, 3-1-1 Yagumo-naka-machi, Moriguchi, Osaka, 570-8501 Japan",
+     "institution_ids": [
+      "https://openalex.org/I1283155146"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5051080993",
+    "display_name": "Thomas Baumeler",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9771-7440",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9771-7440"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Thomas Baumeler",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100420951",
+    "display_name": "Yuhang Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6500-3278",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6500-3278"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuhang Liu",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5029238494",
+    "display_name": "Shaik Mohammed Zakeeruddin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0655-4744",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0655-4744"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Shaik Mohammed Zakeeruddin",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5109160404",
+    "display_name": "Michaël Grätzel",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0068-0195",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0068-0195"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5124864",
+     "display_name": "École Polytechnique Fédérale de Lausanne",
+     "ror": "https://ror.org/02s376052",
+     "country_code": "CH",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I2799323385",
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ],
+   "countries": [
+    "CH"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Michael Grätzel",
+   "raw_affiliation_strings": [
+    "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Photonics and Interfaces Department of Chemistry and Chemical Engineering École Polytechnique Fédérale de Lausanne  Lausanne CH‐1015 Switzerland",
+     "institution_ids": [
+      "https://openalex.org/I5124864"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 3,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5023940655",
+  "https://openalex.org/A5109160404"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I5124864"
+ ],
+ "apc_list": {
+  "value": 5000,
+  "currency": "USD",
+  "value_usd": 5000
+ },
+ "apc_paid": null,
+ "fwci": 5.3495,
+ "has_fulltext": true,
+ "cited_by_count": 122,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.96899955,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "49",
+  "first_page": "e1904746",
+  "last_page": "e1904746"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9990000128746033,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9929999709129333
+  },
+  {
+   "id": "https://openalex.org/keywords/low-cost-solar-cells",
+   "display_name": "low-cost solar cells",
+   "score": 0.6129999756813049
+  },
+  {
+   "id": "https://openalex.org/keywords/copper-i-thiocyanate",
+   "display_name": "CuSCN",
+   "score": 0.8119999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/hole-conductor",
+   "display_name": "hole conductor",
+   "score": 0.5289999842643738
+  },
+  {
+   "id": "https://openalex.org/keywords/electron-conductors",
+   "display_name": "electron conductors",
+   "score": 0.8870000243186951
+  },
+  {
+   "id": "https://openalex.org/keywords/operational-stability",
+   "display_name": "operational stability",
+   "score": 0.7049999833106995
+  },
+  {
+   "id": "https://openalex.org/keywords/uv-stability",
+   "display_name": "UV stability",
+   "score": 0.9350000023841858
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.5590000152587891
+  },
+  {
+   "id": "https://openalex.org/keywords/spiro-ometad",
+   "display_name": "spiro-OMeTAD",
+   "score": 0.6579999923706055
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6937001943588257
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6785033941268921
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.5479757785797119
+  },
+  {
+   "id": "https://openalex.org/C61797465",
+   "wikidata": "https://www.wikidata.org/wiki/Q1188986",
+   "display_name": "Term (time)",
+   "level": 2,
+   "score": 0.534242570400238
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.4847950041294098
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.446178674697876
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.12427663803100586
+  },
+  {
+   "id": "https://openalex.org/C104779481",
+   "wikidata": "https://www.wikidata.org/wiki/Q50707",
+   "display_name": "Composite number",
+   "level": 2,
+   "score": 0.10987457633018494
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.06856274604797363
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.05945390462875366
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 5,
+ "locations": [
+  {
+   "id": "doi:10.1002/smll.201904746",
+   "doi": "https://doi.org/10.1002/smll.201904746",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/smll.201904746",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S94619837",
+    "display_name": "Small",
+    "issn_l": "1613-6810",
+    "issn": [
+     "1613-6810",
+     "1613-6829"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-3",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Small",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:31670469",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/31670469",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Small (Weinheim an der Bergstrasse, Germany)",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:infoscience.epfl.ch:276917",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://infoscience.epfl.ch/record/276917",
+   "pdf_url": "https://infoscience.epfl.ch/bitstreams/53736889-55ce-47c4-8c36-f826f5aec9ae/download",
+   "source": {
+    "id": "https://openalex.org/S4306400487",
+    "display_name": "Infoscience (Ecole Polytechnique Fédérale de Lausanne)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I5124864",
+    "host_organization_name": "École Polytechnique Fédérale de Lausanne",
+    "host_organization_lineage": [
+     "https://openalex.org/I5124864"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "research article"
+  },
+  {
+   "id": "pmh:oai:earsiv.kmu.edu.tr:11492/2053",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1002/smll.201904746",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4377196479",
+    "display_name": "eArşiv - KMÜ (Karamanoğlu Mehmetbey University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I46464968",
+    "host_organization_name": "Karamanoğlu Mehmetbey University",
+    "host_organization_lineage": [
+     "https://openalex.org/I46464968"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:earsiv.kmu.edu.tr:11492/3409",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://hdl.handle.net/11492/3409",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4377196479",
+    "display_name": "eArşiv - KMÜ (Karamanoğlu Mehmetbey University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I46464968",
+    "host_organization_name": "Karamanoğlu Mehmetbey University",
+    "host_organization_lineage": [
+     "https://openalex.org/I46464968"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:infoscience.epfl.ch:276917",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "http://infoscience.epfl.ch/record/276917",
+  "pdf_url": "https://infoscience.epfl.ch/bitstreams/53736889-55ce-47c4-8c36-f826f5aec9ae/download",
+  "source": {
+   "id": "https://openalex.org/S4306400487",
+   "display_name": "Infoscience (Ecole Polytechnique Fédérale de Lausanne)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I5124864",
+   "host_organization_name": "École Polytechnique Fédérale de Lausanne",
+   "host_organization_lineage": [
+    "https://openalex.org/I5124864"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "research article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy",
+   "score": 0.9853000044822693
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1197416582",
+   "display_name": null,
+   "funder_award_id": "P300P2_174471",
+   "funder_id": "https://openalex.org/F4320313656",
+   "funder_display_name": "Greatcell Solar Limited"
+  },
+  {
+   "id": "https://openalex.org/G4362068955",
+   "display_name": "Investigating the Optoelectronic Properties of New and Efficient Materials for Their Application in Light Emitting and Light Harnessing Devices",
+   "funder_award_id": "174471",
+   "funder_id": "https://openalex.org/F4320320924",
+   "funder_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+  },
+  {
+   "id": "https://openalex.org/G7917644767",
+   "display_name": "Hydrogen fuel generation via photoelectrochemical  and photovoltaic driven water splitting",
+   "funder_award_id": "180176",
+   "funder_id": "https://openalex.org/F4320320924",
+   "funder_display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung"
+  },
+  {
+   "id": "https://openalex.org/G803953085",
+   "display_name": null,
+   "funder_award_id": "P300P2_174471",
+   "funder_id": "https://openalex.org/F4320322997",
+   "funder_display_name": "King Abdulaziz City for Science and Technology"
+  },
+  {
+   "id": "https://openalex.org/G910680712",
+   "display_name": null,
+   "funder_award_id": "2214/A",
+   "funder_id": "https://openalex.org/F4320322626",
+   "funder_display_name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320313656",
+   "display_name": "Greatcell Solar Limited",
+   "ror": "https://ror.org/0016k3y52"
+  },
+  {
+   "id": "https://openalex.org/F4320320915",
+   "display_name": "École Polytechnique Fédérale de Lausanne",
+   "ror": "https://ror.org/02s376052"
+  },
+  {
+   "id": "https://openalex.org/F4320320924",
+   "display_name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+   "ror": "https://ror.org/00yjd3n13"
+  },
+  {
+   "id": "https://openalex.org/F4320322626",
+   "display_name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+   "ror": "https://ror.org/04w9kkr77"
+  },
+  {
+   "id": "https://openalex.org/F4320322997",
+   "display_name": "King Abdulaziz City for Science and Technology",
+   "ror": "https://ror.org/05tdz6m39"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2982463232.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2982463232.grobid-xml"
+ },
+ "referenced_works_count": 57,
+ "referenced_works": [
+  "https://openalex.org/W1905320634",
+  "https://openalex.org/W1927627425",
+  "https://openalex.org/W1941396097",
+  "https://openalex.org/W1965464747",
+  "https://openalex.org/W2006304022",
+  "https://openalex.org/W2006619554",
+  "https://openalex.org/W2022879044",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2061926230",
+  "https://openalex.org/W2067910821",
+  "https://openalex.org/W2073726416",
+  "https://openalex.org/W2076723780",
+  "https://openalex.org/W2081052871",
+  "https://openalex.org/W2085733922",
+  "https://openalex.org/W2100716359",
+  "https://openalex.org/W2120185412",
+  "https://openalex.org/W2129970907",
+  "https://openalex.org/W2136334331",
+  "https://openalex.org/W2169328609",
+  "https://openalex.org/W2206784480",
+  "https://openalex.org/W2225539228",
+  "https://openalex.org/W2411848374",
+  "https://openalex.org/W2522833408",
+  "https://openalex.org/W2525986166",
+  "https://openalex.org/W2541675343",
+  "https://openalex.org/W2545048697",
+  "https://openalex.org/W2549996586",
+  "https://openalex.org/W2558308815",
+  "https://openalex.org/W2564475518",
+  "https://openalex.org/W2590843317",
+  "https://openalex.org/W2592733540",
+  "https://openalex.org/W2596563240",
+  "https://openalex.org/W2598052878",
+  "https://openalex.org/W2613031547",
+  "https://openalex.org/W2619135461",
+  "https://openalex.org/W2729523528",
+  "https://openalex.org/W2760381023",
+  "https://openalex.org/W2765612401",
+  "https://openalex.org/W2782219842",
+  "https://openalex.org/W2790281898",
+  "https://openalex.org/W2803227240",
+  "https://openalex.org/W2807280190",
+  "https://openalex.org/W2811312242",
+  "https://openalex.org/W2883779301",
+  "https://openalex.org/W2884064409",
+  "https://openalex.org/W2884375217",
+  "https://openalex.org/W2887748599",
+  "https://openalex.org/W2887901459",
+  "https://openalex.org/W2897234455",
+  "https://openalex.org/W2897675575",
+  "https://openalex.org/W2900111410",
+  "https://openalex.org/W2906607770",
+  "https://openalex.org/W2922338525",
+  "https://openalex.org/W2946408718",
+  "https://openalex.org/W2948992934",
+  "https://openalex.org/W2959282225",
+  "https://openalex.org/W2965937470"
+ ],
+ "related_works": [
+  "https://openalex.org/W2760381023",
+  "https://openalex.org/W3133815999",
+  "https://openalex.org/W2492564989",
+  "https://openalex.org/W4327894023",
+  "https://openalex.org/W2777570939",
+  "https://openalex.org/W4385899010",
+  "https://openalex.org/W4400726728",
+  "https://openalex.org/W2590843317",
+  "https://openalex.org/W2944848815",
+  "https://openalex.org/W2795512164"
+ ],
+ "abstract_inverted_index": {
+  "Today's": [
+   0
+  ],
+  "perovskite": [
+   1
+  ],
+  "solar": [
+   2,
+   102
+  ],
+  "cells": [
+   3
+  ],
+  "(PSCs)": [
+   4
+  ],
+  "mostly": [
+   5
+  ],
+  "use": [
+   6
+  ],
+  "components,": [
+   7
+  ],
+  "such": [
+   8
+  ],
+  "as": [
+   9,
+   67,
+   86
+  ],
+  "organic": [
+   10
+  ],
+  "hole": [
+   11,
+   71
+  ],
+  "conductors": [
+   12
+  ],
+  "or": [
+   13,
+   22
+  ],
+  "noble": [
+   14
+  ],
+  "metal": [
+   15
+  ],
+  "back": [
+   16,
+   88
+  ],
+  "contacts,": [
+   17
+  ],
+  "that": [
+   18,
+   46
+  ],
+  "are": [
+   19
+  ],
+  "very": [
+   20
+  ],
+  "expensive": [
+   21
+  ],
+  "cause": [
+   23
+  ],
+  "degradation": [
+   24
+  ],
+  "of": [
+   25,
+   33,
+   107
+  ],
+  "their": [
+   26,
+   108
+  ],
+  "photovoltaic": [
+   27
+  ],
+  "performance.": [
+   28
+  ],
+  "For": [
+   29
+  ],
+  "future": [
+   30
+  ],
+  "large-scale": [
+   31
+  ],
+  "deployment": [
+   32
+  ],
+  "PSCs,": [
+   34
+  ],
+  "these": [
+   35
+  ],
+  "components": [
+   36
+  ],
+  "need": [
+   37
+  ],
+  "to": [
+   38
+  ],
+  "be": [
+   39
+  ],
+  "replaced": [
+   40
+  ],
+  "with": [
+   41
+  ],
+  "cost-effective": [
+   42
+  ],
+  "and": [
+   43,
+   58,
+   65,
+   70,
+   104
+  ],
+  "robust": [
+   44
+  ],
+  "ones": [
+   45
+  ],
+  "maintain": [
+   47
+  ],
+  "high": [
+   48
+  ],
+  "efficiency": [
+   49
+  ],
+  "while": [
+   50,
+   76,
+   139
+  ],
+  "ascertaining": [
+   51
+  ],
+  "long-term": [
+   52
+  ],
+  "operational": [
+   53
+  ],
+  "stability.": [
+   54
+  ],
+  "Here,": [
+   55
+  ],
+  "a": [
+   56,
+   77
+  ],
+  "simple": [
+   57
+  ],
+  "low-cost": [
+   59
+  ],
+  "PSC": [
+   60
+  ],
+  "architecture": [
+   61
+  ],
+  "employing": [
+   62
+  ],
+  "dopant-free": [
+   63
+  ],
+  "TiO2": [
+   64
+  ],
+  "CuSCN": [
+   66
+  ],
+  "the": [
+   68,
+   87,
+   115,
+   127,
+   143
+  ],
+  "electron": [
+   69
+  ],
+  "conductor,": [
+   72
+  ],
+  "respectively,": [
+   73
+  ],
+  "is": [
+   74
+  ],
+  "introduced": [
+   75
+  ],
+  "graphitic": [
+   78
+  ],
+  "carbon": [
+   79
+  ],
+  "layer": [
+   80
+  ],
+  "deposited": [
+   81
+  ],
+  "at": [
+   82,
+   114,
+   122
+  ],
+  "room": [
+   83
+  ],
+  "temperature": [
+   84
+  ],
+  "serves": [
+   85
+  ],
+  "electrical": [
+   89
+  ],
+  "contact.": [
+   90
+  ],
+  "The": [
+   91
+  ],
+  "resulting": [
+   92
+  ],
+  "PSCs": [
+   93,
+   129
+  ],
+  "show": [
+   94
+  ],
+  "efficiencies": [
+   95,
+   110
+  ],
+  "exceeding": [
+   96
+  ],
+  "18%": [
+   97
+  ],
+  "under": [
+   98,
+   119,
+   133,
+   140
+  ],
+  "standard": [
+   99,
+   144
+  ],
+  "AM": [
+   100
+  ],
+  "1.5": [
+   101
+  ],
+  "illumination": [
+   103,
+   121
+  ],
+  "retain": [
+   105
+  ],
+  "≈95%": [
+   106
+  ],
+  "initial": [
+   109
+  ],
+  "for": [
+   111,
+   136
+  ],
+  ">2000": [
+   112
+  ],
+  "h": [
+   113,
+   138
+  ],
+  "maximum": [
+   116
+  ],
+  "power": [
+   117
+  ],
+  "point": [
+   118
+  ],
+  "full-sun": [
+   120
+  ],
+  "60": [
+   123
+  ],
+  "°C.": [
+   124
+  ],
+  "In": [
+   125
+  ],
+  "addition,": [
+   126
+  ],
+  "CuSCN/carbon-based": [
+   128
+  ],
+  "exhibit": [
+   130
+  ],
+  "remarkable": [
+   131
+  ],
+  "stability": [
+   132
+  ],
+  "ultraviolet": [
+   134
+  ],
+  "irradiance": [
+   135
+  ],
+  ">1000": [
+   137
+  ],
+  "similar": [
+   141
+  ],
+  "conditions,": [
+   142
+  ],
+  "spiro-MeOTAD/Au": [
+   145
+  ],
+  "based": [
+   146
+  ],
+  "devices": [
+   147
+  ],
+  "degrade": [
+   148
+  ],
+  "severely.": [
+   149
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2982463232",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 13
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 26
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-12-07T08:38:52.554165",
+ "created_date": "2019-11-08T00:00:00"
+}

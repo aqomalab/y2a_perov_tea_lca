@@ -193,7 +193,7 @@ class SwapAgentGateTest(unittest.TestCase):
     def row(self, **kw):
         r = {"case": "both", "action": "replace_item", "step": "Coat HTM", "item": "P3HT", "new_line_id": "x",
              "new_step": "Coat HTM", "new_item": "PCBM", "new_usage_nominal": 0.104, "new_usage_low": 0.099,
-             "new_usage_high": 0.109, "new_usage_unit": "g", "new_price_nominal": 0.15, "new_price_low": 0.058,
+             "new_usage_high": 0.109, "new_usage_unit": "mg", "new_price_nominal": 0.15, "new_price_low": 0.058,
              "new_price_high": 0.36, "new_price_unit": "USD/mg", "new_price_year": 2016, "new_flags": "",
              "why": "", "label": "[V]", "needs_human_check": False, "check_reason": "",
              "sources": [{"study_id": "toy", "page": 1, "quote": "PCBM 0.104 (0.099-0.109) 0.15 (0.058-0.36)",
@@ -218,8 +218,33 @@ class SwapAgentGateTest(unittest.TestCase):
         self.assertTrue(bad_name["gate_names"].startswith("fail"))
         flagged, = sa.gate_rows([self.row(needs_human_check=True)], lib)
         self.assertEqual(flagged["check_status"], "needs_human_check")
+        gbp, = sa.gate_rows([self.row(new_price_unit="GBP/mg")], lib)  # no exchange rate in fx_annual.csv
+        self.assertTrue(gbp["gate_unit"].startswith("fail"))
+        self.assertEqual(gbp["check_status"], "needs_human_check")
+        mismatch, = sa.gate_rows([self.row(new_usage_unit="g")], lib)
+        self.assertTrue(mismatch["gate_unit"].startswith("fail"))
+        conv, = sa.gate_rows([self.row(new_price_unit="EUR/mg", new_price_year=2023)], lib)
+        rate = sa.FX["EUR"][2023]
+        self.assertEqual(conv["new_price_unit"], "USD/mg")
+        self.assertAlmostEqual(conv["new_price_nominal"], 0.15 / rate, places=5)
+        self.assertEqual((conv["gate_numbers"], conv["gate_unit"]), ("pass", "pass"))
+        self.assertIn("fx_EUR_to_USD", conv["new_flags"])
         self.assertTrue(sa.in_quotes(150, ["costs 150 USD/g"]))
         self.assertFalse(sa.in_quotes(15, ["costs 150 USD/g"]))
+
+
+    def test_lower_bound(self):
+        """A new line with a missing price is not costed; the result says LOWER BOUND and names it."""
+        import run_swap_agent as sa
+        full = self.row()
+        missing = self.row(new_price_nominal=None)
+        res_full = sa.costs([full], sa.cpi.load())["both"]
+        res_miss = sa.costs([missing], sa.cpi.load())["both"]
+        self.assertEqual(res_full["not_costed"], [])
+        self.assertEqual(len(res_miss["not_costed"]), 1)
+        # P3HT is removed in both; the new line (0.104 mg x 0.15 USD/mg, 2016) is costed only in the full case
+        diff = res_full["nominal"] - res_miss["nominal"]
+        self.assertAlmostEqual(diff, 0.104 * 0.15 * sa.cpi.load()[2025] / sa.cpi.load()[2016], places=6)
 
 
 if __name__ == "__main__":

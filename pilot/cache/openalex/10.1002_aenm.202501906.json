@@ -1,0 +1,1606 @@
+{
+ "id": "https://openalex.org/W4412066963",
+ "doi": "https://doi.org/10.1002/aenm.202501906",
+ "title": "Seasonality in Perovskite Solar Cells: Insights from 4 Years of Outdoor Data",
+ "display_name": "Seasonality in Perovskite Solar Cells: Insights from 4 Years of Outdoor Data",
+ "alternate_titles": [],
+ "publication_year": 2025,
+ "publication_date": "2025-07-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4412066963",
+  "doi": "https://doi.org/10.1002/aenm.202501906"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/aenm.202501906",
+  "doi": "https://doi.org/10.1002/aenm.202501906",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.202501906",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202501906",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4412066963"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202501906",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5050099126",
+    "display_name": "Marko Remec",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4246-364X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4246-364X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153976015",
+     "display_name": "University of Ljubljana",
+     "ror": "https://ror.org/05njb9z20",
+     "country_code": "SI",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153976015"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE",
+    "SI"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Marko Remec",
+   "raw_affiliation_strings": [
+    "Faculty of Electrical Engineering, University of Ljubljana, Ljubljana, 1000 Slovenia",
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4246-364X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Faculty of Electrical Engineering, University of Ljubljana, Ljubljana, 1000 Slovenia",
+     "institution_ids": [
+      "https://openalex.org/I153976015"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5026584265",
+    "display_name": "Mark Khenkin",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9201-0238",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9201-0238"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Mark Khenkin",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9201-0238",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5027718806",
+    "display_name": "Ulas Erdil",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0008-1727-9008",
+    "observed_orcids": [
+     "https://orcid.org/0009-0008-1727-9008"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20121455",
+     "display_name": "Bielefeld University",
+     "ror": "https://ror.org/02hpadn98",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20121455"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ulas Erdil",
+   "raw_affiliation_strings": [
+    "Faculty of Chemistry Bielefeld University  33615 Bielefeld Germany",
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie 12489 Berlin Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Faculty of Chemistry Bielefeld University  33615 Bielefeld Germany",
+     "institution_ids": [
+      "https://openalex.org/I20121455"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie 12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5082692175",
+    "display_name": "Quiterie Emery",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1422-9677",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1422-9677"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Quiterie Emery",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-1422-9677",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5034120373",
+    "display_name": "Gopinath Paramasivam",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2230-0787",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2230-0787"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Gopinath Paramasivam",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-2230-0787",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080790011",
+    "display_name": "Eva Unger",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3343-867X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3343-867X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Eva Unger",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-3343-867X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5038483503",
+    "display_name": "Rutger Schlatmann",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5951-9435",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5951-9435"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Rutger Schlatmann",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5951-9435",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5053013321",
+    "display_name": "Steve Albrecht",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9962-9535",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9962-9535"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4577782",
+     "display_name": "Technische Universität Berlin",
+     "ror": "https://ror.org/03v4gjf40",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4577782"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Steve Albrecht",
+   "raw_affiliation_strings": [
+    "Fakultät Elektrotechnik und Informatik Technische Universität Berlin  10587 Berlin Germany",
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9962-9535",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Fakultät Elektrotechnik und Informatik Technische Universität Berlin  10587 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I4577782"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074291965",
+    "display_name": "Marko Topič",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8089-2974",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8089-2974"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I153976015",
+     "display_name": "University of Ljubljana",
+     "ror": "https://ror.org/05njb9z20",
+     "country_code": "SI",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I153976015"
+     ]
+    }
+   ],
+   "countries": [
+    "SI"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Marko Topič",
+   "raw_affiliation_strings": [
+    "Faculty of Electrical Engineering, University of Ljubljana, Ljubljana, 1000 Slovenia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-8089-2974",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Faculty of Electrical Engineering, University of Ljubljana, Ljubljana, 1000 Slovenia",
+     "institution_ids": [
+      "https://openalex.org/I153976015"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5003166129",
+    "display_name": "Carolin Ulbrich",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5513-4474",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5513-4474"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Carolin Ulbrich",
+   "raw_affiliation_strings": [
+    "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5513-4474",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Solar Energy Division Helmholtz‐Zentrum Berlin für Materialien und Energie  12489 Berlin Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5026584265",
+  "https://openalex.org/A5074291965"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I153976015",
+  "https://openalex.org/I2800795503"
+ ],
+ "apc_list": {
+  "value": 5790,
+  "currency": "USD",
+  "value_usd": 5790
+ },
+ "apc_paid": {
+  "value": 5790,
+  "currency": "USD",
+  "value_usd": 5790
+ },
+ "fwci": 6.241,
+ "has_fulltext": true,
+ "cited_by_count": 38,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97712324,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "35",
+  "first_page": "2501906",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9990000128746033,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/seasonal-variation",
+   "display_name": "seasonal variation",
+   "score": 0.6600000262260437
+  },
+  {
+   "id": "https://openalex.org/keywords/outdoor-performance",
+   "display_name": "outdoor performance",
+   "score": 0.7609999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/light-soaking",
+   "display_name": "light soaking",
+   "score": 0.6779999732971191
+  },
+  {
+   "id": "https://openalex.org/keywords/metastability",
+   "display_name": "metastability",
+   "score": 0.8119999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/solar-spectrum",
+   "display_name": "solar spectrum",
+   "score": 0.8199999928474426
+  },
+  {
+   "id": "https://openalex.org/keywords/maximum-power-point-tracking",
+   "display_name": "maximum power point tracking",
+   "score": 0.8899999856948853
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency-degradation",
+   "display_name": "power conversion efficiency degradation",
+   "score": 0.7919999957084656
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.742649257183075
+  },
+  {
+   "id": "https://openalex.org/C125403950",
+   "wikidata": "https://www.wikidata.org/wiki/Q2111082",
+   "display_name": "Seasonality",
+   "level": 2,
+   "score": 0.7277417778968811
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6602919697761536
+  },
+  {
+   "id": "https://openalex.org/C91586092",
+   "wikidata": "https://www.wikidata.org/wiki/Q757520",
+   "display_name": "Atmospheric sciences",
+   "level": 1,
+   "score": 0.3604002594947815
+  },
+  {
+   "id": "https://openalex.org/C61696701",
+   "wikidata": "https://www.wikidata.org/wiki/Q770766",
+   "display_name": "Engineering physics",
+   "level": 1,
+   "score": 0.3535482883453369
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.32313603162765503
+  },
+  {
+   "id": "https://openalex.org/C153294291",
+   "wikidata": "https://www.wikidata.org/wiki/Q25261",
+   "display_name": "Meteorology",
+   "level": 1,
+   "score": 0.32065507769584656
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.2210945188999176
+  },
+  {
+   "id": "https://openalex.org/C205649164",
+   "wikidata": "https://www.wikidata.org/wiki/Q1071",
+   "display_name": "Geography",
+   "level": 0,
+   "score": 0.15040037035942078
+  },
+  {
+   "id": "https://openalex.org/C105795698",
+   "wikidata": "https://www.wikidata.org/wiki/Q12483",
+   "display_name": "Statistics",
+   "level": 1,
+   "score": 0.13054236769676208
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.09071812033653259
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.06886214017868042
+  },
+  {
+   "id": "https://openalex.org/C33923547",
+   "wikidata": "https://www.wikidata.org/wiki/Q395",
+   "display_name": "Mathematics",
+   "level": 0,
+   "score": 0.060036271810531616
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1002/aenm.202501906",
+   "doi": "https://doi.org/10.1002/aenm.202501906",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/aenm.202501906",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202501906",
+   "source": {
+    "id": "https://openalex.org/S2502627819",
+    "display_name": "Advanced Energy Materials",
+    "issn_l": "1614-6832",
+    "issn": [
+     "1614-6832",
+     "1614-6840"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-3",
+     "ki-jl-2",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Energy Materials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:repozitorij.uni-lj.si:IzpisGradiva.php?id=178276",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://repozitorij.uni-lj.si/IzpisGradiva.php?id=178276",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4377196268",
+    "display_name": "Repository of the University of Ljubljana (University of Ljubljana)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I153976015",
+    "host_organization_name": "University of Ljubljana",
+    "host_organization_lineage": [
+     "https://openalex.org/I153976015"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ISSN: 1614-6840",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:helmholtz.HZB:114307",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1ID=114307",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402598",
+    "display_name": "HZB Repository (Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB))",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I3018134672",
+    "host_organization_name": "Helmholtz Munich",
+    "host_organization_lineage": [
+     "https://openalex.org/I3018134672"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Advanced Energy Materials 15 2025 , p. 2501906 1 10",
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/aenm.202501906",
+  "doi": "https://doi.org/10.1002/aenm.202501906",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/aenm.202501906",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.202501906",
+  "source": {
+   "id": "https://openalex.org/S2502627819",
+   "display_name": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-3",
+    "ki-jl-2",
+    "norway-1",
+    "poland-200",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Energy Materials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693
+  },
+  {
+   "display_name": "Climate action",
+   "id": "https://metadata.un.org/sdg/13",
+   "score": 0.5351999998092651
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G4137995724",
+   "display_name": null,
+   "funder_award_id": "PIE-0015",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  },
+  {
+   "id": "https://openalex.org/G4335122465",
+   "display_name": "Photovoltaics and Electronics",
+   "funder_award_id": "P2-0415",
+   "funder_id": "https://openalex.org/F4320322554",
+   "funder_display_name": "The Slovenian Research and Innovation Agency"
+  },
+  {
+   "id": "https://openalex.org/G646017914",
+   "display_name": "Pilot line for European Production of PEROvskite-Silicon taNdem modules on Industrial scale",
+   "funder_award_id": "101084251",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  },
+  {
+   "id": "https://openalex.org/G93658282",
+   "display_name": null,
+   "funder_award_id": "101084251",
+   "funder_id": "https://openalex.org/F2630241589",
+   "funder_display_name": "European Climate, Infrastructure and Environment Executive Agency"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F2630241589",
+   "display_name": "European Climate, Infrastructure and Environment Executive Agency",
+   "ror": "https://ror.org/03fcabp80"
+  },
+  {
+   "id": "https://openalex.org/F4320320300",
+   "display_name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320320876",
+   "display_name": "Helmholtz-Gemeinschaft",
+   "ror": "https://ror.org/0281dp749"
+  },
+  {
+   "id": "https://openalex.org/F4320322554",
+   "display_name": "The Slovenian Research and Innovation Agency",
+   "ror": "https://ror.org/059bp8k51"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4412066963.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4412066963.grobid-xml"
+ },
+ "referenced_works_count": 35,
+ "referenced_works": [
+  "https://openalex.org/W2000234968",
+  "https://openalex.org/W2003266050",
+  "https://openalex.org/W2043403169",
+  "https://openalex.org/W2075965877",
+  "https://openalex.org/W2081421826",
+  "https://openalex.org/W2113268067",
+  "https://openalex.org/W2117458265",
+  "https://openalex.org/W2163689701",
+  "https://openalex.org/W2342266238",
+  "https://openalex.org/W2560913958",
+  "https://openalex.org/W2623822309",
+  "https://openalex.org/W2750676277",
+  "https://openalex.org/W2953362952",
+  "https://openalex.org/W2973234790",
+  "https://openalex.org/W3030645157",
+  "https://openalex.org/W3045517278",
+  "https://openalex.org/W3092765299",
+  "https://openalex.org/W3132676645",
+  "https://openalex.org/W3144115462",
+  "https://openalex.org/W3157560398",
+  "https://openalex.org/W4205930550",
+  "https://openalex.org/W4285403516",
+  "https://openalex.org/W4308043873",
+  "https://openalex.org/W4361195631",
+  "https://openalex.org/W4377291727",
+  "https://openalex.org/W4383503599",
+  "https://openalex.org/W4388489325",
+  "https://openalex.org/W4389252248",
+  "https://openalex.org/W4389489839",
+  "https://openalex.org/W4391685612",
+  "https://openalex.org/W4393261943",
+  "https://openalex.org/W4396779115",
+  "https://openalex.org/W4402873098",
+  "https://openalex.org/W4404325962",
+  "https://openalex.org/W4404717963"
+ ],
+ "related_works": [
+  "https://openalex.org/W4414434610",
+  "https://openalex.org/W7119403465",
+  "https://openalex.org/W4396779115",
+  "https://openalex.org/W4404717963",
+  "https://openalex.org/W4390188616",
+  "https://openalex.org/W4396869615"
+ ],
+ "abstract_inverted_index": {
+  "Insights": [
+   0
+  ],
+  "are": [
+   1,
+   94
+  ],
+  "reported": [
+   2
+  ],
+  "from": [
+   3,
+   57,
+   133,
+   147
+  ],
+  "a": [
+   4,
+   173
+  ],
+  "4‐year": [
+   5
+  ],
+  "outdoor": [
+   6,
+   53
+  ],
+  "study": [
+   7
+  ],
+  "in": [
+   8,
+   52,
+   79,
+   140
+  ],
+  "Berlin": [
+   9
+  ],
+  "using": [
+   10
+  ],
+  "encapsulated": [
+   11
+  ],
+  "p–i–n": [
+   12
+  ],
+  "perovskite": [
+   13,
+   130,
+   197
+  ],
+  "solar": [
+   14,
+   100
+  ],
+  "cells": [
+   15
+  ],
+  "with": [
+   16,
+   71,
+   86
+  ],
+  "the": [
+   17,
+   43,
+   58,
+   66,
+   82,
+   124,
+   181,
+   187
+  ],
+  "structure": [
+   18
+  ],
+  "ITO": [
+   19
+  ],
+  "|": [
+   20,
+   22,
+   28,
+   30,
+   32
+  ],
+  "2PACz": [
+   21
+  ],
+  "Cs0.15FA0.85PbI2.55Br0.45": [
+   23
+  ],
+  "(bandgap": [
+   24
+  ],
+  "of": [
+   25,
+   162,
+   183,
+   189,
+   196
+  ],
+  "1.65": [
+   26
+  ],
+  "eV)": [
+   27
+  ],
+  "C60": [
+   29
+  ],
+  "SnO2": [
+   31
+  ],
+  "Cu.": [
+   33
+  ],
+  "Peak": [
+   34
+  ],
+  "summer": [
+   35,
+   80
+  ],
+  "performance": [
+   36,
+   73,
+   168
+  ],
+  "showed": [
+   37
+  ],
+  "little": [
+   38
+  ],
+  "to": [
+   39,
+   60,
+   75,
+   91,
+   152
+  ],
+  "no": [
+   40
+  ],
+  "degradation": [
+   41
+  ],
+  "during": [
+   42,
+   81
+  ],
+  "first": [
+   44,
+   59,
+   83
+  ],
+  "two": [
+   45
+  ],
+  "summers": [
+   46
+  ],
+  "and": [
+   47,
+   111,
+   186
+  ],
+  "only": [
+   48
+  ],
+  "≈2%": [
+   49
+  ],
+  "absolute": [
+   50
+  ],
+  "drop": [
+   51
+  ],
+  "power": [
+   54,
+   107
+  ],
+  "conversion": [
+   55
+  ],
+  "efficiency": [
+   56
+  ],
+  "fourth": [
+   61
+  ],
+  "summer.": [
+   62
+  ],
+  "Despite": [
+   63
+  ],
+  "good": [
+   64
+  ],
+  "stability,": [
+   65
+  ],
+  "devices": [
+   67
+  ],
+  "exhibit": [
+   68
+  ],
+  "significant": [
+   69
+  ],
+  "seasonality,": [
+   70
+  ],
+  "winter": [
+   72,
+   143
+  ],
+  "up": [
+   74
+  ],
+  "30%": [
+   76
+  ],
+  "lower": [
+   77
+  ],
+  "than": [
+   78,
+   159,
+   172
+  ],
+  "year,": [
+   84
+  ],
+  "increasing": [
+   85
+  ],
+  "aging.": [
+   87
+  ],
+  "The": [
+   88
+  ],
+  "factors": [
+   89
+  ],
+  "contributing": [
+   90,
+   126
+  ],
+  "this": [
+   92
+  ],
+  "seasonality": [
+   93
+  ],
+  "separated": [
+   95
+  ],
+  "into": [
+   96
+  ],
+  "four": [
+   97
+  ],
+  "categories:": [
+   98
+  ],
+  "I)": [
+   99
+  ],
+  "spectrum,": [
+   101
+  ],
+  "II)": [
+   102
+  ],
+  "device": [
+   103,
+   167
+  ],
+  "temperature,": [
+   104
+  ],
+  "III)": [
+   105
+  ],
+  "maximum": [
+   106
+  ],
+  "point": [
+   108
+  ],
+  "tracking": [
+   109
+  ],
+  "losses,": [
+   110
+  ],
+  "IV)": [
+   112
+  ],
+  "metastability": [
+   113,
+   117
+  ],
+  "effects.": [
+   114
+  ],
+  "Among": [
+   115
+  ],
+  "these,": [
+   116
+  ],
+  "–": [
+   118,
+   122
+  ],
+  "particularly": [
+   119
+  ],
+  "light‐soaking": [
+   120,
+   148
+  ],
+  "behavior": [
+   121,
+   185
+  ],
+  "is": [
+   123
+  ],
+  "largest": [
+   125
+  ],
+  "factor": [
+   127
+  ],
+  "that": [
+   128,
+   139,
+   166
+  ],
+  "sets": [
+   129
+  ],
+  "technology": [
+   131
+  ],
+  "apart": [
+   132
+  ],
+  "conventional": [
+   134
+  ],
+  "photovoltaics.": [
+   135
+  ],
+  "It": [
+   136
+  ],
+  "was": [
+   137
+  ],
+  "found": [
+   138
+  ],
+  "cold,": [
+   141
+  ],
+  "low‐light": [
+   142
+  ],
+  "conditions,": [
+   144
+  ],
+  "voltage": [
+   145
+  ],
+  "gains": [
+   146
+  ],
+  "remain": [
+   149
+  ],
+  "unsaturated,": [
+   150
+  ],
+  "leading": [
+   151
+  ],
+  "reduced": [
+   153
+  ],
+  "performance.": [
+   154
+  ],
+  "Full": [
+   155
+  ],
+  "saturation": [
+   156
+  ],
+  "requires": [
+   157
+  ],
+  "more": [
+   158,
+   171
+  ],
+  "24": [
+   160
+  ],
+  "h": [
+   161
+  ],
+  "continuous": [
+   163
+  ],
+  "illumination,": [
+   164
+  ],
+  "indicating": [
+   165
+  ],
+  "depends": [
+   169
+  ],
+  "on": [
+   170
+  ],
+  "single": [
+   174
+  ],
+  "diurnal": [
+   175
+  ],
+  "cycle.": [
+   176
+  ],
+  "This": [
+   177
+  ],
+  "comprehensive": [
+   178
+  ],
+  "analysis": [
+   179
+  ],
+  "highlights": [
+   180
+  ],
+  "complexity": [
+   182
+  ],
+  "seasonal": [
+   184
+  ],
+  "importance": [
+   188
+  ],
+  "long‐term,": [
+   190
+  ],
+  "real‐world": [
+   191
+  ],
+  "testing": [
+   192
+  ],
+  "for": [
+   193
+  ],
+  "accurate": [
+   194
+  ],
+  "forecasting": [
+   195
+  ],
+  "photovoltaic": [
+   198
+  ],
+  "energy": [
+   199
+  ],
+  "yield.": [
+   200
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412066963",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 32
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 6
+  }
+ ],
+ "updated_date": "2026-12-09T08:50:49.936800",
+ "created_date": "2025-10-10T00:00:00"
+}

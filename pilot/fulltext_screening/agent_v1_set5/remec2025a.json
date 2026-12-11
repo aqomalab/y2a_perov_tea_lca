@@ -1,0 +1,13 @@
+{
+ "study_id": "remec2025a",
+ "record_id": "remec2025a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Insightsarereportedfroma4-yearoutdoorstudyinBerlinusingencapsulated",
+ "page": 1,
+ "note": "This is a 4-year outdoor study of seasonal performance and stability in lab-scale perovskite cells. The full text gives no cost numbers and no cost model. No other code fits.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

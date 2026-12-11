@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+Au,413.4,317.27,468.78,826.64,3.445,yes,HTAB solution (1.0 mM in chlorobenzene:IPA 9:1) (number missing)
+P3HT_carbon,90.24,82.71,104.53,143.9,0.752,yes,HTAB solution (1.0 mM in chlorobenzene:IPA 9:1) (number missing)
+PPDT2FBT,66.17,66.52,77.14,90.85,0.551,yes,PPDT2FBT (number missing)

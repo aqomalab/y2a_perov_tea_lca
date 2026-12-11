@@ -1,0 +1,13 @@
+{
+ "study_id": "liang2020a",
+ "record_id": "liang2020a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "improve the stability of the organometallic-halide PSCs. 2D MCs are obtained via liquid-phase exfoliated (LPE) approach, and Glass/",
+ "page": 1,
+ "note": "Device and stability study of lab perovskite cells with a 2D MoS2/MoSe2 buffer layer. Its only cost figure is a supplier price for MoS2 powder (\"Sigma-Aldrich, 0.85 € g-1\", p. 1). It does not estimate the cost of making a cell or module, so no other code fits.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

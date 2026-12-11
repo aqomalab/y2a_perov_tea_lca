@@ -1,0 +1,1658 @@
+{
+ "id": "https://openalex.org/W3103043173",
+ "doi": "https://doi.org/10.1038/s41699-020-00173-1",
+ "title": "Improving stability of organometallic-halide perovskite solar cells using exfoliation two-dimensional molybdenum chalcogenides",
+ "display_name": "Improving stability of organometallic-halide perovskite solar cells using exfoliation two-dimensional molybdenum chalcogenides",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-11-11",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3103043173",
+  "doi": "https://doi.org/10.1038/s41699-020-00173-1",
+  "mag": "3103043173"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1038/s41699-020-00173-1",
+  "doi": "https://doi.org/10.1038/s41699-020-00173-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41699-020-00173-1",
+  "pdf_url": "https://www.nature.com/articles/s41699-020-00173-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S4210185653",
+   "display_name": "npj 2D Materials and Applications",
+   "issn_l": "2397-7132",
+   "issn": [
+    "2397-7132"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-100",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "npj 2D Materials and Applications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3103043173"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.nature.com/articles/s41699-020-00173-1.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5028205041",
+    "display_name": "Meiying Liang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5207-8358",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5207-8358"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I205274468",
+     "display_name": "Trinity College Dublin",
+     "ror": "https://ror.org/02tyrky19",
+     "country_code": "IE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205274468"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112033",
+     "display_name": "Advanced Materials and BioEngineering Research",
+     "ror": "https://ror.org/01c4rxk68",
+     "country_code": "IE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I142762351",
+      "https://openalex.org/I188760350",
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I230495080",
+      "https://openalex.org/I27577105",
+      "https://openalex.org/I4210112033",
+      "https://openalex.org/I42934936"
+     ]
+    }
+   ],
+   "countries": [
+    "IE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Meiying Liang",
+   "raw_affiliation_strings": [
+    "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5207-8358",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland",
+     "institution_ids": [
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I4210112033"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101675379",
+    "display_name": "Adnan Ali",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3976-326X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3976-326X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210144839",
+     "display_name": "Hamad bin Khalifa University",
+     "ror": "https://ror.org/03eyq4y97",
+     "country_code": "QA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ],
+   "countries": [
+    "QA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Adnan Ali",
+   "raw_affiliation_strings": [
+    "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3976-326X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar",
+     "institution_ids": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5082025007",
+    "display_name": "Abdelhak Belaidi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4828-2604",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4828-2604"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210144839",
+     "display_name": "Hamad bin Khalifa University",
+     "ror": "https://ror.org/03eyq4y97",
+     "country_code": "QA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ],
+   "countries": [
+    "QA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Abdelhak Belaidi",
+   "raw_affiliation_strings": [
+    "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4828-2604",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar",
+     "institution_ids": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101945682",
+    "display_name": "Mohammad Istiaque Hossain",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1098-9011",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1098-9011"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210144839",
+     "display_name": "Hamad bin Khalifa University",
+     "ror": "https://ror.org/03eyq4y97",
+     "country_code": "QA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ],
+   "countries": [
+    "QA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mohammad Istiaque Hossain",
+   "raw_affiliation_strings": [
+    "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar",
+     "institution_ids": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5021306104",
+    "display_name": "Oskar Ronan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1449-0453",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1449-0453"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I205274468",
+     "display_name": "Trinity College Dublin",
+     "ror": "https://ror.org/02tyrky19",
+     "country_code": "IE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205274468"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112033",
+     "display_name": "Advanced Materials and BioEngineering Research",
+     "ror": "https://ror.org/01c4rxk68",
+     "country_code": "IE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I142762351",
+      "https://openalex.org/I188760350",
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I230495080",
+      "https://openalex.org/I27577105",
+      "https://openalex.org/I4210112033",
+      "https://openalex.org/I42934936"
+     ]
+    }
+   ],
+   "countries": [
+    "IE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Oskar Ronan",
+   "raw_affiliation_strings": [
+    "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland",
+     "institution_ids": [
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I4210112033"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5070595650",
+    "display_name": "Clive Downing",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9209-0036",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9209-0036"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I205274468",
+     "display_name": "Trinity College Dublin",
+     "ror": "https://ror.org/02tyrky19",
+     "country_code": "IE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205274468"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112033",
+     "display_name": "Advanced Materials and BioEngineering Research",
+     "ror": "https://ror.org/01c4rxk68",
+     "country_code": "IE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I142762351",
+      "https://openalex.org/I188760350",
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I230495080",
+      "https://openalex.org/I27577105",
+      "https://openalex.org/I4210112033",
+      "https://openalex.org/I42934936"
+     ]
+    }
+   ],
+   "countries": [
+    "IE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Clive Downing",
+   "raw_affiliation_strings": [
+    "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland",
+     "institution_ids": [
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I4210112033"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5040483987",
+    "display_name": "Nouar Tabet",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8488-9262",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8488-9262"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I29891158",
+     "display_name": "University of Sharjah",
+     "ror": "https://ror.org/00engpz63",
+     "country_code": "AE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I29891158"
+     ]
+    }
+   ],
+   "countries": [
+    "AE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nouar Tabet",
+   "raw_affiliation_strings": [
+    "Department of Applied Physics and Astronomy, University of Sharjah, P. O. Box 27272, Sharjah, UAE"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-8488-9262",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Applied Physics and Astronomy, University of Sharjah, P. O. Box 27272, Sharjah, UAE",
+     "institution_ids": [
+      "https://openalex.org/I29891158"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5049903688",
+    "display_name": "Stefano Sanvito",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0291-715X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0291-715X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I205274468",
+     "display_name": "Trinity College Dublin",
+     "ror": "https://ror.org/02tyrky19",
+     "country_code": "IE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205274468"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112033",
+     "display_name": "Advanced Materials and BioEngineering Research",
+     "ror": "https://ror.org/01c4rxk68",
+     "country_code": "IE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I142762351",
+      "https://openalex.org/I188760350",
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I230495080",
+      "https://openalex.org/I27577105",
+      "https://openalex.org/I4210112033",
+      "https://openalex.org/I42934936"
+     ]
+    }
+   ],
+   "countries": [
+    "IE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Stefano Sanvito",
+   "raw_affiliation_strings": [
+    "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland",
+     "institution_ids": [
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I4210112033"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5038108143",
+    "display_name": "Fedwa El‐Mellouhi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4338-9290",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4338-9290",
+     "https://orcid.org/0000-0002-9897-3534"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210144839",
+     "display_name": "Hamad bin Khalifa University",
+     "ror": "https://ror.org/03eyq4y97",
+     "country_code": "QA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ],
+   "countries": [
+    "QA"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Fedwa EI-Mellouhi",
+   "raw_affiliation_strings": [
+    "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Qatar Environment and Energy Research Institution (QEERI), Hamad Bin Khalifa University (HBKU), Doha, 34110, Qatar",
+     "institution_ids": [
+      "https://openalex.org/I4210144839"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5054933448",
+    "display_name": "Valeria Nicolosi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7637-4813",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7637-4813"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I205274468",
+     "display_name": "Trinity College Dublin",
+     "ror": "https://ror.org/02tyrky19",
+     "country_code": "IE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I205274468"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112033",
+     "display_name": "Advanced Materials and BioEngineering Research",
+     "ror": "https://ror.org/01c4rxk68",
+     "country_code": "IE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I142762351",
+      "https://openalex.org/I188760350",
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I230495080",
+      "https://openalex.org/I27577105",
+      "https://openalex.org/I4210112033",
+      "https://openalex.org/I42934936"
+     ]
+    }
+   ],
+   "countries": [
+    "IE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Valeria Nicolosi",
+   "raw_affiliation_strings": [
+    "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-7637-4813",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry, Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN) and Advanced Materials and BioEngineering Research (AMBER), Trinity College Dublin, Dublin 2, Ireland",
+     "institution_ids": [
+      "https://openalex.org/I205274468",
+      "https://openalex.org/I4210112033"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 3,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5028205041",
+  "https://openalex.org/A5038108143",
+  "https://openalex.org/A5054933448"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I205274468",
+  "https://openalex.org/I4210112033",
+  "https://openalex.org/I4210144839"
+ ],
+ "apc_list": {
+  "value": 2790,
+  "currency": "USD",
+  "value_usd": 2790
+ },
+ "apc_paid": {
+  "value": 2790,
+  "currency": "USD",
+  "value_usd": 2790
+ },
+ "fwci": 3.2212,
+ "has_fulltext": true,
+ "cited_by_count": 86,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.93190919,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 97,
+  "max": 98
+ },
+ "biblio": {
+  "volume": "4",
+  "issue": "1",
+  "first_page": "40",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10275",
+   "display_name": "2D Materials and Applications",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/device-stability",
+   "display_name": "device stability",
+   "score": 0.8050000071525574
+  },
+  {
+   "id": "https://openalex.org/keywords/mos2-nanoflakes",
+   "display_name": "MoS2 nanoflakes",
+   "score": 0.9399999976158142
+  },
+  {
+   "id": "https://openalex.org/keywords/liquid-phase-exfoliation",
+   "display_name": "liquid-phase exfoliation",
+   "score": 0.9169999957084656
+  },
+  {
+   "id": "https://openalex.org/keywords/buffer-layer",
+   "display_name": "buffer layer",
+   "score": 0.9409999847412109
+  },
+  {
+   "id": "https://openalex.org/keywords/hole-transport-layer",
+   "display_name": "hole transport layer",
+   "score": 0.9919999837875366
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.7129999995231628
+  },
+  {
+   "id": "https://openalex.org/keywords/compact-tio2-layer",
+   "display_name": "compact TiO2 layer",
+   "score": 0.6330000162124634
+  },
+  {
+   "id": "https://openalex.org/keywords/spiro-ometad",
+   "display_name": "spiro-OMeTAD",
+   "score": 0.8600000143051147
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7203302383422852
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6708210110664368
+  },
+  {
+   "id": "https://openalex.org/C171560689",
+   "wikidata": "https://www.wikidata.org/wiki/Q193086",
+   "display_name": "Halide",
+   "level": 2,
+   "score": 0.6484724283218384
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.6281060576438904
+  },
+  {
+   "id": "https://openalex.org/C82776694",
+   "wikidata": "https://www.wikidata.org/wiki/Q380049",
+   "display_name": "Mesoporous material",
+   "level": 3,
+   "score": 0.6183499693870544
+  },
+  {
+   "id": "https://openalex.org/C129162502",
+   "wikidata": "https://www.wikidata.org/wiki/Q1200889",
+   "display_name": "Exfoliation joint",
+   "level": 3,
+   "score": 0.5888309478759766
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.5606644749641418
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.48287728428840637
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.4586174488067627
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.43437907099723816
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.4331216812133789
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.40803927183151245
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.22159865498542786
+  },
+  {
+   "id": "https://openalex.org/C179104552",
+   "wikidata": "https://www.wikidata.org/wiki/Q11165",
+   "display_name": "Inorganic chemistry",
+   "level": 1,
+   "score": 0.17664828896522522
+  },
+  {
+   "id": "https://openalex.org/C161790260",
+   "wikidata": "https://www.wikidata.org/wiki/Q82264",
+   "display_name": "Catalysis",
+   "level": 2,
+   "score": 0.13004383444786072
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.06610444188117981
+  },
+  {
+   "id": "https://openalex.org/C30080830",
+   "wikidata": "https://www.wikidata.org/wiki/Q169917",
+   "display_name": "Graphene",
+   "level": 2,
+   "score": 0.06536561250686646
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1038/s41699-020-00173-1",
+   "doi": "https://doi.org/10.1038/s41699-020-00173-1",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41699-020-00173-1",
+   "pdf_url": "https://www.nature.com/articles/s41699-020-00173-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210185653",
+    "display_name": "npj 2D Materials and Applications",
+    "issn_l": "2397-7132",
+    "issn": [
+     "2397-7132"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj 2D Materials and Applications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:tara.tcd.ie:2262/94555",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/2262/94555",
+   "pdf_url": "https://www.tara.tcd.ie/bitstream/2262/94555/1/s41699-020-00173-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306400387",
+    "display_name": "Trinity's Access to Research Output (TARA) (Trinity College Dublin)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I205274468",
+    "host_organization_name": "Trinity College Dublin",
+    "host_organization_lineage": [
+     "https://openalex.org/I205274468"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:figshare.com:article/26176798",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://figshare.com/articles/journal_contribution/Improving_stability_of_organometallic-halide_perovskite_solar_cells_using_exfoliation_two-dimensional_molybdenum_chalcogenides/26176798",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4377196282",
+    "display_name": "Figshare",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4210132348",
+    "host_organization_name": "Figshare (United Kingdom)",
+    "host_organization_lineage": [
+     "https://openalex.org/I4210132348"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Text"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1038/s41699-020-00173-1",
+  "doi": "https://doi.org/10.1038/s41699-020-00173-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41699-020-00173-1",
+  "pdf_url": "https://www.nature.com/articles/s41699-020-00173-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S4210185653",
+   "display_name": "npj 2D Materials and Applications",
+   "issn_l": "2397-7132",
+   "issn": [
+    "2397-7132"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "jufo-1",
+    "norway-1",
+    "oarl",
+    "poland-100",
+    "russia-white-list-1"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "npj 2D Materials and Applications",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9090999960899353
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1428586839",
+   "display_name": null,
+   "funder_award_id": "NPRP8-090-2-047",
+   "funder_id": "https://openalex.org/F4320332753",
+   "funder_display_name": "Qatar National Research Fund"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320847",
+   "display_name": "Science Foundation Ireland",
+   "ror": "https://ror.org/0271asj38"
+  },
+  {
+   "id": "https://openalex.org/F4320321038",
+   "display_name": "Fonds National de la Recherche Luxembourg",
+   "ror": "https://ror.org/039z13y21"
+  },
+  {
+   "id": "https://openalex.org/F4320332753",
+   "display_name": "Qatar National Research Fund",
+   "ror": "https://ror.org/01svaqq28"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3103043173.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3103043173.grobid-xml"
+ },
+ "referenced_works_count": 52,
+ "referenced_works": [
+  "https://openalex.org/W1539418180",
+  "https://openalex.org/W1766513776",
+  "https://openalex.org/W1975192769",
+  "https://openalex.org/W1978249658",
+  "https://openalex.org/W1983231611",
+  "https://openalex.org/W1985363521",
+  "https://openalex.org/W1993801643",
+  "https://openalex.org/W1998211376",
+  "https://openalex.org/W1999717631",
+  "https://openalex.org/W2021994802",
+  "https://openalex.org/W2037570540",
+  "https://openalex.org/W2038472447",
+  "https://openalex.org/W2041438187",
+  "https://openalex.org/W2041863854",
+  "https://openalex.org/W2046059764",
+  "https://openalex.org/W2054128950",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2070361491",
+  "https://openalex.org/W2072578619",
+  "https://openalex.org/W2075511306",
+  "https://openalex.org/W2076208415",
+  "https://openalex.org/W2091471276",
+  "https://openalex.org/W2102937201",
+  "https://openalex.org/W2114118829",
+  "https://openalex.org/W2134161979",
+  "https://openalex.org/W2134917423",
+  "https://openalex.org/W2135192838",
+  "https://openalex.org/W2144574847",
+  "https://openalex.org/W2147269441",
+  "https://openalex.org/W2211884255",
+  "https://openalex.org/W2260885620",
+  "https://openalex.org/W2283290883",
+  "https://openalex.org/W2318514767",
+  "https://openalex.org/W2340005653",
+  "https://openalex.org/W2465314963",
+  "https://openalex.org/W2559776336",
+  "https://openalex.org/W2567035221",
+  "https://openalex.org/W2570839566",
+  "https://openalex.org/W2754234914",
+  "https://openalex.org/W2781788123",
+  "https://openalex.org/W2789666166",
+  "https://openalex.org/W2790277548",
+  "https://openalex.org/W2800966667",
+  "https://openalex.org/W2818671616",
+  "https://openalex.org/W2883694911",
+  "https://openalex.org/W2890882564",
+  "https://openalex.org/W2899157089",
+  "https://openalex.org/W2910961080",
+  "https://openalex.org/W2965550697",
+  "https://openalex.org/W2974666977",
+  "https://openalex.org/W3009791680",
+  "https://openalex.org/W3101172947"
+ ],
+ "related_works": [
+  "https://openalex.org/W2465314963",
+  "https://openalex.org/W2899157089",
+  "https://openalex.org/W4285253959",
+  "https://openalex.org/W2789666166",
+  "https://openalex.org/W2949084155",
+  "https://openalex.org/W7221550993",
+  "https://openalex.org/W2614885485",
+  "https://openalex.org/W3182736111",
+  "https://openalex.org/W4385260077"
+ ],
+ "abstract_inverted_index": {
+  "Organometallic-halide": [
+   0
+  ],
+  "perovskite": [
+   1,
+   47
+  ],
+  "solar": [
+   2,
+   13,
+   88
+  ],
+  "cells": [
+   3
+  ],
+  "(PSCs)": [
+   4
+  ],
+  "are": [
+   5,
+   64,
+   91
+  ],
+  "emerging": [
+   6
+  ],
+  "as": [
+   7,
+   42,
+   102,
+   182
+  ],
+  "the": [
+   8,
+   17,
+   21,
+   56,
+   59,
+   134,
+   142,
+   157,
+   160,
+   173,
+   176,
+   188,
+   196
+  ],
+  "most": [
+   9
+  ],
+  "promising": [
+   10
+  ],
+  "next": [
+   11
+  ],
+  "generation": [
+   12
+  ],
+  "cell": [
+   14,
+   89
+  ],
+  "devices.": [
+   15
+  ],
+  "However,": [
+   16
+  ],
+  "stability": [
+   18,
+   57,
+   131
+  ],
+  "is": [
+   19
+  ],
+  "still": [
+   20
+  ],
+  "main": [
+   22
+  ],
+  "bottleneck": [
+   23
+  ],
+  "of": [
+   24,
+   58,
+   110,
+   114,
+   123,
+   141,
+   153,
+   159,
+   167,
+   178,
+   191,
+   204
+  ],
+  "their": [
+   25,
+   205
+  ],
+  "further": [
+   26,
+   194
+  ],
+  "development.": [
+   27
+  ],
+  "Here,": [
+   28
+  ],
+  "we": [
+   29
+  ],
+  "introduce": [
+   30
+  ],
+  "two-dimensional": [
+   31
+  ],
+  "(2D)": [
+   32
+  ],
+  "molybdenum": [
+   33
+  ],
+  "chalcogenides": [
+   34
+  ],
+  "(MoS": [
+   35
+  ],
+  "2": [
+   36,
+   73,
+   76
+  ],
+  "and": [
+   37,
+   49,
+   71,
+   93,
+   106,
+   193
+  ],
+  "MoSe": [
+   38
+  ],
+  "2)": [
+   39
+  ],
+  "(MCs)": [
+   40
+  ],
+  "nanoflakes": [
+   41,
+   181
+  ],
+  "a": [
+   43,
+   103,
+   117,
+   127,
+   145,
+   183
+  ],
+  "buffer": [
+   44,
+   148
+  ],
+  "layer": [
+   45,
+   48,
+   52,
+   105,
+   149
+  ],
+  "between": [
+   46
+  ],
+  "hole": [
+   50
+  ],
+  "transport": [
+   51
+  ],
+  "(HTL)": [
+   53
+  ],
+  "to": [
+   54,
+   133,
+   165,
+   186,
+   198
+  ],
+  "improve": [
+   55
+  ],
+  "organometallic-halide": [
+   60
+  ],
+  "PSCs.": [
+   61,
+   111,
+   136
+  ],
+  "2D": [
+   62,
+   98,
+   146,
+   179
+  ],
+  "MCs": [
+   63,
+   99,
+   147,
+   180
+  ],
+  "obtained": [
+   65
+  ],
+  "via": [
+   66
+  ],
+  "liquid-phase": [
+   67
+  ],
+  "exfoliated": [
+   68
+  ],
+  "(LPE)": [
+   69
+  ],
+  "approach,": [
+   70
+  ],
+  "Glass/FTO/compact-TiO": [
+   72
+  ],
+  "/": [
+   74
+  ],
+  "mesoporous-TiO": [
+   75
+  ],
+  "/FA": [
+   77
+  ],
+  "85": [
+   78,
+   82
+  ],
+  "MA": [
+   79
+  ],
+  "15": [
+   80,
+   84
+  ],
+  "PbI": [
+   81
+  ],
+  "Br": [
+   83
+  ],
+  "/2D": [
+   85
+  ],
+  "MCs/Spiro-OMeTAD/Au": [
+   86
+  ],
+  "structured": [
+   87
+  ],
+  "devices": [
+   90
+  ],
+  "designed": [
+   92
+  ],
+  "fabricated.": [
+   94
+  ],
+  "In": [
+   95
+  ],
+  "this": [
+   96
+  ],
+  "system,": [
+   97
+  ],
+  "act": [
+   100
+  ],
+  "both": [
+   101
+  ],
+  "protective": [
+   104
+  ],
+  "an": [
+   107
+  ],
+  "additional": [
+   108
+  ],
+  "HTL": [
+   109
+  ],
+  "This": [
+   112
+  ],
+  "kind": [
+   113
+  ],
+  "PSCs": [
+   115,
+   192,
+   201
+  ],
+  "achieve": [
+   116
+  ],
+  "relatively": [
+   118
+  ],
+  "high-power": [
+   119
+  ],
+  "conversion": [
+   120
+  ],
+  "efficiency": [
+   121
+  ],
+  "(PCE)": [
+   122
+  ],
+  "14.9%,": [
+   124
+  ],
+  "along": [
+   125
+  ],
+  "with": [
+   126
+  ],
+  "much": [
+   128
+  ],
+  "longer": [
+   129
+  ],
+  "lifetime": [
+   130
+  ],
+  "compared": [
+   132
+  ],
+  "standard": [
+   135,
+   161
+  ],
+  "After": [
+   137
+  ],
+  "1": [
+   138
+  ],
+  "h,": [
+   139
+  ],
+  "PCE": [
+   140,
+   158
+  ],
+  "PSC": [
+   143,
+   162
+  ],
+  "adding": [
+   144
+  ],
+  "could": [
+   150
+  ],
+  "maintain": [
+   151
+  ],
+  "93.1%": [
+   152
+  ],
+  "initial": [
+   154,
+   168
+  ],
+  "value,": [
+   155
+  ],
+  "while": [
+   156
+  ],
+  "dropped": [
+   163
+  ],
+  "dramatically": [
+   164
+  ],
+  "78.2%": [
+   166
+  ],
+  "efficiency.": [
+   169
+  ],
+  "Our": [
+   170
+  ],
+  "results": [
+   171
+  ],
+  "pave": [
+   172
+  ],
+  "way": [
+   174
+  ],
+  "towards": [
+   175
+  ],
+  "implementation": [
+   177
+  ],
+  "material": [
+   184
+  ],
+  "able": [
+   185
+  ],
+  "boost": [
+   187
+  ],
+  "shelf": [
+   189
+  ],
+  "life": [
+   190
+  ],
+  "provide": [
+   195
+  ],
+  "opportunity": [
+   197
+  ],
+  "fabricate": [
+   199
+  ],
+  "large-area": [
+   200
+  ],
+  "in": [
+   202
+  ],
+  "view": [
+   203
+  ],
+  "commercialization.": [
+   206
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3103043173",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 12
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 23
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 16
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 12
+  }
+ ],
+ "updated_date": "2026-12-06T13:09:03.798945",
+ "created_date": "2020-11-23T00:00:00"
+}

@@ -1,0 +1,482 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "cuscn",
+   "new_step": "Coat HTM",
+   "new_item": "CuSCN",
+   "new_usage_nominal": 56,
+   "new_usage_low": 56,
+   "new_usage_high": 56,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.005357,
+   "new_price_low": 0.005357,
+   "new_price_high": 0.005357,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "lab_process_replaced; no_range; cost_year_assumed; currency_eur; pilot_scale",
+   "why": "The device's HTL is CuSCN, not P3HT, so it is swapped in Chang's blade-coat HTM step. Source: an LCA/cost inventory per m2 (Zhao 2024 Table 6, pilot scale), not a factory cost model. Usage 56.0 g/m2 [V]; price = 0.3 EUR / 56.0 g = 0.005357 EUR/g [C]. No range given. Year = 2024-1. Lab deposition method not stated; Chang's blade coater kept.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; price in EUR (no exchange rate in library); year assumed. 56 g CuSCN per m2 next to 1.6 g diethyl sulfide is physically implausible (the two amounts may be swapped in Zhao's table). Not a factory-scale model.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "CuSCN 0.3 Copper (I) Thiocyanate 56.0 0.3 Diethyl Sulfide 1.6 0.07",
+     "supports": "CuSCN usage 56.0 g/m2 and cost 0.3 EUR/m2"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "Inventory hole transport materials unit: 1 m2.",
+     "supports": "amounts and costs are per m2"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "light absorber, CuSCN as the hole conductor, and carbon as the",
+     "supports": "HTL is CuSCN"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "Chlorobenzene",
+   "new_line_id": "des",
+   "new_step": "Coat HTM",
+   "new_item": "Diethyl sulfide",
+   "new_usage_nominal": 1.6,
+   "new_usage_low": 1.6,
+   "new_usage_high": 1.6,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.04375,
+   "new_price_low": 0.04375,
+   "new_price_high": 0.04375,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "no_range; cost_year_assumed; currency_eur; pilot_scale",
+   "why": "CuSCN is coated from diethyl sulfide, not chlorobenzene (Zhao's CuSCN inventory; Arora's main text does not name the solvent). Source: LCA/cost inventory (Zhao 2024 Table 6). Usage 1.6 g/m2 [V]; price = 0.07 EUR / 1.6 g = 0.04375 EUR/g [C]. Year = 2024-1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Solvent not stated in Arora's main text (SI not in library); no range; EUR; year assumed; the amounts may be swapped with the CuSCN line.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "CuSCN 0.3 Copper (I) Thiocyanate 56.0 0.3 Diethyl Sulfide 1.6 0.07",
+     "supports": "diethyl sulfide usage 1.6 g/m2 and cost 0.07 EUR/m2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "P3HT dopant; the CuSCN HTL uses no Li-TFSI (Zhao's CuSCN inventory lists only CuSCN and diethyl sulfide).",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "CuSCN 0.3 Copper (I) Thiocyanate 56.0 0.3 Diethyl Sulfide 1.6 0.07",
+     "supports": "CuSCN layer made of CuSCN and diethyl sulfide only"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "P3HT additive; the CuSCN HTL uses no tBP (Zhao's CuSCN inventory lists only CuSCN and diethyl sulfide).",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "CuSCN 0.3 Copper (I) Thiocyanate 56.0 0.3 Diethyl Sulfide 1.6 0.07",
+     "supports": "CuSCN layer made of CuSCN and diethyl sulfide only"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The device has a doctor-bladed graphitic carbon back contact, not evaporated silver, so the silver evaporation step (Silver and Mask) goes.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "PSC with the device architecture FTO/compact-TiO2/meso-TiO2/Perovskite/CuSCN/C",
+     "supports": "back contact is carbon"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "layer by doctor-blading at room temperature under ambient",
+     "supports": "carbon is blade-coated, no evaporation"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "c_graphite",
+   "new_step": "Scaffold Print",
+   "new_item": "Graphite (carbon electrode)",
+   "new_usage_nominal": 27.5,
+   "new_usage_low": 27.5,
+   "new_usage_high": 27.5,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.001091,
+   "new_price_low": 0.001091,
+   "new_price_high": 0.001091,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "no_range; cost_year_assumed; currency_eur; pilot_scale; lab_process_replaced",
+   "why": "Chang has no carbon electrode step; the layer map says add a screen-print line like Scaffold Print, so the carbon paste lines go in that step. Source: pilot-scale LCA/cost inventory of a carbon contact (Zhao 2024 Table 1). Usage 27.5 g/m2 [V]; price = 0.03 EUR / 27.5 g = 0.001091 EUR/g [C]. Year = 2024-1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Chang has no carbon step (tool/throughput of a second print pass not costed); Zhao's carbon layer is thinner than Arora's ~120 um (usage not scaled); no range; EUR; year assumed; Arora's paste composition not stated.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Graphite 27.5 0.03 2-Methylanisole 295.3 0.01 Carbon black 10.6 0.01 Ethylcellulose 17.2 0.5",
+     "supports": "graphite 27.5 g and 0.03 EUR per m2"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Material inventory and cost of 1 m2 of encapsulated PSC module.",
+     "supports": "per m2 basis"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 1,
+     "quote": "respectively, is introduced while a graphitic carbon layer deposited at room",
+     "supports": "graphitic carbon back contact"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "c_cblack",
+   "new_step": "Scaffold Print",
+   "new_item": "Carbon black (carbon electrode)",
+   "new_usage_nominal": 10.6,
+   "new_usage_low": 10.6,
+   "new_usage_high": 10.6,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.000943,
+   "new_price_low": 0.000943,
+   "new_price_high": 0.000943,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "no_range; cost_year_assumed; currency_eur; pilot_scale",
+   "why": "Carbon paste component (Zhao 2024 Table 1, pilot scale). Usage 10.6 g/m2 [V]; price = 0.01 EUR / 10.6 g = 0.000943 EUR/g [C]. Year = 2024-1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Same as graphite line: no Chang step, thickness differs from Arora, no range, EUR, year assumed.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Graphite 27.5 0.03 2-Methylanisole 295.3 0.01 Carbon black 10.6 0.01 Ethylcellulose 17.2 0.5",
+     "supports": "carbon black 10.6 g and 0.01 EUR per m2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "c_solvent",
+   "new_step": "Scaffold Print",
+   "new_item": "2-Methylanisole (carbon paste solvent)",
+   "new_usage_nominal": 295.3,
+   "new_usage_low": 295.3,
+   "new_usage_high": 295.3,
+   "new_usage_unit": "g",
+   "new_price_nominal": 3.39e-05,
+   "new_price_low": 3.39e-05,
+   "new_price_high": 3.39e-05,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "no_range; cost_year_assumed; currency_eur; pilot_scale",
+   "why": "Carbon paste solvent (Zhao 2024 Table 1, pilot scale). Usage 295.3 g/m2 [V]; price = 0.01 EUR / 295.3 g = 3.39e-5 EUR/g [C]. Year = 2024-1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "The price looks implausibly low for a solvent (check Zhao's table); Arora's paste solvent is unknown; no range; EUR; year assumed.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Graphite 27.5 0.03 2-Methylanisole 295.3 0.01 Carbon black 10.6 0.01 Ethylcellulose 17.2 0.5",
+     "supports": "2-methylanisole 295.3 g and 0.01 EUR per m2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "c_ec",
+   "new_step": "Scaffold Print",
+   "new_item": "Ethylcellulose (carbon paste binder)",
+   "new_usage_nominal": 17.2,
+   "new_usage_low": 17.2,
+   "new_usage_high": 17.2,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.02907,
+   "new_price_low": 0.02907,
+   "new_price_high": 0.02907,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2023,
+   "new_flags": "no_range; cost_year_assumed; currency_eur; pilot_scale",
+   "why": "Carbon paste binder (Zhao 2024 Table 1, pilot scale). Usage 17.2 g/m2 [V]; price = 0.5 EUR / 17.2 g = 0.02907 EUR/g [C]. Year = 2024-1. It is a separate line from Chang's scaffold ethylcellulose.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; EUR; year assumed; Arora's binder unknown.",
+   "sources": [
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Graphite 27.5 0.03 2-Methylanisole 295.3 0.01 Carbon black 10.6 0.01 Ethylcellulose 17.2 0.5",
+     "supports": "ethylcellulose 17.2 g and 0.5 EUR per m2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Perovskite is (CsFAMA)Pb(I1-xBrx)3; Chang's two-step PbI2 coat + laser + MAI dip route is kept as the factory process (layer map rule). The Cs, FA and Br precursors are not costed in v1.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Composition differs from Chang's MAPbI3 (Cs, FA, Br precursors not costed); lab deposition method not stated in Arora's main text.",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "electron transport layer (CsFAMA)Pb(I1−xBrx)3 perovskite as the",
+     "supports": "perovskite composition"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "FTO glass, compact TiO2 (spray pyrolysis) and mesoporous TiO2 (Scaffold Print) are the same as in Chang and are kept; lab deposition methods are not stated.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "PSC with the device architecture FTO/compact-TiO2/meso-TiO2/Perovskite/CuSCN/C",
+     "supports": "FTO, c-TiO2 and m-TiO2 as in Chang"
+    }
+   ]
+  },
+  {
+   "case": "main_CuSCN_C",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Main device FTO/c-TiO2/m-TiO2/10B-perovskite/CuSCN/C (≈120 um carbon): only the 'both' rows apply.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "≈120 µm composed of carbon sheets (Figure S1, Supporting",
+     "supports": "main device carbon thickness"
+    }
+   ]
+  },
+  {
+   "case": "SnO2_interlayer",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "sno2_ald",
+   "new_step": "Coat HTM",
+   "new_item": "SnO2 (ALD interlayer)",
+   "new_usage_nominal": 0.22,
+   "new_usage_low": 0.22,
+   "new_usage_high": 0.22,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.1,
+   "new_price_low": 0.1,
+   "new_price_high": 0.1,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "no_range; cost_year_assumed; lab_process_replaced",
+   "why": "The alternative device adds a <5 nm ALD SnO2 layer between m-TiO2 and perovskite; Chang has no such step, so per the layer map it is a line in a blade-coat step like Coat HTM. Source: cost/LCOE model with the material's usage and price (Li 2018 Table 1). Price 100 USD/kg = 0.1 USD/g [C]; usage 0.22 g/m2 [V]. Year = 2018-1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No Chang step for ALD (tool and TDMASn precursor not costed; Bhati 2025 names TDMASn as a top cost driver); Li's SnO2 usage is not for a <5 nm layer; no range; year assumed.",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2) ETM SnO2 100 0.22 0.024",
+     "supports": "SnO2 price 100 USD/kg and usage 0.22 g/m2"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 4,
+     "quote": "a thin layer (<5 nm) of amorphous SnO2 onto a mesoporous",
+     "supports": "SnO2 interlayer in the alternative device"
+    },
+    {
+     "study_id": "bhati2025b",
+     "page": 3,
+     "quote": "the process for ETL deposition is needed due to the high cost of the TDMASn precursor.",
+     "supports": "ALD precursor is costly; not captured"
+    }
+   ]
+  },
+  {
+   "case": "thicker_carbon",
+   "action": "note",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Alternative device with ≈200 um carbon instead of ≈120 um. [A] proposed rule, not applied: scale the carbon line usages by 200/120.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Carbon usage not scaled to thickness; the Zhao basis thickness is unknown.",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "increasing the thickness of the carbon layer to ≈200 µm, the",
+     "supports": "thicker carbon alternative"
+    }
+   ]
+  }
+ ],
+ "stack_notes": "Substrate is not named (FTO on glass assumed, as in Chang). Deposition methods for c-TiO2, m-TiO2, perovskite and CuSCN are not stated in the main text (SI not in the library). The perovskite composition (CsFAMA mixed halide) is not costed; Chang's MAPbI3 two-step route is kept. Carbon back contact: no Chang step, so the lines go in Scaffold Print (a screen-print step) per the layer map, but no extra tool is costed. ALD SnO2 interlayer (alternative device): no Chang step and no ALD tool, so it is put in Coat HTM per the layer map. The spiro-MeOTAD/Au device is only the paper's reference for comparison and is not costed as a case. The thicker-carbon (≈200 um) device is a note only.",
+ "summary": "Starting from Chang Sequence C, the FTO glass, cleaning, spray-pyrolysis compact TiO2, screen-printed mesoporous TiO2, two-step perovskite, laser steps, encapsulation and J-box are all kept. The perovskite is flagged because its composition and lab process differ. In the HTM step, CuSCN replaces P3HT and diethyl sulfide replaces chlorobenzene, and the Li-TFSI and tBP dopants are removed. The silver evaporation step is removed. A doctor-bladed or printed carbon electrode (graphite, carbon black, 2-methylanisole, ethylcellulose) is added in the screen-print step. All CuSCN and carbon numbers come from Zhao 2024's pilot-scale LCA/cost inventory: they are in EUR, have no range, and assume a price year of 2023, and the CuSCN and diethyl sulfide amounts may be swapped, so every new line needs a human check. The SnO2-interlayer alternative adds an SnO2 line (Li 2018, 0.1 USD/g, 0.22 g/m2) without costing the ALD tool or precursor. The thicker-carbon alternative is a note only."
+}

@@ -1,0 +1,2382 @@
+{
+ "id": "https://openalex.org/W4392705654",
+ "doi": "https://doi.org/10.1038/s41467-024-46016-1",
+ "title": "The first demonstration of entirely roll-to-roll fabricated perovskite solar cell modules under ambient room conditions",
+ "display_name": "The first demonstration of entirely roll-to-roll fabricated perovskite solar cell modules under ambient room conditions",
+ "alternate_titles": [],
+ "publication_year": 2024,
+ "publication_date": "2024-03-12",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4392705654",
+  "doi": "https://doi.org/10.1038/s41467-024-46016-1",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/38472219",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10933357"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1038/s41467-024-46016-1",
+  "doi": "https://doi.org/10.1038/s41467-024-46016-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-46016-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-024-46016-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4392705654"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "datacite",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.nature.com/articles/s41467-024-46016-1.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5035695289",
+    "display_name": "Hasitha C. Weerasinghe",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4589-9991",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4589-9991"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hasitha C. Weerasinghe",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5020502788",
+    "display_name": "Nasiruddin Macadam",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5734-6836",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5734-6836"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I241749",
+     "display_name": "University of Cambridge",
+     "ror": "https://ror.org/013meh722",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nasiruddin Macadam",
+   "raw_affiliation_strings": [
+    "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5084304800",
+    "display_name": "Jueng‐Eun Kim",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3826-9537",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3826-9537"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I56590836",
+     "display_name": "Monash University",
+     "ror": "https://ror.org/02bfwt286",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I56590836"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jueng-Eun Kim",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia",
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-3826-9537",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia",
+     "institution_ids": [
+      "https://openalex.org/I56590836"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5051313626",
+    "display_name": "Luke J. Sutherland",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4815-4888",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4815-4888"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I56590836",
+     "display_name": "Monash University",
+     "ror": "https://ror.org/02bfwt286",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I56590836"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Luke J. Sutherland",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia",
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia",
+     "institution_ids": [
+      "https://openalex.org/I56590836"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5080026482",
+    "display_name": "Dechan Angmo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4029-0017",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4029-0017"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dechan Angmo",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5075617696",
+    "display_name": "Leonard W. T. Ng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6062-7823",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6062-7823"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I172675005",
+     "display_name": "Nanyang Technological University",
+     "ror": "https://ror.org/02e7b5302",
+     "country_code": "SG",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I172675005"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I241749",
+     "display_name": "University of Cambridge",
+     "ror": "https://ror.org/013meh722",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I241749"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU",
+    "GB",
+    "SG"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Leonard W. T. Ng",
+   "raw_affiliation_strings": [
+    "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK",
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+    "School of Materials Science and Engineering (MSE), Nanyang Technological University (NTU), 50 Nanyang Ave, Block N4.1, Singapore, 639798, Singapore"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering (MSE), Nanyang Technological University (NTU), 50 Nanyang Ave, Block N4.1, Singapore, 639798, Singapore",
+     "institution_ids": [
+      "https://openalex.org/I172675005"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5003477374",
+    "display_name": "Andrew D. Scully",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3116-3067",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3116-3067"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Andrew D. Scully",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3116-3067",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5090661986",
+    "display_name": "F.L. Glenn",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Fiona Glenn",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5093993815",
+    "display_name": "Regine Chantler",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0000-7322-6121",
+    "observed_orcids": [
+     "https://orcid.org/0009-0000-7322-6121"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Regine Chantler",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0000-7322-6121",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5071046290",
+    "display_name": "Nathan L. Chang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2744-582X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2744-582X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Nathan L. Chang",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-2744-582X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5071993955",
+    "display_name": "Mohammad Dehghanimadvar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8160-5455",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8160-5455"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mohammad Dehghanimadvar",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-8160-5455",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008617998",
+    "display_name": "Lei Shi",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7033-2746",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7033-2746"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lei Shi",
+   "raw_affiliation_strings": [
+    "Foshan Xianhu Laboratory of the Advanced Energy Science and Technology Guangdong Laboratory, Foshan, China",
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Foshan Xianhu Laboratory of the Advanced Energy Science and Technology Guangdong Laboratory, Foshan, China",
+     "institution_ids": []
+    },
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060853707",
+    "display_name": "Anita W. Y. Ho-Baillie",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9849-4755",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9849-4755"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I129604602",
+     "display_name": "The University of Sydney",
+     "ror": "https://ror.org/0384j8v12",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I129604602"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Anita W. Y. Ho-Baillie",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+    "Sydney Nano and School of Physics, Faculty of Science, The University of Sydney, Sydney, NSW, 2006, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9849-4755",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Sydney Nano and School of Physics, Faculty of Science, The University of Sydney, Sydney, NSW, 2006, Australia",
+     "institution_ids": [
+      "https://openalex.org/I129604602"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5028700411",
+    "display_name": "Renate J. Egan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8970-4703",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8970-4703"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I31746571",
+     "display_name": "UNSW Sydney",
+     "ror": "https://ror.org/03r8z3t63",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Renate Egan",
+   "raw_affiliation_strings": [
+    "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-8970-4703",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW, 2052, Australia",
+     "institution_ids": [
+      "https://openalex.org/I31746571"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5061051332",
+    "display_name": "Anthony S. R. Chesman",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1807-4468",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1807-4468"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Anthony S. R. Chesman",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1807-4468",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5020492321",
+    "display_name": "Mei Gao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0395-7006",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0395-7006"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Mei Gao",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-0395-7006",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5033557720",
+    "display_name": "Jacek J. Jasieniak",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1608-6860",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1608-6860"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I56590836",
+     "display_name": "Monash University",
+     "ror": "https://ror.org/02bfwt286",
+     "country_code": "AU",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I56590836"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jacek J. Jasieniak",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia. jacek.jasieniak@monash.edu",
+    "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1608-6860",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia. jacek.jasieniak@monash.edu",
+     "institution_ids": [
+      "https://openalex.org/I56590836"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Monash University, Clayton, VIC, 3800, Australia",
+     "institution_ids": [
+      "https://openalex.org/I56590836"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5086538449",
+    "display_name": "Tawfique Hasan",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6250-7582",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6250-7582"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I241749",
+     "display_name": "University of Cambridge",
+     "ror": "https://ror.org/013meh722",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Tawfique Hasan",
+   "raw_affiliation_strings": [
+    "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK. th270@cam.ac.uk",
+    "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-6250-7582",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK. th270@cam.ac.uk",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Cambridge Graphene Centre, University of Cambridge, Cambridge, CB3 0FA, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5071201590",
+    "display_name": "Doojin Vak",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7704-5563",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7704-5563"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210154771",
+     "display_name": "CSIRO Manufacturing",
+     "ror": "https://ror.org/04sx9wp33",
+     "country_code": "AU",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1292875679",
+      "https://openalex.org/I2801453606",
+      "https://openalex.org/I4210154771",
+      "https://openalex.org/I4387156119"
+     ]
+    }
+   ],
+   "countries": [
+    "AU"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Doojin Vak",
+   "raw_affiliation_strings": [
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia. doojin.vak@csiro.au",
+    "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-7704-5563",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia. doojin.vak@csiro.au",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Flexible Electronics Laboratory, CSIRO Manufacturing, Clayton, VIC, 3168, Australia",
+     "institution_ids": [
+      "https://openalex.org/I4210154771"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 3,
+ "institutions_distinct_count": 6,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5033557720",
+  "https://openalex.org/A5071201590",
+  "https://openalex.org/A5086538449"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I241749",
+  "https://openalex.org/I4210154771",
+  "https://openalex.org/I56590836"
+ ],
+ "apc_list": {
+  "value": 6790,
+  "currency": "USD",
+  "value_usd": 6790
+ },
+ "apc_paid": {
+  "value": 6790,
+  "currency": "USD",
+  "value_usd": 6790
+ },
+ "fwci": 19.2728,
+ "has_fulltext": true,
+ "cited_by_count": 223,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99850267,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "1",
+  "first_page": "1656",
+  "last_page": "1656"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9980000257492065,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9319999814033508
+  },
+  {
+   "id": "https://openalex.org/keywords/roll-to-roll-printing",
+   "display_name": "roll-to-roll printing",
+   "score": 0.8930000066757202
+  },
+  {
+   "id": "https://openalex.org/keywords/large-area-photovoltaics",
+   "display_name": "large-area photovoltaics",
+   "score": 0.777999997138977
+  },
+  {
+   "id": "https://openalex.org/keywords/industrial-scale-production",
+   "display_name": "industrial-scale production",
+   "score": 0.5220000147819519
+  },
+  {
+   "id": "https://openalex.org/keywords/high-throughput-experimentation",
+   "display_name": "high-throughput experimentation",
+   "score": 0.6209999918937683
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.6480000019073486
+  },
+  {
+   "id": "https://openalex.org/keywords/production-cost-estimation",
+   "display_name": "production cost estimation",
+   "score": 0.5329999923706055
+  },
+  {
+   "id": "https://openalex.org/keywords/ambient-fabrication",
+   "display_name": "ambient fabrication",
+   "score": 0.39399999380111694
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7940394282341003
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5790519714355469
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.5693286657333374
+  },
+  {
+   "id": "https://openalex.org/C130230600",
+   "wikidata": "https://www.wikidata.org/wiki/Q4400004",
+   "display_name": "Roll-to-roll processing",
+   "level": 2,
+   "score": 0.5287244915962219
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.483333557844162
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.4750792384147644
+  },
+  {
+   "id": "https://openalex.org/C136525101",
+   "wikidata": "https://www.wikidata.org/wiki/Q5428139",
+   "display_name": "Fabrication",
+   "level": 3,
+   "score": 0.43779462575912476
+  },
+  {
+   "id": "https://openalex.org/C17525397",
+   "wikidata": "https://www.wikidata.org/wiki/Q176140",
+   "display_name": "Electrode",
+   "level": 2,
+   "score": 0.424851655960083
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.40473926067352295
+  },
+  {
+   "id": "https://openalex.org/C21880701",
+   "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+   "display_name": "Process engineering",
+   "level": 1,
+   "score": 0.3777746856212616
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.16857460141181946
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.11990246176719666
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.07525095343589783
+  },
+  {
+   "id": "https://openalex.org/C71924100",
+   "wikidata": "https://www.wikidata.org/wiki/Q11190",
+   "display_name": "Medicine",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C142724271",
+   "wikidata": "https://www.wikidata.org/wiki/Q7208",
+   "display_name": "Pathology",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C147789679",
+   "wikidata": "https://www.wikidata.org/wiki/Q11372",
+   "display_name": "Physical chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C204787440",
+   "wikidata": "https://www.wikidata.org/wiki/Q188504",
+   "display_name": "Alternative medicine",
+   "level": 2,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 12,
+ "locations": [
+  {
+   "id": "doi:10.1038/s41467-024-46016-1",
+   "doi": "https://doi.org/10.1038/s41467-024-46016-1",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-024-46016-1",
+   "pdf_url": "https://www.nature.com/articles/s41467-024-46016-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:10933357",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10933357",
+   "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10933357/pdf/41467_2024_Article_46016.pdf",
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nat Commun",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:38472219",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38472219",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature communications",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:dr.ntu.edu.sg:10356/174909",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://hdl.handle.net/10356/174909",
+   "pdf_url": "https://dr.ntu.edu.sg/bitstream/10356/174909/2/s41467-024-46016-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306402609",
+    "display_name": "DR-NTU (Nanyang Technological University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I172675005",
+    "host_organization_name": "Nanyang Technological University",
+    "host_organization_lineage": [
+     "https://openalex.org/I172675005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/364431",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/364431",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/c6b742ab-8507-4713-b846-f7eec13f8576/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/364431.2",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/364431.2",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/d4e143e8-2078-41c9-95af-93b370dd3ad8/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/365623",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/365623",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/bab9478b-4d31-446b-8605-f495a08bf65f/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/367670",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/367670",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/a06f979a-6707-4538-bbd9-fbb4ec229a88/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/367687",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/367687",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/a6938eec-9a63-41ff-aa08-4fa499ad400c/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:RePEc:nat:natcom:v:15:y:2024:i:1:d:10.1038_s41467-024-46016-1",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.nature.com/articles/s41467-024-46016-1",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401271",
+    "display_name": "RePEc: Research Papers in Economics",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I77793887",
+    "host_organization_name": "Federal Reserve Bank of St. Louis",
+    "host_organization_lineage": [
+     "https://openalex.org/I77793887"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:ff5a0e3331ba4df49c82790eea89cb0d",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/ff5a0e3331ba4df49c82790eea89cb0d",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nature Communications, Vol 15, Iss 1, Pp 1-12 (2024)",
+   "raw_type": "article"
+  },
+  {
+   "id": "doi:10.17863/cam.106124",
+   "doi": "https://doi.org/10.17863/cam.106124",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17863/cam.106124",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407050737",
+    "display_name": "Apollo",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "JournalArticle"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1038/s41467-024-46016-1",
+  "doi": "https://doi.org/10.1038/s41467-024-46016-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-46016-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-024-46016-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7"
+  },
+  {
+   "display_name": "Industry, innovation and infrastructure",
+   "score": 0.5378999710083008,
+   "id": "https://metadata.un.org/sdg/9"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5165007477",
+   "display_name": null,
+   "funder_award_id": "CE170100026",
+   "funder_id": "https://openalex.org/F4320338185",
+   "funder_display_name": "Centre of Excellence in Exciton Science"
+  },
+  {
+   "id": "https://openalex.org/G6873173911",
+   "display_name": null,
+   "funder_award_id": "2017/RND012",
+   "funder_id": "https://openalex.org/F4320323119",
+   "funder_display_name": "Australian Renewable Energy Agency"
+  },
+  {
+   "id": "https://openalex.org/G7213462718",
+   "display_name": "ARC Centre of Excellence in Exciton Science",
+   "funder_award_id": "CE170100026",
+   "funder_id": "https://openalex.org/F4320334704",
+   "funder_display_name": "Australian Research Council"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320313207",
+   "display_name": "Australian Centre for Advanced Photovoltaics",
+   "ror": "https://ror.org/04ayaw261"
+  },
+  {
+   "id": "https://openalex.org/F4320315885",
+   "display_name": "Australian Government",
+   "ror": "https://ror.org/0314h5y94"
+  },
+  {
+   "id": "https://openalex.org/F4320320386",
+   "display_name": "Commonwealth Scientific and Industrial Research Organisation",
+   "ror": "https://ror.org/03qn8fb07"
+  },
+  {
+   "id": "https://openalex.org/F4320320766",
+   "display_name": "Nanyang Technological University",
+   "ror": "https://ror.org/02e7b5302"
+  },
+  {
+   "id": "https://openalex.org/F4320323119",
+   "display_name": "Australian Renewable Energy Agency",
+   "ror": "https://ror.org/005rhrm66"
+  },
+  {
+   "id": "https://openalex.org/F4320334704",
+   "display_name": "Australian Research Council",
+   "ror": "https://ror.org/05mmh0f86"
+  },
+  {
+   "id": "https://openalex.org/F4320334717",
+   "display_name": "Australia-India Strategic Research Fund",
+   "ror": null
+  },
+  {
+   "id": "https://openalex.org/F4320338185",
+   "display_name": "Centre of Excellence in Exciton Science",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4392705654.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4392705654.grobid-xml"
+ },
+ "referenced_works_count": 46,
+ "referenced_works": [
+  "https://openalex.org/W1969671463",
+  "https://openalex.org/W2067910821",
+  "https://openalex.org/W2127320550",
+  "https://openalex.org/W2263336037",
+  "https://openalex.org/W2327605162",
+  "https://openalex.org/W2429547809",
+  "https://openalex.org/W2473799868",
+  "https://openalex.org/W2523613879",
+  "https://openalex.org/W2754560477",
+  "https://openalex.org/W2757829870",
+  "https://openalex.org/W2765675115",
+  "https://openalex.org/W2769021806",
+  "https://openalex.org/W2787536052",
+  "https://openalex.org/W2789643238",
+  "https://openalex.org/W2790890098",
+  "https://openalex.org/W2792550615",
+  "https://openalex.org/W2793123627",
+  "https://openalex.org/W2886506777",
+  "https://openalex.org/W2892717697",
+  "https://openalex.org/W2896268144",
+  "https://openalex.org/W2898866699",
+  "https://openalex.org/W2900620516",
+  "https://openalex.org/W2902160917",
+  "https://openalex.org/W2903540066",
+  "https://openalex.org/W2923019151",
+  "https://openalex.org/W2934474168",
+  "https://openalex.org/W2937886105",
+  "https://openalex.org/W2942972094",
+  "https://openalex.org/W3023547432",
+  "https://openalex.org/W3033029969",
+  "https://openalex.org/W3034837531",
+  "https://openalex.org/W3054584771",
+  "https://openalex.org/W3089460837",
+  "https://openalex.org/W3092176741",
+  "https://openalex.org/W3095895369",
+  "https://openalex.org/W3119351029",
+  "https://openalex.org/W3157572591",
+  "https://openalex.org/W3165114889",
+  "https://openalex.org/W3185572800",
+  "https://openalex.org/W3187285833",
+  "https://openalex.org/W3199831970",
+  "https://openalex.org/W3207455325",
+  "https://openalex.org/W3210123726",
+  "https://openalex.org/W3213509224",
+  "https://openalex.org/W4214523984",
+  "https://openalex.org/W4320857184"
+ ],
+ "related_works": [
+  "https://openalex.org/W1991210869",
+  "https://openalex.org/W2892717697",
+  "https://openalex.org/W4310346410",
+  "https://openalex.org/W2273608415",
+  "https://openalex.org/W7155157216",
+  "https://openalex.org/W2792349131",
+  "https://openalex.org/W2957772096",
+  "https://openalex.org/W4250208960",
+  "https://openalex.org/W2896268144",
+  "https://openalex.org/W2884301843"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0,
+   118
+  ],
+  "rapid": [
+   1,
+   111
+  ],
+  "development": [
+   2
+  ],
+  "of": [
+   3,
+   59,
+   81,
+   100,
+   102,
+   130,
+   156,
+   166
+  ],
+  "organic-inorganic": [
+   4
+  ],
+  "hybrid": [
+   5,
+   25,
+   60,
+   122
+  ],
+  "perovskite": [
+   6,
+   26,
+   61,
+   123
+  ],
+  "solar": [
+   7,
+   27,
+   62,
+   124
+  ],
+  "cells": [
+   8,
+   28,
+   104,
+   125,
+   137,
+   142
+  ],
+  "has": [
+   9
+  ],
+  "resulted": [
+   10
+  ],
+  "in": [
+   11,
+   143,
+   151,
+   171
+  ],
+  "laboratory-scale": [
+   12
+  ],
+  "devices": [
+   13,
+   43,
+   149
+  ],
+  "having": [
+   14
+  ],
+  "power": [
+   15,
+   127
+  ],
+  "conversion": [
+   16,
+   128
+  ],
+  "efficiencies": [
+   17,
+   129
+  ],
+  "that": [
+   18
+  ],
+  "are": [
+   19,
+   29,
+   88
+  ],
+  "competitive": [
+   20
+  ],
+  "with": [
+   21,
+   39,
+   90,
+   173
+  ],
+  "commercialised": [
+   22
+  ],
+  "technologies.": [
+   23
+  ],
+  "However,": [
+   24
+  ],
+  "yet": [
+   30
+  ],
+  "to": [
+   31,
+   41,
+   132
+  ],
+  "make": [
+   32
+  ],
+  "an": [
+   33
+  ],
+  "impact": [
+   34
+  ],
+  "beyond": [
+   35
+  ],
+  "the": [
+   36,
+   56,
+   98,
+   148
+  ],
+  "research": [
+   37
+  ],
+  "community,": [
+   38
+  ],
+  "translation": [
+   40
+  ],
+  "large-area": [
+   42,
+   144
+  ],
+  "fabricated": [
+   44,
+   121
+  ],
+  "by": [
+   45
+  ],
+  "industry-relevant": [
+   46
+  ],
+  "manufacturing": [
+   47
+  ],
+  "methods": [
+   48
+  ],
+  "remaining": [
+   49
+  ],
+  "a": [
+   50,
+   114,
+   154,
+   163
+  ],
+  "critical": [
+   51
+  ],
+  "challenge.": [
+   52
+  ],
+  "Here": [
+   53
+  ],
+  "we": [
+   54
+  ],
+  "report": [
+   55
+  ],
+  "first": [
+   57
+  ],
+  "demonstration": [
+   58
+  ],
+  "cell": [
+   63
+  ],
+  "modules,": [
+   64
+  ],
+  "comprising": [
+   65
+  ],
+  "serially-interconnected": [
+   66,
+   141
+  ],
+  "cells,": [
+   67
+  ],
+  "produced": [
+   68,
+   105,
+   150
+  ],
+  "entirely": [
+   69
+  ],
+  "using": [
+   70,
+   106
+  ],
+  "industrial": [
+   71
+  ],
+  "roll-to-roll": [
+   72,
+   120
+  ],
+  "printing": [
+   73
+  ],
+  "tools": [
+   74
+  ],
+  "under": [
+   75
+  ],
+  "ambient": [
+   76
+  ],
+  "room": [
+   77
+  ],
+  "conditions.": [
+   78
+  ],
+  "As": [
+   79
+  ],
+  "part": [
+   80
+  ],
+  "this": [
+   82,
+   152
+  ],
+  "development,": [
+   83
+  ],
+  "costly": [
+   84
+  ],
+  "vacuum-deposited": [
+   85
+  ],
+  "metal": [
+   86
+  ],
+  "electrodes": [
+   87
+  ],
+  "replaced": [
+   89
+  ],
+  "printed": [
+   91
+  ],
+  "carbon": [
+   92
+  ],
+  "electrodes.": [
+   93
+  ],
+  "A": [
+   94
+  ],
+  "high-throughput": [
+   95
+  ],
+  "experiment": [
+   96
+  ],
+  "involving": [
+   97
+  ],
+  "analysis": [
+   99
+  ],
+  "batches": [
+   101
+  ],
+  "1600": [
+   103
+  ],
+  "20": [
+   107
+  ],
+  "parameter": [
+   108,
+   116
+  ],
+  "combinations": [
+   109
+  ],
+  "enabled": [
+   110
+  ],
+  "optimisation": [
+   112
+  ],
+  "over": [
+   113
+  ],
+  "large": [
+   115
+  ],
+  "space.": [
+   117
+  ],
+  "optimised": [
+   119
+  ],
+  "show": [
+   126
+  ],
+  "up": [
+   131
+  ],
+  "15.5%": [
+   133
+  ],
+  "for": [
+   134,
+   140,
+   162,
+   175
+  ],
+  "individual": [
+   135
+  ],
+  "small-area": [
+   136
+  ],
+  "and": [
+   138
+  ],
+  "11.0%": [
+   139
+  ],
+  "modules.": [
+   145
+  ],
+  "Based": [
+   146
+  ],
+  "on": [
+   147
+  ],
+  "work,": [
+   153
+  ],
+  "cost": [
+   155,
+   178
+  ],
+  "~0.7": [
+   157
+  ],
+  "USD": [
+   158
+  ],
+  "W-1": [
+   159
+  ],
+  "is": [
+   160
+  ],
+  "predicted": [
+   161
+  ],
+  "production": [
+   164
+  ],
+  "rate": [
+   165
+  ],
+  "1,000,000": [
+   167
+  ],
+  "m²": [
+   168
+  ],
+  "per": [
+   169
+  ],
+  "year": [
+   170
+  ],
+  "Australia,": [
+   172
+  ],
+  "potential": [
+   174
+  ],
+  "further": [
+   176
+  ],
+  "significant": [
+   177
+  ],
+  "reductions.": [
+   179
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392705654",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 94
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 92
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 37
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2024-03-13T00:00:00"
+}

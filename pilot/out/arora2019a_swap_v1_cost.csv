@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+SnO2_interlayer,72.15,75.4,85.09,98.66,0.601,no,
+main_CuSCN_C,72.12,75.37,85.06,98.63,0.601,no,
+thicker_carbon,72.12,75.37,85.06,98.63,0.601,no,
