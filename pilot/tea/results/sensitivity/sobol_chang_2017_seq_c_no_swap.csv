@@ -1,0 +1,17 @@
+rank,input,S1_N1024,S1_conf_N1024,ST_N1024,ST_conf_N1024,S1_N2048,S1_conf_N2048,ST_N2048,ST_conf_N2048,runs_N,runs_2N
+1,Coat HTM | P3HT | price,0.2786,0.0573,0.3427,0.0465,0.2888,0.0419,0.3579,0.0307,18432,36864
+2,Coat HTM | P3HT | usage,0.3178,0.0584,0.3256,0.0449,0.2902,0.0348,0.3373,0.03,18432,36864
+3,Evaporation of Silver contact | Evaporator | tool_cost_MUSD,0.1594,0.0362,0.1406,0.0211,0.1274,0.0225,0.1455,0.0151,18432,36864
+4,Evaporation of Silver contact | Evaporator | throughput_m2_per_h,0.102,0.0492,0.1255,0.038,0.0984,0.0322,0.1279,0.0287,18432,36864
+5,Scaffold Print | nc-TiO2 ink | usage,0.0227,0.013,0.0232,0.0038,0.0231,0.0098,0.024,0.0029,18432,36864
+6,Scaffold Print | nc-TiO2 ink | price,0.0147,0.0143,0.0208,0.0033,0.0154,0.0108,0.0217,0.0028,18432,36864
+7,Ribbon and encapsulate | Glass/Eva/Edge Seal | price,0.0185,0.0102,0.0127,0.0017,0.0118,0.0069,0.0135,0.0013,18432,36864
+8,FTO Glass Receipt | FTO Glass | price,0.0154,0.0088,0.0121,0.0016,0.017,0.0062,0.0126,0.0011,18432,36864
+9,all other inputs,0.0171,0.0089,0.0102,0.0014,0.0128,0.0062,0.0105,0.0009,18432,36864
+10,Evaporation of Silver contact | Evaporator | spares_pct_capex_per_yr,0.0041,0.008,0.0087,0.0014,0.0069,0.0057,0.009,0.0009,18432,36864
+11,Perovskite PbI2 coat | PbI2 | usage,0.0104,0.0081,0.008,0.0015,0.0079,0.0061,0.0084,0.0009,18432,36864
+12,"J-box, test and package | J-box | price",0.0083,0.0082,0.0075,0.0009,0.0083,0.0058,0.0078,0.0008,18432,36864
+13,Evaporation of Silver contact | Evaporator | power_kW,0.0044,0.0053,0.004,0.0006,0.0041,0.0043,0.0044,0.0005,18432,36864
+14,Perovskite PbI2 coat | PbI2 | price,0.0025,0.0055,0.0035,0.0007,0.0021,0.0036,0.0036,0.0007,18432,36864
+15,Evaporation of Silver contact | Evaporator | facility_pct_of_tool,0.0005,0.0046,0.0025,0.0004,0.001,0.0031,0.0026,0.0003,18432,36864
+16,TiO2 Spray Pyrolysis | Ethanol | usage,0.0001,0.0025,0.0007,0.0001,0.0002,0.0019,0.0008,0.0001,18432,36864

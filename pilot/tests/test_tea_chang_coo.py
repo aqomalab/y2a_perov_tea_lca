@@ -167,5 +167,24 @@ class MorrisTest(unittest.TestCase):
         self.assertAlmostEqual(d["mu_star_USD2025_per_m2"], hand, delta=0.10 * hand)
 
 
+
+class SobolTest(unittest.TestCase):
+    """The cost is close to additive, so the first-order indices of all groups add up to about 1 (within 0.15),
+    and every ST is at least about its S1 (within the confidence intervals)."""
+
+    def test_sobol_adds_up(self):
+        try:
+            import run_sobol as rs
+        except ImportError:
+            self.skipTest("SALib not installed")
+        import sensitivity as sa
+        if not (sa.RANGES.exists() and (rs.SENS / "morris_chen2019a_etl_pcbm.csv").exists()):
+            self.skipTest("ranges.csv or the Morris result not made yet")
+        res, _, _, _ = rs.sobol_case("chen2019a, ETL PCBM", 512)
+        self.assertAlmostEqual(sum(d["S1"] for d in res), 1.0, delta=0.15)
+        for d in res:
+            self.assertGreaterEqual(d["ST"] + d["ST_conf"] + d["S1_conf"], d["S1"], d["input"])
+
+
 if __name__ == "__main__":
     unittest.main()

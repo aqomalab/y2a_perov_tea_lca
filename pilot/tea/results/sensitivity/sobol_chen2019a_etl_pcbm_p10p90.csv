@@ -1,0 +1,17 @@
+rank,input,S1_N1024,S1_conf_N1024,ST_N1024,ST_conf_N1024,S1_N2048,S1_conf_N2048,ST_N2048,ST_conf_N2048,runs_N,runs_2N
+1,Coat HTM | PCBM | price,0.5607,0.0613,0.5648,0.0474,0.5642,0.0434,0.5664,0.0319,18432,36864
+2,Evaporation of Silver contact | Evaporator | tool_cost_MUSD,0.2163,0.0404,0.2269,0.0219,0.2167,0.0253,0.2303,0.0168,18432,36864
+3,Evaporation of Silver contact | Evaporator | throughput_m2_per_h,0.0956,0.0301,0.103,0.0115,0.097,0.0191,0.1024,0.0085,18432,36864
+4,Ribbon and encapsulate | Glass/Eva/Edge Seal | price,0.024,0.0148,0.0245,0.0024,0.0241,0.0094,0.0245,0.0017,18432,36864
+5,FTO Glass Receipt | FTO Glass | price,0.0157,0.0128,0.0225,0.0022,0.0181,0.0087,0.0226,0.0015,18432,36864
+6,"J-box, test and package | J-box | price",0.0139,0.0104,0.014,0.0012,0.0135,0.0082,0.014,0.001,18432,36864
+7,Evaporation of Silver contact | Evaporator | spares_pct_capex_per_yr,0.0115,0.0096,0.0132,0.0017,0.0116,0.0069,0.0132,0.0011,18432,36864
+8,Perovskite PbI2 coat | PbI2 | usage,0.0087,0.0093,0.0116,0.0013,0.011,0.0067,0.0126,0.0011,18432,36864
+9,all other inputs,0.0129,0.0079,0.0089,0.001,0.0102,0.0059,0.0094,0.0007,18432,36864
+10,Evaporation of Silver contact | Evaporator | power_kW,0.0048,0.0063,0.0065,0.0007,0.0035,0.0052,0.0065,0.0005,18432,36864
+11,Perovskite PbI2 coat | PbI2 | price,0.0043,0.0049,0.004,0.0006,0.0028,0.0034,0.0041,0.0005,18432,36864
+12,Evaporation of Silver contact | Evaporator | facility_pct_of_tool,0.0031,0.0054,0.0035,0.0004,0.0033,0.0031,0.0034,0.0003,18432,36864
+13,Coat HTM | PCBM | usage,0.0015,0.0032,0.002,0.0002,0.0016,0.0027,0.002,0.0002,18432,36864
+14,Evaporation of Silver contact | Silver | price,0.0016,0.0033,0.0014,0.0002,0.0014,0.0023,0.0014,0.0001,18432,36864
+15,Evaporation of Silver contact | Silver | usage,0.0012,0.0028,0.0011,0.0001,0.0011,0.0022,0.0011,0.0001,18432,36864
+16,Evaporation of Silver contact | Mask | price,0.0004,0.0024,0.0008,0.0001,0.0003,0.0016,0.0008,0.0001,18432,36864

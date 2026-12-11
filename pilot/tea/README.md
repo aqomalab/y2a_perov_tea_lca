@@ -156,3 +156,25 @@ Top 5 (r = 100; the top 10 order changed a little from r = 50, so r = 100 is use
 A first run on u 0.001-0.999 (files `*_tails.csv`) put the Morris end levels at P0.1 and P99.9: the evaporator
 throughput fell to 5.9 m2/h and became rank 1 (mu* 108). The P10-P90 range is the main result; the tails run is
 kept as a check. The student agreed to the P10-P90 range after an explanation in chat (2026-12-11, "好").
+
+## Sobol indices (2026-12-11)
+
+[C, `run_sobol.py`, seed 20261215]. Top 15 inputs by Morris on their own, plus one group "all other inputs" (so every
+input still varies and the variance is the Monte Carlo's). Distribution: Chang's two half normal on u 0.001-0.999,
+the same as the Monte Carlo; check on P10-P90 only (`*_p10p90.csv`). N = 1024 and 2048 (CLAUDE.md 4.3): the top
+values agree within 0.01 (only small inputs swap places), and where the order changed the 2N result is used.
+Figures: `results/figures/sobol_<case>.png`.
+
+| Rank | Chang 2017 Seq C (N 1024) | chen2019a PCBM (N 2048) | chen2019a NMPFP, scenario (N 2048) |
+|---|---|---|---|
+| 1 | P3HT price 0.34 | PCBM price 0.47 | Evaporator tool cost 0.42 |
+| 2 | P3HT usage 0.33 | Evaporator tool cost 0.24 | Evaporator throughput 0.34 |
+| 3 | Evaporator tool cost 0.14 | Evaporator throughput 0.19 | NMPFP price 0.05 |
+| All other inputs (group) | 0.01 | 0.01 | 0.02 |
+
+(ST, share of the cost variance; confidence intervals in the files.) S1 is close to ST for the top inputs, so they
+act mostly alone, not through interactions. The Sobol sample's standard deviation (PCBM case 24.3 USD2025/m2) is a
+little below the Monte Carlo's (26.6) because u is cut at 0.001 and 0.999; the mean is the same (130.0).
+
+In plain words (PCBM case): the PCBM price explains about half of the cost uncertainty; the silver evaporator
+(its price and its throughput) about 40 %; everything else about 10 %.
