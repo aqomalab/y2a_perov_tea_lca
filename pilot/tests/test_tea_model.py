@@ -51,6 +51,12 @@ class ToyModelTest(unittest.TestCase):
         self.assertEqual(len(log), 3)
         self.assertEqual(len(self.lines), 3)   # the reference lines are not changed
 
+    def test_remove_item(self):
+        out, log = model.apply_swaps(self.lines, [{"action": "remove_item", "step": "htm", "item": "P3HT"}])
+        self.assertAlmostEqual(model.nominal_cost(out, FLAT)[0], 15.0)
+        with self.assertRaises(ValueError):
+            model.apply_swaps(self.lines, [{"action": "remove_item", "step": "htm", "item": "no such item"}])
+
     def test_swap_that_matches_nothing_fails(self):
         with self.assertRaises(ValueError):
             model.apply_swaps(self.lines, [{"action": "remove_step", "step": "no such step"}])

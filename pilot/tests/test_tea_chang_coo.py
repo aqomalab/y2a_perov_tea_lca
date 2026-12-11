@@ -69,5 +69,20 @@ class ChangSeqCRebuildTest(unittest.TestCase):
             self.assertLess(abs(res[k] - target) / target, 0.05, k)
 
 
+
+class ChenSwapTest(unittest.TestCase):
+    def test_no_swap_is_chang_times_cpi_and_quotes_pass(self):
+        import csv
+        import run_swap as rs
+        import cpi
+        c = cpi.load()
+        res, _ = rs.cost_case([], c, n=200)
+        self.assertAlmostEqual(res["nominal"], 90.70 * c[2025] / c[2016], delta=0.05)
+        path = Path(__file__).resolve().parents[1] / "tea" / "swaps" / "chen2019a_v1.csv"
+        rows = list(csv.DictReader(open(path, encoding="utf-8")))
+        if all((Path(__file__).resolve().parents[1] / r["source_pdf"]).exists() for r in rows if r["source_pdf"]):
+            self.assertEqual(rs.quote_gate(rows), [])
+
+
 if __name__ == "__main__":
     unittest.main()

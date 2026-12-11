@@ -40,6 +40,7 @@ ASSUMPTIONS = [
 ]
 
 # Table 4 (PDF p10), Seq C column and Equipment column, read from the page image; "FTO Glass Receipt" uses no tool
+# student_checked 2026-12-11 (verdict in chat: "C1–C12 都对")
 SEQ_C_STEPS = [
     ("Glass Cleaning", "Glass Washer"),
     ("TiO2 Spray Pyrolysis", "Spray Pyrolysis"),

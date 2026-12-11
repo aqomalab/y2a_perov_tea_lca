@@ -1,13 +1,13 @@
 parameter,value,unit,source_loc,quote,quote_on_page,extractor,check_status
-factory_throughput,830000,m2/yr,"Table 5, PDF p11","Factory Throughput (m2/year) 830,000",pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-depreciation_equipment_facilities,7,yr,"Table 5, PDF p11",Depreciation time - Equip and Facilities 7 years,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-depreciation_building,15,yr,"Table 5, PDF p11",Depreciation time - Building 15 years,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-factory_yield,100,%,"Table 5, PDF p11",Factory yield 100%,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-operator_cost,6.4,USD/h,"Table 5, PDF p11",Operator Cost ($/h) 6.4,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-maintenance_technician_cost,9.3,USD/h,"Table 5, PDF p11",Maintenance Technician Cost ($/h) 9.3,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-indirect_labour_ratio,0.1,-,"Table 5, PDF p11",Indirect Labour cost ratio 0.1,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-floor_space_ratio,3,-,"Table 5, PDF p11",Floor space ratio (total/footprint) 3,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-building_cost,1000,USD/m2,"Table 5, PDF p11",Building cost per m2 1000,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-building_facility_maintenance_rate,4,% of capex per yr,"Table 5, PDF p11",Building and Facility maintenance rate 4% of capex per year,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-electricity_price,0.08,USD/kWh,"Table 5, PDF p11",Electricity Cost US$0.08 / kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
-electricity_for_services,1,kWh per tool kWh,"Table 5, PDF p11",Electricity for Services 1 kWh / tool kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",agent_only
+factory_throughput,830000,m2/yr,"Table 5, PDF p11","Factory Throughput (m2/year) 830,000",pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+depreciation_equipment_facilities,7,yr,"Table 5, PDF p11",Depreciation time - Equip and Facilities 7 years,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+depreciation_building,15,yr,"Table 5, PDF p11",Depreciation time - Building 15 years,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+factory_yield,100,%,"Table 5, PDF p11",Factory yield 100%,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+operator_cost,6.4,USD/h,"Table 5, PDF p11",Operator Cost ($/h) 6.4,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+maintenance_technician_cost,9.3,USD/h,"Table 5, PDF p11",Maintenance Technician Cost ($/h) 9.3,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+indirect_labour_ratio,0.1,-,"Table 5, PDF p11",Indirect Labour cost ratio 0.1,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+floor_space_ratio,3,-,"Table 5, PDF p11",Floor space ratio (total/footprint) 3,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+building_cost,1000,USD/m2,"Table 5, PDF p11",Building cost per m2 1000,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+building_facility_maintenance_rate,4,% of capex per yr,"Table 5, PDF p11",Building and Facility maintenance rate 4% of capex per year,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+electricity_price,0.08,USD/kWh,"Table 5, PDF p11",Electricity Cost US$0.08 / kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+electricity_for_services,1,kWh per tool kWh,"Table 5, PDF p11",Electricity for Services 1 kWh / tool kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked

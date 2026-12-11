@@ -80,9 +80,10 @@ def load_lines_csv(path):
 
 
 def apply_swaps(lines, swaps):
-    """Apply a swap table. Each swap: action = remove_step | replace_item | add_line, plus the columns it needs.
+    """Apply a swap table. Each swap: action = remove_step | remove_item | replace_item | add_line, plus its columns.
 
     remove_step:  step                       all lines of that step are dropped
+    remove_item:  step, item                 the one line with that step and item is dropped
     replace_item: step, item, + new line     the line with that step and item is replaced by the new line
     add_line:     + new line                 a new line is added
     The new line's columns are the LINE_COLUMNS with the prefix 'new_' (for example new_price_nominal).
@@ -100,6 +101,12 @@ def apply_swaps(lines, swaps):
                 raise ValueError(f"swap {k}: no line has step {s['step']!r}")
             log.append(f"removed {len(out) - len(keep)} line(s) of step {s['step']!r}")
             out = keep
+        elif action == "remove_item":
+            hits = [i for i, x in enumerate(out) if x["step"] == s["step"] and x["item"] == s["item"]]
+            if len(hits) != 1:
+                raise ValueError(f"swap {k}: {len(hits)} lines match step {s['step']!r} item {s['item']!r}")
+            log.append(f"removed {s['item']!r} from {s['step']!r}")
+            del out[hits[0]]
         elif action == "replace_item":
             hits = [i for i, x in enumerate(out) if x["step"] == s["step"] and x["item"] == s["item"]]
             if len(hits) != 1:
