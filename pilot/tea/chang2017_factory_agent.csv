@@ -11,3 +11,4 @@ building_cost,1000,USD/m2,"Table 5, PDF p11",Building cost per m2 1000,pass,"age
 building_facility_maintenance_rate,4,% of capex per yr,"Table 5, PDF p11",Building and Facility maintenance rate 4% of capex per year,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
 electricity_price,0.08,USD/kWh,"Table 5, PDF p11",Electricity Cost US$0.08 / kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
 electricity_for_services,1,kWh per tool kWh,"Table 5, PDF p11",Electricity for Services 1 kWh / tool kWh,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text; checked against the page image)",student_checked
+module_efficiency,12,%,"Table 5, PDF p11",Factory Throughput (MW/year at 12% efficiency) 100,pass,"agent (claude-opus-5-5, 2026-12-11, read from page text)",agent_only

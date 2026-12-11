@@ -97,3 +97,62 @@ Student check, 2026-12-11 (verdicts in chat): sources D1, D4, D5 correct; then t
 Limits still open:
 - NiOx: one materials-only source (nickel nitrate); chen2019a uses nickel acetylacetonate.
 - USD per W uses Chang's factory module efficiency 12 % (Table 5), not chen2019a's 0.16 cm2 cell efficiency (13.8 %).
+
+## Input ranges for the sensitivity analysis (2026-12-11)
+
+`make_ranges.py tea/swaps/chen2019a_v1.csv` writes `results/sensitivity/ranges.csv` (CLAUDE.md 4.3 rule 5): one
+row per input per case, with nominal, low, high, unit, source and label. Every value is read from the checked
+extraction files and the swap table (nothing typed by hand), so the ranges are the ones the Monte Carlo uses.
+
+| Case | Inputs | Varied | Materials | Equipment |
+|---|---|---|---|---|
+| Chang 2017 Seq C (no swap) | 171 | 154 | 47 | 107 |
+| chen2019a, ETL PCBM | 148 | 130 | 32 | 98 |
+| chen2019a, ETL NMPFP | 148 | 130 | 32 | 98 |
+
+[C, `make_ranges.py`]. Fixed (no range in the source): usage of FTO glass, glass/EVA and J-box; the Table 5 factory
+parameters; the CPI factors.
+
+Added to `chang2017_factory_agent.csv`: module efficiency 12 % (Table 5, PDF p11, "Factory Throughput (MW/year at
+12% efficiency) 100"), agent_only until the student checks it.
+
+Choices for the student (and Havid) before the analysis:
+- Output USD2025 per m2; efficiency is not an input (Chang gives one value and no range, and says on PDF p4 it
+  works in $/m2 because efficiency is uncertain). USD per W is shown as a curve against efficiency [A].
+- Distribution: decided by the student (chat, 2026-12-11, "与蒙特卡洛一致"): the same as the Monte Carlo. The
+  sampler works on u in [0, 1]; `sensitivity.py` turns u into a value with the inverse of Chang's two half normal.
+  [A] u is kept in [0.001, 0.999], because u = 0 or 1 gives an infinite value.
+- One input per step for tool inputs, as in the Monte Carlo; column `group` (tool type) allows a grouped analysis.
+- About 130 to 154 varied inputs: Morris screening first, then Sobol on the inputs that matter.
+
+Check of `sensitivity.py` against the Monte Carlo (USD2025/m2) [C, 20,000 random u, seed 20261213; `run_swap.cost_case`
+with 20,000 draws]:
+
+| Case | Nominal (u = 0.5) | Monte Carlo nominal | P10 / median / P90, sensitivity model | P10 / median / P90, Monte Carlo |
+|---|---|---|---|---|
+| Chang 2017 Seq C | 121.67 | 121.67 | 116.7 / 144.5 / 190.0 | 116.2 / 144.1 / 189.9 |
+| chen2019a PCBM | 107.99 | 107.99 | 102.7 / 126.9 / 161.9 | 102.3 / 126.5 / 161.7 |
+| chen2019a NMPFP | 92.30 | 92.30 | 91.5 / 108.0 / 132.4 | 91.1 / 107.5 / 131.8 |
+
+
+## SALib check and Morris screening (2026-12-11)
+
+SALib 1.6.0 (installed by the student). Ishigami check [C, `ishigami_check.py`, N = 1024, seed 2026]: all six
+indices within their confidence interval of the exact values (`results/sensitivity/ishigami_check.csv`).
+
+Morris [C, `run_morris.py`, num_levels 4, r = 50 and 100, seed 20261214]. Range: each input from its P10 to its P90
+(u 0.1-0.9) [A]: the sources give only P10 and P90. mu_star is then about the change of the cost when the input
+goes from P10 to P90, in USD2025/m2 (hand check: PCBM price (360 - 58) x 0.104 x 1.341 = 42.1; Morris 40.3).
+Top 5 (r = 100; the top 10 order changed a little from r = 50, so r = 100 is used):
+
+| Rank | Chang 2017 Seq C | chen2019a PCBM | chen2019a NMPFP (scenario) |
+|---|---|---|---|
+| 1 | P3HT price 40.5 | PCBM price 40.3 | Evaporator tool cost 25.8 |
+| 2 | P3HT usage 39.3 | Evaporator tool cost 25.8 | Evaporator throughput 17.5 |
+| 3 | Evaporator tool cost 27.0 | Evaporator throughput 17.5 | NMPFP price 10.1 |
+| 4 | Evaporator throughput 18.8 | Glass/EVA/edge seal price 8.1 | Glass/EVA/edge seal price 8.1 |
+| 5 | nc-TiO2 ink usage 9.6 | FTO glass price 7.4 | FTO glass price 7.4 |
+
+A first run on u 0.001-0.999 (files `*_tails.csv`) put the Morris end levels at P0.1 and P99.9: the evaporator
+throughput fell to 5.9 m2/h and became rank 1 (mu* 108). The P10-P90 range is the main result; the tails run is
+kept as a check. The student agreed to the P10-P90 range after an explanation in chat (2026-12-11, "好").

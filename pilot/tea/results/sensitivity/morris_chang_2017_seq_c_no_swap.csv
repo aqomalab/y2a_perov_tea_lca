@@ -1,0 +1,155 @@
+rank,name,kind,group,unit,nominal,low,high,label,mu_star_USD2025_per_m2,mu_star_conf_USD2025_per_m2,mu_USD2025_per_m2,sigma_USD2025_per_m2,rank_with_r_check
+1,Coat HTM | P3HT | price,material_price,P3HT,USD/g (USD2016),78.0,40.0,160.0,[V],40.5102,4.2751,40.5102,21.3449,1
+2,Coat HTM | P3HT | usage,material_usage,P3HT,g per m2,0.23,0.11,0.44,[V],39.2617,3.452,39.2617,18.6084,2
+3,Evaporation of Silver contact | Evaporator | tool_cost_MUSD,equipment,Evaporator,MUSD per tool,15.0,7.0,30.0,[V],26.9722,2.1655,26.9722,10.1188,3
+4,Evaporation of Silver contact | Evaporator | throughput_m2_per_h,equipment,Evaporator,m2/h per tool,30.0,20.0,40.0,[V],18.821,1.6047,-18.821,8.7742,4
+5,Scaffold Print | nc-TiO2 ink | usage,material_usage,nc-TiO2 ink,g per m2,4.9,2.5,10.0,[V],9.5988,0.8154,9.5988,4.6967,5
+6,Scaffold Print | nc-TiO2 ink | price,material_price,nc-TiO2 ink,USD/g (USD2016),0.9,0.5,1.8,[V],9.2053,0.9745,9.2053,5.2209,6
+7,Ribbon and encapsulate | Glass/Eva/Edge Seal | price,material_price,Glass/Eva/Edge Seal,USD/m2 (USD2016),10.4,9.9,16.0,[V],7.5423,0.7146,7.5423,3.779,7
+8,FTO Glass Receipt | FTO Glass | price,material_price,FTO Glass,USD/m2 (USD2016),11.7,11.1,17.0,[V],6.9582,0.6498,6.9582,3.4439,8
+9,Evaporation of Silver contact | Evaporator | spares_pct_capex_per_yr,equipment,Evaporator,% of capex per yr,4.0,2.0,8.0,[V],6.1305,0.6596,6.1305,3.6337,9
+10,"J-box, test and package | J-box | price",material_price,J-box,USD/Each (USD2016),6.1,5.8,9.1,[V],5.8277,0.5636,5.8277,2.8054,10
+11,Perovskite PbI2 coat | PbI2 | usage,material_usage,PbI2,g per m2,1.4,0.6,6.0,[V],5.1932,0.5862,5.1932,3.3373,11
+12,Evaporation of Silver contact | Evaporator | power_kW,equipment,Evaporator,kW per tool,840.0,400.0,1000.0,[V],4.4959,0.3147,4.4959,1.7917,12
+13,Evaporation of Silver contact | Evaporator | facility_pct_of_tool,equipment,Evaporator,% of tool cost,10.0,5.0,20.0,[V],3.2496,0.3534,3.2496,1.8267,13
+14,Perovskite PbI2 coat | PbI2 | price,material_price,PbI2,USD/g (USD2016),0.7,0.4,1.4,[V],3.1419,0.573,3.1419,2.7465,14
+15,TiO2 Spray Pyrolysis | Ethanol | usage,material_usage,Ethanol,mL per m2,53.0,27.0,106.0,[V],2.0592,0.1088,2.0592,0.5233,15
+16,Evaporation of Silver contact | Silver | price,material_price,Silver,USD/g (USD2016),0.8,0.7,1.3,[V],2.017,0.1891,2.017,0.8726,16
+17,Evaporation of Silver contact | Silver | usage,material_usage,Silver,g per m2,2.5,1.7,3.3,[V],1.9114,0.1019,1.9114,0.4995,17
+18,Evaporation of Silver contact | Mask | price,material_price,Mask,USD/Each (USD2016),3.0,1.0,10.0,[V],1.5535,0.2665,1.5535,1.3893,18
+19,Glass Cleaning | Acetone | usage,material_usage,Acetone,mL per m2,33.0,15.0,66.0,[V],1.5256,0.1353,1.5256,0.7708,19
+20,Glass Cleaning | Acetone | price,material_price,Acetone,USD/mL (USD2016),0.023,0.01,0.04,[V],1.461,0.1289,1.461,0.732,20
+21,Evaporation of Silver contact | Mask | usage,material_usage,Mask,Each per m2,0.07,0.04,0.28,[V],1.4568,0.2503,1.4568,1.3842,21
+22,"Scaffold Print | Screen print, Sinter | throughput_m2_per_h",equipment,"Screen print, Sinter",m2/h per tool,30.0,20.0,40.0,[V],1.4206,0.0998,-1.4206,0.4911,22
+23,Glass Cleaning | Ethanol | usage,material_usage,Ethanol,mL per m2,33.0,15.0,66.0,[V],1.2764,0.0663,1.2764,0.3028,23
+24,Glass Cleaning | Glass Washer | throughput_m2_per_h,equipment,Glass Washer,m2/h per tool,10.0,8.0,15.0,[V],1.2541,0.0598,-1.2541,0.3048,24
+25,"Scaffold Print | Screen print, Sinter | tool_cost_MUSD",equipment,"Screen print, Sinter",MUSD per tool,1.2,1.0,2.0,[V],1.1846,0.1067,1.1846,0.5507,25
+26,Laser pattern PbI2 | Laser System | tool_cost_MUSD,equipment,Laser System,MUSD per tool,2.0,1.5,4.0,[V],1.0952,0.107,1.0952,0.5268,26
+27,Laser pattern HTM | Laser System | tool_cost_MUSD,equipment,Laser System,MUSD per tool,2.0,1.5,4.0,[V],1.0933,0.0951,1.0933,0.5434,27
+28,Pattern FTO and TiO2 | Laser System | tool_cost_MUSD,equipment,Laser System,MUSD per tool,2.0,1.5,4.0,[V],1.0764,0.0926,1.0764,0.497,28
+29,Coat HTM | Chlorobenzene | usage,material_usage,Chlorobenzene,mL per m2,15.4,7.3,29.3,[V],1.0286,0.0881,1.0286,0.4666,29
+30,TiO2 Spray Pyrolysis | Spray Pyrolysis | tool_cost_MUSD,equipment,Spray Pyrolysis,MUSD per tool,0.3,0.2,0.5,[V],0.9801,0.0557,0.9801,0.3049,30
+31,"Ribbon and encapsulate | Tab, Laminator, Cure | throughput_m2_per_h",equipment,"Tab, Laminator, Cure",m2/h per tool,20.0,18.0,22.0,[V],0.9183,0.0201,-0.9183,0.1062,31
+32,Coat HTM | Chlorobenzene | price,material_price,Chlorobenzene,USD/mL (USD2016),0.03,0.02,0.06,[V],0.8879,0.096,0.8879,0.5044,32
+33,TiO2 Spray Pyrolysis | Ethanol | price,material_price,Ethanol,USD/mL (USD2016),0.02,0.015,0.025,[V],0.8372,0.0705,0.8372,0.3588,33
+34,TiO2 Spray Pyrolysis | TAA | price,material_price,TAA,USD/g (USD2016),0.1,0.05,0.2,[V],0.809,0.0926,0.809,0.4425,34
+35,TiO2 Spray Pyrolysis | TAA | usage,material_usage,TAA,g per m2,3.4,1.7,6.9,[V],0.8048,0.0735,0.8048,0.3956,35
+36,Scaffold Print | Terpineol | usage,material_usage,Terpineol,mL per m2,5.0,1.0,10.0,[V],0.794,0.0677,0.794,0.3712,36
+37,TiO2 Spray Pyrolysis | Spray Pyrolysis | downtime_pct,equipment,Spray Pyrolysis,%,12.0,10.0,30.0,[V],0.7503,0.0934,0.7503,0.4631,37
+38,Laser pattern HTM | Laser System | throughput_m2_per_h,equipment,Laser System,m2/h per tool,84.0,56.0,98.0,[V],0.723,0.0871,-0.723,0.4307,38
+39,Glass Cleaning | Glass Washer | tool_cost_MUSD,equipment,Glass Washer,MUSD per tool,0.2,0.15,0.3,[V],0.6929,0.0522,0.6929,0.2393,39
+40,Pattern FTO and TiO2 | Laser System | throughput_m2_per_h,equipment,Laser System,m2/h per tool,84.0,56.0,98.0,[V],0.6811,0.0741,-0.6811,0.3664,40
+41,Laser pattern PbI2 | Laser System | throughput_m2_per_h,equipment,Laser System,m2/h per tool,84.0,56.0,98.0,[V],0.6804,0.0811,-0.6804,0.3827,41
+42,Evaporation of Silver contact | Evaporator | downtime_pct,equipment,Evaporator,%,3.0,2.0,5.0,[V],0.6692,0.074,0.6692,0.4135,42
+43,Ribbon and encapsulate | Solder | usage,material_usage,Solder,g per m2,2.0,1.5,3.0,[V],0.6437,0.03,0.6437,0.1604,43
+44,Scaffold Print | Terpineol | price,material_price,Terpineol,USD/mL (USD2016),0.06,0.03,0.12,[V],0.6344,0.0776,0.6344,0.3883,44
+45,Coat HTM | tert-butylpyridine | price,material_price,tert-butylpyridine,USD/g (USD2016),1.7,0.8,3.4,[V],0.6281,0.0531,0.6281,0.3164,45
+46,Coat HTM | tert-butylpyridine | usage,material_usage,tert-butylpyridine,g per m2,0.16,0.08,0.3,[V],0.6211,0.0636,0.6211,0.3144,46
+47,Glass Cleaning | Glass Washer | downtime_pct,equipment,Glass Washer,%,2.0,1.0,15.0,[V],0.6036,0.084,0.6036,0.4075,47
+48,Ribbon and encapsulate | Tabbing Ribbon | price,material_price,Tabbing Ribbon,USD/m (USD2016),0.1,0.06,0.15,[V],0.5934,0.014,0.5934,0.0691,48
+49,"Ribbon and encapsulate | Tab, Laminator, Cure | tool_cost_MUSD",equipment,"Tab, Laminator, Cure",MUSD per tool,2.3,2.1,2.5,[V],0.5854,0.0134,0.5854,0.0695,49
+50,TiO2 Spray Pyrolysis | Spray Pyrolysis | throughput_m2_per_h,equipment,Spray Pyrolysis,m2/h per tool,17.0,14.0,20.0,[V],0.583,0.0445,-0.583,0.212,50
+51,"Ribbon and encapsulate | Tab, Laminator, Cure | spares_pct_capex_per_yr",equipment,"Tab, Laminator, Cure",% of capex per yr,2.0,2.0,5.0,[V],0.5606,0.0675,0.5606,0.3467,51
+52,"Ribbon and encapsulate | Tab, Laminator, Cure | facility_pct_of_tool",equipment,"Tab, Laminator, Cure",% of tool cost,10.0,5.0,20.0,[V],0.5339,0.0251,0.5339,0.1194,52
+53,"Scaffold Print | Screen print, Sinter | spares_pct_capex_per_yr",equipment,"Screen print, Sinter",% of capex per yr,4.0,2.0,8.0,[V],0.5097,0.0386,0.5097,0.198,53
+54,Glass Cleaning | Ethanol | price,material_price,Ethanol,USD/mL (USD2016),0.02,0.015,0.025,[V],0.498,0.0501,0.498,0.2446,54
+55,"Scaffold Print | Screen print, Sinter | downtime_pct",equipment,"Screen print, Sinter",%,8.0,5.0,20.0,[V],0.4888,0.0402,0.4888,0.2334,55
+56,"J-box, test and package | J-Box, Test, Pack | tool_cost_MUSD",equipment,"J-Box, Test, Pack",MUSD per tool,0.7,0.5,0.9,[V],0.4886,0.0089,0.4886,0.0495,56
+57,Glass Cleaning | Glass Washer | power_kW,equipment,Glass Washer,kW per tool,32.0,5.0,32.0,[V],0.4803,0.0676,0.4803,0.3232,57
+58,"Ribbon and encapsulate | Tab, Laminator, Cure | staff_operation",equipment,"Tab, Laminator, Cure",persons per tool,1.0,0.5,1.5,[V],0.4494,0.0069,0.4494,0.0358,58
+59,"Ribbon and encapsulate | Tab, Laminator, Cure | power_kW",equipment,"Tab, Laminator, Cure",kW per tool,50.0,40.0,80.0,[V],0.4297,0.0256,0.4297,0.1315,59
+60,"J-box, test and package | Packaging | usage",material_usage,Packaging,Box per m2,0.04,0.03,0.06,[V],0.4289,0.0241,0.4289,0.1255,60
+61,Ribbon and encapsulate | Solder | price,material_price,Solder,USD/g (USD2016),0.3,0.25,0.4,[V],0.3973,0.0237,0.3973,0.1308,61
+62,"J-box, test and package | Packaging | price",material_price,Packaging,USD/Box (USD2016),11.0,8.0,15.0,[V],0.3856,0.0199,0.3856,0.1013,62
+63,TiO2 Spray Pyrolysis | Spray Pyrolysis | facility_pct_of_tool,equipment,Spray Pyrolysis,% of tool cost,50.0,30.0,80.0,[V],0.3689,0.0408,0.3689,0.1884,63
+64,Glass Cleaning | Glass Washer | facility_pct_of_tool,equipment,Glass Washer,% of tool cost,50.0,30.0,80.0,[V],0.368,0.0272,0.368,0.1385,64
+65,Dip coat MAI | IPA | usage,material_usage,IPA,mL per m2,14.0,7.0,50.0,[V],0.363,0.0498,0.363,0.2477,65
+66,Laser pattern PbI2 | Laser System | spares_pct_capex_per_yr,equipment,Laser System,% of capex per yr,4.0,2.0,8.0,[V],0.3603,0.0323,0.3603,0.1884,66
+67,Glass Cleaning | DI Water | price,material_price,DI Water,USD/L (USD2016),0.012,0.005,0.03,[V],0.3565,0.038,0.3565,0.197,67
+68,"J-box, test and package | J-Box, Test, Pack | staff_operation",equipment,"J-Box, Test, Pack",persons per tool,0.5,0.25,1.0,[V],0.3478,0.0141,0.3478,0.068,68
+69,Laser pattern HTM | Laser System | spares_pct_capex_per_yr,equipment,Laser System,% of capex per yr,4.0,2.0,8.0,[V],0.3459,0.0379,0.3459,0.1805,69
+70,Pattern FTO and TiO2 | Laser System | spares_pct_capex_per_yr,equipment,Laser System,% of capex per yr,4.0,2.0,8.0,[V],0.3326,0.0383,0.3326,0.1765,70
+71,TiO2 Spray Pyrolysis | Spray Pyrolysis | staff_maintenance,equipment,Spray Pyrolysis,persons per tool,2.0,1.0,3.0,[V],0.3207,0.0356,0.3207,0.1852,71
+72,Dip coat MAI | MAI | usage,material_usage,MAI,g per m2,0.14,0.07,0.5,[V],0.3164,0.035,0.3164,0.1985,72
+73,TiO2 Spray Pyrolysis | Spray Pyrolysis | spares_pct_capex_per_yr,equipment,Spray Pyrolysis,% of capex per yr,4.0,2.0,8.0,[V],0.3016,0.0298,0.3016,0.1442,73
+74,"J-box, test and package | J-Box, Test, Pack | throughput_m2_per_h",equipment,"J-Box, Test, Pack",m2/h per tool,20.0,18.0,22.0,[V],0.2967,0.0092,-0.2967,0.0461,74
+75,Perovskite PbI2 coat | Blade Coater and Drier | throughput_m2_per_h,equipment,Blade Coater and Drier,m2/h per tool,21.0,18.0,24.0,[V],0.2941,0.0147,-0.2941,0.0698,75
+76,Coat HTM | Blade Coater and Drier | throughput_m2_per_h,equipment,Blade Coater and Drier,m2/h per tool,21.0,18.0,24.0,[V],0.2885,0.0124,-0.2885,0.0633,76
+77,Glass Cleaning | Glass Washer | spares_pct_capex_per_yr,equipment,Glass Washer,% of capex per yr,4.0,2.0,8.0,[V],0.2868,0.022,0.2868,0.1161,77
+78,Scaffold Print | Ethylcellulose | usage,material_usage,Ethylcellulose,g per m2,0.6,0.1,1.0,[V],0.2767,0.0254,0.2767,0.1338,78
+79,Coat HTM | Blade Coater and Drier | downtime_pct,equipment,Blade Coater and Drier,%,3.0,2.0,15.0,[V],0.276,0.0317,0.276,0.1753,79
+80,Glass Cleaning | DI Water | usage,material_usage,DI Water,L per m2,10.0,5.0,20.0,[V],0.2733,0.0353,0.2733,0.183,80
+81,Coat HTM | Li-TFSI | usage,material_usage,Li-TFSI,g per m2,0.11,0.05,0.21,[V],0.2732,0.0304,0.2732,0.14,81
+82,"Scaffold Print | Screen print, Sinter | facility_pct_of_tool",equipment,"Screen print, Sinter",% of tool cost,10.0,5.0,20.0,[V],0.2712,0.0223,0.2712,0.1142,82
+83,Glass Cleaning | Glass Washer | staff_operation,equipment,Glass Washer,persons per tool,0.25,0.2,0.5,[V],0.2683,0.0213,0.2683,0.1154,83
+84,Perovskite PbI2 coat | Blade Coater and Drier | downtime_pct,equipment,Blade Coater and Drier,%,3.0,2.0,15.0,[V],0.2665,0.0339,0.2665,0.1828,84
+85,Coat HTM | Li-TFSI | price,material_price,Li-TFSI,USD/g (USD2016),1.2,0.6,2.4,[V],0.2653,0.025,0.2653,0.1426,85
+86,Dip coat MAI | IPA | price,material_price,IPA,USD/mL (USD2016),0.006,0.003,0.012,[V],0.2597,0.038,0.2597,0.199,86
+87,"J-box, test and package | J-Box, Test, Pack | power_kW",equipment,"J-Box, Test, Pack",kW per tool,32.0,15.0,40.0,[V],0.2518,0.0129,0.2518,0.0606,87
+88,Coat HTM | Blade Coater and Drier | power_kW,equipment,Blade Coater and Drier,kW per tool,20.0,5.0,30.0,[V],0.248,0.0065,0.248,0.0358,88
+89,Perovskite PbI2 coat | Blade Coater and Drier | power_kW,equipment,Blade Coater and Drier,kW per tool,20.0,5.0,30.0,[V],0.2434,0.0075,0.2434,0.0374,89
+90,Perovskite PbI2 coat | Blade Coater and Drier | tool_cost_MUSD,equipment,Blade Coater and Drier,MUSD per tool,0.25,0.2,0.3,[V],0.2395,0.0092,0.2395,0.0487,90
+91,Coat HTM | Blade Coater and Drier | tool_cost_MUSD,equipment,Blade Coater and Drier,MUSD per tool,0.25,0.2,0.3,[V],0.2362,0.0099,0.2362,0.0455,91
+92,Scaffold Print | Ethylcellulose | price,material_price,Ethylcellulose,USD/g (USD2016),0.2,0.1,0.4,[V],0.2348,0.025,0.2348,0.1291,92
+93,Dip coat MAI | Dip coater | throughput_m2_per_h,equipment,Dip coater,m2/h per tool,84.0,56.0,98.0,[V],0.2335,0.0226,-0.2335,0.1048,93
+94,Perovskite PbI2 coat | DMF | usage,material_usage,DMF,g per m2,2.8,1.8,18.0,[V],0.2271,0.0379,0.2271,0.1952,94
+95,Perovskite PbI2 coat | Blade Coater and Drier | facility_pct_of_tool,equipment,Blade Coater and Drier,% of tool cost,50.0,30.0,80.0,[V],0.2181,0.0107,0.2181,0.0576,95
+96,Coat HTM | Blade Coater and Drier | facility_pct_of_tool,equipment,Blade Coater and Drier,% of tool cost,50.0,30.0,80.0,[V],0.2157,0.0104,0.2157,0.0537,96
+97,"Ribbon and encapsulate | Tab, Laminator, Cure | downtime_pct",equipment,"Tab, Laminator, Cure",%,2.0,1.0,5.0,[V],0.2044,0.0118,0.2044,0.0656,97
+98,Ribbon and encapsulate | Tabbing Ribbon | usage,material_usage,Tabbing Ribbon,m per m2,5.0,4.5,6.0,[V],0.1995,0.014,0.1995,0.0651,98
+99,Dip coat MAI | MAI | price,material_price,MAI,USD/g (USD2016),0.469,0.24,0.92,[V],0.1972,0.0332,0.1972,0.1552,99
+100,Laser pattern HTM | Laser System | facility_pct_of_tool,equipment,Laser System,% of tool cost,10.0,5.0,20.0,[V],0.1852,0.0159,0.1852,0.0898,100
+101,TiO2 Spray Pyrolysis | Spray Pyrolysis | power_kW,equipment,Spray Pyrolysis,kW per tool,10.0,5.0,20.0,[V],0.1842,0.0097,0.1842,0.0475,101
+102,Coat HTM | Blade Coater and Drier | spares_pct_capex_per_yr,equipment,Blade Coater and Drier,% of capex per yr,4.0,2.0,8.0,[V],0.1798,0.0102,0.1798,0.0492,102
+103,Pattern FTO and TiO2 | Laser System | facility_pct_of_tool,equipment,Laser System,% of tool cost,10.0,5.0,20.0,[V],0.1771,0.0151,0.1771,0.0926,103
+104,Perovskite PbI2 coat | Blade Coater and Drier | spares_pct_capex_per_yr,equipment,Blade Coater and Drier,% of capex per yr,4.0,2.0,8.0,[V],0.176,0.0097,0.176,0.0534,104
+105,Glass Cleaning | Glass Washer | staff_maintenance,equipment,Glass Washer,persons per tool,2.0,1.0,3.0,[V],0.1759,0.0352,0.1759,0.1778,105
+106,Laser pattern PbI2 | Laser System | facility_pct_of_tool,equipment,Laser System,% of tool cost,10.0,5.0,20.0,[V],0.1738,0.0195,0.1738,0.0892,106
+107,TiO2 Spray Pyrolysis | Spray Pyrolysis | staff_operation,equipment,Spray Pyrolysis,persons per tool,0.25,0.2,0.5,[V],0.1645,0.0135,0.1645,0.0681,107
+108,TiO2 Spray Pyrolysis | Acetylacetone | price,material_price,Acetylacetone,USD/g (USD2016),0.03,0.015,0.06,[V],0.1603,0.0152,0.1603,0.0748,108
+109,TiO2 Spray Pyrolysis | Acetylacetone | usage,material_usage,Acetylacetone,g per m2,2.4,1.2,4.7,[V],0.1576,0.016,0.1576,0.0817,109
+110,Laser pattern HTM | Laser System | downtime_pct,equipment,Laser System,%,2.0,1.0,10.0,[V],0.1465,0.0195,0.1465,0.0925,110
+111,Dip coat MAI | Dip coater | downtime_pct,equipment,Dip coater,%,2.0,1.0,20.0,[V],0.1431,0.019,0.1431,0.0948,111
+112,Pattern FTO and TiO2 | Laser System | downtime_pct,equipment,Laser System,%,2.0,1.0,10.0,[V],0.1406,0.0149,0.1406,0.0881,112
+113,"J-box, test and package | J-Box, Test, Pack | facility_pct_of_tool",equipment,"J-Box, Test, Pack",% of tool cost,10.0,5.0,20.0,[V],0.139,0.0072,0.139,0.037,113
+114,Perovskite PbI2 coat | DMF | price,material_price,DMF,USD/g (USD2016),0.008,0.004,0.02,[V],0.1366,0.0288,0.1366,0.148,114
+115,Laser pattern PbI2 | Laser System | downtime_pct,equipment,Laser System,%,2.0,1.0,10.0,[V],0.1316,0.0148,0.1316,0.0814,115
+116,Perovskite PbI2 coat | Blade Coater and Drier | staff_operation,equipment,Blade Coater and Drier,persons per tool,0.25,0.2,0.5,[V],0.131,0.0089,0.131,0.0528,116
+117,Coat HTM | Blade Coater and Drier | staff_operation,equipment,Blade Coater and Drier,persons per tool,0.25,0.2,0.5,[V],0.1274,0.011,0.1274,0.0539,117
+118,Dip coat MAI | Dip coater | staff_operation,equipment,Dip coater,persons per tool,1.0,0.5,1.5,[V],0.1158,0.0047,0.1158,0.0253,118
+119,"Scaffold Print | Screen print, Sinter | staff_maintenance",equipment,"Screen print, Sinter",persons per tool,2.0,1.0,3.0,[V],0.1033,0.0133,0.1033,0.0626,119
+120,"Scaffold Print | Screen print, Sinter | staff_operation",equipment,"Screen print, Sinter",persons per tool,0.25,0.2,0.5,[V],0.0947,0.0099,0.0947,0.0466,120
+121,Evaporation of Silver contact | Evaporator | staff_operation,equipment,Evaporator,persons per tool,0.25,0.2,0.5,[V],0.0917,0.0112,0.0917,0.0462,121
+122,Dip coat MAI | Dip coater | facility_pct_of_tool,equipment,Dip coater,% of tool cost,50.0,30.0,80.0,[V],0.0849,0.0054,0.0849,0.0281,122
+123,Perovskite PbI2 coat | Blade Coater and Drier | staff_maintenance,equipment,Blade Coater and Drier,persons per tool,2.0,1.0,3.0,[V],0.0846,0.0151,0.0846,0.0713,123
+124,Coat HTM | Blade Coater and Drier | staff_maintenance,equipment,Blade Coater and Drier,persons per tool,2.0,1.0,3.0,[V],0.0771,0.0156,0.0771,0.072,124
+125,Evaporation of Silver contact | Evaporator | floor_m2,equipment,Evaporator,m2 per tool,60.0,50.0,90.0,[V],0.0765,0.0063,0.0765,0.0307,125
+126,"Scaffold Print | Screen print, Sinter | power_kW",equipment,"Screen print, Sinter",kW per tool,20.0,10.0,20.0,[V],0.0751,0.0088,0.0751,0.0472,126
+127,"J-box, test and package | J-Box, Test, Pack | downtime_pct",equipment,"J-Box, Test, Pack",%,2.0,1.0,4.0,[V],0.0727,0.0041,0.0727,0.0193,127
+128,Dip coat MAI | Dip coater | spares_pct_capex_per_yr,equipment,Dip coater,% of capex per yr,4.0,2.0,8.0,[V],0.069,0.0049,0.069,0.024,128
+129,Dip coat MAI | Dip coater | tool_cost_MUSD,equipment,Dip coater,MUSD per tool,0.35,0.3,0.4,[V],0.0661,0.0038,0.0661,0.0193,129
+130,Laser pattern HTM | Laser System | power_kW,equipment,Laser System,kW per tool,22.0,10.0,30.0,[V],0.055,0.0027,0.055,0.0142,130
+131,Pattern FTO and TiO2 | Laser System | power_kW,equipment,Laser System,kW per tool,22.0,10.0,30.0,[V],0.0537,0.0022,0.0537,0.0134,131
+132,Laser pattern PbI2 | Laser System | power_kW,equipment,Laser System,kW per tool,22.0,10.0,30.0,[V],0.0528,0.0027,0.0528,0.0131,132
+133,Glass Cleaning | Glass Washer | floor_m2,equipment,Glass Washer,m2 per tool,16.0,10.0,20.0,[V],0.0479,0.0024,0.0479,0.012,133
+134,Laser pattern HTM | Laser System | staff_operation,equipment,Laser System,persons per tool,0.25,0.2,0.5,[V],0.0374,0.0039,0.0374,0.0174,134
+135,"Scaffold Print | Screen print, Sinter | floor_m2",equipment,"Screen print, Sinter",m2 per tool,30.0,20.0,40.0,[V],0.0373,0.002,0.0373,0.0105,135
+136,Pattern FTO and TiO2 | Laser System | staff_operation,equipment,Laser System,persons per tool,0.25,0.2,0.5,[V],0.0354,0.003,0.0354,0.0157,136
+137,Laser pattern PbI2 | Laser System | staff_operation,equipment,Laser System,persons per tool,0.25,0.2,0.5,[V],0.0351,0.0035,0.0351,0.017,137
+138,Dip coat MAI | Dip coater | staff_maintenance,equipment,Dip coater,persons per tool,2.0,1.0,3.0,[V],0.0339,0.007,0.0339,0.0366,138
+139,Evaporation of Silver contact | Evaporator | staff_maintenance,equipment,Evaporator,persons per tool,2.0,1.0,3.0,[V],0.0338,0.0031,0.0338,0.0151,139
+140,TiO2 Spray Pyrolysis | Spray Pyrolysis | floor_m2,equipment,Spray Pyrolysis,m2 per tool,10.0,8.0,15.0,[V],0.0245,0.0015,0.0245,0.0075,140
+141,"Ribbon and encapsulate | Tab, Laminator, Cure | staff_maintenance",equipment,"Tab, Laminator, Cure",persons per tool,2.0,2.0,3.0,[V],0.0206,0.0032,0.0206,0.0168,141
+142,"J-box, test and package | J-Box, Test, Pack | floor_m2",equipment,"J-Box, Test, Pack",m2 per tool,15.0,12.0,20.0,[V],0.0192,0.0006,0.0192,0.0031,142
+143,"Ribbon and encapsulate | Tab, Laminator, Cure | floor_m2",equipment,"Tab, Laminator, Cure",m2 per tool,24.0,20.0,28.0,[V],0.0191,0.0003,0.0191,0.0014,143
+144,Perovskite PbI2 coat | Blade Coater and Drier | floor_m2,equipment,Blade Coater and Drier,m2 per tool,10.0,8.0,15.0,[V],0.0171,0.0009,0.0171,0.0047,144
+145,Coat HTM | Blade Coater and Drier | floor_m2,equipment,Blade Coater and Drier,m2 per tool,10.0,8.0,15.0,[V],0.0157,0.0009,0.0157,0.0044,145
+146,Laser pattern HTM | Laser System | staff_maintenance,equipment,Laser System,persons per tool,2.0,1.0,3.0,[V],0.0156,0.0029,0.0156,0.0149,146
+147,Pattern FTO and TiO2 | Laser System | staff_maintenance,equipment,Laser System,persons per tool,2.0,1.0,3.0,[V],0.0142,0.0026,0.0142,0.0138,147
+148,"J-box, test and package | J-Box, Test, Pack | staff_maintenance",equipment,"J-Box, Test, Pack",persons per tool,2.0,2.0,3.0,[V],0.0129,0.002,0.0129,0.0108,148
+149,Laser pattern PbI2 | Laser System | staff_maintenance,equipment,Laser System,persons per tool,2.0,1.0,3.0,[V],0.012,0.002,0.012,0.0107,149
+150,Dip coat MAI | Dip coater | power_kW,equipment,Dip coater,kW per tool,5.0,5.0,10.0,[V],0.0119,0.0015,0.0119,0.0079,150
+151,Laser pattern HTM | Laser System | floor_m2,equipment,Laser System,m2 per tool,25.0,20.0,35.0,[V],0.0096,0.0006,0.0096,0.0029,151
+152,Pattern FTO and TiO2 | Laser System | floor_m2,equipment,Laser System,m2 per tool,25.0,20.0,35.0,[V],0.0095,0.0007,0.0095,0.0029,152
+153,Laser pattern PbI2 | Laser System | floor_m2,equipment,Laser System,m2 per tool,25.0,20.0,35.0,[V],0.0094,0.0005,0.0094,0.0027,153
+154,Dip coat MAI | Dip coater | floor_m2,equipment,Dip coater,m2 per tool,5.0,4.0,10.0,[V],0.0039,0.0004,0.0039,0.002,154

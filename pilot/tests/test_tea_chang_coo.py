@@ -84,5 +84,88 @@ class ChenSwapTest(unittest.TestCase):
             self.assertEqual(rs.quote_gate(rows), [])
 
 
+
+class RangesTest(unittest.TestCase):
+    """ranges.csv (make_ranges.py): every input has a unit, source and label; ranges are ordered; the Chang case
+    gives back the Table 8 materials total."""
+
+    def test_ranges(self):
+        import csv
+        import make_ranges as mr
+        swap_file = Path(__file__).resolve().parents[1] / "tea" / "swaps" / "chen2019a_v1.csv"
+        rows = list(csv.DictReader(open(swap_file, encoding="utf-8")))
+        if not all((Path(__file__).resolve().parents[1] / r["source_pdf"]).exists() for r in rows if r["source_pdf"]):
+            self.skipTest("full texts not on this computer")
+        swap_rows = [r for r in rows if r["action"] not in ("source_only", "context")]
+        why = {r["new_line_id"]: r["why"] for r in swap_rows if r["new_line_id"]}
+        chang = mr.rows_for_case("Chang", [], why)
+        pcbm = mr.rows_for_case("PCBM", [r for r in swap_rows if r["case"] in ("both", "PCBM")], why)
+        for r in chang + pcbm:
+            self.assertTrue(r["unit"] and r["source"] and r["label"], r["name"])
+            self.assertLessEqual(r["low"], r["nominal"], r["name"])
+            self.assertLessEqual(r["nominal"], r["high"], r["name"])
+            self.assertEqual(r["varied"] == "yes", r["low"] < r["high"], r["name"])
+        mat = {}
+        for r in chang:
+            if r["kind"].startswith("material"):
+                mat.setdefault(r["name"].rsplit(" | ", 1)[0], []).append(r["nominal"])
+        self.assertAlmostEqual(sum(u * p for u, p in mat.values()), 62.19, delta=62.19 * 0.001)
+        self.assertEqual(sum(r["kind"] == "equipment" for r in chang), 9 * len(c.SEQ_C_STEPS))
+        self.assertEqual(sum(r["kind"] == "equipment" for r in pcbm), 9 * (len(c.SEQ_C_STEPS) - 1))
+        self.assertEqual({r["label"] for r in pcbm if r["group"] == "PCBM"}, {"[V]"})
+
+
+
+class SensitivityModelTest(unittest.TestCase):
+    """sensitivity.py reads only ranges.csv. At u = 0.5 it must give the nominal cost of run_swap.py (within 0.1 %),
+    and with random u the same P10/median/P90 as the Monte Carlo (within 2 %, different random draws)."""
+
+    def test_same_as_monte_carlo(self):
+        import csv
+        import cpi
+        import run_swap
+        import sensitivity as sa
+        if not sa.RANGES.exists():
+            self.skipTest("ranges.csv not made yet (make_ranges.py)")
+        swap_file = Path(__file__).resolve().parents[1] / "tea" / "swaps" / "chen2019a_v1.csv"
+        sw = [r for r in csv.DictReader(open(swap_file, encoding="utf-8")) if r["action"] not in ("source_only", "context")]
+        table = cpi.load()
+        for case, sel in [("Chang 2017 Seq C (no swap)", []),
+                          ("chen2019a, ETL PCBM", [r for r in sw if r["case"] in ("both", "PCBM")])]:
+            rows = sa.load_case(case)
+            d = len(sa.varied(rows))
+            res, _ = run_swap.cost_case(sel, table, n=10000)
+            self.assertAlmostEqual(sa.cost(rows, np.full((1, d), 0.5), table)[0], res["nominal"],
+                                   delta=res["nominal"] * 0.001)
+            y = sa.cost(rows, np.random.default_rng(20261213).random((10000, d)), table)
+            for q, k in zip(np.percentile(y, [10, 50, 90]), ("p10", "median", "p90")):
+                self.assertAlmostEqual(q, res[k], delta=res[k] * 0.02, msg=f"{case} {k}")
+            low = sa.values_from_u(rows, np.zeros((1, d)))
+            for r in rows:
+                if r["name"].endswith("throughput_m2_per_h"):
+                    self.assertGreater(low[r["name"]][0], 0, r["name"])
+
+
+
+class MorrisTest(unittest.TestCase):
+    """With the P10-P90 Morris range, mu_star of a line's price is close to the hand value
+    (P90 - P10) x usage x CPI factor (within 10 %, the two half normal is not linear in u)."""
+
+    def test_pcbm_price_mu_star(self):
+        try:
+            import run_morris as rm
+        except ImportError:
+            self.skipTest("SALib not installed")
+        import cpi
+        import sensitivity as sa
+        if not sa.RANGES.exists():
+            self.skipTest("ranges.csv not made yet")
+        res, _ = rm.morris_case("chen2019a, ETL PCBM", 50)
+        d = next(x for x in res if x["name"] == "Coat HTM | PCBM | price")
+        t = cpi.load()
+        hand = (d["high"] - d["low"]) * 0.104 * t[cpi.BASE_YEAR] / t[2016]
+        self.assertAlmostEqual(d["mu_star_USD2025_per_m2"], hand, delta=0.10 * hand)
+
+
 if __name__ == "__main__":
     unittest.main()
