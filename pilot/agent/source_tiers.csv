@@ -1,0 +1,79 @@
+study_id,tier,kind,pub_year_openalex,reason,label,check_status
+chang2017a,1,factory_cost_model,2017,"bottom-up cost model, perovskite on glass (Seq A-C)",[A],needs_human_check
+bhati2025a,1,factory_cost_model,2025,"TEA framework; Table 2 layer costs in $/m2 at a reference capacity (inputs compiled from literature, used in its own model)",[A],needs_human_check
+debastiani2023a,2,compiled_or_unclassified,2023,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+song2017a,1,factory_cost_model,2017,bottom-up TEA of module manufacturing,[A],needs_human_check
+chang2017b,1,factory_cost_model,2017,"bottom-up cost model, roll-to-roll (Table S8 materials with ranges)",[A],needs_human_check
+zhang2024a,2,compiled_or_unclassified,2024,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+bhati2025b,1,factory_cost_model,2025,bottom-up TEA of tandem modules (PVSC),[A],needs_human_check
+dauskardt2026a,1,factory_cost_model,2026,DOE final report with a cost model,[A],needs_human_check
+gao2026a,2,compiled_or_unclassified,2026,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+liu2025a,1,factory_cost_model,2025,"cost model at 100 MW/yr (Table 1 materials: usage, price, utilisation)",[A],needs_human_check
+zafoschnig2020a,1,factory_cost_model,2020,"TEA of Si, perovskite and tandem cells (bottom-up)",[A],needs_human_check
+luu2025a,3,not_a_factory_price,2025,LCA and LCC of BIPV modules,[A],needs_human_check
+rolston2021a,2,compiled_or_unclassified,2021,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+kajal2021a,1,factory_cost_model,2021,bottom-up costing of carbon-based modules,[A],needs_human_check
+cai2016a,1,factory_cost_model,2016,cost-performance analysis of modules (own material cost model),[A],needs_human_check
+pourjafari2022a,2,compiled_or_unclassified,2022,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+song2018a,1,factory_cost_model,2018,bottom-up manufacturing cost analysis,[A],needs_human_check
+rolston2020a,1,factory_cost_model,2020,open-air fabrication with a manufacturing cost model,[A],needs_human_check
+mathews2019a,1,factory_cost_model,2019,cost model of small-scale perovskite manufacturing,[A],needs_human_check
+chang2020a,1,factory_cost_model,2020,bottom-up cost analysis of Si-perovskite tandems,[A],needs_human_check
+londono2025a,2,compiled_or_unclassified,2025,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+liu2026a,2,compiled_or_unclassified,2026,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+sofia2020a,2,compiled_or_unclassified,2020,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+li2018a,1,factory_cost_model,2018,cost analysis of tandems (Table 1 component material price and weight used in its own model),[A],needs_human_check
+kothawade2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+choodam2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+messmer2020a,2,compiled_or_unclassified,2020,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+warren2026a,2,compiled_or_unclassified,2026,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+dauskardt2022a,1,factory_cost_model,2022,DOE report with an open-air module cost model,[A],needs_human_check
+zhao2024a,3,not_a_factory_price,2024,LCA and pilot-line inventory (not a factory price),[A],needs_human_check
+martin2023a,2,compiled_or_unclassified,2023,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+chen2021a,2,compiled_or_unclassified,2021,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+okia2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+yue2025a,3,device_or_other_paper,2025,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+ahangharnejhad2022a,2,compiled_or_unclassified,2022,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+mccalmont2023a,3,not_a_factory_price,2023,recovery cost of materials (recycling),[A],needs_human_check
+su2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+raju2025a,2,compiled_or_unclassified,2025,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+duan2026a,3,not_a_factory_price,2026,recycling pathways,[A],needs_human_check
+hsu2021a,3,device_or_other_paper,2021,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+mcgovern2023a,2,compiled_or_unclassified,2023,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+zhou2021a,3,not_a_factory_price,2021,lab synthesis cost of a hole-transport material,[A],needs_human_check
+sharifi2016a,3,device_or_other_paper,2016,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+li2024a,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+hadi2021a,3,not_a_factory_price,2021,LCA-based tool,[A],needs_human_check
+principe2026a,3,not_a_factory_price,2026,LCA of lab cells,[A],needs_human_check
+wang2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+faujdar2025a,3,device_or_other_paper,2025,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+sharma2022a,3,device_or_other_paper,2022,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+chen2024a,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+carlson2024a,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+celik2020a,3,not_a_factory_price,2020,LCA review of materials,[A],needs_human_check
+wang2025a,3,device_or_other_paper,2025,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+lavoipierre2026a,3,not_a_factory_price,2026,recycling / LCA,[A],needs_human_check
+anyanwu2026a,3,not_a_factory_price,2026,solvent screening,[A],needs_human_check
+basnet2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+nietodiaz2021a,2,compiled_or_unclassified,2021,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+nietodiaz2022a,2,compiled_or_unclassified,2022,"LCOE, review or perspective paper, or not yet classified: prices taken from other papers",[A],needs_human_check
+akbulatov2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+zhao2020a,3,device_or_other_paper,2020,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+fehr2023a,3,device_or_other_paper,2023,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+wang2025b,3,not_a_factory_price,2025,LCA inventory,[A],needs_human_check
+liu2026b,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+mao2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+kawashimahirano2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+li2024b,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+bartie2023a,3,not_a_factory_price,2023,combined LCA/TEA of lab-to-fab inventories,[A],needs_human_check
+wu2024a,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+liang2023a,3,device_or_other_paper,2023,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+martin2021a,1,factory_cost_model,2021,TEA of roll-to-roll module production,[A],needs_human_check
+chen2019a,3,device_or_other_paper,2019,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+liang2020a,3,device_or_other_paper,2020,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+weerasinghe2024a,1,factory_cost_model,2024,own R2R module cost model built on chang2017b,[A],needs_human_check
+arora2019a,3,device_or_other_paper,2019,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+remec2025a,3,device_or_other_paper,2025,"device, simulation or application paper: lab prices at most",[A],needs_human_check
+rabhi2024a,3,device_or_other_paper,2024,"device paper (v3 test set); year from OpenAlex query 2026-12-11, not in openalex_pub_years.json",[A],needs_human_check
+xiang2019a,3,device_or_other_paper,2019,"device paper (v3 test set); year from OpenAlex query 2026-12-11, not in openalex_pub_years.json",[A],needs_human_check
+penacamargo2020a,3,device_or_other_paper,2020,"device paper (v3 test set); year from OpenAlex query 2026-12-11, not in openalex_pub_years.json",[A],needs_human_check

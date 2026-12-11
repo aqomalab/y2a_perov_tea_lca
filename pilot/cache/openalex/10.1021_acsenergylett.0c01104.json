@@ -1,0 +1,1739 @@
+{
+ "id": "https://openalex.org/W3044215920",
+ "doi": "https://doi.org/10.1021/acsenergylett.0c01104",
+ "title": "Halide Segregation versus Interfacial Recombination in Bromide-Rich Wide-Gap Perovskite Solar Cells",
+ "display_name": "Halide Segregation versus Interfacial Recombination in Bromide-Rich Wide-Gap Perovskite Solar Cells",
+ "alternate_titles": [],
+ "publication_year": 2020,
+ "publication_date": "2020-07-20",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W3044215920",
+  "doi": "https://doi.org/10.1021/acsenergylett.0c01104",
+  "mag": "3044215920"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1021/acsenergylett.0c01104",
+  "doi": "https://doi.org/10.1021/acsenergylett.0c01104",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1021/acsenergylett.0c01104",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S2764414965",
+   "display_name": "ACS Energy Letters",
+   "issn_l": "2380-8195",
+   "issn": [
+    "2380-8195"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-a",
+    "jufo-2",
+    "ki-jl-2",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320006",
+   "host_organization_name": "American Chemical Society",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320006"
+   ],
+   "host_organization_lineage_names": [
+    "American Chemical Society"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "ACS Energy Letters",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W3044215920"
+ ],
+ "child_works_count": 1,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1&ID=102108",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5070056138",
+    "display_name": "Francisco Peña‐Camargo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8402-4266",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8402-4266"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Francisco Peña-Camargo",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5081384208",
+    "display_name": "Pietro Caprioglio",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3465-2475",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3465-2475"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Pietro Caprioglio",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+    "Young Investigator Group Perovskite Tandem Solar Cells, Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, Kekuléstraße 5, 12489 Berlin, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Young Investigator Group Perovskite Tandem Solar Cells, Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, Kekuléstraße 5, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5077298105",
+    "display_name": "Fengshuo Zu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5861-4887",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5861-4887"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I39343248",
+     "display_name": "Humboldt-Universität zu Berlin",
+     "ror": "https://ror.org/01hcx6992",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39343248"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Fengshuo Zu",
+   "raw_affiliation_strings": [
+    "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, 12489 Berlin, Germany",
+    "Institut für Physik & IRIS Adlershof, Humboldt-Universitat zu Berlin, 12489 Berlin, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Institut für Physik & IRIS Adlershof, Humboldt-Universitat zu Berlin, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I39343248"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5084004033",
+    "display_name": "Emilio Gutierrez‐Partida",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0005-8661-7224",
+    "observed_orcids": [
+     "https://orcid.org/0009-0005-8661-7224"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Emilio Gutierrez-Partida",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5090729552",
+    "display_name": "Christian M. Wolff",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7210-1869",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7210-1869"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christian M. Wolff",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-7210-1869",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5079133108",
+    "display_name": "Kai Oliver Brinkmann",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2124-3904",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2124-3904"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I167360494",
+     "display_name": "University of Wuppertal",
+     "ror": "https://ror.org/00613ak93",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I167360494"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kai Brinkmann",
+   "raw_affiliation_strings": [
+    "Institute of Electronic Devices  and  Wuppertal Center for Smart Materials & Systems, University of Wuppertal, Rainer-Gruenter-Str 21, 42119 Wuppertal, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-2124-3904",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Electronic Devices  and  Wuppertal Center for Smart Materials & Systems, University of Wuppertal, Rainer-Gruenter-Str 21, 42119 Wuppertal, Germany",
+     "institution_ids": [
+      "https://openalex.org/I167360494"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5053013321",
+    "display_name": "Steve Albrecht",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9962-9535",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9962-9535"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Steve Albrecht",
+   "raw_affiliation_strings": [
+    "Young Investigator Group Perovskite Tandem Solar Cells, Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, Kekuléstraße 5, 12489 Berlin, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9962-9535",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Young Investigator Group Perovskite Tandem Solar Cells, Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, Kekuléstraße 5, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5000606323",
+    "display_name": "Thomas Riedl",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1084-316X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1084-316X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I167360494",
+     "display_name": "University of Wuppertal",
+     "ror": "https://ror.org/00613ak93",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I167360494"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Thomas Riedl",
+   "raw_affiliation_strings": [
+    "Institute of Electronic Devices  and  Wuppertal Center for Smart Materials & Systems, University of Wuppertal, Rainer-Gruenter-Str 21, 42119 Wuppertal, Germany"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Electronic Devices  and  Wuppertal Center for Smart Materials & Systems, University of Wuppertal, Rainer-Gruenter-Str 21, 42119 Wuppertal, Germany",
+     "institution_ids": [
+      "https://openalex.org/I167360494"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5086435715",
+    "display_name": "Norbert Koch",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6042-6447",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6042-6447"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I2800795503",
+     "display_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+     "ror": "https://ror.org/02aj13c28",
+     "country_code": "DE",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1305996414",
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I39343248",
+     "display_name": "Humboldt-Universität zu Berlin",
+     "ror": "https://ror.org/01hcx6992",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39343248"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Norbert Koch",
+   "raw_affiliation_strings": [
+    "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, 12489 Berlin, Germany",
+    "Institut für Physik & IRIS Adlershof, Humboldt-Universitat zu Berlin, 12489 Berlin, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-6042-6447",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I2800795503"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Institut für Physik & IRIS Adlershof, Humboldt-Universitat zu Berlin, 12489 Berlin, Germany",
+     "institution_ids": [
+      "https://openalex.org/I39343248"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5006423703",
+    "display_name": "Dieter Neher",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6618-8403",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6618-8403"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dieter Neher",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-6618-8403",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5053163519",
+    "display_name": "Martin Stolterfoht",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4023-2178",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4023-2178"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I176453806",
+     "display_name": "University of Potsdam",
+     "ror": "https://ror.org/03bnmw459",
+     "country_code": "DE",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ],
+   "countries": [
+    "DE"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Martin Stolterfoht",
+   "raw_affiliation_strings": [
+    "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4023-2178",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Physics and Astronomy, University of Potsdam, Karl-Liebknecht-Str. 24-25, D-14476 Potsdam-Golm, Germany",
+     "institution_ids": [
+      "https://openalex.org/I176453806"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 4,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5053163519"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I176453806"
+ ],
+ "apc_list": {
+  "value": 5000,
+  "currency": "USD",
+  "value_usd": 5000
+ },
+ "apc_paid": null,
+ "fwci": 7.7554,
+ "has_fulltext": true,
+ "cited_by_count": 202,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.98558461,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "5",
+  "issue": "8",
+  "first_page": "2728",
+  "last_page": "2736"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10607",
+   "display_name": "Magnetic and transport properties of perovskites and related materials",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/halide-segregation",
+   "display_name": "halide segregation",
+   "score": 0.8920000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/triple-cation-perovskite",
+   "display_name": "triple-cation perovskite",
+   "score": 0.9480000138282776
+  },
+  {
+   "id": "https://openalex.org/keywords/interfacial-recombination",
+   "display_name": "interfacial recombination",
+   "score": 0.9229999780654907
+  },
+  {
+   "id": "https://openalex.org/keywords/open-circuit-voltage-loss",
+   "display_name": "open-circuit voltage loss",
+   "score": 0.8870000243186951
+  },
+  {
+   "id": "https://openalex.org/keywords/phase-segregation",
+   "display_name": "phase segregation",
+   "score": 0.6200000047683716
+  },
+  {
+   "id": "https://openalex.org/keywords/radiative-efficiency",
+   "display_name": "radiative efficiency",
+   "score": 0.6150000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/electroluminescence",
+   "display_name": "electroluminescence",
+   "score": 0.7559999823570251
+  },
+  {
+   "id": "https://openalex.org/keywords/photoluminescence",
+   "display_name": "photoluminescence",
+   "score": 0.8970000147819519
+  },
+  {
+   "id": "https://openalex.org/keywords/c60-electron-transport-layer",
+   "display_name": "C60 electron transport layer",
+   "score": 0.9850000143051147
+  },
+  {
+   "id": "https://openalex.org/keywords/multijunction-photovoltaics",
+   "display_name": "multijunction photovoltaics",
+   "score": 0.6869999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/band-gap-tuning",
+   "display_name": "band gap tuning",
+   "score": 0.6069999933242798
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C171560689",
+   "wikidata": "https://www.wikidata.org/wiki/Q193086",
+   "display_name": "Halide",
+   "level": 2,
+   "score": 0.8595632910728455
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.8337070941925049
+  },
+  {
+   "id": "https://openalex.org/C181966813",
+   "wikidata": "https://www.wikidata.org/wiki/Q806352",
+   "display_name": "Band gap",
+   "level": 2,
+   "score": 0.7548348903656006
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6085322499275208
+  },
+  {
+   "id": "https://openalex.org/C85080765",
+   "wikidata": "https://www.wikidata.org/wiki/Q614893",
+   "display_name": "Photoluminescence",
+   "level": 2,
+   "score": 0.5983538627624512
+  },
+  {
+   "id": "https://openalex.org/C31625292",
+   "wikidata": "https://www.wikidata.org/wiki/Q215803",
+   "display_name": "Electroluminescence",
+   "level": 3,
+   "score": 0.5887131690979004
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.5686298608779907
+  },
+  {
+   "id": "https://openalex.org/C14306345",
+   "wikidata": "https://www.wikidata.org/wiki/Q351558",
+   "display_name": "Non-radiative recombination",
+   "level": 4,
+   "score": 0.5632386207580566
+  },
+  {
+   "id": "https://openalex.org/C2778870691",
+   "wikidata": "https://www.wikidata.org/wiki/Q44794658",
+   "display_name": "Iodide",
+   "level": 2,
+   "score": 0.536358654499054
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.482511043548584
+  },
+  {
+   "id": "https://openalex.org/C156695909",
+   "wikidata": "https://www.wikidata.org/wiki/Q3373825",
+   "display_name": "Recombination",
+   "level": 3,
+   "score": 0.48217979073524475
+  },
+  {
+   "id": "https://openalex.org/C44280652",
+   "wikidata": "https://www.wikidata.org/wiki/Q104837",
+   "display_name": "Phase (matter)",
+   "level": 2,
+   "score": 0.48200908303260803
+  },
+  {
+   "id": "https://openalex.org/C2776300020",
+   "wikidata": "https://www.wikidata.org/wiki/Q422423",
+   "display_name": "Bromide",
+   "level": 2,
+   "score": 0.44308286905288696
+  },
+  {
+   "id": "https://openalex.org/C542589376",
+   "wikidata": "https://www.wikidata.org/wiki/Q192127",
+   "display_name": "Photovoltaics",
+   "level": 3,
+   "score": 0.42808279395103455
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.41219738125801086
+  },
+  {
+   "id": "https://openalex.org/C108225325",
+   "wikidata": "https://www.wikidata.org/wiki/Q11456",
+   "display_name": "Semiconductor",
+   "level": 2,
+   "score": 0.2828826904296875
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.2747272849082947
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.23409071564674377
+  },
+  {
+   "id": "https://openalex.org/C179104552",
+   "wikidata": "https://www.wikidata.org/wiki/Q11165",
+   "display_name": "Inorganic chemistry",
+   "level": 1,
+   "score": 0.1662501096725464
+  },
+  {
+   "id": "https://openalex.org/C8010536",
+   "wikidata": "https://www.wikidata.org/wiki/Q160398",
+   "display_name": "Crystallography",
+   "level": 1,
+   "score": 0.1248166561126709
+  },
+  {
+   "id": "https://openalex.org/C2989315489",
+   "wikidata": "https://www.wikidata.org/wiki/Q2659774",
+   "display_name": "Semiconductor materials",
+   "level": 3,
+   "score": 0.10007444024085999
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.06826776266098022
+  },
+  {
+   "id": "https://openalex.org/C55493867",
+   "wikidata": "https://www.wikidata.org/wiki/Q7094",
+   "display_name": "Biochemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C104317684",
+   "wikidata": "https://www.wikidata.org/wiki/Q7187",
+   "display_name": "Gene",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C86803240",
+   "wikidata": "https://www.wikidata.org/wiki/Q420",
+   "display_name": "Biology",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C18903297",
+   "wikidata": "https://www.wikidata.org/wiki/Q7150",
+   "display_name": "Ecology",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 3,
+ "locations": [
+  {
+   "id": "doi:10.1021/acsenergylett.0c01104",
+   "doi": "https://doi.org/10.1021/acsenergylett.0c01104",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1021/acsenergylett.0c01104",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764414965",
+    "display_name": "ACS Energy Letters",
+    "issn_l": "2380-8195",
+    "issn": [
+     "2380-8195"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-2",
+     "ki-jl-2",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320006",
+    "host_organization_name": "American Chemical Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320006"
+    ],
+    "host_organization_lineage_names": [
+     "American Chemical Society"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ACS Energy Letters",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:helmholtz.HZB:102108",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1&ID=102108",
+   "pdf_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1&ID=102108",
+   "source": {
+    "id": "https://openalex.org/S4306402598",
+    "display_name": "HZB Repository (Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB))",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I3018134672",
+    "host_organization_name": "Helmholtz Munich",
+    "host_organization_lineage": [
+     "https://openalex.org/I3018134672"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "ACS Energy Letters 5 2020 , p. 2728 2736",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:kobv.de-opus4-uni-potsdam:69083",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://publishup.uni-potsdam.de/frontdoor/index/index/docId/69083",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400594",
+    "display_name": "publish.UP (University of Potsdam)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I176453806",
+    "host_organization_name": "University of Potsdam",
+    "host_organization_lineage": [
+     "https://openalex.org/I176453806"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:helmholtz.HZB:102108",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1&ID=102108",
+  "pdf_url": "https://www.helmholtz-berlin.de/pubbin/oai_publication?VT=1&ID=102108",
+  "source": {
+   "id": "https://openalex.org/S4306402598",
+   "display_name": "HZB Repository (Helmholtz-Zentrum Berlin für Materialien und Energie GmbH (HZB))",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I3018134672",
+   "host_organization_name": "Helmholtz Munich",
+   "host_organization_lineage": [
+    "https://openalex.org/I3018134672"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": "ACS Energy Letters 5 2020 , p. 2728 2736",
+  "raw_type": "info:eu-repo/semantics/article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "id": "https://metadata.un.org/sdg/7",
+   "display_name": "Affordable and clean energy"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G1087233490",
+   "display_name": null,
+   "funder_award_id": "RI1551/15-1",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G1414434924",
+   "display_name": "Effiziente Perowskit/Perowskit Tandemsolarzellen mit reduzierten Rekombinationsverlusten und erhöhter Stabilität durch innovative Analyse der Einzelzellen",
+   "funder_award_id": "424709669",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G4781425433",
+   "display_name": null,
+   "funder_award_id": "NE410/19-1",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G6154534521",
+   "display_name": null,
+   "funder_award_id": "AL 2241/1-1",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G6806631596",
+   "display_name": "Verbundvorhaben: P3T - Perowskit-POLO-PERC Tandemsolarzellen und -module, Teilvorhaben: Hocheffiziente Perowskit-Solarzellen für die Tandem-Integration auf PERC/POLO-Bottom-Zellen",
+   "funder_award_id": "03EE1017C",
+   "funder_id": "https://openalex.org/F4320323803",
+   "funder_display_name": "Bundesministerium für Wirtschaft und Energie"
+  },
+  {
+   "id": "https://openalex.org/G8208442182",
+   "display_name": null,
+   "funder_award_id": "STO1289/1-1",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  },
+  {
+   "id": "https://openalex.org/G8658996376",
+   "display_name": "Identifizierung und Unterdrückung von Grenzflächenrekombination für hocheffiziente PerowskitSolarzellen (SURPRISE II)",
+   "funder_award_id": "423749265",
+   "funder_id": "https://openalex.org/F4320320879",
+   "funder_display_name": "Deutsche Forschungsgemeinschaft"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320879",
+   "display_name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64"
+  },
+  {
+   "id": "https://openalex.org/F4320323803",
+   "display_name": "Bundesministerium für Wirtschaft und Energie",
+   "ror": "https://ror.org/02vgg2808"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W3044215920.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W3044215920.grobid-xml"
+ },
+ "referenced_works_count": 60,
+ "referenced_works": [
+  "https://openalex.org/W1977840580",
+  "https://openalex.org/W1998262740",
+  "https://openalex.org/W2006304022",
+  "https://openalex.org/W2013097957",
+  "https://openalex.org/W2017940247",
+  "https://openalex.org/W2081640113",
+  "https://openalex.org/W2125469086",
+  "https://openalex.org/W2132615596",
+  "https://openalex.org/W2160391726",
+  "https://openalex.org/W2167843206",
+  "https://openalex.org/W2190169384",
+  "https://openalex.org/W2226902632",
+  "https://openalex.org/W2340666044",
+  "https://openalex.org/W2342455471",
+  "https://openalex.org/W2342802384",
+  "https://openalex.org/W2460326570",
+  "https://openalex.org/W2465152201",
+  "https://openalex.org/W2512549170",
+  "https://openalex.org/W2536873010",
+  "https://openalex.org/W2550552823",
+  "https://openalex.org/W2560660061",
+  "https://openalex.org/W2566774168",
+  "https://openalex.org/W2578917245",
+  "https://openalex.org/W2588813628",
+  "https://openalex.org/W2598532253",
+  "https://openalex.org/W2600660283",
+  "https://openalex.org/W2606169943",
+  "https://openalex.org/W2615095658",
+  "https://openalex.org/W2687218280",
+  "https://openalex.org/W2743699192",
+  "https://openalex.org/W2750676277",
+  "https://openalex.org/W2769254440",
+  "https://openalex.org/W2769946558",
+  "https://openalex.org/W2780459020",
+  "https://openalex.org/W2805341314",
+  "https://openalex.org/W2811284615",
+  "https://openalex.org/W2883708814",
+  "https://openalex.org/W2895171375",
+  "https://openalex.org/W2901641855",
+  "https://openalex.org/W2906936609",
+  "https://openalex.org/W2911005647",
+  "https://openalex.org/W2911349772",
+  "https://openalex.org/W2937919535",
+  "https://openalex.org/W2941419438",
+  "https://openalex.org/W2944463659",
+  "https://openalex.org/W2945305489",
+  "https://openalex.org/W2952776339",
+  "https://openalex.org/W2955245191",
+  "https://openalex.org/W2963579322",
+  "https://openalex.org/W2970034006",
+  "https://openalex.org/W2973335593",
+  "https://openalex.org/W2980383175",
+  "https://openalex.org/W2985627246",
+  "https://openalex.org/W2989860859",
+  "https://openalex.org/W3003933936",
+  "https://openalex.org/W3009827509",
+  "https://openalex.org/W3010429318",
+  "https://openalex.org/W3011785384",
+  "https://openalex.org/W3036017531",
+  "https://openalex.org/W3104001228"
+ ],
+ "related_works": [
+  "https://openalex.org/W7162520446",
+  "https://openalex.org/W2989860859",
+  "https://openalex.org/W7167592477",
+  "https://openalex.org/W6931778611",
+  "https://openalex.org/W4206955173",
+  "https://openalex.org/W7203750885",
+  "https://openalex.org/W4283827384",
+  "https://openalex.org/W6950533510",
+  "https://openalex.org/W6946627042",
+  "https://openalex.org/W4399776591"
+ ],
+ "abstract_inverted_index": {
+  "Perovskites": [
+   0
+  ],
+  "offer": [
+   1
+  ],
+  "exciting": [
+   2
+  ],
+  "opportunities": [
+   3
+  ],
+  "to": [
+   4,
+   163
+  ],
+  "realize": [
+   5
+  ],
+  "efficient": [
+   6,
+   148
+  ],
+  "multijunction": [
+   7
+  ],
+  "photovoltaic": [
+   8
+  ],
+  "devices.": [
+   9
+  ],
+  "This": [
+   10
+  ],
+  "requires": [
+   11
+  ],
+  "high-": [
+   12
+  ],
+  "V": [
+   13,
+   74,
+   122,
+   131
+  ],
+  "OC": [
+   14,
+   75,
+   123,
+   132
+  ],
+  "and": [
+   15,
+   94
+  ],
+  "often": [
+   16
+  ],
+  "Br-rich": [
+   17,
+   105
+  ],
+  "perovskites,": [
+   18
+  ],
+  "which": [
+   19,
+   71
+  ],
+  "currently": [
+   20
+  ],
+  "suffer": [
+   21
+  ],
+  "from": [
+   22
+  ],
+  "halide": [
+   23,
+   69
+  ],
+  "segregation.": [
+   24
+  ],
+  "Here,": [
+   25
+  ],
+  "we": [
+   26
+  ],
+  "study": [
+   27
+  ],
+  "triple-cation": [
+   28
+  ],
+  "perovskite": [
+   29
+  ],
+  "cells": [
+   30,
+   41,
+   134
+  ],
+  "over": [
+   31
+  ],
+  "a": [
+   32,
+   62,
+   154
+  ],
+  "wide": [
+   33
+  ],
+  "bandgap": [
+   34,
+   151,
+   167
+  ],
+  "range": [
+   35
+  ],
+  "(∼1.5–1.9": [
+   36
+  ],
+  "eV).": [
+   37
+  ],
+  "While": [
+   38
+  ],
+  "all": [
+   39
+  ],
+  "wide-gap": [
+   40
+  ],
+  "(≥1.69": [
+   42
+  ],
+  "eV)": [
+   43,
+   169
+  ],
+  "experience": [
+   44
+  ],
+  "rapid": [
+   45
+  ],
+  "phase": [
+   46,
+   70
+  ],
+  "segregation": [
+   47
+  ],
+  "under": [
+   48
+  ],
+  "illumination,": [
+   49
+  ],
+  "the": [
+   50,
+   67,
+   73,
+   109,
+   112,
+   121,
+   130,
+   140,
+   158
+  ],
+  "electroluminescence": [
+   51
+  ],
+  "spectra": [
+   52
+  ],
+  "are": [
+   53,
+   136
+  ],
+  "less": [
+   54
+  ],
+  "affected": [
+   55
+  ],
+  "by": [
+   56,
+   139
+  ],
+  "this": [
+   57
+  ],
+  "process.": [
+   58
+  ],
+  "The": [
+   59
+  ],
+  "measurements": [
+   60,
+   82
+  ],
+  "reveal": [
+   61
+  ],
+  "low": [
+   63
+  ],
+  "radiative": [
+   64
+  ],
+  "efficiency": [
+   65
+  ],
+  "of": [
+   66,
+   111,
+   133,
+   157
+  ],
+  "mixed": [
+   68
+  ],
+  "explains": [
+   72
+  ],
+  "losses": [
+   76
+  ],
+  "with": [
+   77
+  ],
+  "increasing": [
+   78
+  ],
+  "Br": [
+   79
+  ],
+  "content.": [
+   80
+  ],
+  "Photoluminescence": [
+   81
+  ],
+  "on": [
+   83
+  ],
+  "nonsegregated": [
+   84
+  ],
+  "partial": [
+   85
+  ],
+  "cell": [
+   86
+  ],
+  "stacks": [
+   87
+  ],
+  "demonstrate": [
+   88
+  ],
+  "that": [
+   89,
+   135
+  ],
+  "both": [
+   90
+  ],
+  "transport": [
+   91
+  ],
+  "layers": [
+   92
+  ],
+  "(PTAA": [
+   93
+  ],
+  "C": [
+   95
+  ],
+  "60": [
+   96
+  ],
+  ")": [
+   97
+  ],
+  "induce": [
+   98
+  ],
+  "significant": [
+   99
+  ],
+  "nonradiative": [
+   100
+  ],
+  "interfacial": [
+   101
+  ],
+  "recombination,": [
+   102
+  ],
+  "especially": [
+   103
+  ],
+  "in": [
+   104,
+   146
+  ],
+  "(>30%)": [
+   106
+  ],
+  "samples.": [
+   107
+  ],
+  "Therefore,": [
+   108
+  ],
+  "presence": [
+   110
+  ],
+  "segregated": [
+   113
+  ],
+  "iodide-rich": [
+   114
+  ],
+  "domains": [
+   115
+  ],
+  "is": [
+   116,
+   161
+  ],
+  "not": [
+   117
+  ],
+  "directly": [
+   118
+  ],
+  "responsible": [
+   119
+  ],
+  "for": [
+   120
+  ],
+  "losses.": [
+   124
+  ],
+  "Moreover,": [
+   125
+  ],
+  "LiF": [
+   126
+  ],
+  "can": [
+   127
+  ],
+  "only": [
+   128
+  ],
+  "improve": [
+   129
+  ],
+  "primarily": [
+   137
+  ],
+  "limited": [
+   138
+  ],
+  "n": [
+   141
+  ],
+  "-interface": [
+   142,
+   160
+  ],
+  "(≤1.75": [
+   143
+  ],
+  "eV),": [
+   144
+  ],
+  "resulting": [
+   145
+  ],
+  "20%": [
+   147
+  ],
+  "1.7": [
+   149
+  ],
+  "eV": [
+   150
+  ],
+  "cells.": [
+   152,
+   172
+  ],
+  "However,": [
+   153
+  ],
+  "simultaneous": [
+   155
+  ],
+  "optimization": [
+   156
+  ],
+  "p": [
+   159
+  ],
+  "necessary": [
+   162
+  ],
+  "further": [
+   164
+  ],
+  "advance": [
+   165
+  ],
+  "larger": [
+   166
+  ],
+  "(≥1.75": [
+   168
+  ],
+  "pin": [
+   170
+  ],
+  "-type": [
+   171
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3044215920",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 28
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 32
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 38
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 37
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 33
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 31
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 3
+  }
+ ],
+ "updated_date": "2026-12-09T08:50:49.936800",
+ "created_date": "2020-07-29T00:00:00"
+}

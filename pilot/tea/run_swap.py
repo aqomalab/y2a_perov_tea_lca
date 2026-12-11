@@ -44,15 +44,32 @@ def quote_gate(rows):
     return fails
 
 
-def cost_case(swaps, cpi_table, n=5000):
-    lines, log = model.apply_swaps(ref.material_lines(), swaps)
+def cost_case(swaps, cpi_table, n=5000, extra_eq=None):
+    """extra_eq: {tool: {param: (nominal, low, high)}} for new tool types of add_step rows (prompt_swap_v2). Their
+    inputs are taken as 2016 USD like Chang's tool table [A: the agent's tool sources state their own year; v2 does
+    not yet convert tool prices by year]."""
+    added = [(s["new_step"], s["new_tool"]) for s in swaps if s["action"] == "add_step"]
+    # a Chang step with equipment but no material line (a laser step, for example) is removed from the step list
+    # only; apply_swaps would (rightly) call a remove_step that matches no line an error (fixed 2026-12-11)
+    base = ref.material_lines()
+    line_steps = {x["step"] for x in base}
+    tool_only = {st for st, _ in chang_coo.SEQ_C_STEPS} - line_steps
+    for s in swaps:
+        if s["action"] == "remove_step" and s["step"] not in line_steps | tool_only:
+            raise ValueError(f"remove_step: {s['step']!r} is not a Chang Seq C step")
+    lines, log = model.apply_swaps(base, [s for s in swaps if s["action"] != "add_step" and not
+                                         (s["action"] == "remove_step" and s["step"] in tool_only)])
     removed = {s["step"] for s in swaps if s["action"] == "remove_step"}
-    steps = [s for s in chang_coo.SEQ_C_STEPS if s[0] not in removed]
+    log += [f"removed equipment-only step {st!r}" for st in sorted(removed & tool_only)]
+    steps = [s for s in chang_coo.SEQ_C_STEPS if s[0] not in removed] + added
+    log += [f"added step {a!r} with tool {t!r}" for a, t in added]
+    eq = chang_coo.load_equipment()
+    eq.update(extra_eq or {})
     k = cpi_table[cpi.BASE_YEAR] / cpi_table[CHANG_YEAR]
     mat_nom, per_line = model.nominal_cost(lines, cpi_table)
-    other_nom = k * sum(sum(v.values()) for v in chang_coo.nominal(steps).values())
+    other_nom = k * sum(sum(v.values()) for v in chang_coo.nominal(steps, eq=eq).values())
     mat_mc = model.monte_carlo(lines, n=n, seed=20261212, cpi_table=cpi_table)[0]
-    other_mc = k * chang_coo.monte_carlo(steps, n=n, seed=20261211)[0]
+    other_mc = k * chang_coo.monte_carlo(steps, n=n, seed=20261211, eq=eq)[0]
     p10, p50, p90 = np.percentile(mat_mc + other_mc, [10, 50, 90])
     return {"materials_nominal": mat_nom, "non_material_nominal": other_nom, "nominal": mat_nom + other_nom,
             "p10": p10, "median": p50, "p90": p90}, log

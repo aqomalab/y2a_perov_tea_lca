@@ -1,5 +1,6 @@
 """Tests of the Chang 2017 non-material cost reconstruction (pilot/tea/chang_coo.py). Agent code (Claude)."""
 import sys
+import json
 import unittest
 from pathlib import Path
 
@@ -245,6 +246,135 @@ class SwapAgentGateTest(unittest.TestCase):
         # P3HT is removed in both; the new line (0.104 mg x 0.15 USD/mg, 2016) is costed only in the full case
         diff = res_full["nominal"] - res_miss["nominal"]
         self.assertAlmostEqual(diff, 0.104 * 0.15 * sa.cpi.load()[2025] / sa.cpi.load()[2016], places=6)
+
+
+    def test_add_step(self):
+        """v2: a new step with a Chang tool adds that tool's cost; an unknown tool is not costed (lower bound);
+        a material line into a step that does not exist fails the names gate."""
+        import run_swap_agent as sa
+        lib = {"toy": ["Table: PCBM 0.104 (0.099-0.109) 0.15 (0.058-0.36) per m2"]}
+        step = self.row(action="add_step", step="", item="", new_step="Print carbon", new_tool="Screen print, Sinter",
+                        new_item="", sources=[])
+        for k in sa.NUM_FIELDS:
+            step[k] = None
+        rows = sa.gate_rows([dict(step)], lib)
+        self.assertEqual((rows[0]["gate_tool"], rows[0]["gate_names"]), ("pass", "pass"))
+        base = sa.costs([], sa.cpi.load())["both"]["nominal"]
+        with_step = sa.costs(rows, sa.cpi.load())["both"]
+        printer = sum(c.nominal([("x", "Screen print, Sinter")])["x"].values()) * sa.cpi.load()[2025] / sa.cpi.load()[2016]
+        self.assertAlmostEqual(with_step["nominal"] - base, printer, places=6)
+        unknown = sa.gate_rows([dict(step, new_tool="ALD reactor")], lib)
+        self.assertTrue(unknown[0]["gate_tool"].startswith("fail"))
+        res = sa.costs(unknown, sa.cpi.load())["both"]
+        self.assertAlmostEqual(res["nominal"], base, places=6)
+        self.assertEqual(len(res["not_costed"]), 1)
+        orphan = sa.gate_rows([self.row(action="add_line", item="", new_step="Print carbon")], lib)
+        self.assertTrue(orphan[0]["gate_names"].startswith("fail"))
+        ok = sa.gate_rows([dict(step), self.row(action="add_line", item="", new_step="Print carbon")], lib)
+        self.assertEqual(ok[1]["gate_names"], "pass")
+
+    def test_new_tool_gate(self):
+        import run_swap_agent as sa
+        quote = "ALD 1.2 (1-2) 10 (5-20) 20 (15-25) 4 (2-8) 30 (20-40) 15 (10-20) 5 (2-10) 0.25 (0.2-0.5) 1 (0.5-2)"
+        lib = {"toy": [quote]}
+        vals = [(1.2, 1, 2), (10, 5, 20), (20, 15, 25), (4, 2, 8), (30, 20, 40), (15, 10, 20), (5, 2, 10),
+                (0.25, 0.2, 0.5), (1, 0.5, 2)]
+        t = {"tool": "ALD", **{q: dict(zip(("nominal", "low", "high"), v)) for q, v in zip(sa.EQ_PARAMS, vals)},
+             "price_year": 2016, "why": "", "label": "[V]", "needs_human_check": False, "check_reason": "",
+             "sources": [{"study_id": "toy", "page": 1, "quote": quote, "supports": "all"}]}
+        good, = sa.gate_tools([json.loads(json.dumps(t))], lib)
+        self.assertTrue(good["usable"])
+        missing, = sa.gate_tools([dict(json.loads(json.dumps(t)), power_kW=None)], lib)
+        self.assertFalse(missing["usable"])
+        made_up, = sa.gate_tools([dict(json.loads(json.dumps(t)), floor_m2={"nominal": 99, "low": 15, "high": 125})], lib)
+        self.assertFalse(made_up["usable"])
+
+
+    def test_source_and_year_gates(self):
+        """v3: the tier of the price and usage source, and the price year against the OpenAlex year."""
+        import run_swap_agent as sa
+        tiers = {"f1": {"tier": "1", "kind": "factory_cost_model", "pub_year_openalex": "2017"},
+                 "c2": {"tier": "2", "kind": "compiled_or_unclassified", "pub_year_openalex": "2021"},
+                 "lab": {"tier": "3", "kind": "not_a_factory_price", "pub_year_openalex": "2021"}}
+        src = lambda sid: [{"study_id": sid, "page": 1, "quote": "q", "supports": ""}]
+        v3 = lambda sid, **kw: self.row(**{"price_source_study": sid, "usage_source_study": sid, "sources": src(sid), **kw})
+        self.assertEqual(sa.gate_source_year(self.row(), tiers), ("n/a", "n/a"))          # v1 / v2 rows
+        self.assertEqual(sa.gate_source_year(v3("f1"), tiers), ("pass", "pass"))
+        self.assertTrue(sa.gate_source_year(v3("c2", new_price_year=2020), tiers)[0].startswith("warn"))
+        self.assertTrue(sa.gate_source_year(v3("lab", new_price_year=2020), tiers)[0].startswith("fail"))
+        self.assertTrue(sa.gate_source_year(v3("lab", new_price_year=2020, new_flags="lab_scale"), tiers)[0]
+                        .startswith("warn"))
+        self.assertTrue(sa.gate_source_year(v3("nope"), tiers)[0].startswith("fail"))
+        other = self.row(price_source_study="f1", usage_source_study="f1", sources=src("c2"))
+        self.assertIn("not among the row's sources", sa.gate_source_year(other, tiers)[0])
+        # chang2017b case: published 2017 (OpenAlex), so an assumed cost year must be 2016, not 2017
+        self.assertIn("needs 2016", sa.gate_source_year(v3("f1", new_price_year=2017, new_flags="cost_year_assumed"),
+                                                        tiers)[1])
+        self.assertTrue(sa.gate_source_year(v3("f1", new_price_year=2018), tiers)[1].startswith("fail"))
+        no_price = v3("f1", new_price_nominal=None, price_source_study=None)
+        self.assertEqual(sa.gate_source_year(no_price, tiers)[0], "pass")   # usage still checked, price missing
+
+    def test_remove_equipment_only_step(self):
+        """A laser step has a tool but no material line: removing it lowers only the non-material cost."""
+        import cpi as _cpi
+        import run_swap
+        t = _cpi.load()
+        base = run_swap.cost_case([], t, n=50)[0]
+        cut = run_swap.cost_case([{"action": "remove_step", "step": "Laser pattern HTM"}], t, n=50)[0]
+        self.assertAlmostEqual(cut["materials_nominal"], base["materials_nominal"])
+        self.assertLess(cut["non_material_nominal"], base["non_material_nominal"])
+        with self.assertRaises(ValueError):
+            run_swap.cost_case([{"action": "remove_step", "step": "Laser pattern XYZ"}], t, n=50)
+
+    def test_completeness_gate(self):
+        """xiang2019a case: MAI removed, perovskite Cs0.95Na0.05PbI3, no Cs or Na line -> the case fails 'complete'
+        and its cost is a lower bound; a null-number CsI row and a NaI row make it pass."""
+        import run_swap_agent as sa
+        stack = [{"field": "layer_material", "case": "5. perovskite", "value": "Cs0.95Na0.05PbI3"},
+                 {"field": "layer_material", "case": "5. perovskite (alternative: CsPbI3)", "value": "CsPbI3"}]
+        rm = self.row(case="Cs0.95Na0.05PbI3", action="remove_item", step="Dip coat MAI", item="MAI", new_item="")
+        m = sa.completeness([rm], "x", stack)
+        self.assertEqual(set(m), {"Cs0.95Na0.05PbI3"})
+        self.assertEqual(len(m["Cs0.95Na0.05PbI3"]), 2)
+        add = lambda name: self.row(case="Cs0.95Na0.05PbI3", action="add_line", step="", item="",
+                                    new_step="Dip coat MAI", new_item=name, new_price_nominal=None)
+        self.assertEqual(sa.completeness([rm, add("CsI"), add("NaI")], "x", stack), {})
+        # the alternative device is checked against its own composition
+        rm2 = self.row(case="CsPbI3", action="remove_item", step="Dip coat MAI", item="MAI", new_item="")
+        self.assertIn("Cs source", sa.completeness([rm2], "x", stack)["CsPbI3"][0])
+        # a kept step left with no material line fails too
+        empty = [self.row(action="remove_item", step="Dip coat MAI", item=i, new_item="") for i in ("MAI", "IPA")]
+        self.assertTrue(any("Dip coat MAI" in x for x in sa.completeness(empty, "x", [])["both"]))
+        rows, tools = sa.run_gates({"rows": [rm], "new_tools": []}, {"toy": ["x"]})
+        self.assertTrue(sa.fixable([], [], m))
+
+    def test_audit_and_fixable(self):
+        """The audit allows only the workspace and the agent's own tool-results of that workspace; the fix round
+        never gets honest gaps (a missing number or an unusable new tool that the agent flagged)."""
+        import re as _re
+        from pathlib import Path as P
+        import run_swap_agent as sa
+        ws = P("/private/tmp/ws_x")
+        own = P.home() / ".claude" / "projects" / _re.sub(r"[^A-Za-z0-9]", "-", str(ws.resolve())) / "s1" / "tool-results" / "t.txt"
+        calls = [{"tool": "Read", "input": {"file_path": str(ws / "inputs" / "stack.csv")}},
+                 {"tool": "Read", "input": {"file_path": str(own)}},
+                 {"tool": "Read", "input": {"file_path": "/Users/x/y2a/pilot/tea/swaps/chen2019a_v1.csv"}}]
+        bad = sa.audit(calls, ws)
+        self.assertEqual(len(bad), 1)
+        self.assertIn("swaps/chen2019a_v1.csv", bad[0])
+        lib = {"toy": ["Table: PCBM 0.104 (0.099-0.109) 0.15 (0.058-0.36) per m2"]}
+        gap = self.row(new_price_nominal=None, needs_human_check=True)
+        tool = {"tool": "ALD", **{q: None for q in sa.EQ_PARAMS}, "price_year": 2024, "why": "", "label": "[V]",
+                "needs_human_check": True, "check_reason": "", "sources": [{"study_id": "toy", "page": 1,
+                                                                            "quote": "PCBM 0.104", "supports": ""}]}
+        step = self.row(action="add_step", step="", item="", new_step="ALD layer", new_tool="ALD", new_item="", sources=[])
+        rows, tools = sa.run_gates({"rows": [gap, step], "new_tools": [tool]}, lib)
+        self.assertEqual(sa.fixable(rows, tools), [])
+        wrong = self.row(sources=[{"study_id": "toy", "page": 1, "quote": "not on the page", "supports": ""}])
+        rows, tools = sa.run_gates({"rows": [wrong], "new_tools": []}, lib)
+        self.assertEqual(len(sa.fixable(rows, tools)), 1)
+        eur_gap, = sa.gate_rows([self.row(new_price_unit="EUR/mg", new_usage_nominal=None, needs_human_check=True)], lib)
+        self.assertEqual(eur_gap["gate_unit"], "pass")
 
 
 if __name__ == "__main__":

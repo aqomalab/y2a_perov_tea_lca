@@ -1,0 +1,765 @@
+{
+ "rows": [
+  {
+   "case": "ITO_Au",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_tool": "",
+   "new_line_id": "ito_glass",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "ITO glass (substrate+TCO)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 12.8,
+   "new_price_low": 12.8,
+   "new_price_high": 12.8,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "Primary device front contact is ITO (rabhi2024a Fig. 1); substrate not named, glass assumed [A]. Price 12.8 USD/m2 [V] from bhati2025a Table 2 'Substrate+TCO ITO glass', reference capacity 1.00E+06 m2/yr, 43.6 % price decrease per 10x volume; no range given; year = OpenAlex 2025 - 1.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No range in source (no_range); price year assumed; substrate (glass) not named by the simulated device paper.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "Fig. 1 (a) Schematic of a n-i-p structure for the PSC used in SCAPS simulations: ITO/SnO2/MAPbI3/spiro-OMeTAD/Au",
+     "supports": "ITO front contact in primary device"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+     "supports": "price 12.8 USD/m2, 43.6 %/10x, reference capacity 1e6 m2/yr"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Table 2 also includes the reference annual production capacity",
+     "supports": "price is at reference capacity"
+    }
+   ],
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a"
+  },
+  {
+   "case": "AZO_IZO",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_tool": "",
+   "new_line_id": "azo_glass",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "AZO-coated glass (substrate+TCO)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/m2",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Optimized device uses AZO instead of ITO as front contact (rabhi2024a p9). Searched bhati2025a Table 2, liu2025a Table 1, chang2017a Table 8, chang2017b Table S8, li2018a Table 1, song2017a, song2018a, bhati2025b, dauskardt2026a: no AZO or AZO-glass price; tier-2 (liu2026a, messmer2020a) give only cost differences vs ITO, not a price. Price left null.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No AZO-glass price in library (tier 1 or 2); usage 1 m2/m2 by definition; glass substrate assumed.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "alternative to replace the Au and ITO, respectively. An encour-",
+     "supports": "AZO replaces ITO, IZO replaces Au"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "applying this structure AZO/SnO2/MAPbI3 with excess PbI2/",
+     "supports": "optimized device stack"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass cleaning [A]: the paper simulates a 1-D cell and gives no substrate handling or module process, so nothing shows the substrate is used as received.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Paper is a SCAPS simulation with no module/substrate process; keep is an assumption.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "then simulate a one-dimensional planar PSC of n-i-p type ITO/",
+     "supports": "device is simulated, no module process described"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_tool": "",
+   "new_line_id": "sno2_etl",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "SnO2",
+   "new_usage_nominal": 0.22,
+   "new_usage_low": 0.22,
+   "new_usage_high": 0.22,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.1,
+   "new_price_low": 0.1,
+   "new_price_high": 0.1,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "ETL is SnO2 (both devices) instead of TiO2; Chang's spray tool kept per layer_map. Usage 0.22 g/m2 [V] and price 100 USD/kg = 0.1 USD/g [C] (100/1000) from li2018a Table 1 (tier 1, gives own usage and price; bhati2025a gives only a layer cost 0.0551 USD/m2). Year = OpenAlex 2018 - 1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range in source; price year assumed; SnO2 deposited by spray in Chang's tool is an assumption (paper gives no ETL method).",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "ETM SnO2 100 0.22 0.024",
+     "supports": "price 100 USD/kg, usage 0.22 g/m2"
+    },
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+     "supports": "units of Table 1"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "Fig. 1 (a) Schematic of a n-i-p structure for the PSC used in SCAPS simulations: ITO/SnO2/MAPbI3/spiro-OMeTAD/Au",
+     "supports": "SnO2 ETL"
+    }
+   ],
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a"
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Acetylacetone is part of Chang's TiO2 precursor (TAA, acetylacetone, ethanol; chang2017a Table 4); the SnO2 ETL does not use it.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X X X TiO2 Spray Pyrolysis Spray pyrolysis tool TAA, acetylacetone, ethanol",
+     "supports": "acetylacetone is a TiO2 precursor material"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Ethanol",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Ethanol kept as spray carrier solvent for SnO2 [A]; no tier-1 source gives a SnO2 spray solvent and usage, and the paper gives no ETL process.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Solvent for SnO2 spray unknown; keeping Chang's 53 mL ethanol is an assumption.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "TiO2 Spray Ethanol mL 53 (27-106) [29 ] 0.02 (0.015-0.025) [26 ]",
+     "supports": "Chang ethanol line kept"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep P1 laser [A]: the paper simulates a single cell; a module needs series interconnection and nothing in the paper indicates another method.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module described in the paper; laser patterning kept by assumption.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "then simulate a one-dimensional planar PSC of n-i-p type ITO/",
+     "supports": "single simulated cell, no module interconnection given"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Planar n-i-p device with no mesoporous layer in either device (ITO/SnO2/MAPbI3/spiro-OMeTAD/Au and AZO/SnO2/MAPbI3/spiro-OMeTAD/IZO).",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "then simulate a one-dimensional planar PSC of n-i-p type ITO/",
+     "supports": "planar device, no scaffold"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "applying this structure AZO/SnO2/MAPbI3 with excess PbI2/",
+     "supports": "optimized device also has no scaffold"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "MAPbI3 is the same material as Chang; the lab one-step spin coating (MAI:PbI2 with small PbI2 excess in DMF) is replaced by Chang's two-step blade/dip route (PbI2 coat, Laser pattern PbI2 and Dip coat MAI kept unchanged). The small PbI2 excess and the >2 um film thickness are not costed.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Lab one-step spin process replaced by Chang's two-step route; PbI2 excess and thicker film (2.02 um, unit to verify) not reflected in usage.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "MAPbI3 thin layer by applying the one-step method, which",
+     "supports": "lab one-step method"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 3,
+     "quote": "of PbI2 in the primary MAPbI3 precursor solution by a mixing",
+     "supports": "small PbI2 excess in precursor"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep P2-type laser step [A]; paper gives no module interconnection.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module described; kept by assumption.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X X X X Laser pattern PbI2 Laser",
+     "supports": "step in Seq C"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_tool": "",
+   "new_line_id": "spiro_layer",
+   "new_step": "Coat HTM",
+   "new_item": "spiro-OMeTAD (layer cost)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.817,
+   "new_price_low": 0.817,
+   "new_price_high": 0.817,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "HTL is spiro-OMeTAD in both devices. Searched chang2017a Table 8, chang2017b Table S8, liu2025a Table 1, li2018a Table 1, song2017a (only a per-W delta), chang2020a (no SI): only bhati2025a Table 2 gives a price: 0.817 USD/m2 [V] at reference capacity 5.00E+05 m2/yr, 64.7 % price decrease per 10x volume. Year = OpenAlex 2025 - 1.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "No range; price year assumed; possible double count: Chang's Coat HTM keeps Li-TFSI, tBP and chlorobenzene and bhati2025a does not say what the spiro layer cost includes.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "HTL Spiro-OMeTAD 64.7% 5.00E+05 8.17E−01",
+     "supports": "price 0.817 USD/m2, 64.7 %/10x, ref capacity 5e5 m2/yr"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Table 2 also includes the reference annual production capacity",
+     "supports": "price at reference capacity"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "Fig. 1 (a) Schematic of a n-i-p structure for the PSC used in SCAPS simulations: ITO/SnO2/MAPbI3/spiro-OMeTAD/Au",
+     "supports": "spiro-OMeTAD HTL"
+    }
+   ],
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a"
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Li-TFSI, tert-butylpyridine and chlorobenzene kept: the paper gives no dopants for its simulated spiro-OMeTAD but does not state the layer is undoped (rule 11), and spiro is normally doped this way.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Dopants not stated in paper; may double count with bhati2025a spiro layer cost.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Coat HTM Li-TFSI g 0.11 (0.05-0.21) [35 ] 1.2 (0.6-2.4) [32 ]",
+     "supports": "Chang dopant line kept"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep laser step [A]; paper gives no module interconnection.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module described; kept by assumption.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X X X X Laser pattern HTM Laser",
+     "supports": "step in Seq C"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "ITO_Au",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_tool": "",
+   "new_line_id": "gold",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Gold",
+   "new_usage_nominal": 5,
+   "new_usage_low": 3.3,
+   "new_usage_high": 6.7,
+   "new_usage_unit": "g",
+   "new_price_nominal": 46,
+   "new_price_low": 36,
+   "new_price_high": 100,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Primary device back contact is Au; same evaporator step, mask kept. Usage 5 (3.3-6.7) g/m2 and price 46 (36-100) USD/g [V] from chang2017a Table 8 'Gold Evap' (Seq A). Year = OpenAlex 2017 - 1.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Price year assumed (no year stated); Au thickness not given in rabhi2024a, Chang's usage kept.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+     "supports": "usage and price with ranges"
+    },
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "Fig. 1 (a) Schematic of a n-i-p structure for the PSC used in SCAPS simulations: ITO/SnO2/MAPbI3/spiro-OMeTAD/Au",
+     "supports": "Au back contact"
+    }
+   ],
+   "price_source_study": "chang2017a",
+   "usage_source_study": "chang2017a"
+  },
+  {
+   "case": "AZO_IZO",
+   "action": "remove_step",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Optimized device replaces the metal back contact (Au) with IZO; no evaporated metal remains.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "IZO is a TCO; whether a metal grid is also needed at module scale is not stated.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "alternative to replace the Au and ITO, respectively. An encour-",
+     "supports": "IZO replaces Au"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "AZO_IZO",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_tool": "Sputtering",
+   "new_line_id": "",
+   "new_step": "IZO Sputtering",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "New step for the IZO rear contact. The paper does not state its method; it cites a sputtered IZO layer (Wahl et al.), so magnetron sputtering is assumed [A] (no sputter tool in chang_tools.csv).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "IZO deposition process not stated for this device; sputtering assumed; tool inputs partly missing.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "solar cells by implementing a sputtered IZO layer as TCO on",
+     "supports": "IZO commonly sputtered (cited work)"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "AZO_IZO",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "izo_target",
+   "new_step": "IZO Sputtering",
+   "new_item": "IZO sputter target",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "IZO material. Searched bhati2025a Table 2, liu2025a Table 1, chang2017a Table 8, chang2017b Table S8, li2018a Table 1, song2017a, song2018a, bhati2025b, dauskardt2026a: no IZO price or usage; tier-2 papers give none either (wang2025b is tier 3, LCA). Left null.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No IZO usage or price in library; IZO thickness not given by the paper.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 9,
+     "quote": "applying this structure AZO/SnO2/MAPbI3 with excess PbI2/",
+     "supports": "IZO in optimized device (stack continues spiro-OMeTAD/IZO)"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass/EVA/edge-seal encapsulation [A]: the device is rigid (glass assumed), and the paper gives no encapsulation.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module or encapsulation in the paper; kept by assumption.",
+   "sources": [
+    {
+     "study_id": "rabhi2024a",
+     "page": 2,
+     "quote": "then simulate a one-dimensional planar PSC of n-i-p type ITO/",
+     "supports": "simulated cell only"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep J-box, test and package (layer_map: keep) [A].",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X X X X J-box, test and package Module tester Junction box, packaging.",
+     "supports": "step in Seq C"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  }
+ ],
+ "new_tools": [
+  {
+   "tool": "Sputtering",
+   "tool_cost_MUSD": {
+    "nominal": 3.5,
+    "low": 3.5,
+    "high": 3.5
+   },
+   "facility_pct_of_tool": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "floor_m2": null,
+   "spares_pct_capex_per_yr": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "power_kW": {
+    "nominal": 500,
+    "low": 500,
+    "high": 500
+   },
+   "throughput_m2_per_h": {
+    "nominal": 76,
+    "low": 76,
+    "high": 76
+   },
+   "downtime_pct": null,
+   "staff_operation": null,
+   "staff_maintenance": null,
+   "price_year": 2024,
+   "why": "bhati2025a Table 3 (tier 1) 'Sputtering': facility 1.0E-01 and spare parts 1.0E-01 read as fractions = 10 % [C] (other tools 4.0E-02, Chang uses 4 %), power 500 kW, base cost 3.5 MUSD, throughput 76 m2/h [V]. No range given. Floor area, downtime and staff not in source. Year = OpenAlex 2025 - 1 (cost_year_assumed).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "floor_m2, downtime_pct, staff_operation, staff_maintenance have no source (step not fully costed, lower bound); no ranges; fraction-to-% reading of facility/spares to confirm; price year assumed.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Sputtering Vapor deposition 1.0E−01 1.0E−01 5.0E+02 3.5E+00 7.6E+01",
+     "supports": "facility, spares, power, tool cost, throughput"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Equipment Processing step Facility cost (%",
+     "supports": "column order of Table 3"
+    }
+   ]
+  }
+ ],
+ "stack_notes": "rabhi2024a is a SCAPS-1D simulation of a single cell; only the MAPbI3 film was made (spin coating on glass). No substrate, module, interconnection, layer deposition methods (TCO, ETL, HTL, contacts), dopants or contact thicknesses are given, so all module steps (cleaning, lasers, encapsulation, J-box) are kept by assumption. The 'alternative' device differs in TWO layers (AZO front TCO and IZO rear contact), so it is modelled as one case AZO_IZO; primary case is ITO_Au. Missing prices: AZO-coated glass and IZO target (no tier-1/2 source) – student must find them; IZO deposition method not stated (sputtering assumed, new tool with floor/downtime/staff missing). Layer thicknesses in Table 1 are printed in 'mm' (likely um). Fig. S1 (SI) on MAPbI3 synthesis is not needed for the swap. Efficiencies (23.93 %, 26.03 %) are simulated, not measured.",
+ "summary": "Starting from Chang Sequence C (FTO/c-TiO2/mp-TiO2/MAPbI3 two-step/P3HT/Ag on glass), the swap gives a planar n-i-p device: the Scaffold Print step is removed; the TiO2 spray lines change to SnO2 (li2018a 0.22 g/m2 at 0.1 USD/g; acetylacetone removed, ethanol kept as assumed carrier); P3HT is replaced by a spiro-OMeTAD layer cost (bhati2025a 0.817 USD/m2, dopants kept with a double-count flag); the MAPbI3 two-step route is kept in place of lab spin coating. Case ITO_Au replaces FTO glass with ITO glass (bhati2025a 12.8 USD/m2) and silver with evaporated gold (chang2017a 5 g/m2 at 46 USD/g, 36-100). Case AZO_IZO replaces FTO glass with AZO glass (price missing), removes the silver evaporation and adds an IZO sputtering step with a new Sputtering tool from bhati2025a Table 3 (partly missing inputs) and an IZO line with no price. Glass cleaning, laser patterning, encapsulation and J-box are kept as assumptions because the paper describes no module."
+}

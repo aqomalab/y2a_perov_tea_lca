@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+SnO2_ALD,76.57,80.34,90.1,103.67,0.638,yes,equipment of step ALD SnO2 interlayer (tool 'ALD (Bhati 2025)' not usable); SnO2 ALD precursor (TDMASn) (number missing)
+carbon_200um,76.57,80.34,90.1,103.67,0.638,no,
+main,76.57,80.34,90.1,103.67,0.638,no,

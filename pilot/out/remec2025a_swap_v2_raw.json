@@ -1,0 +1,565 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_tool": "",
+   "new_line_id": "ITO_glass",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "ITO glass",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 6.4,
+   "new_price_low": 6.4,
+   "new_price_high": 12,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2020,
+   "new_flags": "cost_year_assumed",
+   "why": "The device is on ITO glass (remec2025a p2), not FTO, so the bought substrate+TCO line is replaced. Price 6.4 (6.4–12) USD/m2 [V] from chen2021a Table 1, a module material cost estimate that cites refs 45–51 (price only, not a full factory model). Usage 1 m2 per m2 is kept from Chang. Price year 2020 = publication 2021 minus 1. The other source, bhati2025a Table 2, gives 12.8 USD/m2 with no range.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Price year assumed. chen2021a is a materials-cost table drawn from cited references, not a factory cost model of its own. Its nominal (6.4) is well below bhati2025a's 12.8 USD/m2.",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "device stack: ITO TCO, 2PACz HTL, C60 ETL, SnO2 interlayer, Cu contact"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "ITO/glass (0.67–3.2 mm) 1.28 (1.0–5.0) 5000 (1675–8000) 6.4 (6.4–12) 45–51",
+     "supports": "ITO glass cost 6.4 (6.4–12) USD/m2"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "Module materials Price ($/kg) Weight (g/m2) Cost($/m2) Reference",
+     "supports": "column meaning: cost in $/m2"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+     "supports": "cross-check: ITO glass 12.8 USD/m2 at the reference capacity"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The p-i-n device's first layer on the glass is the 2PACz HTL, not TiO2 (layer_map: HTL on the substrate side maps to TiO2 Spray Pyrolysis, with the material replaced). The TiO2 precursor TAA is not used.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "no TiO2 layer; 2PACz on ITO"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Acetylacetone is a TiO2 precursor additive. It is not used for a 2PACz SAM.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "no TiO2 layer"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "HTL_2PACz",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "2PACz SAM (priced as MeO-2PACz layer cost per m2)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.0602,
+   "new_price_low": 0.0602,
+   "new_price_high": 0.0602,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "cost_year_assumed; no_range; analogue_material; lab_process_replaced",
+   "why": "The 2PACz HTL is applied in Chang's spray step (layer_map). The price is a factory-scale cost model's layer cost (price only): bhati2025a Table 2 gives MeO-2PACz at 6.02E−02 USD/m2 at a reference capacity of 1.2E7 m2/yr [V]. This is the closest SAM; the library has no factory price for 2PACz itself. Usage is 1 m2 of layer per m2 of module. Price year 2024 = 2025 publication minus 1. Cross-check: wang2025b inventories 1.33E-06 kg of 2PACz per m2. [A] Proposed range rule, not applied: use bhati's 37.4% price decrease per 10x volume as the band.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "An analogue material (MeO-2PACz) is used for 2PACz. There is no range and the price year is assumed. It is unclear whether bhati's $/m2 includes solvent.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "HTL MeO-2PACz 37.4% 1.20E+07 6.02E−02",
+     "supports": "MeO-2PACz layer cost 0.0602 USD/m2 at reference capacity 1.2E7 m2/yr"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Cost data and scaling assumptions for different materials based on literature.",
+     "supports": "table is a factory-scale cost-model input table"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 1,
+     "quote": "Received 7 February 2025; Received in revised form 10 April 2025; Accepted 11 June 2025",
+     "supports": "publication year 2025, so price year 2024 is assumed"
+    },
+    {
+     "study_id": "wang2025b",
+     "page": 44,
+     "quote": "Supplementary Table 2. Material inventory of 1 m2 of the all-perovskite tandem solar cell",
+     "supports": "cross-check context: 2PACz 1.33E-06 kg per m2 (row on the same page)"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "The spray tool and Chang's ethanol line (53 mL/m2) are kept as the SAM solvent; the deposition method is not stated in the main text. A 1 mg/mL 2PACz in ethanol solution (wu2024a, lab) suggests ethanol is the usual solvent, but the 53 mL/m2 volume is Chang's TiO2-spray value [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "The ethanol volume for a SAM spray is not sourced. Whether a spray-pyrolysis tool is right for a low-temperature SAM is an assumption.",
+   "sources": [
+    {
+     "study_id": "wu2024a",
+     "page": 6,
+     "quote": "0.068 92mgmL−1",
+     "supports": "(row context only) Table 4 lists solution concentrations; 2PACz is at 1 mg/mL in ethanol on the same page"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The planar p-i-n stack has no mesoporous TiO2 scaffold (layer_map: remove the step if there is none).",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "no scaffold layer in the stack"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced; composition_not_costed",
+   "why": "Chang's scalable two-step perovskite route (PbI2 coat, laser pattern, MAI dip) is kept, as layer_map requires. The device's Cs0.15FA0.85PbI2.55Br0.45 composition (Cs, FA, Br precursors instead of MAI) is not costed in this version.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "The composition differs from Chang's MAPbI3. Its precursor costs (CsI, FAI, PbBr2) are not included.",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "perovskite composition"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_tool": "",
+   "new_line_id": "ETL_C60",
+   "new_step": "Coat HTM",
+   "new_item": "C60",
+   "new_usage_nominal": 0.1008,
+   "new_usage_low": 0.1008,
+   "new_usage_high": 0.1008,
+   "new_usage_unit": "g",
+   "new_price_nominal": 21.4,
+   "new_price_low": 21.4,
+   "new_price_high": 21.4,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+   "why": "The C60 ETL on top of the perovskite maps to Chang's Coat HTM step (layer_map: p-i-n top ETL). Source is a factory-scale (100 MW/yr) cost model giving the material's own usage and price: liu2025a Table 1 gives a C60 consumption of 0.0504 g/m2, 21.4 USD/g and a utilization of 0.50 [V]. Material used = 0.0504/0.50 = 0.1008 g/m2 [C]; check: 0.1008×21.4 = 2.16 USD/m2, which matches the table. Price year 2024 = 2025 minus 1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range and the price year is assumed. liu2025a's usage and utilization are for thermal evaporation of C60, while layer_map puts the layer on Chang's blade coater; the student should decide whether C60 needs an evaporator step instead.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "2 0.0504 g 21.4 $ ­g−2 0.50 2.16",
+     "supports": "C60 consumption 0.0504 g, price 21.4 $/g, utilization 0.50, cost 2.16 $/m2"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Consumption and price of perovskite solar module materials",
+     "supports": "Table 1 per 1 m2 module"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 3,
+     "quote": "based on 100 MW ­year−1 manufacturing capacity. Sensitivity",
+     "supports": "factory scale 100 MW/yr"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by",
+     "supports": "factory process for C60 is evaporation"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Li-TFSI is a P3HT/HTM dopant. The C60 ETL does not use it.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "top transport layer is C60, no doped HTM"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "tBP is an HTM additive. The C60 ETL does not use it.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "top transport layer is C60, no doped HTM"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "The blade coater and Chang's chlorobenzene line are kept as the C60 solvent [A]. Factory models evaporate C60 (liu2025a; chang2020a calls evaporated C60 one of the costliest steps). An Evaporator step would add tool cost that this table does not include.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Process choice for C60 (solution vs evaporation) and whether to keep the chlorobenzene volume.",
+   "sources": [
+    {
+     "study_id": "chang2020a",
+     "page": 10,
+     "quote": "evaporated C60 and ALD SnO (particularly the cost of the precursor",
+     "supports": "in factory models, C60 is evaporated and SnO is made by ALD; both are high-cost steps"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_tool": "Blade Coater and Drier",
+   "new_line_id": "",
+   "new_step": "Coat SnO2 interlayer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Chang has no step for the SnO2 buffer between C60 and Cu, so a new step is added. Per layer_map (interlayer: blade-coat like Coat HTM) it uses Chang's Blade Coater and Drier. Factory models use ALD or RPD for this layer (chang2020a, liu2025a); a vacuum tool would cost more.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "The tool is an assumption, and the deposition method is not stated in the main text. An ALD/RPD tool type with nine sourced inputs was not available, so the blade coater may understate CapEx.",
+   "sources": [
+    {
+     "study_id": "chang2020a",
+     "page": 7,
+     "quote": "ture results use a SnO2 layer as a buffer layer between the ETL and",
+     "supports": "SnO2 is a buffer between the ETL and the contact in inverted cells"
+    },
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "ture of ITO | 2PACz | Cs0.15FA0.85PbI2.55Br0.45 |C60 |SnO2 |Cu",
+     "supports": "SnO2 layer between C60 and Cu"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "IL_SnOx",
+   "new_step": "Coat SnO2 interlayer",
+   "new_item": "SnOx",
+   "new_usage_nominal": 0.0125,
+   "new_usage_low": 0.0125,
+   "new_usage_high": 0.0125,
+   "new_usage_unit": "cm3",
+   "new_price_nominal": 24.3,
+   "new_price_low": 24.3,
+   "new_price_high": 24.3,
+   "new_price_unit": "USD/cm3",
+   "new_price_year": 2024,
+   "new_flags": "cost_year_assumed; no_range",
+   "why": "Source is a factory-scale (100 MW/yr) cost model with the material's own usage and price: liu2025a Table 1 gives a SnOx consumption of 0.01 cm3/m2 at 24.3 USD/cm3 with utilization 0.80 [V]. Material used = 0.01/0.80 = 0.0125 cm3/m2 [C]; check: 0.0125×24.3 = 0.304 USD/m2, which matches. Price year 2024 = 2025 minus 1. Another source, bhati2025a, gives SnO2 ETM at 5.51E−02 USD/m2.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range and the price year is assumed. liu2025a's SnOx is for an RPD (vacuum) process, while the step uses a blade coater.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Consumption and price of perovskite solar module materials",
+     "supports": "Table 1 per 1 m2 module"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "2 0.01 ­cm3 24.3 $",
+     "supports": "SnOx consumption 0.01 cm3, price 24.3 $/cm3 (utilization 0.80 and cost 0.304 on the next line)"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 3,
+     "quote": "based on 100 MW ­year−1 manufacturing capacity. Sensitivity",
+     "supports": "factory scale"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_tool": "",
+   "new_line_id": "BC_Cu",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Cu",
+   "new_usage_nominal": 32,
+   "new_usage_low": 32,
+   "new_usage_high": 32,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.01,
+   "new_price_low": 0.01,
+   "new_price_high": 0.01,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "cost_year_assumed; no_range",
+   "why": "The back contact is evaporated Cu instead of Ag; the evaporator step and the mask line are kept. Source is a factory-scale cost model with usage and price: liu2025a Table 1 gives Cu 8 g, 0.01 USD/g, utilization 0.25 and a cost of 0.320 USD/m2 [V]. Material used = 8/0.25 = 32 g/m2 [C], so 32×0.01 = 0.32 USD/m2. Price year 2024 = 2025 minus 1.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range and the price year is assumed. liu2025a's 8 g/m2 consumption looks large for the stated 150 nm Cu; chen2021a lists 1.34 g/m2 for 150 nm. The cost effect is small (about 0.3 USD/m2).",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Cu4 8 g 0.01 $ ­g−1 0.25 0.320",
+     "supports": "Cu consumption 8 g, price 0.01 $/g, utilization 0.25, cost 0.320 $/m2"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "Cu (150 nm) 252 1.34 0.34 (e)",
+     "supports": "cross-check: 150 nm Cu weighs 1.34 g/m2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The device is glass-glass laminated, which matches Chang's Glass/EVA/edge-seal lamination. The step is kept (layer_map: encapsulation, keep). The laminant is not named in the main text.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "remec2025a",
+     "page": 2,
+     "quote": "glass-glasslaminatedp–i–nperovskitesolarcellswiththestruc-",
+     "supports": "glass-glass lamination encapsulation"
+    }
+   ]
+  }
+ ],
+ "new_tools": [],
+ "stack_notes": "Layers from the substrate up: glass (not named in the main text) | ITO | 2PACz (HTL) | Cs0.15FA0.85PbI2.55Br0.45 | C60 (ETL) | SnO2 (interlayer/buffer) | Cu | glass-glass lamination. There is no alternative device. The 0.16 cm2 cell has a 'slightly different stoichiometry' that is not specified, so it gets no separate case. Layer thicknesses and deposition methods are in the SI and were not given, so usages come from cost models (liu2025a), not from the paper. SnO2 has no Chang step; it was added as a new blade-coat step per layer_map, though factory models use ALD/RPD. C60 is mapped to Coat HTM per layer_map, though factory models evaporate it. The perovskite composition (Cs, FA, Br) is not costed; Chang's two-step MAPbI3 route is kept. 2PACz is priced with the closest factory-scale SAM value (MeO-2PACz, bhati2025a). The Chang steps 'Pattern FTO and TiO2', 'Laser pattern PbI2' and 'Laser pattern HTM' are kept as the P1/P2 scribes for the new layers.",
+ "summary": "Starting from Chang Sequence C (n-i-p, mesoporous TiO2/MAPbI3/P3HT/Ag), the remec2025a p-i-n device (glass/ITO/2PACz/CsFA perovskite/C60/SnO2/Cu, glass-glass laminated) is made by these changes. FTO glass is replaced by ITO glass at 6.4 (6.4–12) USD/m2 (chen2021a). In the spray step, the TiO2 precursors (TAA, acetylacetone) are removed and a 2PACz SAM line is added, priced as MeO-2PACz at 0.0602 USD/m2 (bhati2025a). The mesoporous scaffold print step is removed. Chang's two-step perovskite route is kept; the CsFA-Br composition is flagged as not costed. In Coat HTM, P3HT becomes C60 at 0.1008 g/m2 and 21.4 USD/g (liu2025a, 100 MW model), and Li-TFSI and tBP are removed. A new 'Coat SnO2 interlayer' step on Chang's blade coater is added, with SnOx at 0.0125 cm3/m2 and 24.3 USD/cm3 (liu2025a). In the evaporation step, silver becomes Cu at 32 g/m2 and 0.01 USD/g (liu2025a). Encapsulation, cleaning, laser scribes and J-box are unchanged. No new tool types were defined. The main open questions are: evaporator vs blade coater for C60 and SnO2 (which may understate CapEx), the missing ranges, the assumed price years, and the analogue price for 2PACz."
+}

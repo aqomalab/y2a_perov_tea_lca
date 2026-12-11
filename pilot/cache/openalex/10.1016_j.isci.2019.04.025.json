@@ -1,0 +1,1613 @@
+{
+ "id": "https://openalex.org/W2942420828",
+ "doi": "https://doi.org/10.1016/j.isci.2019.04.025",
+ "title": "Natrium Doping Pushes the Efficiency of Carbon-Based CsPbI3 Perovskite Solar Cells to 10.7%",
+ "display_name": "Natrium Doping Pushes the Efficiency of Carbon-Based CsPbI3 Perovskite Solar Cells to 10.7%",
+ "alternate_titles": [],
+ "publication_year": 2019,
+ "publication_date": "2019-04-24",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W2942420828",
+  "doi": "https://doi.org/10.1016/j.isci.2019.04.025",
+  "mag": "2942420828",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/31059998",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/6503139"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.isci.2019.04.025",
+  "doi": "https://doi.org/10.1016/j.isci.2019.04.025",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.isci.2019.04.025",
+  "pdf_url": "https://www.cell.com/article/S2589004219301221/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898358376",
+   "display_name": "iScience",
+   "issn_l": "2589-0042",
+   "issn": [
+    "2589-0042"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "doyens",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315673",
+   "host_organization_name": "Cell Press",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315673",
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Cell Press",
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc-nd",
+  "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "iScience",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W2942420828"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.cell.com/article/S2589004219301221/pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5014509615",
+    "display_name": "Sisi Xiang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1562-2019",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1562-2019"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Sisi Xiang",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100415565",
+    "display_name": "Weiping Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9171-6439",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9171-6439"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Weiping Li",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5045890322",
+    "display_name": "Ya Wei",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ya Wei",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100440967",
+    "display_name": "Jiaming Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0257-2091",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0257-2091"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jiaming Liu",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101989617",
+    "display_name": "Huicong Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8415-5162",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8415-5162"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Huicong Liu",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Liqun Zhu",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Liqun Zhu",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5055038257",
+    "display_name": "Shihe Yang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6469-8415",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6469-8415"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I200769079",
+     "display_name": "Hong Kong University of Science and Technology",
+     "ror": "https://ror.org/00q4vv597",
+     "country_code": "HK",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I200769079"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN",
+    "HK"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Shihe Yang",
+   "raw_affiliation_strings": [
+    "Department of Chemistry, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, China; Guangdong Key Lab of Nano-Micro Material Research, School of Chemical Biology and Biotechnology, Shenzhen Graduate School, Peking University, Shenzhen 518055, China. Electronic address: chsyang@ust.hk",
+    "Department of Chemistry, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, China",
+    "Guangdong Key Lab of Nano-Micro Material Research, School of Chemical Biology and Biotechnology, Shenzhen Graduate School, Peking University, Shenzhen 518055, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Chemistry, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, China; Guangdong Key Lab of Nano-Micro Material Research, School of Chemical Biology and Biotechnology, Shenzhen Graduate School, Peking University, Shenzhen 518055, China. Electronic address: chsyang@ust.hk",
+     "institution_ids": [
+      "https://openalex.org/I200769079",
+      "https://openalex.org/I20231570"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Chemistry, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong, China",
+     "institution_ids": [
+      "https://openalex.org/I200769079"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Guangdong Key Lab of Nano-Micro Material Research, School of Chemical Biology and Biotechnology, Shenzhen Graduate School, Peking University, Shenzhen 518055, China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5084665945",
+    "display_name": "Haining Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7543-3674",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7543-3674"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82880672",
+     "display_name": "Beihang University",
+     "ror": "https://ror.org/00wk2mp56",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Haining Chen",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China. Electronic address: chenhaining@buaa.edu.cn",
+    "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-7543-3674",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China. Electronic address: chenhaining@buaa.edu.cn",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Beihang University, No. 37 Xueyuan Road, Haidian District, Beijing 100191, People's Republic of China",
+     "institution_ids": [
+      "https://openalex.org/I82880672"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5055038257",
+  "https://openalex.org/A5084665945"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I200769079",
+  "https://openalex.org/I20231570",
+  "https://openalex.org/I82880672"
+ ],
+ "apc_list": {
+  "value": 3000,
+  "currency": "USD",
+  "value_usd": 3000
+ },
+ "apc_paid": {
+  "value": 3000,
+  "currency": "USD",
+  "value_usd": 3000
+ },
+ "fwci": 5.5945,
+ "has_fulltext": true,
+ "cited_by_count": 115,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97110797,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": null,
+  "first_page": "156",
+  "last_page": "164"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10275",
+   "display_name": "2D Materials and Applications",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10107",
+   "display_name": "Ferroelectric and Piezoelectric Materials",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/cspbi3-perovskite-solar-cells",
+   "display_name": "CsPbI3 perovskite solar cells",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/na-doping",
+   "display_name": "sodium doping",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-electrodes",
+   "display_name": "carbon electrodes",
+   "score": 0.5680000185966492
+  },
+  {
+   "id": "https://openalex.org/keywords/grain-quality",
+   "display_name": "grain quality",
+   "score": 0.8479999899864197
+  },
+  {
+   "id": "https://openalex.org/keywords/defect-density",
+   "display_name": "defect density",
+   "score": 0.9620000123977661
+  },
+  {
+   "id": "https://openalex.org/keywords/band-alignment",
+   "display_name": "band alignment",
+   "score": 0.8040000200271606
+  },
+  {
+   "id": "https://openalex.org/keywords/built-in-potential",
+   "display_name": "built-in potential",
+   "score": 0.843999981880188
+  },
+  {
+   "id": "https://openalex.org/keywords/open-circuit-voltage",
+   "display_name": "open-circuit voltage",
+   "score": 0.9549999833106995
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.972000002861023
+  },
+  {
+   "id": "https://openalex.org/keywords/thermal-stability",
+   "display_name": "thermal stability",
+   "score": 0.7200000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/ambient-stability",
+   "display_name": "air stability",
+   "score": 0.5809999704360962
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7304046154022217
+  },
+  {
+   "id": "https://openalex.org/C57863236",
+   "wikidata": "https://www.wikidata.org/wiki/Q1130571",
+   "display_name": "Doping",
+   "level": 2,
+   "score": 0.6584363579750061
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6357029676437378
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.585598349571228
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.577899694442749
+  },
+  {
+   "id": "https://openalex.org/C192191005",
+   "wikidata": "https://www.wikidata.org/wiki/Q466491",
+   "display_name": "Grain size",
+   "level": 2,
+   "score": 0.4951700270175934
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.4878228008747101
+  },
+  {
+   "id": "https://openalex.org/C73916439",
+   "wikidata": "https://www.wikidata.org/wiki/Q837718",
+   "display_name": "Energy storage",
+   "level": 3,
+   "score": 0.4394153952598572
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.35864126682281494
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.31747978925704956
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.3147610127925873
+  },
+  {
+   "id": "https://openalex.org/C104779481",
+   "wikidata": "https://www.wikidata.org/wiki/Q50707",
+   "display_name": "Composite number",
+   "level": 2,
+   "score": 0.10014504194259644
+  },
+  {
+   "id": "https://openalex.org/C163258240",
+   "wikidata": "https://www.wikidata.org/wiki/Q25342",
+   "display_name": "Power (physics)",
+   "level": 2,
+   "score": 0.07943263649940491
+  },
+  {
+   "id": "https://openalex.org/C191897082",
+   "wikidata": "https://www.wikidata.org/wiki/Q11467",
+   "display_name": "Metallurgy",
+   "level": 1,
+   "score": 0.07657402753829956
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.07548034191131592
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.058150023221969604
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C62520636",
+   "wikidata": "https://www.wikidata.org/wiki/Q944",
+   "display_name": "Quantum mechanics",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 6,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.isci.2019.04.025",
+   "doi": "https://doi.org/10.1016/j.isci.2019.04.025",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.isci.2019.04.025",
+   "pdf_url": "https://www.cell.com/article/S2589004219301221/pdf",
+   "source": {
+    "id": "https://openalex.org/S2898358376",
+    "display_name": "iScience",
+    "issn_l": "2589-0042",
+    "issn": [
+     "2589-0042"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "oarl",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315673",
+    "host_organization_name": "Cell Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315673",
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Cell Press",
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "iScience",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:6503139",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6503139/",
+   "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6503139/pdf/",
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "iScience",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:31059998",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/31059998",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "iScience",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:repository.hkust.edu.hk:1783.1-97698",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://repository.hkust.edu.hk/ir/Record/1783.1-97698",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401796",
+    "display_name": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I200769079",
+    "host_organization_name": "Hong Kong University of Science and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/I200769079"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:1298d431ab6d478196f6b9e847dea6bc",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/1298d431ab6d478196f6b9e847dea6bc",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "iScience, Vol 15, Iss , Pp 156-164 (2019)",
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:repository.ust.hk:1783.1-97698",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "http://repository.ust.hk/ir/Record/1783.1-97698",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401796",
+    "display_name": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I200769079",
+    "host_organization_name": "Hong Kong University of Science and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/I200769079"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "",
+   "raw_type": "Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1016/j.isci.2019.04.025",
+  "doi": "https://doi.org/10.1016/j.isci.2019.04.025",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1016/j.isci.2019.04.025",
+  "pdf_url": "https://www.cell.com/article/S2589004219301221/pdf",
+  "source": {
+   "id": "https://openalex.org/S2898358376",
+   "display_name": "iScience",
+   "issn_l": "2589-0042",
+   "issn": [
+    "2589-0042"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-b",
+    "doyens",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "oarl",
+    "poland-20",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315673",
+   "host_organization_name": "Cell Press",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315673",
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Cell Press",
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc-nd",
+  "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "iScience",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2096658413",
+   "display_name": null,
+   "funder_award_id": "21603010",
+   "funder_id": "https://openalex.org/F4320321125",
+   "funder_display_name": "Beihang University"
+  },
+  {
+   "id": "https://openalex.org/G3700030941",
+   "display_name": "二维钙钛矿/碳纳米管体相异质结的构建及其在碳基太阳能电池中的光电特性研究",
+   "funder_award_id": "21875013",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G4751606982",
+   "display_name": null,
+   "funder_award_id": "16312216",
+   "funder_id": "https://openalex.org/F4320306709",
+   "funder_display_name": "Glaucoma Research Foundation"
+  },
+  {
+   "id": "https://openalex.org/G5796323567",
+   "display_name": null,
+   "funder_award_id": "KQTD2016053015544057",
+   "funder_id": "https://openalex.org/F4320335790",
+   "funder_display_name": "Shenzhen Peacock Plan"
+  },
+  {
+   "id": "https://openalex.org/G6569900847",
+   "display_name": null,
+   "funder_award_id": "21875013",
+   "funder_id": "https://openalex.org/F4320321125",
+   "funder_display_name": "Beihang University"
+  },
+  {
+   "id": "https://openalex.org/G6865444543",
+   "display_name": null,
+   "funder_award_id": "2182031",
+   "funder_id": "https://openalex.org/F4320321125",
+   "funder_display_name": "Beihang University"
+  },
+  {
+   "id": "https://openalex.org/G6920277631",
+   "display_name": null,
+   "funder_award_id": "GHP/079/17SZ",
+   "funder_id": "https://openalex.org/F4320326427",
+   "funder_display_name": "Innovation and Technology Fund"
+  },
+  {
+   "id": "https://openalex.org/G7380719520",
+   "display_name": null,
+   "funder_award_id": "21603010",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8040145484",
+   "display_name": "基于碳电极的无机钙钛矿太阳能电池的高温光电特性研究",
+   "funder_award_id": "2182031",
+   "funder_id": "https://openalex.org/F4320322919",
+   "funder_display_name": "Natural Science Foundation of Beijing Municipality"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320306076",
+   "display_name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62"
+  },
+  {
+   "id": "https://openalex.org/F4320306709",
+   "display_name": "Glaucoma Research Foundation",
+   "ror": "https://ror.org/05ez53b31"
+  },
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320321125",
+   "display_name": "Beihang University",
+   "ror": "https://ror.org/00wk2mp56"
+  },
+  {
+   "id": "https://openalex.org/F4320321592",
+   "display_name": "Research Grants Council, University Grants Committee",
+   "ror": "https://ror.org/00djwmt25"
+  },
+  {
+   "id": "https://openalex.org/F4320322919",
+   "display_name": "Natural Science Foundation of Beijing Municipality",
+   "ror": null
+  },
+  {
+   "id": "https://openalex.org/F4320324787",
+   "display_name": "Peking University",
+   "ror": "https://ror.org/02v51f717"
+  },
+  {
+   "id": "https://openalex.org/F4320326427",
+   "display_name": "Innovation and Technology Fund",
+   "ror": null
+  },
+  {
+   "id": "https://openalex.org/F4320335790",
+   "display_name": "Shenzhen Peacock Plan",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W2942420828.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W2942420828.grobid-xml"
+ },
+ "referenced_works_count": 45,
+ "referenced_works": [
+  "https://openalex.org/W246578785",
+  "https://openalex.org/W1946383872",
+  "https://openalex.org/W1963760163",
+  "https://openalex.org/W1965464747",
+  "https://openalex.org/W1983231611",
+  "https://openalex.org/W1986991420",
+  "https://openalex.org/W1993231556",
+  "https://openalex.org/W2052756665",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2065204918",
+  "https://openalex.org/W2066938000",
+  "https://openalex.org/W2067910821",
+  "https://openalex.org/W2083045086",
+  "https://openalex.org/W2216495470",
+  "https://openalex.org/W2230864058",
+  "https://openalex.org/W2273321167",
+  "https://openalex.org/W2301558318",
+  "https://openalex.org/W2332570151",
+  "https://openalex.org/W2337643623",
+  "https://openalex.org/W2412126317",
+  "https://openalex.org/W2507127468",
+  "https://openalex.org/W2527913842",
+  "https://openalex.org/W2534439494",
+  "https://openalex.org/W2536873010",
+  "https://openalex.org/W2563173531",
+  "https://openalex.org/W2583396742",
+  "https://openalex.org/W2589871524",
+  "https://openalex.org/W2682923299",
+  "https://openalex.org/W2729523528",
+  "https://openalex.org/W2737094391",
+  "https://openalex.org/W2739687650",
+  "https://openalex.org/W2757616261",
+  "https://openalex.org/W2759839783",
+  "https://openalex.org/W2763908473",
+  "https://openalex.org/W2767027396",
+  "https://openalex.org/W2773019756",
+  "https://openalex.org/W2790510473",
+  "https://openalex.org/W2792176633",
+  "https://openalex.org/W2806673750",
+  "https://openalex.org/W2826355484",
+  "https://openalex.org/W2886446108",
+  "https://openalex.org/W2887939407",
+  "https://openalex.org/W2893566826",
+  "https://openalex.org/W2903126549",
+  "https://openalex.org/W4254070268"
+ ],
+ "related_works": [
+  "https://openalex.org/W7220939448",
+  "https://openalex.org/W2802340845",
+  "https://openalex.org/W3203998811",
+  "https://openalex.org/W4285248595",
+  "https://openalex.org/W3030746448",
+  "https://openalex.org/W3131997085",
+  "https://openalex.org/W3005178170",
+  "https://openalex.org/W4412987873",
+  "https://openalex.org/W4413436265",
+  "https://openalex.org/W7164933888"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0
+  ],
+  "CsPbI3": [
+   1,
+   24,
+   58,
+   69,
+   125
+  ],
+  "inorganic": [
+   2
+  ],
+  "perovskite": [
+   3,
+   25
+  ],
+  "is": [
+   4,
+   74,
+   105
+  ],
+  "a": [
+   5,
+   95,
+   120
+  ],
+  "potential": [
+   6
+  ],
+  "candidate": [
+   7
+  ],
+  "for": [
+   8,
+   123
+  ],
+  "fabricating": [
+   9
+  ],
+  "long-term": [
+   10
+  ],
+  "operational": [
+   11
+  ],
+  "photovoltaic": [
+   12
+  ],
+  "devices": [
+   13
+  ],
+  "owing": [
+   14
+  ],
+  "to": [
+   15,
+   90,
+   110,
+   118
+  ],
+  "its": [
+   16
+  ],
+  "intrinsic": [
+   17
+  ],
+  "superb": [
+   18
+  ],
+  "thermal": [
+   19
+  ],
+  "stability.": [
+   20
+  ],
+  "However,": [
+   21
+  ],
+  "the": [
+   22,
+   46,
+   56,
+   68,
+   71,
+   83,
+   91,
+   100,
+   103,
+   114,
+   124,
+   130
+  ],
+  "carbon-based": [
+   23
+  ],
+  "solar": [
+   26
+  ],
+  "cells": [
+   27
+  ],
+  "(C-PSCs)": [
+   28
+  ],
+  "without": [
+   29,
+   127
+  ],
+  "hole": [
+   30
+  ],
+  "transport": [
+   31
+  ],
+  "material": [
+   32
+  ],
+  "(HTM)": [
+   33
+  ],
+  "are": [
+   34,
+   87
+  ],
+  "currently": [
+   35
+  ],
+  "disadvantaged": [
+   36
+  ],
+  "by": [
+   37,
+   64
+  ],
+  "their": [
+   38
+  ],
+  "relatively": [
+   39
+  ],
+  "low": [
+   40,
+   78
+  ],
+  "power": [
+   41
+  ],
+  "conversion": [
+   42
+  ],
+  "efficiency": [
+   43,
+   115
+  ],
+  "resulting": [
+   44
+  ],
+  "from": [
+   45,
+   108,
+   116
+  ],
+  "poor": [
+   47
+  ],
+  "grain": [
+   48,
+   72
+  ],
+  "quality": [
+   49,
+   73
+  ],
+  "and": [
+   50,
+   81,
+   113
+  ],
+  "mismatched": [
+   51
+  ],
+  "energy": [
+   52,
+   84
+  ],
+  "band": [
+   53,
+   85
+  ],
+  "levels": [
+   54,
+   86
+  ],
+  "of": [
+   55,
+   102,
+   141
+  ],
+  "as-made": [
+   57
+  ],
+  "films.": [
+   59
+  ],
+  "Herein": [
+   60
+  ],
+  "we": [
+   61
+  ],
+  "demonstrate": [
+   62
+  ],
+  "that": [
+   63
+  ],
+  "doping": [
+   65
+  ],
+  "Na": [
+   66
+  ],
+  "into": [
+   67
+  ],
+  "lattice,": [
+   70
+  ],
+  "significantly": [
+   75
+  ],
+  "improved": [
+   76
+  ],
+  "with": [
+   77
+  ],
+  "defect": [
+   79
+  ],
+  "density,": [
+   80
+  ],
+  "also,": [
+   82
+  ],
+  "better": [
+   88
+  ],
+  "matched": [
+   89
+  ],
+  "contact": [
+   92
+  ],
+  "electrodes,": [
+   93
+  ],
+  "affording": [
+   94
+  ],
+  "higher": [
+   96
+  ],
+  "built-in": [
+   97
+  ],
+  "potential.": [
+   98
+  ],
+  "Consequently,": [
+   99
+  ],
+  "Voc": [
+   101
+  ],
+  "C-PSCs": [
+   104
+  ],
+  "drastically": [
+   106
+  ],
+  "increased": [
+   107
+  ],
+  "0.77": [
+   109
+  ],
+  "0.92": [
+   111
+  ],
+  "V,": [
+   112
+  ],
+  "8.6%": [
+   117
+  ],
+  "10.7%,": [
+   119
+  ],
+  "record": [
+   121
+  ],
+  "value": [
+   122
+  ],
+  "PSCs": [
+   126
+  ],
+  "HTM.": [
+   128
+  ],
+  "Moreover,": [
+   129
+  ],
+  "non-encapsulated": [
+   131
+  ],
+  "device": [
+   132
+  ],
+  "showed": [
+   133
+  ],
+  "virtually": [
+   134
+  ],
+  "no": [
+   135
+  ],
+  "performance": [
+   136
+  ],
+  "degradation": [
+   137
+  ],
+  "after": [
+   138
+  ],
+  "70": [
+   139
+  ],
+  "days": [
+   140
+  ],
+  "storage": [
+   142
+  ],
+  "in": [
+   143
+  ],
+  "air": [
+   144
+  ],
+  "atmosphere.": [
+   145
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2942420828",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 14
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 21
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 6
+  }
+ ],
+ "updated_date": "2026-11-29T10:15:13.290424",
+ "created_date": "2019-05-03T00:00:00"
+}

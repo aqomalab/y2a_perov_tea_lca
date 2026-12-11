@@ -1,0 +1,793 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "note",
+   "step": "FTO Glass Receipt",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the device is built on FTO, the same bought item as Chang's FTO glass [V]. The paper does not name the substrate under the FTO; glass is assumed, as in Chang [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: substrate type and FTO grade are in the SI (not in library/); glass assumed.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "PSC with the device architecture FTO/compact-TiO2/meso-TiO2/Perovskite/CuSCN/C. B) Raman spectrum acquired from the carbon layer deposited",
+     "supports": "FTO is the bottom electrode, so Chang's FTO Glass Receipt is kept"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 5,
+     "quote": "Supporting Information is available from the Wiley Online Library or from the author.",
+     "supports": "experimental details are in the SI, which is not in library/"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass cleaning: the main text does not say how the FTO glass was cleaned (methods are in the SI), and nothing says it was used as received [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: substrate cleaning procedure is in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 5,
+     "quote": "Supporting Information is available from the Wiley Online Library or from the author.",
+     "supports": "cleaning procedure is not in the library"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep: the ETL is compact TiO2, described as dopant-free, which matches Chang's undoped spray-pyrolysis TiO2 from TAA and acetylacetone [V]. The lab deposition method is not in the main text, so Chang's spray pyrolysis is kept [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: c-TiO2 deposition method and thickness are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 1,
+     "quote": "Here, a simple and low-cost PSC architecture employing dopant-free TiO2 and CuSCN as the electron and hole conductor, respectively",
+     "supports": "compact TiO2 ETL is undoped, so Chang's TiO2 lines are kept"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the paper reports only small lab cells (0.16 cm2) and no module, so it gives no other interconnection. A monolithic module on FTO glass still needs P1 scribing [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module in the paper; Chang's laser P1 kept by assumption. Stack detail not in the library: SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "All J–V curves were recorded under standard simulated AM 1.5 illumination at a scan rate of 50 mV s−1 (an illuminated area of 0.16 cm2).",
+     "supports": "lab cells only, no module design given"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep: the device has a mesoporous TiO2 scaffold, the same layer as Chang's screen-printed nc-TiO2 [V]. The lab method is not in the main text [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: m-TiO2 paste, thickness and method are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "PSC with the device architecture FTO/compact-TiO2/meso-TiO2/Perovskite/CuSCN/C. B) Raman spectrum acquired from the carbon layer deposited",
+     "supports": "device has a meso-TiO2 scaffold"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep Chang's two-step perovskite block (Perovskite PbI2 coat + Dip coat MAI) under the layer_map rule. The absorber here is (CsFAMA)Pb(I1-xBrx)3 with x = 0.10 (champion) or x = 0.17, not MAPbI3. The Cs, FA and Br precursors are not costed [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Composition change (Cs, FA, Br) not costed. Stack detail not in the library: precursors, concentrations and deposition method are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "Figure 1A shows the PSC architecture comprising TiO2 as the electron transport layer (CsFAMA)Pb(I1−xBrx)3 perovskite as the light absorber, CuSCN as the hole conductor",
+     "supports": "absorber composition differs from Chang's MAPbI3"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "was carried out in a dry air glove box under controlled atmospheric conditions with humidity <2%",
+     "supports": "lab process (glove box) replaced by the factory process"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the paper has no module (lab cells of 0.16 cm2), so Chang's monolithic scribing is kept [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No module in the paper; laser step kept by assumption. Stack detail not in the library: SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "All J–V curves were recorded under standard simulated AM 1.5 illumination at a scan rate of 50 mV s−1 (an illuminated area of 0.16 cm2).",
+     "supports": "lab cells only, no module interconnection given"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "cuscn",
+   "new_step": "Coat HTM",
+   "new_item": "CuSCN",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced; no_range",
+   "why": "The HTM is CuSCN instead of P3HT. It stays in Chang's blade-coat HTM step [V]. Tier-1 tables searched without a CuSCN entry: bhati2025a Table 2 (p4), liu2025a Table 1 (p4), chang2017a Table 8, chang2017b Table S8, li2018a Table 1, song2017a, song2018a, kajal2021a; chang2020a names CuSCN only qualitatively (p7). Tier 2 (raju2025a) has no price either. Usage and price are left null.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No tier-1 or tier-2 price or usage for CuSCN in library/, so the HTM material is not costed (lower bound). Stack detail not in the library: CuSCN solvent, concentration and thickness are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 1,
+     "quote": "Here, a simple and low-cost PSC architecture employing dopant-free TiO2 and CuSCN as the electron and hole conductor, respectively",
+     "supports": "HTM material is CuSCN"
+    },
+    {
+     "study_id": "chang2020a",
+     "page": 7,
+     "quote": "some other poten- tially cost-effective HTM alternatives rather than SPIRO or PTAA include CuSCN/rGO,33 CuGaO2,",
+     "supports": "the only tier-1 mention of CuSCN, qualitative with no price"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Li-TFSI is Chang's p-dopant for P3HT. The paper presents ionic p-type dopants as a weakness of organic hole conductors and uses inorganic CuSCN. It does not state outright that CuSCN is undoped [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Undoped CuSCN is inferred, not stated. Stack detail not in the library: CuSCN formulation is in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 4,
+     "quote": "hole conductors, including spiro-MeOTAD and PTAA, utilize ionic p-type dopants which are the major cause for their poor stability.",
+     "supports": "dopants belong to the organic HTMs that CuSCN replaces"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "tBP is an additive in Chang's doped P3HT formulation. It is removed together with Li-TFSI because the HTM is inorganic CuSCN [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Undoped CuSCN is inferred, not stated. Stack detail not in the library: CuSCN formulation is in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 4,
+     "quote": "hole conductors, including spiro-MeOTAD and PTAA, utilize ionic p-type dopants which are the major cause for their poor stability.",
+     "supports": "dopant package belongs to the organic HTMs that CuSCN replaces"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Chang's Chlorobenzene line (the P3HT solvent) is kept as a stand-in for the unknown CuSCN solvent. The library does not give the CuSCN solvent [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: CuSCN solvent and volume per m2 are in the SI. Replace the chlorobenzene line once known.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 5,
+     "quote": "Supporting Information is available from the Wiley Online Library or from the author.",
+     "supports": "HTM solution details are not in the library"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep the P2 scribe, because there is no module in the paper [A]. Chang's P3 separation came from the silver evaporation mask, which is removed here. A blade-coated carbon electrode would need its own P3 separation (a scribe or patterned coating), which no step yet provides [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Missing P3 separation for the carbon electrode: the student must decide whether to add a laser step after the carbon coat. Stack detail not in the library: SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "All J–V curves were recorded under standard simulated AM 1.5 illumination at a scan rate of 50 mV s−1 (an illuminated area of 0.16 cm2).",
+     "supports": "lab cells only; module patterning not described"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The device has no metal back contact. The carbon layer is the back electrode, so the silver evaporation step (silver, mask and evaporator) is removed [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SI (every row of this paper is flagged under rule 13).",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 1,
+     "quote": "we designed a noble metal-free PSC configuration using carbon as a back contact and CuSCN as hole conductor both being deposited at room temperature.",
+     "supports": "no metal back contact; carbon replaces it"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Carbon electrode blade coat",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "New step after Laser pattern HTM: the graphitic carbon back contact (≈120 µm) is doctor-bladed at room temperature in ambient air [V]. At factory scale the same kind of machine is Chang's Blade Coater and Drier [A]; a screen printer would be the alternative under the layer_map rule.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Tool chosen by assumption (blade coater vs screen printer). Throughput for a ≈120 µm paste layer is not checked. Stack detail not in the library: carbon paste and drying conditions are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Blade Coater and Drier",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "By contrast, herein we deposit the carbon layer by doctor-blading at room temperature under ambient conditions.",
+     "supports": "carbon is deposited by blade coating"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "the cross-sectional SEM (Figure 1D) shows its thickness to be ≈120 µm composed of carbon sheets",
+     "supports": "carbon layer thickness"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "carbon_el",
+   "new_step": "Carbon electrode blade coat",
+   "new_item": "Carbon electrode (layer cost)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 3.27,
+   "new_price_low": 3.27,
+   "new_price_high": 3.27,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "Fix round: the usage gate failed, so the row is now [C] with the formula. Usage [C]: bhati2025a Table 2 gives a price per m2 of layer ('$/m2 at reference manufacturing capacity'), so usage = 1 m2 of layer per 1 m2 of module = 1 m2/m2 (rule 14); low = high = nominal = 1. Price [V]: Electrode Carbon 3.27E+00 $/m2 = 3.27 USD/m2 at a reference capacity of 5.00E+05 m2/yr, with a 46.8% price decrease per 10x volume. No range is given (no_range). Price year [C] = pub_year_openalex 2025 - 1 = 2024 (rule 6, cost_year_assumed). Range rule proposed but not applied: use the 10x volume step (3.27 x (1-0.468) to 3.27) [A].",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range. Cost year assumed. bhati2025a does not state the carbon thickness, which may be far below the ≈120 µm here (and 200 µm in the thick variant), so the cost may be too low. Price is at the 5e5 m2/yr reference capacity, not scaled. Stack detail not in the library: carbon paste in the SI.",
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+     "supports": "price 3.27 USD/m2, reference capacity 5.00E+05 m2/yr, 46.8% decrease per 10x"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Table 2 also includes the reference annual production capacity and the price at the reference production capacity for these different layers.",
+     "supports": "column meaning: $/m2 of layer at reference capacity, so usage = 1 m2 per m2 of module [C]"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass/EVA/edge-seal encapsulation and ribbons. The device is on rigid FTO glass (not flexible). The lab cells were tested unencapsulated, but a factory module would still be encapsulated [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No encapsulation in the paper; Chang's kept by assumption. Stack detail not in the library: SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "To evaluate this, we tested unencapsulated devices with FTO/c-TiO2/m-TiO2/10B-perovskite/CuSCN/C",
+     "supports": "lab devices unencapsulated; rigid FTO glass device"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: module finishing does not depend on the cell stack, and the paper reports no module [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SI (rule 13 flag on all rows).",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 3,
+     "quote": "All J–V curves were recorded under standard simulated AM 1.5 illumination at a scan rate of 50 mV s−1 (an illuminated area of 0.16 cm2).",
+     "supports": "no module finishing described"
+    }
+   ]
+  },
+  {
+   "case": "TiO2",
+   "action": "note",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Main device (champion 18.1%): FTO/c-TiO2/m-TiO2/perovskite/CuSCN/C. It has no SnO2 interlayer, so only the 'both' rows apply [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SI (rule 13 flag on all rows).",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 2,
+     "quote": "the champion device based on (CsFAMA)Pb(I1−xBrx)3 (x = 0.1) (denoted as 10B) (Figure 2C) yielded an enhanced efficiency of 18.1%,",
+     "supports": "main device definition"
+    }
+   ]
+  },
+  {
+   "case": "TiO2/SnO2",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "ALD SnO2 interlayer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "New step between Scaffold Print and Perovskite PbI2 coat: a <5 nm amorphous SnO2 layer is grown by ALD on the mesoporous TiO2 [V]. The authors chose ALD over solution SnO2 for conformality, so no Chang tool does this job and a new ALD tool type is used (new_tools) [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "ALD tool inputs are partly null (floor, downtime, staff), so the step is a lower bound. Stack detail not in the library: ALD precursor, cycles and temperature are in the SI.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "ALD system",
+   "sources": [
+    {
+     "study_id": "arora2019a",
+     "page": 4,
+     "quote": "a thin layer (<5 nm) of amorphous SnO2 onto a mesoporous TiO2 using atomic layer deposition (ALD).",
+     "supports": "interlayer material, thickness and method"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 4,
+     "quote": "responding to the devices based on the following architecture FTO/c-TiO2/m-TiO2/SnO2(ALD)/10B-Perovskite/CuSCN/C. Inset: PV metrics derived",
+     "supports": "position of SnO2 between m-TiO2 and perovskite"
+    },
+    {
+     "study_id": "arora2019a",
+     "page": 5,
+     "quote": "Atomic layer deposition, which exhibits great leverage over solution-based approaches by allowing the deposition of uniform and conformal layers,",
+     "supports": "ALD, not a solution coater, is needed"
+    }
+   ]
+  },
+  {
+   "case": "TiO2/SnO2",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "sno2_ald",
+   "new_step": "ALD SnO2 interlayer",
+   "new_item": "SnO2 (layer cost)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.0551,
+   "new_price_low": 0.0551,
+   "new_price_high": 0.0551,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "Fix round: the number gate failed (the page writes the price as 5.51E−02 with a typographic minus), so the row is now [C] with the formulas. Price [C]: bhati2025a Table 2 'ETM SnO2 ... 5.51E−02' $/m2 = 5.51 x 10^-2 = 0.0551 USD/m2, at a reference capacity of 5.00E+05 m2/yr, with a 25.3% price decrease per 10x volume; no range (no_range), so low = high = nominal. Usage [C]: the price is per m2 of layer, so usage = 1 m2 of layer per 1 m2 of module = 1 m2/m2 (rule 14). Price year [C] = pub_year_openalex 2025 - 1 = 2024 (rule 6, cost_year_assumed). Another tier-1 option is liu2025a Table 1 SnOx (0.01 cm3 at 24.3 $/cm3, utilisation 0.80), but that is a reactive-plasma-deposition source, not an ALD precursor.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "bhati2025a does not say whether its SnO2 cost is for an ALD precursor (TDMASn, which bhati2025b and chang2020a call the main ALD cost driver) or for colloidal SnO2, so it may be too low. No range. Cost year assumed. Stack detail not in the library: ALD precursor in the SI.",
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "ETM SnO2 25.3% 5.00E+05 5.51E−02",
+     "supports": "price 5.51E−02 = 0.0551 USD/m2 [C], reference capacity 5.00E+05 m2/yr, 25.3% decrease per 10x"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Table 2 also includes the reference annual production capacity and the price at the reference production capacity for these different layers.",
+     "supports": "column meaning: $/m2 of layer at reference capacity, so usage = 1 m2 per m2 of module [C]"
+    },
+    {
+     "study_id": "bhati2025b",
+     "page": 3,
+     "quote": "the perovskite subcells are Tetrakis(dimethylamino)tin(IV) (TDMASn) used for the ALD of the ETL layer of SnO2 for the p-i-n modules,",
+     "supports": "warning: the ALD precursor TDMASn is a high-cost material, so the layer cost may be low"
+    }
+   ]
+  }
+ ],
+ "new_tools": [
+  {
+   "tool": "ALD system",
+   "tool_cost_MUSD": {
+    "nominal": 4.5,
+    "low": 4.5,
+    "high": 4.5
+   },
+   "facility_pct_of_tool": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "floor_m2": null,
+   "spares_pct_capex_per_yr": {
+    "nominal": 4,
+    "low": 4,
+    "high": 4
+   },
+   "power_kW": {
+    "nominal": 500,
+    "low": 500,
+    "high": 500
+   },
+   "throughput_m2_per_h": {
+    "nominal": 120,
+    "low": 120,
+    "high": 120
+   },
+   "downtime_pct": null,
+   "staff_operation": null,
+   "staff_maintenance": null,
+   "price_year": 2024,
+   "why": "bhati2025a Table 3 (tier 1) row ALD: facility cost 1.0E-01 of tool cost = 10%; spare parts 4.0E-02 of capex/yr = 4%/yr; electricity 5.0E+02 kW; base cost 4.5 M$; throughput 1.2E+02 m2/h [C] (fractions converted to %). No range is given, so low = high = nominal (no_range). Price year = pub_year 2025 - 1 = 2024 (cost_year_assumed). Floor area, downtime and staff are not given in the library, so they are null.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Floor area, downtime, operators and maintenance staff have no source in library/ (the chang2020a ALD tables S8/S9 are not in the library), so the step is not fully costed (lower bound). No range. Cost year assumed.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "ALD Vapor deposition 1.0E−01 4.0E−02 5.0E+02 4.5E+00 1.2E+02",
+     "supports": "facility 10%, spares 4%/yr, power 500 kW, cost 4.5 MUSD, throughput 120 m2/h"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Equipment Processing step Facility cost (% of tool cost) Spare parts (% capex/year) Electricity usage (kW) Base cost ($M) Throughput (m2/h)",
+     "supports": "column meanings and units of Table 3"
+    }
+   ]
+  }
+ ],
+ "stack_notes": "The SI of arora2019a (experimental section, Figures S1–S11) is not in library/, so every row has needs_human_check under rule 13. From the SI, the student must look up: the substrate and cleaning; the c-TiO2 and m-TiO2 deposition; the perovskite precursors and method for 10B (x = 0.10) and 17B (x = 0.17); the CuSCN solvent, concentration and thickness (and whether it is doped); the carbon paste and drying; and the ALD SnO2 precursor and cycles.\n\nFix round (prompt_swap_fix_v2): the two failing add_line rows (carbon_el, sno2_ald) are kept with the same values and relabelled [C]. The usage of 1 m2/m2 is now derived in `why` from the $/m2-of-layer column (rule 14), and the SnO2 price 5.51E−02 (typographic minus on the page) is converted to 0.0551 in `why`. No row or new tool was removed or turned into a note.\n\nNot mapped or not made into cases:\n(1) The spiro-MeOTAD/Au device is only the paper's comparison 'standard' device, with dopants, thickness and deposition not given. It is not a device the paper proposes, so it got no case.\n(2) The thicker-carbon variant (≈200 µm) did not improve PCE. It is not a separate case because the carbon is costed as a bhati2025a layer cost per m2 with no thickness, so a thickness change cannot be costed. The student should check whether the ≈120 µm layer costs far more than bhati's carbon electrode.\n(3) The perovskite composition (Cs, FA, Br) is not costed; Chang's MAPbI3 two-step route is kept under the layer_map rule.\n(4) The paper has no module. Chang's laser P1 and P2 are kept, but the P3 separation that Chang got from the silver evaporation mask is now missing for the blade-coated carbon. The student should decide whether to add a laser P3 step after the carbon coat.\n(5) CuSCN has no tier-1 or tier-2 price or usage in the library, so the HTM material is uncosted.",
+ "summary": "Starting from Chang Sequence C, the arora2019a device (FTO/c-TiO2/m-TiO2/(CsFAMA)Pb(I,Br)3/CuSCN/graphitic carbon) keeps FTO glass, glass cleaning, spray-pyrolysis TiO2, the screen-printed mesoporous TiO2, Chang's two-step perovskite block, the laser steps and glass encapsulation/J-box, each as a note row. In the HTM step, P3HT is replaced by CuSCN with null price and usage (no tier-1 or tier-2 source), the P3HT dopants Li-TFSI and tBP are removed, and chlorobenzene is kept as a stand-in solvent. The silver evaporation step is removed. A new 'Carbon electrode blade coat' step on Chang's Blade Coater and Drier is added, with the carbon electrode costed from bhati2025a Table 2 at 3.27 USD/m2 (layer cost at 5e5 m2/yr, usage 1 m2/m2 [C]). For the alternative device 'TiO2/SnO2', a new 'ALD SnO2 interlayer' step is added on a new 'ALD system' tool type: bhati2025a Table 3 gives cost, facility %, spares, power and throughput; floor, downtime and staff are null, so this is a lower bound. The SnO2 is costed from bhati2025a Table 2 at 5.51E−02 = 0.0551 USD/m2 [C], which may not include the costly TDMASn precursor. The main device is case 'TiO2'. In this fix round only the two layer-cost rows were changed (relabelled [C] with formulas for the 1 m2/m2 usage and the 5.51E−02 conversion). All rows need a human check because the SI is not in the library."
+}

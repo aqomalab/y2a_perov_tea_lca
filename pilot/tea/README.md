@@ -237,3 +237,96 @@ same order; it is not a like-for-like comparison (different factory, efficiency 
 
 Known gap: new process steps (carbon screen printing, ALD SnO2, roll-to-roll) are put into Chang's existing steps,
 so their equipment cost is missing and those costs are underestimated. The model cannot add a process step yet.
+
+## Layer-swap agent v2 (2026-12-11)
+
+`prompt_swap_v2` (new action `add_step` with a tool, new tool types with sourced equipment inputs, one layer per
+step, prices in their own currency) plus one fix round (`prompt_swap_fix_v2`): code gates the first pass and sends
+back only failures the agent can fix by reading again (quote, name, unit, a number not in its quote, range). Honest
+gaps (a number not found, a new tool without full data, both flagged) are not sent back and show as LOWER BOUND.
+`prompt_swap_fix_v1` was used first and dropped: with it the agent turned failing rows into notes, so a gap vanished
+from the cost (arora2019a ALD step). Other code changes: tool gate; names gate checks that a new line's step exists;
+new tool costs put into 2016 USD by CPI before Chang's cost-of-ownership model; the audit allows the agent's own
+tool-results folder of the same workspace (a first chen2019a v2 run was rejected for reading it).
+
+chen2019a against the student-checked swap table [C, `pilot/out/chen2019a_swap_v2_eval.csv`]:
+
+| | v1 | v2 |
+|---|---|---|
+| Actions | 6 of 10 | 9 of 9 |
+| Numbers | 17 of 24 | 20 of 24 (NiO: per-m2 price without range; PCBM / NMPFP price year 2017 vs 2016) |
+| Cost nominal and median within 5 % | 4 of 4 | 4 of 4 (PCBM 107.6 vs 108.0 USD2025/m2) |
+
+One run per version: the change from 6 to 9 actions may be partly run-to-run variation. remec2025a shows that
+variation: v1 and v2 chose different sources for ITO glass (12.8 vs 6.4 USD/m2), C60 and Cu, so the cost moved from
+88.8 to 81.7 USD2025/m2.
+
+Cost by v2 (2025 USD, nominal; USD/W at Chang's 12 %) [C, `pilot/out/<id>_swap_v2_cost.csv`]; agent outputs, not yet
+checked by the student:
+
+| Paper, case | USD/m2 (P10-P90) | USD/W | Lower bound because |
+|---|---|---|---|
+| chen2019a PCBM | 107.6 (102.2-160.4) | 0.90 | - |
+| remec2025a | 81.7 (80.8-119.5) | 0.68 | - |
+| arora2019a main (CuSCN + carbon, own print step) | 76.6 (80.3-103.7) | 0.64 | - |
+| arora2019a SnO2-ALD | 76.6 | 0.64 | ALD tool data and TDMASn price not in the library |
+| liang2020a (Au 5 g/m2 from Chang Table 8) | 410.2 (318.1-815.1) | 3.42 | FK209, MoS2 and IPA usage not found |
+| weerasinghe2024a P3HT + carbon | 93.0 (85.2-146.9) | 0.78 | HTAB, its solvent, dichlorobenzene |
+
+To check first: the gold usage (Chang's 5 g/m2 for an evaporated contact; liang2020a's gold is about 20 nm), which
+makes the Au cases about 4 times the others. Check page for every row: `pilot/out/swap_check_page_swap_v2.html`
+(`pilot/tools/make_swap_check_page.py`).
+
+**Student check of v2 (2026-12-11).** The student judged all 89 rows in chat; Claude typed the verdicts into
+`pilot/eval/swap_check_swap_v2.csv` and checked that every quote the student gave is on the page they named.
+71 of 86 judged rows correct = 82.6 %; 3 unsure (wait for Havid); 0 missed decisions
+[C, `pilot/tools/score_swap_check.py`, `pilot/eval/swap_check_swap_v2_score.csv`]. Per paper: arora2019a 100 %,
+remec2025a 93.3 %, liang2020a 90.0 %, chen2019a 83.3 %, weerasinghe2024a 68.6 %. Main error: the source of a price
+(10 rows: lab synthesis cost, literature table or pilot-line list chosen while bhati2025a Table 2 gives a factory
+value). Second: decisions for a flexible roll-to-roll module (3 rows: glass cleaning, laser scribing and glass
+encapsulation kept). Below the 95 % pass level.
+
+## Layer-swap agent v3 (2026-12-11)
+
+The student's rule for price sources (chat, 2026-12-11): a paper's own factory-scale cost model may be used; a
+table compiled from other papers only when no such model has the material; a lab synthesis cost or a pilot-line or
+LCA inventory never. Claude put each library paper in a tier (`pilot/agent/source_tiers.csv`, [A], to be checked
+by the student) with its OpenAlex publication year (`pilot/tools/fetch_pub_years.py`, raw reply
+`pilot/tea/raw/2026-12-11/openalex_pub_years.json`, sha256 5099b291fe87ee743fb15231eecc37e86ba62e604c7595d970821a671ef8e64b).
+`prompt_swap_v3` adds the tiers, a check of every Chang step against the paper's module (cleaning, laser steps,
+flexible encapsulation), stacks not fully in the library, layer costs per m2 and stated uncertainty as a range.
+Two code gates: `gate_source` (tier 3 fails, tier 2 warns) and `gate_year` (assumed cost year = OpenAlex year
+minus 1). Code fix: removing an equipment-only step (the laser steps) now removes its tool cost.
+
+Sets: dev = the 5 papers of v2 (the rules were written from their errors, so their score is optimistic); test = 3
+unseen device papers (rabhi2024a n-i-p Spiro/Au, xiang2019a carbon, penacamargo2020a p-i-n), downloaded
+2026-12-11 without their SI. Check pages: `pilot/out/swap_check_page_swap_v3_test.html` (62 rows) and
+`..._swap_v3_dev.html` (116 rows). 129 of 175 swap rows are needs_human_check (v2: 58 of 89).
+
+**Student check of the v3 test set (2026-12-11).** All 62 rows judged correct; 2 decisions missed
+[C, `pilot/tools/score_swap_check.py swap_v3_test`, `pilot/eval/swap_check_swap_v3_test_score.csv`]. Counting each
+missed decision as an error: 62 of 64 = 96.9 %. The xiang2019a miss matters for the cost: its two main cases remove
+MAI but add no (null) rows for CsI, NaI and HI, so 74.25 USD2025/m2 is shown as a full cost although the caesium
+source and HI are missing (it should be a lower bound). penacamargo2020a: no comparison case without LiF. Only 3
+papers: a small test set.
+
+**Gate `complete` (2026-12-11), after the xiang2019a miss.** Case level, in code: every ion of the device's
+perovskite (from the agent's stack extraction; iodide not checked) must be named by a material line of the case
+(a row with null numbers counts and makes the case a lower bound), and no kept Chang step may lose all its material
+lines. A failure goes back to the fix round (`prompt_swap_fix_v3`: add the missing material, with numbers or
+null) and is listed as "possible missing material" in the cost. On the 8 v3 papers it flagged only xiang2019a (no
+Cs or Na source in the two main cases); the other 7 passed. Fix round v3 on xiang2019a added null CsI and NaI rows,
+so both main cases are now LOWER BOUND (74.3 USD2025/m2, CsI and NaI not costed). Limits: it checks names, not
+amounts, and only the perovskite. The student's check of xiang2019a was of the version before this round; its row
+numbers were renumbered in `pilot/eval/swap_check_swap_v3_test.csv`, and the 3 new rows (16, 17, 19) are unchecked.
+
+**Student check of the 3 fix_v3 rows (2026-12-11).** Rows 16, 17 and 19 (null CsI and NaI) judged wrong_value: rule
+7 of `prompt_swap_v3` sends only a lab-measured cost *ratio* to its own scenario case; a catalogue price needs only
+`lab_scale` and needs_human_check and may stay in the main case (as in penacamargo2020a). The rule's wording
+("Lab-scale prices (... a catalogue price ..., or a cost ratio ...); if such a ratio is the only source ...") let the
+agent read it more widely: to be made explicit in the next prompt version. Row 15 (MAI removed, dip step kept)
+judged correct: `layer_map_v1` keeps Chang's two-step route for every perovskite. Final v3 test-set score
+[C, `score_swap_check.py swap_v3_test`]: 62 of 65 rows correct (95.4 %), 1 missed decision (no case without LiF in
+penacamargo2020a); counting it, 62 of 66 = 93.9 %. Before the completeness gate and its fix round: 62 of 64 = 96.9 %
+(2 missed). Note: dauskardt2026a p88 (tier 1) shows a CsI cost per g only in a log-scale figure (purchase quantity
+vs cost), not as a number: not usable without a figure read.

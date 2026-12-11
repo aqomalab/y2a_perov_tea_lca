@@ -1,0 +1,13 @@
+{
+ "study_id": "penacamargo2020a",
+ "record_id": "penacamargo2020a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Here, we study efficient triple cation perovskite cells over a wide bandgap range (~1.5 eV",
+ "page": 1,
+ "note": "This is a lab device-physics paper on voltage losses and halide segregation in wide-gap perovskite cells. The main text and SI contain no cost numbers or cost model.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

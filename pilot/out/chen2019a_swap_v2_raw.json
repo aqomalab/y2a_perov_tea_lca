@@ -1,0 +1,433 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "chen2019a is a planar p-i-n device (FTO/NiOx/MAPbI3/fullerene/Ag) with no mesoporous scaffold, so Chang's Scaffold Print step (nc-TiO2 ink, terpineol, ethylcellulose) is removed. [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "The inverted planar perovskite solar cells were fabricated with the structure of FTO/NiOx/MAPbI3/PCBM(or NMPFP)/Ag.",
+     "supports": "device stack has no mesoporous scaffold layer"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "The substrate-side transport layer is a sprayed NiOx HTL, not TiO2; the TiO2 precursor TAA is removed and the spray step (same Spray Pyrolysis tool) makes NiOx (layer_map HTL substrate side p-i-n). [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis",
+     "supports": "NiOx replaces TiO2 in the spray-pyrolysis step"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "Acetylacetone is a stabiliser of Chang's TiO2 (TAA) precursor; not used in the NiOx layer, removed. [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis",
+     "supports": "layer made in this step is NiOx, not TiO2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Ethanol",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "Chang's ethanol is the solvent of the TiO2 spray solution; the three TiO2-solution lines are replaced by one NiOx spray-materials line (line nio1), whose per-m2 materials cost includes the precursor solution. Chen's own solvent is acetonitrile/ethanol 95:5 (stack note), which is not priced separately. [A]",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Chen's NiOx solution solvent (acetonitrile/ethanol) is not priced; the replacement line nio1 uses an aqueous NiNO3 recipe. Check whether a separate solvent line is wanted.",
+   "sources": [
+    {
+     "study_id": "dauskardt2022a",
+     "page": 62,
+     "quote": "it utilizes a precursor combination of dilute NiNO3 in water with an extremely low materials cost of $0.15/m2",
+     "supports": "replacement line covers the NiO spray materials per m2 (precursor solution)"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "nio1",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "NiOx spray precursor solution (materials, per m2)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.15,
+   "new_price_low": 0.15,
+   "new_price_high": 0.15,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2021,
+   "new_flags": "cost_year_assumed; no_range; material_proxy",
+   "new_tool": "",
+   "why": "Factory-scale cost model, price only (as materials cost per m2): Dauskardt 2022 open-air module cost model gives $0.15/m2 for sprayed NiO materials [V]; usage 1 m2 per m2 of module. Proxy: their precursor is aqueous NiNO3, Chen's is nickel acetylacetonate in acetonitrile/ethanol (no price in library). Year 2022 report minus 1 = 2021. [A] proposed range: the report states all inputs have <30% uncertainty, i.e. 0.105-0.195 USD/m2 (not applied).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "No range given (no_range); precursor chemistry differs (NiNO3 in water vs Ni(acac)2 in acetonitrile/ethanol, 0.01-0.05 mol/L, 25 mL per lab substrate); no Ni(acac)2 or acetonitrile price found in library; price year assumed.",
+   "sources": [
+    {
+     "study_id": "dauskardt2022a",
+     "page": 62,
+     "quote": "it utilizes a precursor combination of dilute NiNO3 in water with an extremely low materials cost of $0.15/m2",
+     "supports": "price 0.15 USD/m2 (materials of the sprayed NiO HTL)"
+    },
+    {
+     "study_id": "dauskardt2022a",
+     "page": 62,
+     "quote": "All of the input parameters have <30% uncertainty in the cost model developed for each of the transport layers.",
+     "supports": "basis of the proposed (not applied) range"
+    },
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis",
+     "supports": "NiOx made by spray pyrolysis, same process as the new line's source"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "new_tool": "",
+   "why": "MAPbI3 is kept with Chang's scalable two-step route (Perovskite PbI2 coat + Laser pattern PbI2 + Dip coat MAI), per layer_map and the student decision of 2026-12-11; Chen's one-step spin coating with chlorobenzene anti-solvent is not costed. [A]",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "The perovskite MAPbI3 film was prepared by an anti-solvent process with chlorobenzene (CBZ)",
+     "supports": "same MAPbI3 composition as Chang; lab process (anti-solvent spin) replaced"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "In the p-i-n device the top-side transport layer is an undoped fullerene ETL (layer_map: ETL top side p-i-n -> Coat HTM); the P3HT dopant Li-TFSI is not used. [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 3,
+     "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.",
+     "supports": "top layer is a plain fullerene solution, no dopants"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "tBP is an additive of Chang's doped P3HT HTM; the fullerene ETL uses no additive. [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 3,
+     "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.",
+     "supports": "top layer is a plain fullerene solution, no additives"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced; solvent_proxy",
+   "new_tool": "",
+   "why": "The fullerene ETL is made in Chang's Coat HTM step (blade coater) instead of lab spin coating; Chang's Chlorobenzene line (15.4 mL/m2) is kept as the ink solvent. Chen dissolves the fullerene in o-dichlorobenzene, for which no price was found in the library; the Chang 2017b factory model coats PCBM from chlorobenzene ink at the same 20 mg/mL. [A]",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Solvent proxy: o-dichlorobenzene (Chen) replaced by chlorobenzene (Chang); no o-DCB price in library.",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 6,
+     "quote": "PCBM 20 mg PCBM Chlorobenzene 80 0 1 5.0 0",
+     "supports": "factory-scale PCBM ink uses chlorobenzene at 20 mg/mL"
+    },
+    {
+     "study_id": "chen2019a",
+     "page": 3,
+     "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.",
+     "supports": "lab spin coating, 20 mg/mL ink"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "Back contact is evaporated Ag as in Chang; step and lines kept unchanged (layer_map: back contact Ag -> keep). FTO glass, glass cleaning, laser patterning, encapsulation and J-box steps are kept too. [V]",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 4,
+     "quote": "completed by thermal evaporation of a 100-nm-thick film of silver as the cathode.",
+     "supports": "evaporated Ag back contact, same as Chang"
+    }
+   ]
+  },
+  {
+   "case": "PCBM",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "pcbm1",
+   "new_step": "Coat HTM",
+   "new_item": "PCBM",
+   "new_usage_nominal": 104,
+   "new_usage_low": 99,
+   "new_usage_high": 109,
+   "new_usage_unit": "mg",
+   "new_price_nominal": 0.15,
+   "new_price_low": 0.058,
+   "new_price_high": 0.36,
+   "new_price_unit": "USD/mg",
+   "new_price_year": 2017,
+   "new_flags": "cost_year_assumed; lab_process_replaced",
+   "new_tool": "",
+   "why": "Factory-scale cost model with the material's own usage and price: Chang 2017b R2R model, Sequence C (DUT 2-step) PCBM usage 104 (99-109) mg/m2 and price 0.15 (0.058-0.36) US$/mg [V]; its ink is 20 mg/mL like Chen's. Year not stated: journal 2018 minus 1 = 2017.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Price year assumed (2017); usage comes from an R2R slot-die process on PET (blade coating on glass assumed similar); Chen's film is ~80 nm.",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "R2R Coat - DUT 2-Step PCBM mg 104 (99-109) [3 ] 0.15 (0.058-0.36) [11 ]",
+     "supports": "usage 104 (99-109) mg/m2; price 0.15 (0.058-0.36) USD/mg"
+    },
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "Table S8 Material Cost Input Assumptions with Uncertainty Ranges used in the cost model",
+     "supports": "usage per m2 of module and cost per unit in US$"
+    },
+    {
+     "study_id": "chang2017b",
+     "page": 6,
+     "quote": "PCBM 20 mg PCBM Chlorobenzene 80 0 1 5.0 0",
+     "supports": "ink concentration 20 mg/mL equals Chen's"
+    }
+   ]
+  },
+  {
+   "case": "NMPFP",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "nmpfp1",
+   "new_step": "Coat HTM",
+   "new_item": "NMPFP",
+   "new_usage_nominal": 104,
+   "new_usage_low": 99,
+   "new_usage_high": 109,
+   "new_usage_unit": "mg",
+   "new_price_nominal": 0.0375,
+   "new_price_low": 0.0145,
+   "new_price_high": 0.09,
+   "new_price_unit": "USD/mg",
+   "new_price_year": 2017,
+   "new_flags": "lab_scale; cost_year_assumed; lab_process_replaced",
+   "new_tool": "",
+   "why": "Scenario: the only NMPFP cost data is Chen's lab-scale (1 g) ratio of one-fourth of PCBM's manufacturing cost; price = 0.25 x Chang 2017b PCBM price 0.15 (0.058-0.36) US$/mg = 0.0375 (0.0145-0.09) USD/mg [C]. Usage = PCBM usage 104 (99-109) mg/m2 because Chen coats both at 20 mg/mL to the same ~80 nm [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Lab-scale cost ratio applied to a factory-scale PCBM price (scenario only); equal usage assumed from identical ink concentration and thickness; price year assumed.",
+   "sources": [
+    {
+     "study_id": "chen2019a",
+     "page": 3,
+     "quote": "resulting in one-fourth of the manufacturing cost compared to PCBM in a lab scale such as 1 g.",
+     "supports": "ratio 0.25 of PCBM cost (lab scale)"
+    },
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "R2R Coat - DUT 2-Step PCBM mg 104 (99-109) [3 ] 0.15 (0.058-0.36) [11 ]",
+     "supports": "PCBM price and usage the ratio is applied to"
+    },
+    {
+     "study_id": "chen2019a",
+     "page": 3,
+     "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.",
+     "supports": "same concentration and thickness for NMPFP and PCBM (equal usage)"
+    }
+   ]
+  }
+ ],
+ "new_tools": [],
+ "stack_notes": "All layers mapped. Substrate+TCO = FTO glass (kept as FTO Glass Receipt). HTL NiOx on the substrate side -> TiO2 Spray Pyrolysis step (same tool, materials replaced). Perovskite MAPbI3 -> Chang two-step route kept (lab anti-solvent spin coating not costed). ETL (PCBM or NMPFP) on top side -> Coat HTM (blade coater). Ag -> Evaporation of Silver contact kept. No mesoporous scaffold -> Scaffold Print removed. Unpriced items: nickel acetylacetonate and acetonitrile (NiOx solution; proxied by Dauskardt's aqueous NiNO3 materials cost per m2), o-dichlorobenzene (proxied by Chang's chlorobenzene line). NMPFP has only a lab-scale cost ratio (1/4 of PCBM at 1 g), so its case is a scenario. Efficiencies are lab cells of 0.16 cm2 (no module).",
+ "summary": "Starting from Chang Sequence C (FTO/TiO2/mp-TiO2/MAPbI3/P3HT/Ag), the chen2019a p-i-n device (FTO/NiOx/MAPbI3/fullerene/Ag) keeps FTO glass, cleaning, laser patterning, the two-step perovskite route, Ag evaporation, encapsulation and J-box. The Scaffold Print step is removed (planar device). In the spray-pyrolysis step the TiO2 lines (TAA, acetylacetone, ethanol) are replaced by one NiO spray-materials line of 0.15 USD/m2 (Dauskardt 2022, NiNO3 proxy, no range). In the Coat HTM step, now the top fullerene ETL, Li-TFSI and tBP are removed, chlorobenzene is kept as a solvent proxy for o-DCB, and P3HT is replaced by PCBM (case PCBM: 104 (99-109) mg/m2 at 0.15 (0.058-0.36) USD/mg, Chang 2017b factory model) or by NMPFP (case NMPFP: same usage, price 0.25 x PCBM from Chen's lab-scale ratio, a scenario). No new steps or tool types."
+}

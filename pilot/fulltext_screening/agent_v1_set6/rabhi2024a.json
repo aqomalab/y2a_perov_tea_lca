@@ -1,0 +1,13 @@
+{
+ "study_id": "rabhi2024a",
+ "record_id": "rabhi2024a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "perovskite solar cells (PSCs), we employed a primary n-i-p planar structure (ITO/SnO2/MAPbI3/spiro-",
+ "page": 1,
+ "note": "This is device work: film experiments plus a SCAPS-1D simulation of efficiency. Cost appears only in words (\"cost-effective\", \"expensive\"). I found no cost model and no cost number with a unit anywhere in the text.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

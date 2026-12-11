@@ -1,0 +1,3338 @@
+{
+ "first pass": {
+  "seconds": 359,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/stack.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/chang_seqC_lines.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/chang_seqC_steps.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/layer_map.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/source_tiers.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/chang_tools.csv"
+    }
+   },
+   {
+    "tool": "Glob",
+    "input": {
+     "pattern": "library/weerasinghe2024a/*"
+    }
+   },
+   {
+    "tool": "Glob",
+    "input": {
+     "pattern": "library/chang2017b/*"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p006.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p007.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p009.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p010.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017b/p015.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p008.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/bhati2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/liu2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)carbon (black|paste|ink|electrode)|graphite",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library",
+     "output_mode": "count"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)SnO2|tin oxide",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library",
+     "output_mode": "count"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/kajal2021a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/li2018a/p005.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)SnO|carbon|P3HT|silver paste|barrier|PET",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/martin2021a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/martin2021a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/martin2021a/p009.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/kajal2021a/p006.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)carbon|graphite|SnO|US\\$ ?(g|kg)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/kajal2021a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)carbon|SnO2|silver paste|P3HT|ITO.{0,10}PET|barrier",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library",
+     "glob": "{song2017a,song2018a,chang2017a,chang2020a,dauskardt2022a,dauskardt2026a,rolston2020a,mathews2019a,cai2016a,zafoschnig2020a,bhati2025b}/*",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)slot|screen|laminat|gravure|tool|throughput",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017b",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "\\$|price|cost",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/mathews2019a",
+     "output_mode": "content",
+     "-i": true
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017b/p013.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017b/p012.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017b/p004.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p002.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p003.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p004.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)HTAB|hexyl ?trimethyl|PPDT2FBT|dichlorobenzene",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library",
+     "output_mode": "files_with_matches"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)\\b(gold|Au)\\b.{0,60}\\d",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library",
+     "glob": "{chang2017a,chang2017b,song2017a,song2018a,li2018a,liu2025a,bhati2025b,zafoschnig2020a,cai2016a,chang2020a,rolston2020a,dauskardt2022a,mathews2019a,kajal2021a,martin2021a}/*",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/chang2017a/p012.txt"
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_line_id": "ito_pet",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "ITO coated PET",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 10.8,
+       "new_price_low": 6.2,
+       "new_price_high": 18.2,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The device is built on a bought flexible PET/TCE substrate (OPV8, MekoPrint), not FTO glass. It is replaced by the tier-1 R2R line 'ITO coated PET', 1 (1-1) m2 at 10.8 (6.2-18.2) USD/m2, from chang2017b Table S8 p15 [V]. chang2017b is the model the paper's own cost model builds on. bhati2025a Table 2 gives ITO PET at 17.3 USD/m2 without a range, so it was not used. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not state the TCE composition: OPV8 is a commercial TCE and may not be ITO. Modules used a pre-patterned TCE, and the price of a pre-patterned roll may differ. The Au case's stack is in Supplementary Note 2, which is not in the library.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "ITO/PET Receipt ITO coated PET m2 1 (1-1) 10.8 (6.2-18.2) [8 ]",
+         "supports": "usage 1 m2/m2, price 10.8 (6.2-18.2) USD/m2"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "Commercially available TCE substrates with a sheet",
+         "supports": "substrate is a bought commercial TCE"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 3,
+         "quote": "Transparent electrode Flexible PET substrate",
+         "supports": "PET substrate with transparent electrode"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "Figure 6d, e show the production cost of encapsulated exible perovskite solar modules per unit area",
+         "supports": "all sequences (A, B, C) are flexible modules"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The SnO2 was coated directly on the flexible TCE substrate 'as received', so there is no glass to clean (rule 12) [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT and PPDT2FBT devices. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "A thin layer of SnO2 ETL layer was coated on the exible TCE substrate as received using the 10 Wt.% stock solution",
+         "supports": "substrate used as received, no cleaning step"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The modules are not laser scribed. Cells are separated by a stripe-patterned TCE and by offset coated stripes, and the printed grid makes the interconnection [V]. TCE patterning is costed in the new step 'Pattern ITO'.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT module. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "comprising ve series-connected strip cells were fabricated on a stripe-patterned (13 mm stripes with 2 mm gap between stripes) commercial TCE",
+         "supports": "TCE stripe-patterned, no P1 laser"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The interconnection of cells was formed through gaps between the stripe patterns at the same time as the grid.",
+         "supports": "interconnection without laser scribing"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Pattern ITO",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The module needs a stripe-patterned TCE in place of Chang's P1 laser. The tier-1 R2R model chang2017b patterns ITO with an R2R screen printer and etch tool. The new tool 'R2R ITO Patterning tool' comes from chang2017b Tables S4/S5 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper bought the TCE already patterned. If the bought price includes patterning, this step double counts. Decide whether to keep it.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X ITO patterning R2R Screen printer and R2R Etch tool resist, etch chemicals",
+         "supports": "ITO patterning step and its equipment in the R2R model"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 4,
+         "quote": "using larger SD heads, as shown in Fig. 5a, and a 10 cm wide substrate with a pre-patterned TCE",
+         "supports": "module uses a pre-patterned TCE"
+        }
+       ],
+       "new_tool": "R2R ITO Patterning tool"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ito_pattern",
+       "new_step": "Pattern ITO",
+       "new_item": "ITO Patterning Materials",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 10,
+       "new_price_low": 5,
+       "new_price_high": 20,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Patterning materials (resist, etch chemicals) from chang2017b Table S8 p15: 1 (1-1) m2/m2 at 10 (5-20) USD/m2 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "There is a possible double count with a bought pre-patterned TCE (see the Pattern ITO row).",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Pattern ITO ITO Patterning Materials m2 1 (1-1) 10 (5-20) [9 ]",
+         "supports": "usage 1 m2/m2, price 10 (5-20) USD/m2"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is planar: the stack goes from the SnO2 nanoparticle ETL straight to the perovskite, with no mesoporous scaffold [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT and PPDT2FBT devices. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The module has the same con guration as the small cells, i.e., PET/TCE/SnO2 FA0.45MA0.55PbI3/",
+         "supports": "stack has no scaffold layer"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "TAA",
+       "new_line_id": "sno2",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "SnO2",
+       "new_usage_nominal": 0.22,
+       "new_usage_low": 0.22,
+       "new_usage_high": 0.22,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.1,
+       "new_price_low": 0.1,
+       "new_price_high": 0.1,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2017,
+       "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+       "why": "The ETL is SnO2 nanoparticles (aqueous colloid), not TiO2 from TAA. li2018a Table 1 p5 gives SnO2 at 100 USD/kg and 0.22 g/m2, so the price is 100/1000 = 0.1 USD/g [C]. Searched first: chang2017a Table 8, chang2017b Table S8, liu2025a Table 1 (has SnOx by RPD only, not the same material) and song2017a/song2018a, with no SnO2 line. bhati2025a gives only a layer cost (0.0551 USD/m2). The lab reverse-gravure/slot-die coating is replaced by Chang's spray step. No price year is stated, so the year is 2018-1=2017.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range is given. li2018a prices bulk SnO2, not a colloidal nanoparticle dispersion. Spray pyrolysis at Chang's temperature is not PET-compatible, so the student should decide whether the spray tool is a fair proxy for the coating. The Au case's stack is in SI.",
+       "price_source_study": "li2018a",
+       "usage_source_study": "li2018a",
+       "sources": [
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2) ETM SnO2 100 0.22 0.024",
+         "supports": "price 100 USD/kg (=0.1 USD/g), usage 0.22 g/m2"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "To prepare stock solutions for reverse gravure (RG) coating, a mixture of 10 mL of a 15 wt.% solution of tin(IV) oxide and 5 mL of deionised water",
+         "supports": "ETL is aqueous SnO2 dispersion (no TAA, acetylacetone, ethanol)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Acetylacetone",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Acetylacetone is a stabiliser of the TiO2 precursor (TAA). The SnO2 ink is a colloid in water, diluted only with water or acetic acid [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "For SD coating, stock solutions were prepared by mixing 5 ml of the 15 wt% solution, 10 ml of deionised water and 15 µl of acetic acid.",
+         "supports": "SnO2 ink composition without acetylacetone"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Ethanol",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Ethanol is the TAA solvent in Chang's spray. The SnO2 ink is water-based [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "a mixture of 10 mL of a 15 wt.% solution of tin(IV) oxide and 5 mL of deionised water was used without any additives",
+         "supports": "water-based SnO2 ink, no ethanol"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fai",
+       "new_step": "Perovskite PbI2 coat",
+       "new_item": "FAI",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The PbI2 ink contains FAI (printing-friendly sequential deposition, PbI2+FAI then MAI). chang2017b models exactly this CSIRO (Heo) PbI2+FAI route: FAI at 0.14 (0.13-0.15) g/m2 and 1.14 (0.73-1.7) USD/g, Table S8 p15 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "This is a composition change (FA0.45MA0.55). layer_map v1 did not cost FA, so it is added here. The usage comes from the CSIRO sequence (PbI2 0.95 g/m2), while Chang Seq C keeps PbI2 at 1.4 g/m2, so the two usage bases differ.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage and price"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "Perovskite 1 Material PbI2+FAI PbI2 PbCl2+MAI PbI2 Unknown",
+         "supports": "CSIRO (Heo) sequence uses PbI2+FAI as in this paper"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "layer, a fresh PbI2:FAI solution was prepared by dissolving 1.1 mmol (507 mg) PbI2 and 0.45 mol% (0.5 mmol, 0.85 mg) FAI per 1 ml of",
+         "supports": "device perovskite ink contains FAI"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The perovskite is a two-step PbI2:FAI then MAI route, the same chemistry as Chang's 'Perovskite PbI2 coat' + 'Dip coat MAI'. Both steps and their lines (PbI2, DMF, IPA, MAI) are kept. The device's slot-die/N2-blow/slot-die single-run process is replaced by Chang's blade coat and dip coat [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The process was replaced (slot-die on R2R in the paper). The Au case's stack is in SI.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "non-stoichiometric perovskite precursor solution, blow-drying, and the conversion to perovskite by SD coating the MAI solution were carried out in one coating run.",
+         "supports": "device perovskite process (two-step, slot die)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "No P2 scribe: the layers are slot-die coated as stripes offset from the TCE pattern to expose TCE for the series connection [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT module. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "the stripes were made with 0.5–1 mm of offset with respect to the patterned TCEs to achieve exposed TCE for series connections.",
+         "supports": "interconnect opening made by offset coating, not laser"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The GFF is somewhat lower than that of laser scribed modules with a demonstrated GFF of up to 99%",
+         "supports": "modules are not laser scribed"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "No P3 scribe: the cells are interconnected through the gaps between stripes at the same time as the printed grid [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT module. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The interconnection of cells was formed through gaps between the stripe patterns at the same time as the grid.",
+         "supports": "no P3 laser step"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The P3HT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "P3HT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The P3HT HTL is undoped, so there is no tBP [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "P3HT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "P3HT is the same material as in Chang, so the line and step are kept. The device dissolves P3HT in dichlorobenzene. No tier-1 table has a dichlorobenzene price, so Chang's Chlorobenzene line is kept as a proxy solvent [A]. The slot-die coating is replaced by Chang's blade coater.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Solvent proxy: dichlorobenzene is not priced in the library (searched chang2017a Table 8, chang2017b Table S8, liu2025a Table 1, li2018a Table 1, bhati2025a Table 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene",
+         "supports": "HTL solvent is dichlorobenzene"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat HTAB interlayer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The HTAB interlayer is a separate solution-coated layer under P3HT (Fig. 1c). It gets its own coating pass on Chang's 'Blade Coater and Drier', the factory tool for a solution layer [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step. In the paper, HTAB and P3HT are coated in one pass with two slot-die heads.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 3,
+         "quote": "Printed silver grids Carbon electrode P3HT HTL HTAB interlayer",
+         "supports": "HTAB is its own layer"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "PET/TCE/SnO2/Perovskite lm was then rewound and the HTAB and the P3HT solutions were deposited sequentially via SD coating at",
+         "supports": "HTAB solution coated before P3HT"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "htab",
+       "new_step": "Coat HTAB interlayer",
+       "new_item": "HTAB (n-hexyl trimethyl ammonium bromide)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The HTAB is coated from a 1.0 mM solution in chlorobenzene:IPA 9:1. No price or usage per m2 is in the library: searched every tier-1 table (chang2017a T8, chang2017b S8, liu2025a T1, li2018a T1, bhati2025a T2, song2017a, song2018a) and tier-2 papers, and HTAB appears only in weerasinghe2024a.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "HTAB price and usage are missing. The solvent (chlorobenzene/IPA) is not costed either. The step is costed for tool time only.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "1.0 mM of HTAB solution was prepared in a mixed solvent (chlorobenzene:isopropanol = 9:1 v/v%).",
+         "supports": "HTAB ink composition (no cost data)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is vacuum-free: a coated carbon electrode plus a screen-printed Ag grid replace the evaporated metal [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "For the R2R-deposited electrode, the carbon ink was deposited using the reverse gravure (RG) technique44. The modules were completed by R2R screen printing a silver paste on the carbon lm",
+         "supports": "back contact is printed carbon + screen-printed Ag, no evaporation"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat carbon electrode",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The carbon electrode is a new layer. In the paper the carbon ink is solution-coated (reverse gravure on modules, slot die on cells), not screen printed, so it is put on Chang's 'Blade Coater and Drier' rather than the screen printer that layer_map suggests [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool choice differs from layer_map (screen print). The student should confirm.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "For the R2R-deposited electrode, the carbon ink was deposited using the reverse gravure (RG) technique44.",
+         "supports": "carbon is coated, not printed"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "carbon",
+       "new_step": "Coat carbon electrode",
+       "new_item": "Carbon electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 3.27,
+       "new_price_low": 3.27,
+       "new_price_high": 3.27,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "bhati2025a Table 2 p4: Electrode Carbon at 3.27 USD/m2 at a reference capacity of 5.00E+05 m2/yr, with a 46.8 % price decrease per 10x volume [V]. This is the only tier-1 carbon price: chang2017a, chang2017b, liu2025a, li2018a and song2017a/2018a have no carbon line, and kajal2021a gives no material table in the library. No price year is stated, so the year is 2025-1=2024.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "No range is given. bhati2025a does not say what the carbon layer cost includes (pigment, binder, solvent). The paper's own ink is carbon black + graphene nanoplatelets + ethyl cellulose in PGMEA. There is no double count with Chang lines because this is a new step.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+         "supports": "price 3.27 USD/m2, reference capacity 5.00E+05 m2/yr, 46.8 % per 10x"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Cost data and scaling assumptions for different materials based on literature.",
+         "supports": "table meaning (layer cost at reference capacity)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Screen print Ag grid",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The module has a screen-printed silver grid on the carbon that collects charge and makes the series interconnection. This is a new layer on Chang's 'Screen print, Sinter' tool [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 10,
+         "quote": "A screen-printed grid using a commercially available Ag ink was used to enhance the charge collection of the module and to interconnect the 5 cells in series.",
+         "supports": "Ag grid is screen printed"
+        }
+       ],
+       "new_tool": "Screen print, Sinter"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ag_paste",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Silver Paste",
+       "new_usage_nominal": 6,
+       "new_usage_low": 4,
+       "new_usage_high": 8,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.37,
+       "new_price_low": 0.176,
+       "new_price_high": 0.749,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 p15 R2R 'Metal Screen print': silver paste at 6 (4-8) g/m2 and 0.37 (0.176-0.749) USD/g [V]. This is chosen over chang2017a's sacrificial-mask paste because it is the R2R rear-metal print. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "chang2017b's usage is for a printed rear metal. The paper's grid uses 0.2 mm lines with minimal coverage, so its usage may be lower.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Silver Paste g 6 (4-8) [12 ] 0.37 (0.176-0.749) [12 ]",
+         "supports": "silver paste usage and price"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "Silver paste (PV416) was purchased from DuPont.",
+         "supports": "device uses silver paste"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "screens",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Screens",
+       "new_usage_nominal": 13,
+       "new_usage_low": 13,
+       "new_usage_high": 13,
+       "new_usage_unit": "Use",
+       "new_price_nominal": 0.01,
+       "new_price_low": 0.005,
+       "new_price_high": 0.02,
+       "new_price_unit": "USD/Use",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 p15 screen consumable: 13 uses/m2 at 0.01 (0.005-0.02) USD/use [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Screens Use 13 (13-13) 0.01 (0.005-0.02) Estimate",
+         "supports": "screen usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "PPDT2FBT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "PPDT2FBT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_line_id": "ppdt2fbt",
+       "new_step": "Coat HTM",
+       "new_item": "PPDT2FBT",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The HTL polymer is PPDT2FBT (10 mg/mL in dichlorobenzene) with no HTAB. No price or usage was found: searched chang2017a T8, chang2017b S8, liu2025a T1, li2018a T1, bhati2025a T2 and song2017a/2018a, and PPDT2FBT appears only in weerasinghe2024a. Chang's Chlorobenzene line is kept as a proxy for dichlorobenzene [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "PPDT2FBT price and usage are missing, so this HTL is costed at zero material. Dichlorobenzene is replaced by the chlorobenzene proxy.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "SnO2/FAI0.45MA0.55PbI3/HTAB-P3HT or PPDT2FBT/carbon electrode. c PCE, (d) Jsc,",
+         "supports": "PPDT2FBT device stack (carbon electrode)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT device has a printed carbon electrode and no evaporated metal [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "SnO2/FAI0.45MA0.55PbI3/HTAB-P3HT or PPDT2FBT/carbon electrode. c PCE, (d) Jsc,",
+         "supports": "carbon back electrode"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat carbon electrode",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The carbon electrode is solution coated (slot die/reverse gravure), so it goes on Chang's 'Blade Coater and Drier' [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool choice differs from layer_map (screen print).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "For the fabrication of HTAB, P3HT, PPDT2FBT and carbon layers, the coating conditions descri- bed above were used in the custom-built machine.",
+         "supports": "carbon coated like the other solution layers"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "carbon",
+       "new_step": "Coat carbon electrode",
+       "new_item": "Carbon electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 3.27,
+       "new_price_low": 3.27,
+       "new_price_high": 3.27,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Same as the P3HT case: bhati2025a Table 2 Electrode Carbon at 3.27 USD/m2 at 5.00E+05 m2/yr, with a 46.8 % decrease per 10x volume [V]. No price year is stated, so the year is 2025-1=2024.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "No range is given, and what the layer cost includes (binder, solvent) is not stated.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+         "supports": "carbon layer cost"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Screen print Ag grid",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT cells were only made as small screening cells. A module of this device would need the same Ag grid for charge collection and interconnection on the 800 ohm/sq carbon, since cells without a grid performed much worse [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not show a PPDT2FBT module or say whether a grid was used. The grid is assumed so the factory makes an interconnected module.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "Supplementary Fig. 11 illustrates that cells without a grid design exhibited signi cantly poorer performance compared to those with grids.",
+         "supports": "grid needed with carbon electrode"
+        }
+       ],
+       "new_tool": "Screen print, Sinter"
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ag_paste",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Silver Paste",
+       "new_usage_nominal": 6,
+       "new_usage_low": 4,
+       "new_usage_high": 8,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.37,
+       "new_price_low": 0.176,
+       "new_price_high": 0.749,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 R2R screen-printed silver paste: 6 (4-8) g/m2 at 0.37 (0.176-0.749) USD/g [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The grid itself is assumed for this case, and the usage is for a full printed rear metal rather than a grid.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Silver Paste g 6 (4-8) [12 ] 0.37 (0.176-0.749) [12 ]",
+         "supports": "silver paste usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "screens",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Screens",
+       "new_usage_nominal": 13,
+       "new_usage_low": 13,
+       "new_usage_high": 13,
+       "new_usage_unit": "Use",
+       "new_price_nominal": 0.01,
+       "new_price_low": 0.005,
+       "new_price_high": 0.02,
+       "new_price_unit": "USD/Use",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 screens: 13 uses/m2 at 0.01 (0.005-0.02) USD/use [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The grid is assumed for this case.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Screens Use 13 (13-13) 0.01 (0.005-0.02) Estimate",
+         "supports": "screen usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "Au",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "gold",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Gold",
+       "new_usage_nominal": 5,
+       "new_usage_low": 3.3,
+       "new_usage_high": 6.7,
+       "new_usage_unit": "g",
+       "new_price_nominal": 46,
+       "new_price_low": 36,
+       "new_price_high": 100,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The Seq. A device has a vacuum-deposited Au electrode, costed with an R2R evaporator. The evaporation step and mask are kept and silver is replaced by gold from chang2017a Table 8 p12: 5 (3.3-6.7) g/m2 at 46 (36-100) USD/g [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Stack detail is not in the library: the Au device's full stack (HTL, grid, substrate) is in Supplementary Note 2.",
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+         "supports": "gold usage and price"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 2,
+         "quote": "Our further development of the PFSD method resulted in up to 17.9% PCE from R2R-fabricated PeSCs with vacuum-deposited Au electrodes, as discussed in Supplementary Note 2.",
+         "supports": "Au electrode device; stack in SI"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "For the vacuum-deposited electrode (Seq. A), a combination of the gold material and the equipment purchase and running costs of a R2R evaporator, is the",
+         "supports": "Au by evaporation in the cost model"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "Au",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The HTL of the Au device is not stated in the main text. The Methods prepare a doped Spiro-OMeTAD solution (t-BP, LiNTf2, FK209), which may belong to it. Chang's Coat HTM lines are left unchanged until the SI is checked [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Stack detail is not in the library: the Au device's HTL (Spiro-OMeTAD or HTAB-P3HT) is in Supplementary Note 2.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The Spiro-OMeTAD solution was prepared by mixing 6.0 × 10−5 mol Spiro-OMeTAD (73 mg), 2.0 × 10−4 mol t-BP",
+         "supports": "a doped spiro HTL is prepared in the Methods"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Ribbon and encapsulate",
+       "item": "Glass/Eva/Edge Seal",
+       "new_line_id": "barrier_film",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Barrier Film",
+       "new_usage_nominal": 2,
+       "new_usage_low": 2,
+       "new_usage_high": 2,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 1.36,
+       "new_price_low": 0.575,
+       "new_price_high": 3.06,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The modules are flexible PET modules, so glass/EVA/edge seal is replaced by the tier-1 R2R encapsulation of chang2017b (two barrier layers and an adhesive). Barrier film is 2 (2-2) m2/m2 at 1.36 (0.575-3.06) USD/m2 from Table S8 p15 [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not give its encapsulation materials (cost model in Supplementary Note 4). The Au case is in SI.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Barrier Film m2 2 (2-2) [5 ] 1.36 (0.575-3.06) [12 ]",
+         "supports": "barrier film usage and price"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 4,
+         "quote": "equipment and material used in the Krebs et al. work [15] - an adhesive and two barrier layers enclosing the PET substrate and solar cell stack.",
+         "supports": "flexible encapsulation = barrier film + adhesive"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "Figure 6d, e show the production cost of encapsulated exible perovskite solar modules per unit area",
+         "supports": "modules are encapsulated flexible modules"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "adhesive",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Adhesive",
+       "new_usage_nominal": 3,
+       "new_usage_low": 2.5,
+       "new_usage_high": 3.5,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.164,
+       "new_price_low": 0.074,
+       "new_price_high": 0.351,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Adhesive for the flexible laminate from chang2017b Table S8 p15: 3 (2.5-3.5) g/m2 at 0.164 (0.074-0.351) USD/g [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper's encapsulation materials are not stated in the library.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Adhesive g 3 (2.5-3.5) [12 ] 0.164 (0.074-0.351) [12 ]",
+         "supports": "adhesive usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Tabbing Ribbon and Solder lines and Chang's 'Tab, Laminator, Cure' tool are kept to make external contacts. chang2017b instead uses contact buttons in a 'Cut and Contact' step [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not say how the flexible module is contacted. The student should decide whether ribbon/solder or contact buttons apply.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X X Cut and Contact Sheeter, button insertion Contact Buttons",
+         "supports": "R2R model contacts flexible modules with buttons"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Kept unchanged: the finished modules are tested and packed. The paper gives no detail on the J-box of the flexible module [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X X Encapsulation R2R Laminator Barrier foils, double sided tape",
+         "supports": "R2R model also finishes encapsulated modules"
+        }
+       ],
+       "new_tool": ""
+      }
+     ],
+     "new_tools": [
+      {
+       "tool": "R2R ITO Patterning tool",
+       "tool_cost_MUSD": {
+        "nominal": 0.1,
+        "low": 0.077,
+        "high": 0.129
+       },
+       "facility_pct_of_tool": {
+        "nominal": 30,
+        "low": 20,
+        "high": 40
+       },
+       "floor_m2": {
+        "nominal": 15,
+        "low": 10,
+        "high": 20
+       },
+       "spares_pct_capex_per_yr": {
+        "nominal": 10,
+        "low": 5,
+        "high": 15
+       },
+       "power_kW": {
+        "nominal": 15,
+        "low": 10,
+        "high": 20
+       },
+       "throughput_m2_per_h": {
+        "nominal": 4,
+        "low": 3,
+        "high": 5
+       },
+       "downtime_pct": {
+        "nominal": 10,
+        "low": 5,
+        "high": 20
+       },
+       "staff_operation": {
+        "nominal": 0.1,
+        "low": 0.05,
+        "high": 0.2
+       },
+       "staff_maintenance": {
+        "nominal": 2,
+        "low": 1,
+        "high": 3
+       },
+       "price_year": 2016,
+       "why": "Patterns the TCE stripes (screen-printed resist and etch) in place of Chang's P1 laser. All nine inputs come from chang2017b Tables S4 and S5 p13 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The price year is assumed. This is a 305 mm-web R2R tool (4 m2/h) placed in Chang's sheet factory. It is needed only if the factory patterns the TCE itself rather than buying it pre-patterned.",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "R2R ITO Patterning tool 0.1 (0.077-0.129) 30 (20-40) 15 (10-20) 10 (5-15) 15 (10-20) [5 ]",
+         "supports": "tool cost, facility %, floor m2, spares %, power kW"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "Table S4 Equipment Cost Input Assumptions and Uncertainty Ranges - Cost.",
+         "supports": "column meaning of the cost row"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "R2R ITO Patterning tool 4 (3-5) 10 (5-20) 0.1 (0.05-0.2) 2 (1-3) [5 ]",
+         "supports": "throughput, downtime, operation and maintenance staff"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "Equipment Throughput m2/h Down Time (%) # Staff (operation) # staff (maintenance) Reference",
+         "supports": "column meaning of the throughput row"
+        }
+       ]
+      }
+     ],
+     "stack_notes": "There are three device cases. P3HT is the main fully R2R module (Seq. B): PET/TCE/SnO2/FA0.45MA0.55PbI3/HTAB/P3HT/carbon/Ag grid. PPDT2FBT is the screening cell: TCE/SnO2/perovskite/PPDT2FBT/carbon, with no HTAB. Au is the Seq. A cell with a vacuum-deposited Au electrode. The student must look up:\n\n(1) Supplementary Note 2, which holds the full stack of the Au device (HTL: Spiro-OMeTAD with t-BP/LiNTf2/FK209 is prepared in the Methods; whether it has a grid; same substrate). Every Au/'both' row is flagged.\n\n(2) Supplementary Note 4, the paper's own tier-1 cost model (built on chang2017b). It may give the TCE, carbon ink, HTAB and encapsulation prices that the library lacks.\n\nNot mapped or not priced:\n- HTAB interlayer: a new step, with no price or usage in the library.\n- PPDT2FBT: no price.\n- Dichlorobenzene (HTL solvent): Chang's chlorobenzene is used as a proxy.\n- TCE composition (OPV8, MekoPrint): ITO/PET is assumed.\n- The paper's own carbon ink (carbon black + graphene nanoplatelets + ethyl cellulose + PGMEA): costed only as bhati2025a's generic carbon electrode layer cost.\n\nlayer_map maps carbon to a screen print. Instead the carbon is put on a blade coater, because the paper coats it by reverse gravure or slot die. The Ag grid on the PPDT2FBT case is assumed, because no PPDT2FBT module is shown.",
+     "summary": "The device moves from Chang Seq. C (FTO glass, spray TiO2, printed scaffold, PbI2/MAI, doped P3HT, evaporated Ag, glass/EVA, three laser scribes) to a flexible, vacuum-free module.\n\n- **Substrate:** FTO glass becomes ITO-coated PET (chang2017b). Glass cleaning is removed, since the substrate is used as received.\n- **Patterning:** the P1/P2/P3 laser steps are removed. A new R2R ITO patterning step is added (chang2017b tool and materials, flagged for a possible double count with the bought pre-patterned TCE).\n- **ETL:** the scaffold print is removed. On the spray step, TAA, acetylacetone and ethanol are replaced by SnO2 (li2018a).\n- **Perovskite:** Chang's two-step route is kept and an FAI line is added (chang2017b, CSIRO PbI2+FAI route).\n- **HTL:**\n  - P3HT case: Li-TFSI and tBP are removed (undoped), and a new HTAB interlayer coating step is added with no material price.\n  - PPDT2FBT case: P3HT is replaced by PPDT2FBT (no price).\n- **Back contact:**\n  - P3HT and PPDT2FBT cases: Ag evaporation is replaced by a new blade-coated carbon electrode step (bhati2025a layer cost, 3.27 USD/m2) and a new screen-printed Ag grid step (chang2017b paste and screens).\n  - Au case: the evaporated silver line becomes gold (chang2017a).\n- **Encapsulation:** glass/EVA/edge seal becomes barrier film plus adhesive (chang2017b). Ribbon/solder and the J-box are kept as assumptions."
+    }
+   }
+  ]
+ },
+ "fix round": {
+  "seconds": 167,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/chang_seqC_steps.csv"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "reverse gravure|screen printing a silver",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p005.txt",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "vacuum-deposited electrode|R2R evaporator",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p007.txt",
+     "output_mode": "content",
+     "-C": 1
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/inputs/chang_seqC_lines.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p005.txt",
+     "offset": 66,
+     "limit": 8
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_weerasinghe2024a_e8vti_t2/library/weerasinghe2024a/p007.txt",
+     "offset": 66,
+     "limit": 7
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_line_id": "ito_pet",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "ITO coated PET",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 10.8,
+       "new_price_low": 6.2,
+       "new_price_high": 18.2,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The device is built on a bought flexible PET/TCE substrate (OPV8, MekoPrint), not FTO glass. It is replaced by the tier-1 R2R line 'ITO coated PET', 1 (1-1) m2 at 10.8 (6.2-18.2) USD/m2, from chang2017b Table S8 p15 [V]. chang2017b is the model the paper's own cost model builds on. bhati2025a Table 2 gives ITO PET at 17.3 USD/m2 without a range, so it was not used. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not state the TCE composition: OPV8 is a commercial TCE and may not be ITO. Modules used a pre-patterned TCE, and the price of a pre-patterned roll may differ. The Au case's stack is in Supplementary Note 2, which is not in the library.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "ITO/PET Receipt ITO coated PET m2 1 (1-1) 10.8 (6.2-18.2) [8 ]",
+         "supports": "usage 1 m2/m2, price 10.8 (6.2-18.2) USD/m2"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "Commercially available TCE substrates with a sheet",
+         "supports": "substrate is a bought commercial TCE"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 3,
+         "quote": "Transparent electrode Flexible PET substrate",
+         "supports": "PET substrate with transparent electrode"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "Figure 6d, e show the production cost of encapsulated exible perovskite solar modules per unit area",
+         "supports": "all sequences (A, B, C) are flexible modules"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The SnO2 was coated directly on the flexible TCE substrate 'as received', so there is no glass to clean (rule 12) [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT and PPDT2FBT devices. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "A thin layer of SnO2 ETL layer was coated on the exible TCE substrate as received using the 10 Wt.% stock solution",
+         "supports": "substrate used as received, no cleaning step"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The modules are not laser scribed. Cells are separated by a stripe-patterned TCE and by offset coated stripes, and the printed grid makes the interconnection [V]. TCE patterning is costed in the new step 'Pattern ITO'. Fix round: the step name is copied exactly from inputs/chang_seqC_steps.csv (tool 'Laser System'); the gate failed because this step has tool time but no material line in chang_seqC_lines.csv, so the row is kept unchanged rather than turned into a note.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Gate_names failed: 'Pattern FTO and TiO2' exists in chang_seqC_steps.csv (Laser System) but has no material line, so the swap code found nothing to remove. The step must be removed from the step/tool list by hand, otherwise the Laser System tool time stays in the cost. Verified for the P3HT module; the Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "comprising ve series-connected strip cells were fabricated on a stripe-patterned (13 mm stripes with 2 mm gap between stripes) commercial TCE",
+         "supports": "TCE stripe-patterned, no P1 laser"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The interconnection of cells was formed through gaps between the stripe patterns at the same time as the grid.",
+         "supports": "interconnection without laser scribing"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Pattern ITO",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The module needs a stripe-patterned TCE in place of Chang's P1 laser. The tier-1 R2R model chang2017b patterns ITO with an R2R screen printer and etch tool. The new tool 'R2R ITO Patterning tool' comes from chang2017b Tables S4/S5 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper bought the TCE already patterned. If the bought price includes patterning, this step double counts. Decide whether to keep it.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X ITO patterning R2R Screen printer and R2R Etch tool resist, etch chemicals",
+         "supports": "ITO patterning step and its equipment in the R2R model"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 4,
+         "quote": "using larger SD heads, as shown in Fig. 5a, and a 10 cm wide substrate with a pre-patterned TCE",
+         "supports": "module uses a pre-patterned TCE"
+        }
+       ],
+       "new_tool": "R2R ITO Patterning tool"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ito_pattern",
+       "new_step": "Pattern ITO",
+       "new_item": "ITO Patterning Materials",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 10,
+       "new_price_low": 5,
+       "new_price_high": 20,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Patterning materials (resist, etch chemicals) from chang2017b Table S8 p15: 1 (1-1) m2/m2 at 10 (5-20) USD/m2 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "There is a possible double count with a bought pre-patterned TCE (see the Pattern ITO row).",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Pattern ITO ITO Patterning Materials m2 1 (1-1) 10 (5-20) [9 ]",
+         "supports": "usage 1 m2/m2, price 10 (5-20) USD/m2"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is planar: the stack goes from the SnO2 nanoparticle ETL straight to the perovskite, with no mesoporous scaffold [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Verified for the P3HT and PPDT2FBT devices. The Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The module has the same con guration as the small cells, i.e., PET/TCE/SnO2 FA0.45MA0.55PbI3/",
+         "supports": "stack has no scaffold layer"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "TAA",
+       "new_line_id": "sno2",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "SnO2",
+       "new_usage_nominal": 0.22,
+       "new_usage_low": 0.22,
+       "new_usage_high": 0.22,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.1,
+       "new_price_low": 0.1,
+       "new_price_high": 0.1,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2017,
+       "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+       "why": "The ETL is SnO2 nanoparticles (aqueous colloid), not TiO2 from TAA. li2018a Table 1 p5 gives SnO2 at 100 USD/kg and 0.22 g/m2, so the price is 100/1000 = 0.1 USD/g [C]. Searched first: chang2017a Table 8, chang2017b Table S8, liu2025a Table 1 (has SnOx by RPD only, not the same material) and song2017a/song2018a, with no SnO2 line. bhati2025a gives only a layer cost (0.0551 USD/m2). The lab reverse-gravure/slot-die coating is replaced by Chang's spray step. No price year is stated, so the year is 2018-1=2017.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range is given. li2018a prices bulk SnO2, not a colloidal nanoparticle dispersion. Spray pyrolysis at Chang's temperature is not PET-compatible, so the student should decide whether the spray tool is a fair proxy for the coating. The Au case's stack is in SI.",
+       "price_source_study": "li2018a",
+       "usage_source_study": "li2018a",
+       "sources": [
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2) ETM SnO2 100 0.22 0.024",
+         "supports": "price 100 USD/kg (=0.1 USD/g), usage 0.22 g/m2"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "To prepare stock solutions for reverse gravure (RG) coating, a mixture of 10 mL of a 15 wt.% solution of tin(IV) oxide and 5 mL of deionised water",
+         "supports": "ETL is aqueous SnO2 dispersion (no TAA, acetylacetone, ethanol)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Acetylacetone",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Acetylacetone is a stabiliser of the TiO2 precursor (TAA). The SnO2 ink is a colloid in water, diluted only with water or acetic acid [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "For SD coating, stock solutions were prepared by mixing 5 ml of the 15 wt% solution, 10 ml of deionised water and 15 µl of acetic acid.",
+         "supports": "SnO2 ink composition without acetylacetone"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Ethanol",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Ethanol is the TAA solvent in Chang's spray. The SnO2 ink is water-based [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "a mixture of 10 mL of a 15 wt.% solution of tin(IV) oxide and 5 mL of deionised water was used without any additives",
+         "supports": "water-based SnO2 ink, no ethanol"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fai",
+       "new_step": "Perovskite PbI2 coat",
+       "new_item": "FAI",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The PbI2 ink contains FAI (printing-friendly sequential deposition, PbI2+FAI then MAI). chang2017b models exactly this CSIRO (Heo) PbI2+FAI route: FAI at 0.14 (0.13-0.15) g/m2 and 1.14 (0.73-1.7) USD/g, Table S8 p15 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "This is a composition change (FA0.45MA0.55). layer_map v1 did not cost FA, so it is added here. The usage comes from the CSIRO sequence (PbI2 0.95 g/m2), while Chang Seq C keeps PbI2 at 1.4 g/m2, so the two usage bases differ.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage and price"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "Perovskite 1 Material PbI2+FAI PbI2 PbCl2+MAI PbI2 Unknown",
+         "supports": "CSIRO (Heo) sequence uses PbI2+FAI as in this paper"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "layer, a fresh PbI2:FAI solution was prepared by dissolving 1.1 mmol (507 mg) PbI2 and 0.45 mol% (0.5 mmol, 0.85 mg) FAI per 1 ml of",
+         "supports": "device perovskite ink contains FAI"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The perovskite is a two-step PbI2:FAI then MAI route, the same chemistry as Chang's 'Perovskite PbI2 coat' + 'Dip coat MAI'. Both steps and their lines (PbI2, DMF, IPA, MAI) are kept. The device's slot-die/N2-blow/slot-die single-run process is replaced by Chang's blade coat and dip coat [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The process was replaced (slot-die on R2R in the paper). The Au case's stack is in SI.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "non-stoichiometric perovskite precursor solution, blow-drying, and the conversion to perovskite by SD coating the MAI solution were carried out in one coating run.",
+         "supports": "device perovskite process (two-step, slot die)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "No P2 scribe: the layers are slot-die coated as stripes offset from the TCE pattern to expose TCE for the series connection [V]. Fix round: the step name is copied exactly from inputs/chang_seqC_steps.csv (tool 'Laser System'); the gate failed because this step has no material line in chang_seqC_lines.csv, so the row is kept unchanged rather than turned into a note.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Gate_names failed: 'Laser pattern PbI2' exists in chang_seqC_steps.csv (Laser System) but has no material line, so the swap code found nothing to remove. The step must be removed from the step/tool list by hand, otherwise the Laser System tool time stays in the cost. Verified for the P3HT module; the Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "the stripes were made with 0.5–1 mm of offset with respect to the patterned TCEs to achieve exposed TCE for series connections.",
+         "supports": "interconnect opening made by offset coating, not laser"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The GFF is somewhat lower than that of laser scribed modules with a demonstrated GFF of up to 99%",
+         "supports": "modules are not laser scribed"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "No P3 scribe: the cells are interconnected through the gaps between stripes at the same time as the printed grid [V]. Fix round: the step name is copied exactly from inputs/chang_seqC_steps.csv (tool 'Laser System'); the gate failed because this step has no material line in chang_seqC_lines.csv, so the row is kept unchanged rather than turned into a note.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Gate_names failed: 'Laser pattern HTM' exists in chang_seqC_steps.csv (Laser System) but has no material line, so the swap code found nothing to remove. The step must be removed from the step/tool list by hand, otherwise the Laser System tool time stays in the cost. Verified for the P3HT module; the Au case's stack detail is not in the library (Supplementary Note 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "The interconnection of cells was formed through gaps between the stripe patterns at the same time as the grid.",
+         "supports": "no P3 laser step"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The P3HT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "P3HT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The P3HT HTL is undoped, so there is no tBP [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "P3HT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "P3HT is the same material as in Chang, so the line and step are kept. The device dissolves P3HT in dichlorobenzene. No tier-1 table has a dichlorobenzene price, so Chang's Chlorobenzene line is kept as a proxy solvent [A]. The slot-die coating is replaced by Chang's blade coater.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Solvent proxy: dichlorobenzene is not priced in the library (searched chang2017a Table 8, chang2017b Table S8, liu2025a Table 1, li2018a Table 1, bhati2025a Table 2).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene",
+         "supports": "HTL solvent is dichlorobenzene"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat HTAB interlayer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The HTAB interlayer is a separate solution-coated layer under P3HT (Fig. 1c). It gets its own coating pass on Chang's 'Blade Coater and Drier', the factory tool for a solution layer [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step. In the paper, HTAB and P3HT are coated in one pass with two slot-die heads.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 3,
+         "quote": "Printed silver grids Carbon electrode P3HT HTL HTAB interlayer",
+         "supports": "HTAB is its own layer"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "PET/TCE/SnO2/Perovskite lm was then rewound and the HTAB and the P3HT solutions were deposited sequentially via SD coating at",
+         "supports": "HTAB solution coated before P3HT"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "htab",
+       "new_step": "Coat HTAB interlayer",
+       "new_item": "HTAB (n-hexyl trimethyl ammonium bromide)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The HTAB is coated from a 1.0 mM solution in chlorobenzene:IPA 9:1. No price or usage per m2 is in the library: searched every tier-1 table (chang2017a T8, chang2017b S8, liu2025a T1, li2018a T1, bhati2025a T2, song2017a, song2018a) and tier-2 papers, and HTAB appears only in weerasinghe2024a.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "HTAB price and usage are missing. The solvent (chlorobenzene/IPA) is not costed either. The step is costed for tool time only.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "1.0 mM of HTAB solution was prepared in a mixed solvent (chlorobenzene:isopropanol = 9:1 v/v%).",
+         "supports": "HTAB ink composition (no cost data)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is vacuum-free: a coated carbon electrode plus a screen-printed Ag grid replace the evaporated metal [V]. Fix round: the p5 quote crossed a hyphenated line break ('com-pleted'); it is split into two quotes copied exactly from the page.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "For the R2R-deposited electrode, the carbon ink was deposited using the reverse gravure (RG) technique44.",
+         "supports": "back electrode is coated carbon, no evaporation"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "R2R screen printing a silver paste on the carbon lm using an industrial R2R screen printer",
+         "supports": "Ag is screen printed on the carbon, no evaporation"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat carbon electrode",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The carbon electrode is a new layer. In the paper the carbon ink is solution-coated (reverse gravure on modules, slot die on cells), not screen printed, so it is put on Chang's 'Blade Coater and Drier' rather than the screen printer that layer_map suggests [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool choice differs from layer_map (screen print). The student should confirm.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "For the R2R-deposited electrode, the carbon ink was deposited using the reverse gravure (RG) technique44.",
+         "supports": "carbon is coated, not printed"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "carbon",
+       "new_step": "Coat carbon electrode",
+       "new_item": "Carbon electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 3.27,
+       "new_price_low": 3.27,
+       "new_price_high": 3.27,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "bhati2025a Table 2 p4: Electrode Carbon at 3.27 USD/m2 at a reference capacity of 5.00E+05 m2/yr, with a 46.8 % price decrease per 10x volume [V]. Usage is 1 m2 of carbon layer per 1 m2 of module, by the layer-cost convention of rule 14 (cost per m2 module = 1 m2/m2 x 3.27 USD/m2 = 3.27 USD/m2); this 1 is not a quoted number, so the row is [C] (fix round: gate_numbers). This is the only tier-1 carbon price: chang2017a, chang2017b, liu2025a, li2018a and song2017a/2018a have no carbon line, and kajal2021a gives no material table in the library. No price year is stated, so the year is 2025-1=2024.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range is given. bhati2025a does not say what the carbon layer cost includes (pigment, binder, solvent). The paper's own ink is carbon black + graphene nanoplatelets + ethyl cellulose in PGMEA. There is no double count with Chang lines because this is a new step.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+         "supports": "price 3.27 USD/m2, reference capacity 5.00E+05 m2/yr, 46.8 % per 10x"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Cost data and scaling assumptions for different materials based on literature.",
+         "supports": "table meaning (layer cost at reference capacity)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Screen print Ag grid",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The module has a screen-printed silver grid on the carbon that collects charge and makes the series interconnection. This is a new layer on Chang's 'Screen print, Sinter' tool [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 10,
+         "quote": "A screen-printed grid using a commercially available Ag ink was used to enhance the charge collection of the module and to interconnect the 5 cells in series.",
+         "supports": "Ag grid is screen printed"
+        }
+       ],
+       "new_tool": "Screen print, Sinter"
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ag_paste",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Silver Paste",
+       "new_usage_nominal": 6,
+       "new_usage_low": 4,
+       "new_usage_high": 8,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.37,
+       "new_price_low": 0.176,
+       "new_price_high": 0.749,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 p15 R2R 'Metal Screen print': silver paste at 6 (4-8) g/m2 and 0.37 (0.176-0.749) USD/g [V]. This is chosen over chang2017a's sacrificial-mask paste because it is the R2R rear-metal print. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "chang2017b's usage is for a printed rear metal. The paper's grid uses 0.2 mm lines with minimal coverage, so its usage may be lower.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Silver Paste g 6 (4-8) [12 ] 0.37 (0.176-0.749) [12 ]",
+         "supports": "silver paste usage and price"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 8,
+         "quote": "Silver paste (PV416) was purchased from DuPont.",
+         "supports": "device uses silver paste"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "P3HT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "screens",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Screens",
+       "new_usage_nominal": 13,
+       "new_usage_low": 13,
+       "new_usage_high": 13,
+       "new_usage_unit": "Use",
+       "new_price_nominal": 0.01,
+       "new_price_low": 0.005,
+       "new_price_high": 0.02,
+       "new_price_unit": "USD/Use",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 p15 screen consumable: 13 uses/m2 at 0.01 (0.005-0.02) USD/use [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Screens Use 13 (13-13) 0.01 (0.005-0.02) Estimate",
+         "supports": "screen usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "PPDT2FBT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT HTL is undoped [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The PPDT2FBT and P3HT HTM solutions were prepared by dissolving 10 mg of PPDT2FBT per 1 ml of dichlorobenzene and 5 mg of P3HT in 1 mL of dichlorobenzene, respectively. Polymers without any dopants",
+         "supports": "PPDT2FBT without dopants"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_line_id": "ppdt2fbt",
+       "new_step": "Coat HTM",
+       "new_item": "PPDT2FBT",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The HTL polymer is PPDT2FBT (10 mg/mL in dichlorobenzene) with no HTAB. No price or usage was found: searched chang2017a T8, chang2017b S8, liu2025a T1, li2018a T1, bhati2025a T2 and song2017a/2018a, and PPDT2FBT appears only in weerasinghe2024a. Chang's Chlorobenzene line is kept as a proxy for dichlorobenzene [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "PPDT2FBT price and usage are missing, so this HTL is costed at zero material. Dichlorobenzene is replaced by the chlorobenzene proxy.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "SnO2/FAI0.45MA0.55PbI3/HTAB-P3HT or PPDT2FBT/carbon electrode. c PCE, (d) Jsc,",
+         "supports": "PPDT2FBT device stack (carbon electrode)"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT device has a printed carbon electrode and no evaporated metal [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 6,
+         "quote": "SnO2/FAI0.45MA0.55PbI3/HTAB-P3HT or PPDT2FBT/carbon electrode. c PCE, (d) Jsc,",
+         "supports": "carbon back electrode"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat carbon electrode",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The carbon electrode is solution coated (slot die/reverse gravure), so it goes on Chang's 'Blade Coater and Drier' [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool choice differs from layer_map (screen print).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "For the fabrication of HTAB, P3HT, PPDT2FBT and carbon layers, the coating conditions descri- bed above were used in the custom-built machine.",
+         "supports": "carbon coated like the other solution layers"
+        }
+       ],
+       "new_tool": "Blade Coater and Drier"
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "carbon",
+       "new_step": "Coat carbon electrode",
+       "new_item": "Carbon electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 3.27,
+       "new_price_low": 3.27,
+       "new_price_high": 3.27,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Same as the P3HT case: bhati2025a Table 2 Electrode Carbon at 3.27 USD/m2 at 5.00E+05 m2/yr, with a 46.8 % decrease per 10x volume [V]. Usage is 1 m2 of carbon layer per 1 m2 of module, by the layer-cost convention of rule 14 (cost per m2 module = 1 m2/m2 x 3.27 USD/m2 = 3.27 USD/m2); this 1 is not a quoted number, so the row is [C] (fix round: gate_numbers). No price year is stated, so the year is 2025-1=2024.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range is given, and what the layer cost includes (binder, solvent) is not stated.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+         "supports": "carbon layer cost"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Screen print Ag grid",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The PPDT2FBT cells were only made as small screening cells. A module of this device would need the same Ag grid for charge collection and interconnection on the 800 ohm/sq carbon, since cells without a grid performed much worse [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not show a PPDT2FBT module or say whether a grid was used. The grid is assumed so the factory makes an interconnected module.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 5,
+         "quote": "Supplementary Fig. 11 illustrates that cells without a grid design exhibited signi cantly poorer performance compared to those with grids.",
+         "supports": "grid needed with carbon electrode"
+        }
+       ],
+       "new_tool": "Screen print, Sinter"
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ag_paste",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Silver Paste",
+       "new_usage_nominal": 6,
+       "new_usage_low": 4,
+       "new_usage_high": 8,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.37,
+       "new_price_low": 0.176,
+       "new_price_high": 0.749,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 R2R screen-printed silver paste: 6 (4-8) g/m2 at 0.37 (0.176-0.749) USD/g [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The grid itself is assumed for this case, and the usage is for a full printed rear metal rather than a grid.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Silver Paste g 6 (4-8) [12 ] 0.37 (0.176-0.749) [12 ]",
+         "supports": "silver paste usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "PPDT2FBT",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "screens",
+       "new_step": "Screen print Ag grid",
+       "new_item": "Screens",
+       "new_usage_nominal": 13,
+       "new_usage_low": 13,
+       "new_usage_high": 13,
+       "new_usage_unit": "Use",
+       "new_price_nominal": 0.01,
+       "new_price_low": 0.005,
+       "new_price_high": 0.02,
+       "new_price_unit": "USD/Use",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "chang2017b Table S8 screens: 13 uses/m2 at 0.01 (0.005-0.02) USD/use [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The grid is assumed for this case.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Metal Screen print Screens Use 13 (13-13) 0.01 (0.005-0.02) Estimate",
+         "supports": "screen usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "Au",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "gold",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Gold",
+       "new_usage_nominal": 5,
+       "new_usage_low": 3.3,
+       "new_usage_high": 6.7,
+       "new_usage_unit": "g",
+       "new_price_nominal": 46,
+       "new_price_low": 36,
+       "new_price_high": 100,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The Seq. A device has a vacuum-deposited Au electrode, costed with an R2R evaporator. The evaporation step and mask are kept and silver is replaced by gold from chang2017a Table 8 p12: 5 (3.3-6.7) g/m2 at 46 (36-100) USD/g [V]. No price year is stated, so the year is 2017-1=2016. Fix round: the p7 quote crossed the hyphenated line break 'vacuum-/deposited'; it now starts after the break and is copied exactly.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Stack detail is not in the library: the Au device's full stack (HTL, grid, substrate) is in Supplementary Note 2.",
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+         "supports": "gold usage and price"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 2,
+         "quote": "Our further development of the PFSD method resulted in up to 17.9% PCE from R2R-fabricated PeSCs with vacuum-deposited Au electrodes, as discussed in Supplementary Note 2.",
+         "supports": "Au electrode device; stack in SI"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "deposited electrode (Seq. A), a combination of the gold material and the equipment purchase and running costs of a R2R evaporator",
+         "supports": "Au by evaporation in the cost model"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "Au",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The HTL of the Au device is not stated in the main text. The Methods prepare a doped Spiro-OMeTAD solution (t-BP, LiNTf2, FK209), which may belong to it. Chang's Coat HTM lines are left unchanged until the SI is checked [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Stack detail is not in the library: the Au device's HTL (Spiro-OMeTAD or HTAB-P3HT) is in Supplementary Note 2.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 9,
+         "quote": "The Spiro-OMeTAD solution was prepared by mixing 6.0 × 10−5 mol Spiro-OMeTAD (73 mg), 2.0 × 10−4 mol t-BP",
+         "supports": "a doped spiro HTL is prepared in the Methods"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Ribbon and encapsulate",
+       "item": "Glass/Eva/Edge Seal",
+       "new_line_id": "barrier_film",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Barrier Film",
+       "new_usage_nominal": 2,
+       "new_usage_low": 2,
+       "new_usage_high": 2,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 1.36,
+       "new_price_low": 0.575,
+       "new_price_high": 3.06,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "The modules are flexible PET modules, so glass/EVA/edge seal is replaced by the tier-1 R2R encapsulation of chang2017b (two barrier layers and an adhesive). Barrier film is 2 (2-2) m2/m2 at 1.36 (0.575-3.06) USD/m2 from Table S8 p15 [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not give its encapsulation materials (cost model in Supplementary Note 4). The Au case is in SI.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Barrier Film m2 2 (2-2) [5 ] 1.36 (0.575-3.06) [12 ]",
+         "supports": "barrier film usage and price"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 4,
+         "quote": "equipment and material used in the Krebs et al. work [15] - an adhesive and two barrier layers enclosing the PET substrate and solar cell stack.",
+         "supports": "flexible encapsulation = barrier film + adhesive"
+        },
+        {
+         "study_id": "weerasinghe2024a",
+         "page": 7,
+         "quote": "Figure 6d, e show the production cost of encapsulated exible perovskite solar modules per unit area",
+         "supports": "modules are encapsulated flexible modules"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "adhesive",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Adhesive",
+       "new_usage_nominal": 3,
+       "new_usage_low": 2.5,
+       "new_usage_high": 3.5,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.164,
+       "new_price_low": 0.074,
+       "new_price_high": 0.351,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Adhesive for the flexible laminate from chang2017b Table S8 p15: 3 (2.5-3.5) g/m2 at 0.164 (0.074-0.351) USD/g [V]. No price year is stated, so the year is 2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The paper's encapsulation materials are not stated in the library.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Adhesive g 3 (2.5-3.5) [12 ] 0.164 (0.074-0.351) [12 ]",
+         "supports": "adhesive usage and price"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Tabbing Ribbon and Solder lines and Chang's 'Tab, Laminator, Cure' tool are kept to make external contacts. chang2017b instead uses contact buttons in a 'Cut and Contact' step [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper does not say how the flexible module is contacted. The student should decide whether ribbon/solder or contact buttons apply.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X X Cut and Contact Sheeter, button insertion Contact Buttons",
+         "supports": "R2R model contacts flexible modules with buttons"
+        }
+       ],
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Kept unchanged: the finished modules are tested and packed. The paper gives no detail on the J-box of the flexible module [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 12,
+         "quote": "X X X X X Encapsulation R2R Laminator Barrier foils, double sided tape",
+         "supports": "R2R model also finishes encapsulated modules"
+        }
+       ],
+       "new_tool": ""
+      }
+     ],
+     "new_tools": [
+      {
+       "tool": "R2R ITO Patterning tool",
+       "tool_cost_MUSD": {
+        "nominal": 0.1,
+        "low": 0.077,
+        "high": 0.129
+       },
+       "facility_pct_of_tool": {
+        "nominal": 30,
+        "low": 20,
+        "high": 40
+       },
+       "floor_m2": {
+        "nominal": 15,
+        "low": 10,
+        "high": 20
+       },
+       "spares_pct_capex_per_yr": {
+        "nominal": 10,
+        "low": 5,
+        "high": 15
+       },
+       "power_kW": {
+        "nominal": 15,
+        "low": 10,
+        "high": 20
+       },
+       "throughput_m2_per_h": {
+        "nominal": 4,
+        "low": 3,
+        "high": 5
+       },
+       "downtime_pct": {
+        "nominal": 10,
+        "low": 5,
+        "high": 20
+       },
+       "staff_operation": {
+        "nominal": 0.1,
+        "low": 0.05,
+        "high": 0.2
+       },
+       "staff_maintenance": {
+        "nominal": 2,
+        "low": 1,
+        "high": 3
+       },
+       "price_year": 2016,
+       "why": "Patterns the TCE stripes (screen-printed resist and etch) in place of Chang's P1 laser. All nine inputs come from chang2017b Tables S4 and S5 p13 [V]. No price year is stated, so the year is 2017-1=2016.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The price year is assumed. This is a 305 mm-web R2R tool (4 m2/h) placed in Chang's sheet factory. It is needed only if the factory patterns the TCE itself rather than buying it pre-patterned.",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "R2R ITO Patterning tool 0.1 (0.077-0.129) 30 (20-40) 15 (10-20) 10 (5-15) 15 (10-20) [5 ]",
+         "supports": "tool cost, facility %, floor m2, spares %, power kW"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "Table S4 Equipment Cost Input Assumptions and Uncertainty Ranges - Cost.",
+         "supports": "column meaning of the cost row"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "R2R ITO Patterning tool 4 (3-5) 10 (5-20) 0.1 (0.05-0.2) 2 (1-3) [5 ]",
+         "supports": "throughput, downtime, operation and maintenance staff"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 13,
+         "quote": "Equipment Throughput m2/h Down Time (%) # Staff (operation) # staff (maintenance) Reference",
+         "supports": "column meaning of the throughput row"
+        }
+       ]
+      }
+     ],
+     "stack_notes": "There are three device cases. P3HT is the main fully R2R module (Seq. B): PET/TCE/SnO2/FA0.45MA0.55PbI3/HTAB/P3HT/carbon/Ag grid. PPDT2FBT is the screening cell: TCE/SnO2/perovskite/PPDT2FBT/carbon, with no HTAB. Au is the Seq. A cell with a vacuum-deposited Au electrode. The student must look up:\n\n(1) Supplementary Note 2, which holds the full stack of the Au device (HTL: Spiro-OMeTAD with t-BP/LiNTf2/FK209 is prepared in the Methods; whether it has a grid; same substrate). Every Au/'both' row is flagged.\n\n(2) Supplementary Note 4, the paper's own tier-1 cost model (built on chang2017b). It may give the TCE, carbon ink, HTAB and encapsulation prices that the library lacks.\n\nFix round (gate_names): the three laser steps ('Pattern FTO and TiO2', 'Laser pattern PbI2', 'Laser pattern HTM') are named exactly as in inputs/chang_seqC_steps.csv (tool 'Laser System'), but they have no material lines in chang_seqC_lines.csv, so the swap code found no line to remove. The remove_step rows are kept (not turned into notes) and flagged: the student or the code must remove these steps from the step/tool list, otherwise the Laser System tool time stays in the cost.\n\nNot mapped or not priced:\n- HTAB interlayer: a new step, with no price or usage in the library.\n- PPDT2FBT: no price.\n- Dichlorobenzene (HTL solvent): Chang's chlorobenzene is used as a proxy.\n- TCE composition (OPV8, MekoPrint): ITO/PET is assumed.\n- The paper's own carbon ink (carbon black + graphene nanoplatelets + ethyl cellulose + PGMEA): costed only as bhati2025a's generic carbon electrode layer cost.\n\nlayer_map maps carbon to a screen print. Instead the carbon is put on a blade coater, because the paper coats it by reverse gravure or slot die. The Ag grid on the PPDT2FBT case is assumed, because no PPDT2FBT module is shown.",
+     "summary": "The device moves from Chang Seq. C (FTO glass, spray TiO2, printed scaffold, PbI2/MAI, doped P3HT, evaporated Ag, glass/EVA, three laser scribes) to a flexible, vacuum-free module.\n\n- **Substrate:** FTO glass becomes ITO-coated PET (chang2017b). Glass cleaning is removed, since the substrate is used as received.\n- **Patterning:** the P1/P2/P3 laser steps are removed (rows kept and flagged: these steps have no material lines, so the step/tool removal must be applied by hand). A new R2R ITO patterning step is added (chang2017b tool and materials, flagged for a possible double count with the bought pre-patterned TCE).\n- **ETL:** the scaffold print is removed. On the spray step, TAA, acetylacetone and ethanol are replaced by SnO2 (li2018a).\n- **Perovskite:** Chang's two-step route is kept and an FAI line is added (chang2017b, CSIRO PbI2+FAI route).\n- **HTL:**\n  - P3HT case: Li-TFSI and tBP are removed (undoped), and a new HTAB interlayer coating step is added with no material price.\n  - PPDT2FBT case: P3HT is replaced by PPDT2FBT (no price).\n- **Back contact:**\n  - P3HT and PPDT2FBT cases: Ag evaporation is replaced by a new blade-coated carbon electrode step (bhati2025a layer cost, 3.27 USD/m2, usage 1 m2/m2 by the layer-cost convention, [C]) and a new screen-printed Ag grid step (chang2017b paste and screens).\n  - Au case: the evaporated silver line becomes gold (chang2017a).\n- **Encapsulation:** glass/EVA/edge seal becomes barrier film plus adhesive (chang2017b). Ribbon/solder and the J-box are kept as assumptions."
+    }
+   }
+  ]
+ }
+}

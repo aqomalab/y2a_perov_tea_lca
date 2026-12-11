@@ -1,0 +1,13 @@
+{
+ "study_id": "xiang2019a",
+ "record_id": "xiang2019a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "the efficiency from 8.6% to 10.7%, a record value for the CsPbI3 PSCs without HTM. Moreover, the",
+ "page": 2,
+ "note": "Device paper on Na-doped CsPbI3 carbon-based perovskite cells (efficiency, stability, characterisation). The whole text, including the supplementary methods, gives no cost numbers and no cost model.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

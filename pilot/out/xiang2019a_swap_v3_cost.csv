@@ -1,0 +1,5 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+Cs0.95Na0.05PbI3,74.25,77.66,87.17,100.91,0.619,yes,CsI (number missing); NaI (number missing)
+Cs0.95Na0.05PbI3_labCsI_scenario,76.24,80.25,90.8,105.38,0.635,yes,NaI (number missing)
+CsPbI3,74.25,77.66,87.17,100.91,0.619,yes,CsI (number missing)
+CsPbI3_labCsI_scenario,76.34,80.38,90.99,105.69,0.636,no,

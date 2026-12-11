@@ -1,0 +1,405 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "au",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Gold",
+   "new_usage_nominal": 5,
+   "new_usage_low": 3.3,
+   "new_usage_high": 6.7,
+   "new_usage_unit": "g",
+   "new_price_nominal": 46,
+   "new_price_low": 36,
+   "new_price_high": 100,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "Device back contact is evaporated Au; Seq C evaporates Ag, so the Silver line in the same evaporator step is replaced by Chang's own Gold line (factory-scale cost model giving the material's own usage and price with ranges): usage 5 (3.3-6.7) g/m2, price 46 (36-100) USD/g, 2016 [V]. The Mask line is kept (Chang gives the same mask line for Gold Evap). The paper's ~20 nm Au is thinner than Chang assumes; Chang's usage is kept.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "The paper prints 'around 20 nm' of Au (flagged in the stack as possibly a typo); Chang's 5 g/m2 usage is for his standard gold layer. The student may want to scale usage to the thickness. The step keeps the name 'Evaporation of Silver contact' because new_step must exist in Seq C.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+     "supports": "Gold usage 5 (3.3-6.7) g/m2 and price 46 (36-100) USD/g"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X Evaporation of Gold contact Evaporator Gold, masks",
+     "supports": "Gold is evaporated with the same Evaporator tool and masks"
+    },
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "Finally, around 20 nm of gold top electrode was thermally",
+     "supports": "Device back contact is thermally evaporated gold"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "spiro",
+   "new_step": "Coat HTM",
+   "new_item": "Spiro-OMeTAD",
+   "new_usage_nominal": 0.051,
+   "new_usage_low": 0.051,
+   "new_usage_high": 0.051,
+   "new_usage_unit": "g",
+   "new_price_nominal": 92,
+   "new_price_low": 92,
+   "new_price_high": 92,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2020,
+   "new_flags": "no_range; cost_year_assumed; lab_scale; lab_process_replaced",
+   "new_tool": "",
+   "why": "HTL is Spiro-OMeTAD instead of Chang's P3HT; same blade coater step (lab spin coating replaced). Usage 0.051 g/m2 from the slot-die pilot-scale column of zhao2024a Table 1 (an inventory, not a factory cost model) [V]; price 92 USD/g from zhou2021a, a synthesis-cost estimate, not a factory-scale price [V]; year = publication 2021 minus 1. No source range. Proposed range rule [A], not applied: price low 9.2 USD/g (chang2020a's ~10-fold bulk reduction), high from zhao2024a's lab small-order price (16.1 EUR / 0.051 g = 316 EUR/g); usage high 0.23-0.44 g as for Chang's blade-coated P3HT.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "No factory-scale Spiro-OMeTAD price or usage in the library; price is a lab/synthesis-cost figure, there is no range, and the year is assumed. Spiro usage of 0.051 g/m2 is low for a ~200 nm film. zhao2024a states that no industrial supplier exists.",
+   "sources": [
+    {
+     "study_id": "zhou2021a",
+     "page": 9,
+     "quote": "of magnitude from 92 $ g 1 for spiro-OMeTAD to 10.33 $ g 1 for",
+     "supports": "Spiro-OMeTAD price 92 USD/g"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "layers Spin coater-lab scale Slot-die coating-pilot scale",
+     "supports": "Second column pair of Table 1 is pilot-scale slot-die"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "Spiro-OMeTAD Spiro-OMeTAD 14.4 4,516.0 0.051 16.1",
+     "supports": "Spiro-OMeTAD usage 0.051 g per m2 at pilot scale (16.1 EUR)"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "Currently, no industry suppliers for Spiro-OMeTAD, FK209, and 4-tert-butylpiridine are found.",
+     "supports": "No industrial price exists; lab_scale flag"
+    },
+    {
+     "study_id": "chang2020a",
+     "page": 7,
+     "quote": "it is not used at industrial scale, and this is one reason that it is very expensive on a gram level—similar to that of gold.",
+     "supports": "Context for the proposed range rule"
+    },
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "triphenylamines (Spiro-OMeTAD, from Sigma-Aldrich) solution (70 mM in chlorobenzene) was spun at 4000 rpm. for 20 s.",
+     "supports": "Device HTL is spin-coated Spiro-OMeTAD in chlorobenzene"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "fk209",
+   "new_step": "Coat HTM",
+   "new_item": "FK209 (Co(III) TFSI dopant)",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "EUR/g",
+   "new_price_year": null,
+   "new_flags": "lab_scale",
+   "new_tool": "",
+   "why": "The device dopes Spiro with FK209 (molar ratio 0.03) in addition to Li-TFSI and TBP, which Chang already has; so FK209 is a new line in Coat HTM. zhao2024a is the only source and it contradicts itself: FK209 1.8 g/m2 at 0.8 EUR (Table 1 pilot) vs 1.8 g at 80.4 EUR (Table 6, lab small order). Also, 1.8 g of dopant against 0.051 g Spiro conflicts with the 0.03 molar ratio. So usage and price are left null [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "FK209 usage and price are missing: the library numbers are internally inconsistent and lab-scale. A possible route is usage = 0.03 x mol of Spiro x molar mass of FK209, but no molar masses are quoted in the library. Not costed until a source is found.",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "for Spiro-OMeTAD was: 0.5, 0.03 and 3.3 for Li-TFSI, FK209 and TBP,",
+     "supports": "FK209 is a dopant of the device HTL (molar ratio 0.03)"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 5,
+     "quote": "FK209 4.8 211.8 1.8 0.8",
+     "supports": "Pilot-scale FK209 1.8 g, 0.8 EUR (inconsistent with Table 6)"
+    },
+    {
+     "study_id": "zhao2024a",
+     "page": 10,
+     "quote": "Interpretation: * is the cost of a small order for academic purposes in the laboratory, no large-scale industry supplier is found.",
+     "supports": "Table 6 FK209 cost 80.4* EUR is lab-scale"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "new_tool": "",
+   "why": "Li-TFSI, tert-butylpyridine and Chlorobenzene lines are kept unchanged: the device uses the same additives (Li-TFSI, TBP) and solvent (chlorobenzene) for Spiro. Chang's usage of these was set for P3HT; it is kept [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Additive amounts are tied to the HTM amount; Chang's values were set for P3HT, not Spiro (molar ratios 0.5 Li-TFSI, 3.3 TBP).",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "for Spiro-OMeTAD was: 0.5, 0.03 and 3.3 for Li-TFSI, FK209 and TBP,",
+     "supports": "Device uses Li-TFSI and TBP additives"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Coat MoS2 buffer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "new_tool": "Blade Coater and Drier",
+   "why": "The 2D MoS2 HTL buffer layer between the perovskite and Spiro has no Chang step; following layer_map (interlayer: blade-coat line like Coat HTM), it becomes a new step on its own Blade Coater and Drier (the solution layer is spin-coated from IPA in the lab, then annealed).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Assumes the MoS2 IPA dispersion can be blade-coated and dried at factory scale with Chang's blade coater throughput.",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "exfoliated 2D MCs in IPA dispersions are spin-coated onto the perovskite layer and immediately annealed to remove IPA solvent",
+     "supports": "Interlayer is a solution-coated, annealed layer"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Blade Coater and Drier 21 (18-24) 3 (2-15) 0.25 (0.2-0.5) 2 (1-3) [19 ]",
+     "supports": "Existing factory tool for solution layers"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "mos2",
+   "new_step": "Coat MoS2 buffer",
+   "new_item": "MoS2 nanoflakes",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 2.58,
+   "new_price_low": 2.58,
+   "new_price_high": 2.58,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "no_range; cost_year_assumed",
+   "new_tool": "",
+   "why": "Price 2.58 USD/g for metal-dichalcogenide (MoS2) from londono2025a: a production cost per gram built from industrial-supplier prices, not a factory cost model with usage [V]. Year = 2025 publication minus 1. The paper's own example price, 0.85 EUR/g (Sigma-Aldrich bulk MoS2), is a lab catalogue price and is not used. Usage per m2 is not in the library. Proposed [A], not applied: usage = 3 mg/mL dispersion x Chang's blade-coat solvent volume 15.4 (7.3-29.3) mL = 0.046 (0.022-0.088) g.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "MoS2 usage per m2 is missing (no layer thickness or coating volume given). The price is for a hydrothermal synthesis route, not the paper's liquid-phase exfoliation route. There is no price range and the year is assumed.",
+   "sources": [
+    {
+     "study_id": "londono2025a",
+     "page": 3,
+     "quote": "up to seven times more than the second most expensive, metal dichalcogenide-based materials ($2.58 per gram).",
+     "supports": "MoS2 price 2.58 USD/g"
+    },
+    {
+     "study_id": "londono2025a",
+     "page": 2,
+     "quote": "All the cost inventories reflect the market prices and were obtained from industrial suppliers for large-scale procurement.",
+     "supports": "The price is built from industrial-scale input prices"
+    },
+    {
+     "study_id": "liang2020a",
+     "page": 1,
+     "quote": "(e.g. MoS2 Sigma-Aldrich, 0.85 € g-1), and solution-processable",
+     "supports": "Lab catalogue price of bulk MoS2 (not used)"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "ipa_mos2",
+   "new_step": "Coat MoS2 buffer",
+   "new_item": "IPA",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "mL",
+   "new_price_nominal": 0.006,
+   "new_price_low": 0.003,
+   "new_price_high": 0.012,
+   "new_price_unit": "USD/mL",
+   "new_price_year": 2016,
+   "new_flags": "",
+   "new_tool": "",
+   "why": "The MoS2 nanoflakes are dispersed in IPA. Price 0.006 (0.003-0.012) USD/mL from Chang's own IPA line (factory cost model) [V]. Usage per m2 is not in the library. Proposed [A], not applied: Chang's blade-coat solvent volume of 15.4 (7.3-29.3) mL/m2 (Coat HTM chlorobenzene).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "IPA usage per m2 for the MoS2 coat is missing.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "MAI Coat IPA mL 14 (7-50) [9 ] 0.006 (0.003-0.012) [32 ]",
+     "supports": "IPA price 0.006 (0.003-0.012) USD/mL"
+    },
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "exfoliated 2D MCs in IPA dispersions are spin-coated onto the perovskite layer and immediately annealed to remove IPA solvent",
+     "supports": "Dispersion solvent is IPA"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "new_tool": "",
+   "why": "Compact TiO2 from titanium diisopropoxide bis(acetylacetonate) (TiAcac = Chang's TAA): same material, so the step is kept. Lab dip coating (diluted in IPA) is replaced by Chang's spray pyrolysis with ethanol.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "precursor dip-coating solution was prepared by mixing 6 mL of titanium diisopropoxidebis(acetylacetonate) (TiAcac) solution with 54 mL of IPA.",
+     "supports": "Same TiO2 precursor as Chang's TAA"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "new_tool": "",
+   "why": "Mesoporous TiO2 from 30 nm TiO2 paste (Dyesol 30 NR-D) is the same kind of material as Chang's nc-TiO2 ink, so the step is kept. Lab spin coating of diluted paste is replaced by Chang's screen print and sinter.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "Then, mesoporous TiO2 layer was deposited by spin coating for 20 s at",
+     "supports": "Device has a mesoporous TiO2 layer"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced; composition_not_costed",
+   "new_tool": "",
+   "why": "The FA85MA15PbI85Br15 perovskite (one-step spin coating with DMF:DMSO and chlorobenzene antisolvent) is made in the factory by Chang's two-step route (PbI2 coat, laser pattern, MAI dip), as layer_map says. The FAI, PbBr2 and MABr composition change is not costed in v1 [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "The composition differs from Chang's MAPbI3 (FAI, PbBr2, MABr, DMSO not costed).",
+   "sources": [
+    {
+     "study_id": "liang2020a",
+     "page": 6,
+     "quote": "0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO (800 μL:",
+     "supports": "Device perovskite precursors differ from Chang's PbI2 + MAI"
+    }
+   ]
+  }
+ ],
+ "new_tools": [],
+ "stack_notes": "Single device costed: the main device P-2 (Glass/FTO/c-TiO2/mp-TiO2/FA85MA15PbI85Br15/2D MoS2/Spiro-OMeTAD/Au). The paper's 'standard PSC' control differs only by having no MoS2 layer, but the stack has no '(alternative: X)' row, so no second case is given. It would be the same table without the three MoS2 rows. MoSe2 (flake-size study only) is not costed. Not mapped or not costed: (1) the liquid-phase exfoliation of MoS2 (probe sonication in NMP, centrifugation, transfer to IPA) has no Chang step or tool and no source; (2) the perovskite composition change (FAI, PbBr2, MABr, DMSO, chlorobenzene antisolvent); (3) the FK209 dopant amount (no consistent source); (4) the Au thickness is printed as ~20 nm, and Chang's 5 g/m2 gold usage is kept. Seq C's 'Evaporation of Silver contact' step is reused for gold (Chang's separate 'Evaporation of Gold contact' step is not in Seq C). Device area and the control device's PCE are missing from the stack.",
+ "summary": "Starting from Chang Sequence C, three layers change. (1) The back contact: Silver is replaced by Gold in the existing evaporator step, using Chang's own Gold line (5 g/m2, 46 USD/g, 2016). (2) The HTM: P3HT is replaced by Spiro-OMeTAD in Coat HTM. Usage is 0.051 g/m2 from a pilot-scale inventory (zhao2024a). Price is 92 USD/g, a lab/synthesis-cost figure (zhou2021a), with no range and flagged. An FK209 dopant line is added with null usage and price, because the only source contradicts itself; Li-TFSI, TBP and chlorobenzene are kept. (3) A new step, 'Coat MoS2 buffer', on its own Blade Coater and Drier carries the 2D MoS2 buffer layer. Its MoS2 line is priced at 2.58 USD/g (londono2025a, built from industrial-supplier inputs; the paper's 0.85 EUR/g catalogue price is not used) and its IPA line at Chang's 0.006 USD/mL. Neither line has a sourced usage per m2, so the MoS2 layer's material cost is not computed: only its tool time is costed. The compact TiO2, mesoporous TiO2 and perovskite steps are kept as Chang's scalable processes (lab dip/spin coating replaced); the FA/MA/Br perovskite composition is not costed. No new tool types are needed. The result is a lower bound until the MoS2 and IPA usage, FK209 data and a factory-scale Spiro price are supplied."
+}

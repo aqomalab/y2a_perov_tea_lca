@@ -1,0 +1,1731 @@
+{
+ "id": "https://openalex.org/W4403846341",
+ "doi": "https://doi.org/10.1039/d4ra06193d",
+ "title": "Enhancing perovskite solar cell performance through PbI 2 in situ passivation using a one-step process: experimental insights and simulations",
+ "display_name": "Enhancing perovskite solar cell performance through PbI 2 in situ passivation using a one-step process: experimental insights and simulations",
+ "alternate_titles": [],
+ "publication_year": 2024,
+ "publication_date": "2024-10-23",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4403846341",
+  "doi": "https://doi.org/10.1039/d4ra06193d",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/39469024",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11513619"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1039/d4ra06193d",
+  "doi": "https://doi.org/10.1039/d4ra06193d",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1039/d4ra06193d",
+  "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra06193d",
+  "source": {
+   "id": "https://openalex.org/S2481244646",
+   "display_name": "RSC Advances",
+   "issn_l": "2046-2069",
+   "issn": [
+    "2046-2069"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320556",
+   "host_organization_name": "Royal Society of Chemistry",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320556"
+   ],
+   "host_organization_lineage_names": [
+    "Royal Society of Chemistry"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "RSC Advances",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4403846341"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra06193d",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5076453378",
+    "display_name": "Selma Rabhi",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0009-9676-1253",
+    "observed_orcids": [
+     "https://orcid.org/0009-0009-9676-1253",
+     "https://orcid.org/0009-0006-2692-7500"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125485651",
+     "display_name": "University Frères Mentouri Constantine 1",
+     "ror": "https://ror.org/017wv6808",
+     "country_code": "DZ",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125485651"
+     ]
+    }
+   ],
+   "countries": [
+    "DZ"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Selma Rabhi",
+   "raw_affiliation_strings": [
+    "Laboratory of Innovative Environmental Preservation Techniques, Department of Chemistry, Constantine 1 University, 25000 Constantine, Algeria"
+   ],
+   "raw_orcid": "https://orcid.org/0009-0009-9676-1253",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Laboratory of Innovative Environmental Preservation Techniques, Department of Chemistry, Constantine 1 University, 25000 Constantine, Algeria",
+     "institution_ids": [
+      "https://openalex.org/I125485651"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060549916",
+    "display_name": "Karthick Sekar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0212-2752",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0212-2752"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I1294671590",
+     "display_name": "Centre National de la Recherche Scientifique",
+     "ror": "https://ror.org/02feahw73",
+     "country_code": "FR",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I1294671590"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I21491767",
+     "display_name": "Aix-Marseille Université",
+     "ror": "https://ror.org/035xkbk20",
+     "country_code": "FR",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I21491767"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210112016",
+     "display_name": "Institut des Matériaux, de Microélectronique et des Nanosciences de Provence",
+     "ror": "https://ror.org/0238zyh04",
+     "country_code": "FR",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I143002897",
+      "https://openalex.org/I21491767",
+      "https://openalex.org/I4210098836",
+      "https://openalex.org/I4210112016",
+      "https://openalex.org/I4387153205"
+     ]
+    }
+   ],
+   "countries": [
+    "FR"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Karthick Sekar",
+   "raw_affiliation_strings": [
+    "IM2NP, CNRS UMR 7334, Aix-Marseille University, 13397 Marseille, France"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-0212-2752",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "IM2NP, CNRS UMR 7334, Aix-Marseille University, 13397 Marseille, France",
+     "institution_ids": [
+      "https://openalex.org/I1294671590",
+      "https://openalex.org/I21491767",
+      "https://openalex.org/I4210112016"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5018013635",
+    "display_name": "K. Kálna",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6333-9189",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6333-9189"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I39586589",
+     "display_name": "Swansea University",
+     "ror": "https://ror.org/053fq8t95",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Karol Kalna",
+   "raw_affiliation_strings": [
+    "Nanoelectronics Devices Computational Group, Department of Electronic & Electrical Engineering, Faculty of Science & Engineering, Swansea University, Swansea, SA1 8EN, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Nanoelectronics Devices Computational Group, Department of Electronic & Electrical Engineering, Faculty of Science & Engineering, Swansea University, Swansea, SA1 8EN, UK",
+     "institution_ids": [
+      "https://openalex.org/I39586589"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5019343900",
+    "display_name": "Tarek Hidouri",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4717-5014",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4717-5014"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I124601658",
+     "display_name": "University of Parma",
+     "ror": "https://ror.org/02k7wn190",
+     "country_code": "IT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I124601658"
+     ]
+    }
+   ],
+   "countries": [
+    "IT"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Tarak Hidouri",
+   "raw_affiliation_strings": [
+    "Department of Mathematical, Physical and Computer Sciences, University of Parma, 43124, Parma, Italy"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4717-5014",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Mathematical, Physical and Computer Sciences, University of Parma, 43124, Parma, Italy",
+     "institution_ids": [
+      "https://openalex.org/I124601658"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5056828888",
+    "display_name": "Dip Prakash Samajdar",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9518-2692",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9518-2692"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I207223250",
+     "display_name": "Indian Institute of Information Technology Design and Manufacturing Jabalpur",
+     "ror": "https://ror.org/00gmd7q80",
+     "country_code": "IN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I207223250"
+     ]
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dip Prakash Samajdar",
+   "raw_affiliation_strings": [
+    "Department of ECE, Indian Institute of Information Technology, Design & Manufacturing, Jabalpur, Madhya Pradesh 482005, India"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-9518-2692",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of ECE, Indian Institute of Information Technology, Design & Manufacturing, Jabalpur, Madhya Pradesh 482005, India",
+     "institution_ids": [
+      "https://openalex.org/I207223250"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5049461264",
+    "display_name": "Babban Kumar Ravidas",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5263-8047",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5263-8047"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I207223250",
+     "display_name": "Indian Institute of Information Technology Design and Manufacturing Jabalpur",
+     "ror": "https://ror.org/00gmd7q80",
+     "country_code": "IN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I207223250"
+     ]
+    }
+   ],
+   "countries": [
+    "IN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Babban Kumar Ravidas",
+   "raw_affiliation_strings": [
+    "Department of Natural Science, Indian Institute of Information Technology, Design & Manufacturing, Jabalpur, Madhya Pradesh, 482005, India"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Natural Science, Indian Institute of Information Technology, Design & Manufacturing, Jabalpur, Madhya Pradesh, 482005, India",
+     "institution_ids": [
+      "https://openalex.org/I207223250"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5023646929",
+    "display_name": "Hichem Bencherif",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6936-605X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6936-605X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4405256489",
+     "display_name": "Higher National School of Renewable Energies, Environment & Sustainable Development",
+     "ror": "https://ror.org/047fp3543",
+     "country_code": "DZ",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405256489"
+     ]
+    }
+   ],
+   "countries": [
+    "DZ"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hichem Bencherif",
+   "raw_affiliation_strings": [
+    "LEREESI, Higher National School of Renewable Energies, Environment and Sustainable Development, Batna 05078, Algeria"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-6936-605X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "LEREESI, Higher National School of Renewable Energies, Environment and Sustainable Development, Batna 05078, Algeria",
+     "institution_ids": [
+      "https://openalex.org/I4405256489"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5033733939",
+    "display_name": "R. Fornari",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4499-8015",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4499-8015"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I124601658",
+     "display_name": "University of Parma",
+     "ror": "https://ror.org/02k7wn190",
+     "country_code": "IT",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I124601658"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210096308",
+     "display_name": "Institute of Materials for Electronics and Magnetism",
+     "ror": "https://ror.org/00z8ws214",
+     "country_code": "IT",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4210096308",
+      "https://openalex.org/I4210155236"
+     ]
+    }
+   ],
+   "countries": [
+    "IT"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Roberto Fornari",
+   "raw_affiliation_strings": [
+    "Department of Mathematical, Physical and Computer Sciences, University of Parma, 43124, Parma, Italy",
+    "MEM-CNR, Institute of Materials for Electronics and Magnetism, 43124, Parma, Italy"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4499-8015",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Mathematical, Physical and Computer Sciences, University of Parma, 43124, Parma, Italy",
+     "institution_ids": [
+      "https://openalex.org/I124601658"
+     ]
+    },
+    {
+     "raw_affiliation_string": "MEM-CNR, Institute of Materials for Electronics and Magnetism, 43124, Parma, Italy",
+     "institution_ids": [
+      "https://openalex.org/I4210096308"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5114436874",
+    "display_name": "Kouloud Albaidani",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I82952536",
+     "display_name": "King Khalid University",
+     "ror": "https://ror.org/052kwzs30",
+     "country_code": "SA",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I82952536"
+     ]
+    }
+   ],
+   "countries": [
+    "SA"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kouloud Albaidani",
+   "raw_affiliation_strings": [
+    "Physics Department, Faculty of Science, King Khalid University, Abha 61411, Saudi Arabia"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Physics Department, Faculty of Science, King Khalid University, Abha 61411, Saudi Arabia",
+     "institution_ids": [
+      "https://openalex.org/I82952536"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5087854669",
+    "display_name": "M. Khalid Hossain",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4595-6367",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4595-6367",
+     "https://orcid.org/0009-0000-0885-1377"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I99574509",
+     "display_name": "Bangladesh Atomic Energy Commission",
+     "ror": "https://ror.org/01bw5rm87",
+     "country_code": "BD",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I99574509"
+     ]
+    }
+   ],
+   "countries": [
+    "BD"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "M. Khalid Hossain",
+   "raw_affiliation_strings": [
+    "Institute of Electronics, Atomic Energy Research Establishment, Bangladesh Atomic Energy Commission, Dhaka 1349, Bangladesh"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-4595-6367",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Electronics, Atomic Energy Research Establishment, Bangladesh Atomic Energy Commission, Dhaka 1349, Bangladesh",
+     "institution_ids": [
+      "https://openalex.org/I99574509"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 7,
+ "institutions_distinct_count": 11,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5019343900",
+  "https://openalex.org/A5076453378"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I124601658",
+  "https://openalex.org/I125485651"
+ ],
+ "apc_list": {
+  "value": 850,
+  "currency": "GBP",
+  "value_usd": 1042
+ },
+ "apc_paid": {
+  "value": 850,
+  "currency": "GBP",
+  "value_usd": 1042
+ },
+ "fwci": 3.9726,
+ "has_fulltext": true,
+ "cited_by_count": 46,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.95324137,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "14",
+  "issue": "46",
+  "first_page": "34051",
+  "last_page": "34065"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 1.0,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 1.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.9679999947547913
+  },
+  {
+   "id": "https://openalex.org/keywords/methylammonium-lead-iodide",
+   "display_name": "methylammonium lead iodide",
+   "score": 0.9210000038146973
+  },
+  {
+   "id": "https://openalex.org/keywords/grain-boundary-segregation",
+   "display_name": "grain boundary segregation",
+   "score": 0.7009999752044678
+  },
+  {
+   "id": "https://openalex.org/keywords/scaps-1d-simulation",
+   "display_name": "SCAPS-1D simulation",
+   "score": 0.7910000085830688
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.8190000057220459
+  },
+  {
+   "id": "https://openalex.org/keywords/series-and-shunt-resistance",
+   "display_name": "series and shunt resistance",
+   "score": 0.7350000143051147
+  },
+  {
+   "id": "https://openalex.org/keywords/defect-density",
+   "display_name": "defect density",
+   "score": 0.7870000004768372
+  },
+  {
+   "id": "https://openalex.org/keywords/auger-recombination",
+   "display_name": "Auger recombination",
+   "score": 0.9419999718666077
+  },
+  {
+   "id": "https://openalex.org/keywords/radiative-recombination",
+   "display_name": "radiative recombination",
+   "score": 0.8299999833106995
+  },
+  {
+   "id": "https://openalex.org/keywords/ohmic-contacts",
+   "display_name": "ohmic contacts",
+   "score": 0.8080000281333923
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C33574316",
+   "wikidata": "https://www.wikidata.org/wiki/Q917260",
+   "display_name": "Passivation",
+   "level": 3,
+   "score": 0.8567913770675659
+  },
+  {
+   "id": "https://openalex.org/C41291067",
+   "wikidata": "https://www.wikidata.org/wiki/Q1897785",
+   "display_name": "Photovoltaic system",
+   "level": 2,
+   "score": 0.7411876916885376
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.7078227996826172
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.642733633518219
+  },
+  {
+   "id": "https://openalex.org/C192328126",
+   "wikidata": "https://www.wikidata.org/wiki/Q4514647",
+   "display_name": "Schematic",
+   "level": 2,
+   "score": 0.6378332376480103
+  },
+  {
+   "id": "https://openalex.org/C2780089039",
+   "wikidata": "https://www.wikidata.org/wiki/Q18387741",
+   "display_name": "Perovskite solar cell",
+   "level": 3,
+   "score": 0.6147856712341309
+  },
+  {
+   "id": "https://openalex.org/C2780824857",
+   "wikidata": "https://www.wikidata.org/wiki/Q58803",
+   "display_name": "Solar cell",
+   "level": 2,
+   "score": 0.6107318997383118
+  },
+  {
+   "id": "https://openalex.org/C98045186",
+   "wikidata": "https://www.wikidata.org/wiki/Q205663",
+   "display_name": "Process (computing)",
+   "level": 2,
+   "score": 0.5505419969558716
+  },
+  {
+   "id": "https://openalex.org/C2777822432",
+   "wikidata": "https://www.wikidata.org/wiki/Q216681",
+   "display_name": "In situ",
+   "level": 2,
+   "score": 0.5465240478515625
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.47378775477409363
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.4731380045413971
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3649943768978119
+  },
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.27213600277900696
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.23902779817581177
+  },
+  {
+   "id": "https://openalex.org/C24326235",
+   "wikidata": "https://www.wikidata.org/wiki/Q126095",
+   "display_name": "Electronic engineering",
+   "level": 1,
+   "score": 0.21771055459976196
+  },
+  {
+   "id": "https://openalex.org/C119599485",
+   "wikidata": "https://www.wikidata.org/wiki/Q43035",
+   "display_name": "Electrical engineering",
+   "level": 1,
+   "score": 0.12353798747062683
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.10410481691360474
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.09184455871582031
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.0551074743270874
+  },
+  {
+   "id": "https://openalex.org/C111919701",
+   "wikidata": "https://www.wikidata.org/wiki/Q9135",
+   "display_name": "Operating system",
+   "level": 1,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 5,
+ "locations": [
+  {
+   "id": "doi:10.1039/d4ra06193d",
+   "doi": "https://doi.org/10.1039/d4ra06193d",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1039/d4ra06193d",
+   "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra06193d",
+   "source": {
+    "id": "https://openalex.org/S2481244646",
+    "display_name": "RSC Advances",
+    "issn_l": "2046-2069",
+    "issn": [
+     "2046-2069"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320556",
+    "host_organization_name": "Royal Society of Chemistry",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320556"
+    ],
+    "host_organization_lineage_names": [
+     "Royal Society of Chemistry"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "RSC Advances",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:11513619",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11513619",
+   "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11513619/pdf/RA-014-D4RA06193D.pdf",
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "RSC Adv",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:39469024",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39469024",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "RSC advances",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:cronfa.swan.ac.uk:cronfa68080",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://cronfa.swan.ac.uk/Record/cronfa68080",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401612",
+    "display_name": "Cronfa (Swansea University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I39586589",
+    "host_organization_name": "Swansea University",
+    "host_organization_lineage": [
+     "https://openalex.org/I39586589"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "acceptedVersion",
+   "is_accepted": true,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Journal article"
+  },
+  {
+   "id": "pmh:oai:air.unipr.it:11381/3005896",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://hdl.handle.net/11381/3005896",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407155788",
+    "display_name": "AIR - University of Parma",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I124601658",
+    "host_organization_name": "University of Parma",
+    "host_organization_lineage": [
+     "https://openalex.org/I124601658"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1039/d4ra06193d",
+  "doi": "https://doi.org/10.1039/d4ra06193d",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1039/d4ra06193d",
+  "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra06193d",
+  "source": {
+   "id": "https://openalex.org/S2481244646",
+   "display_name": "RSC Advances",
+   "issn_l": "2046-2069",
+   "issn": [
+    "2046-2069"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "dongbi-c",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320556",
+   "host_organization_name": "Royal Society of Chemistry",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320556"
+   ],
+   "host_organization_lineage_names": [
+    "Royal Society of Chemistry"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by-nc",
+  "license_id": "https://openalex.org/licenses/cc-by-nc",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "RSC Advances",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G3011999893",
+   "display_name": "Perovskite/GaAs hybrid structures: towards enhanced optoelectronic properties",
+   "funder_award_id": "101023335",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  },
+  {
+   "id": "https://openalex.org/G434337789",
+   "display_name": null,
+   "funder_award_id": "HORIZON2020",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  },
+  {
+   "id": "https://openalex.org/G7929318884",
+   "display_name": null,
+   "funder_award_id": "1010233335",
+   "funder_id": "https://openalex.org/F4320338438",
+   "funder_display_name": "HORIZON EUROPE Marie Sklodowska-Curie Actions"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320300",
+   "display_name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320338438",
+   "display_name": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4403846341.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4403846341.grobid-xml"
+ },
+ "referenced_works_count": 81,
+ "referenced_works": [
+  "https://openalex.org/W1983394435",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2087642091",
+  "https://openalex.org/W2102313092",
+  "https://openalex.org/W2133130045",
+  "https://openalex.org/W2216495470",
+  "https://openalex.org/W2327499546",
+  "https://openalex.org/W2498104430",
+  "https://openalex.org/W2498968977",
+  "https://openalex.org/W2518144466",
+  "https://openalex.org/W2530367706",
+  "https://openalex.org/W2591749590",
+  "https://openalex.org/W2740525711",
+  "https://openalex.org/W2776374575",
+  "https://openalex.org/W2783388369",
+  "https://openalex.org/W2791546769",
+  "https://openalex.org/W2792992756",
+  "https://openalex.org/W2794770048",
+  "https://openalex.org/W2808913999",
+  "https://openalex.org/W2809094833",
+  "https://openalex.org/W2902386805",
+  "https://openalex.org/W2903976592",
+  "https://openalex.org/W2923296067",
+  "https://openalex.org/W2937435442",
+  "https://openalex.org/W2965234081",
+  "https://openalex.org/W2971178960",
+  "https://openalex.org/W2975319265",
+  "https://openalex.org/W2982062156",
+  "https://openalex.org/W2985627246",
+  "https://openalex.org/W2987666108",
+  "https://openalex.org/W2998741087",
+  "https://openalex.org/W3008295826",
+  "https://openalex.org/W3021488357",
+  "https://openalex.org/W3024112824",
+  "https://openalex.org/W3027976147",
+  "https://openalex.org/W3029299481",
+  "https://openalex.org/W3030868745",
+  "https://openalex.org/W3083301783",
+  "https://openalex.org/W3113040242",
+  "https://openalex.org/W3119109522",
+  "https://openalex.org/W3131925854",
+  "https://openalex.org/W3133177814",
+  "https://openalex.org/W3173688565",
+  "https://openalex.org/W3204597612",
+  "https://openalex.org/W4205995802",
+  "https://openalex.org/W4211144370",
+  "https://openalex.org/W4280508625",
+  "https://openalex.org/W4283009323",
+  "https://openalex.org/W4286433328",
+  "https://openalex.org/W4297329630",
+  "https://openalex.org/W4308296631",
+  "https://openalex.org/W4308711074",
+  "https://openalex.org/W4308740706",
+  "https://openalex.org/W4308964749",
+  "https://openalex.org/W4309158972",
+  "https://openalex.org/W4309990651",
+  "https://openalex.org/W4310333029",
+  "https://openalex.org/W4313470026",
+  "https://openalex.org/W4321112662",
+  "https://openalex.org/W4362663298",
+  "https://openalex.org/W4368618114",
+  "https://openalex.org/W4378602907",
+  "https://openalex.org/W4379649130",
+  "https://openalex.org/W4380248614",
+  "https://openalex.org/W4380355089",
+  "https://openalex.org/W4381618841",
+  "https://openalex.org/W4382449379",
+  "https://openalex.org/W4382542491",
+  "https://openalex.org/W4386254151",
+  "https://openalex.org/W4387335905",
+  "https://openalex.org/W4387428889",
+  "https://openalex.org/W4387702884",
+  "https://openalex.org/W4387722492",
+  "https://openalex.org/W4387739759",
+  "https://openalex.org/W4388127047",
+  "https://openalex.org/W4389201655",
+  "https://openalex.org/W4390945351",
+  "https://openalex.org/W4393279692",
+  "https://openalex.org/W4395080774",
+  "https://openalex.org/W4396830963",
+  "https://openalex.org/W4401287730"
+ ],
+ "related_works": [
+  "https://openalex.org/W2778480684",
+  "https://openalex.org/W2987666108",
+  "https://openalex.org/W2889264847",
+  "https://openalex.org/W2525161627",
+  "https://openalex.org/W4386171953",
+  "https://openalex.org/W2899028888",
+  "https://openalex.org/W2801235740",
+  "https://openalex.org/W3212564498",
+  "https://openalex.org/W4401287730",
+  "https://openalex.org/W3025860261"
+ ],
+ "abstract_inverted_index": {
+  "The": [
+   0,
+   96
+  ],
+  "in": [
+   1,
+   83,
+   158,
+   165
+  ],
+  "situ": [
+   2
+  ],
+  "passivation": [
+   3
+  ],
+  "of": [
+   4,
+   38,
+   52,
+   69,
+   105,
+   113,
+   144,
+   168
+  ],
+  "a": [
+   5,
+   13,
+   30,
+   35,
+   49,
+   77,
+   99,
+   166
+  ],
+  "methylammonium": [
+   6
+  ],
+  "lead": [
+   7
+  ],
+  "triiodide": [
+   8
+  ],
+  "(MAPbI3)": [
+   9
+  ],
+  "phase": [
+   10
+  ],
+  "spin-coated": [
+   11
+  ],
+  "via": [
+   12
+  ],
+  "one-step": [
+   14
+  ],
+  "process": [
+   15
+  ],
+  "was": [
+   16
+  ],
+  "experimentally": [
+   17
+  ],
+  "investigated": [
+   18
+  ],
+  "to": [
+   19,
+   133
+  ],
+  "elucidate": [
+   20
+  ],
+  "their": [
+   21
+  ],
+  "fundamental": [
+   22
+  ],
+  "properties.": [
+   23
+  ],
+  "Structural": [
+   24
+  ],
+  "analysis": [
+   25
+  ],
+  "revealed": [
+   26
+  ],
+  "that": [
+   27
+  ],
+  "MAPbI3": [
+   28,
+   91,
+   118,
+   183
+  ],
+  "adopts": [
+   29
+  ],
+  "tetragonal": [
+   31
+  ],
+  "crystal": [
+   32
+  ],
+  "structure": [
+   33,
+   81,
+   162
+  ],
+  "with": [
+   34,
+   147
+  ],
+  "small": [
+   36
+  ],
+  "excess": [
+   37,
+   94
+  ],
+  "PbI2": [
+   39
+  ],
+  "(0.03": [
+   40
+  ],
+  "M)": [
+   41
+  ],
+  "segregating": [
+   42
+  ],
+  "at": [
+   43,
+   179
+  ],
+  "grain": [
+   44
+  ],
+  "boundaries.": [
+   45
+  ],
+  "Optical": [
+   46
+  ],
+  "characterization": [
+   47
+  ],
+  "indicated": [
+   48
+  ],
+  "band": [
+   50
+  ],
+  "gap": [
+   51
+  ],
+  "1.53": [
+   53
+  ],
+  "eV,": [
+   54
+  ],
+  "highlighting": [
+   55
+  ],
+  "the": [
+   56,
+   67,
+   111,
+   142,
+   152,
+   159
+  ],
+  "material's": [
+   57
+  ],
+  "potential": [
+   58
+  ],
+  "as": [
+   59,
+   122,
+   124,
+   151
+  ],
+  "an": [
+   60
+  ],
+  "effective": [
+   61
+  ],
+  "visible": [
+   62
+  ],
+  "light": [
+   63
+  ],
+  "absorber.": [
+   64
+  ],
+  "To": [
+   65
+  ],
+  "facilitate": [
+   66
+  ],
+  "fabrication": [
+   68
+  ],
+  "efficient": [
+   70
+  ],
+  "perovskite": [
+   71,
+   184
+  ],
+  "solar": [
+   72,
+   185
+  ],
+  "cells": [
+   73
+  ],
+  "(PSCs),": [
+   74
+  ],
+  "we": [
+   75
+  ],
+  "employed": [
+   76
+  ],
+  "primary": [
+   78
+  ],
+  "n-i-p": [
+   79
+  ],
+  "planar": [
+   80
+  ],
+  "(ITO/SnO2/MAPbI3/spiro-OMeTAD/Au)": [
+   82
+  ],
+  "drift-diffusion": [
+   84
+  ],
+  "SCAPS-1D": [
+   85
+  ],
+  "simulations": [
+   86,
+   97
+  ],
+  "using": [
+   87
+  ],
+  "experimental": [
+   88
+  ],
+  "data": [
+   89
+  ],
+  "from": [
+   90
+  ],
+  "layers": [
+   92
+  ],
+  "containing": [
+   93
+  ],
+  "PbI2.": [
+   95
+  ],
+  "predicted": [
+   98
+  ],
+  "high": [
+   100
+  ],
+  "power": [
+   101
+  ],
+  "conversion": [
+   102
+  ],
+  "efficiency": [
+   103
+  ],
+  "(PCE)": [
+   104
+  ],
+  "approximately": [
+   106
+  ],
+  "24%.": [
+   107
+  ],
+  "We": [
+   108
+  ],
+  "further": [
+   109
+  ],
+  "analyzed": [
+   110
+  ],
+  "impact": [
+   112
+  ],
+  "series": [
+   114
+  ],
+  "resistance,": [
+   115,
+   117
+  ],
+  "shunt": [
+   116
+  ],
+  "thickness,": [
+   119
+  ],
+  "defect": [
+   120
+  ],
+  "density,": [
+   121
+  ],
+  "well": [
+   123
+  ],
+  "radiative": [
+   125
+  ],
+  "and": [
+   126,
+   149,
+   154
+  ],
+  "Auger": [
+   127
+  ],
+  "recombination": [
+   128
+  ],
+  "on": [
+   129
+  ],
+  "photovoltaic": [
+   130
+  ],
+  "performance,": [
+   131
+  ],
+  "aiming": [
+   132
+  ],
+  "identify": [
+   134
+  ],
+  "optimal": [
+   135
+  ],
+  "parameters": [
+   136
+  ],
+  "for": [
+   137,
+   175
+  ],
+  "enhanced": [
+   138
+  ],
+  "device": [
+   139,
+   161
+  ],
+  "efficiency.": [
+   140
+  ],
+  "Additionally,": [
+   141
+  ],
+  "use": [
+   143
+  ],
+  "ohmic": [
+   145
+  ],
+  "contacts": [
+   146
+  ],
+  "AZO": [
+   148
+  ],
+  "IZO": [
+   150
+  ],
+  "front": [
+   153
+  ],
+  "rear": [
+   155
+  ],
+  "contacts,": [
+   156
+  ],
+  "respectively,": [
+   157
+  ],
+  "optimized": [
+   160
+  ],
+  "(AZO/SnO2/MAPbI3/spiro-OMeTAD/IZO)": [
+   163
+  ],
+  "resulted": [
+   164
+  ],
+  "PCE": [
+   167
+  ],
+  "26.03%.": [
+   169
+  ],
+  "These": [
+   170
+  ],
+  "findings": [
+   171
+  ],
+  "provide": [
+   172
+  ],
+  "valuable": [
+   173
+  ],
+  "insights": [
+   174
+  ],
+  "future": [
+   176
+  ],
+  "research": [
+   177
+  ],
+  "aimed": [
+   178
+  ],
+  "achieving": [
+   180
+  ],
+  "high-efficiency": [
+   181
+  ],
+  "bifacial": [
+   182
+  ],
+  "cells.": [
+   186
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403846341",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 24
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 21
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 1
+  }
+ ],
+ "updated_date": "2026-12-10T08:27:13.731797",
+ "created_date": "2024-10-29T00:00:00"
+}

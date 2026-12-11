@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+Au,413.92,318.42,468.24,842.31,3.449,yes,Dichlorobenzene (number missing); HTAB (n-hexyl trimethyl ammonium bromide) (number missing); Chlorobenzene (HTAB solvent) (number missing)
+P3HT_carbon,93.02,85.23,108.04,146.93,0.775,yes,Dichlorobenzene (number missing); HTAB (n-hexyl trimethyl ammonium bromide) (number missing); Chlorobenzene (HTAB solvent) (number missing)
+PPDT2FBT,68.02,68.68,79.63,93.94,0.567,yes,Dichlorobenzene (number missing); PPDT2FBT (number missing)

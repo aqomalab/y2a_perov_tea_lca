@@ -7,7 +7,7 @@ Before: the paper has a row in pilot/papers.csv and its PDF in pilot/fulltext/ (
 Steps, each skipped when its output already exists (outputs are never overwritten):
 1. pilot/run_pipeline.py <set> <study_id> --stack: page text, full-text screening, cost extraction if the paper
    has its own cost result, and the device stack (prompt_stack_v1) with its gates.
-2. pilot/tea/run_swap_agent.py <study_id>: the layer-swap agent (prompt_swap_v1) writes the swap table in an
+2. pilot/tea/run_swap_agent.py <study_id>: the layer-swap agent (prompt_swap_v2) writes the swap table in an
    isolated workspace; gates (names, quote, numbers, range, unit; EUR converted to USD); cost per case in 2025 USD
    per m2 and per W at Chang's 12 % module efficiency, marked LOWER BOUND when a number is missing.
 3. A short report: pilot/out/<study_id>_tea_summary.md (stack, swaps that need a human check, cost per case, and
@@ -42,8 +42,8 @@ def read(path):
 
 def summary(sid):
     stack = read(OUT / f"{sid}_stack_v1_gated.csv")
-    swaps = read(OUT / f"{sid}_swap_v1.csv")
-    cost = read(OUT / f"{sid}_swap_v1_cost.csv")
+    swaps = read(OUT / f"{sid}_swap_v2.csv")
+    cost = read(OUT / f"{sid}_swap_v2_cost.csv")
     own = [r for r in read(OUT / f"{sid}_v3_gated.csv") if (r.get("quantity") or r.get("field")) == "module_cost"]
     lines = [f"# {sid}: cost estimate by the layer-swap agent (agent output, not yet checked)", "",
              "## Device stack (prompt_stack_v1)", ""]
@@ -77,7 +77,7 @@ def main(argv):
     for sid in args:
         if not (OUT / f"{sid}_stack_v1_gated.csv").exists():
             run([PILOT / "run_pipeline.py", label, sid, "--stack"])
-        run([TEA / "run_swap_agent.py", sid] + (["--eval-only"] if (OUT / f"{sid}_swap_v1_raw.json").exists() else []))
+        run([TEA / "run_swap_agent.py", sid] + (["--eval-only"] if (OUT / f"{sid}_swap_v2_raw.json").exists() else []))
         print(f"-> {summary(sid).relative_to(REPO)}")
 
 

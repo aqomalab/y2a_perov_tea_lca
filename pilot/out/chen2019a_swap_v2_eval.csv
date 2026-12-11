@@ -1,0 +1,38 @@
+what,item,reference,agent,match
+action,add_line | nio,yes,yes,yes
+action,remove_item | coat htm | li-tfsi,yes,yes,yes
+action,remove_item | coat htm | tert-butylpyridine,yes,yes,yes
+action,remove_item | tio2 spray pyrolysis | acetylacetone,yes,yes,yes
+action,remove_item | tio2 spray pyrolysis | ethanol,yes,yes,yes
+action,remove_item | tio2 spray pyrolysis | taa,yes,yes,yes
+action,remove_step | scaffold print,yes,yes,yes
+action,replace_item | coat htm | p3ht | nmpfp,yes,yes,yes
+action,replace_item | coat htm | p3ht | pcbm,yes,yes,yes
+new_usage_nominal,nio (m2),1.0,1.0,yes
+new_usage_low,nio (m2),1.0,1.0,yes
+new_usage_high,nio (m2),1.0,1.0,yes
+new_price_nominal,nio (USD/m2),0.15,0.15,yes
+new_price_low,nio (USD/m2),0.105,0.15,no
+new_price_high,nio (USD/m2),0.195,0.15,no
+new_price_year,nio,2021,2021,yes
+line_cost_nominal_USD2025_per_m2,nio,0.1782,0.1782,yes
+new_usage_nominal,pcbm (g),0.104,0.104,yes
+new_usage_low,pcbm (g),0.099,0.099,yes
+new_usage_high,pcbm (g),0.109,0.109,yes
+new_price_nominal,pcbm (USD/g),150.0,150.0,yes
+new_price_low,pcbm (USD/g),58.0,58.0,yes
+new_price_high,pcbm (USD/g),360.0,360.0,yes
+new_price_year,pcbm,2016,2017,no
+line_cost_nominal_USD2025_per_m2,pcbm,20.9257,20.4892,yes
+new_usage_nominal,nmpfp (g),0.104,0.104,yes
+new_usage_low,nmpfp (g),0.099,0.099,yes
+new_usage_high,nmpfp (g),0.109,0.109,yes
+new_price_nominal,nmpfp (USD/g),37.5,37.5,yes
+new_price_low,nmpfp (USD/g),14.5,14.5,yes
+new_price_high,nmpfp (USD/g),90.0,90.0,yes
+new_price_year,nmpfp,2016,2017,no
+line_cost_nominal_USD2025_per_m2,nmpfp,5.2314,5.1223,yes
+cost_nominal_USD2025_per_m2,agent 'NMPFP' vs reference 'NMPFP',92.3,92.19,yes
+cost_median_USD2025_per_m2,agent 'NMPFP' vs reference 'NMPFP',107.67,107.57,yes
+cost_nominal_USD2025_per_m2,agent 'PCBM' vs reference 'PCBM',107.99,107.55,yes
+cost_median_USD2025_per_m2,agent 'PCBM' vs reference 'PCBM',127.02,126.43,yes

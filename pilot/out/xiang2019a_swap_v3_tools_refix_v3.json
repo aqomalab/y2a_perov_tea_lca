@@ -1,0 +1,880 @@
+{
+ "fix round": {
+  "seconds": 106,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "note",
+       "step": "FTO Glass Receipt",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: the device is built on FTO glass, the same bought item as Chang's FTO Glass Receipt (substrate and TCO counted once). [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "FTO glass at 2000 rpm for 20 s using 0.15 M titanium diisopropoxide bis(acetylacetonate) in 1-",
+         "supports": "substrate is FTO glass"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: the paper coats the blocking layer on 'cleaned FTO glass', so a cleaning step is needed; Chang's in-line washer lines are kept. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "Firstly, TiO2 blocking layer was spin-coated on cleaned",
+         "supports": "substrate is cleaned before coating"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: the compact TiO2 uses the same precursor as Chang (titanium diisopropoxide bis(acetylacetonate) = TAA). The lab spin coating from 1-butanol is replaced by Chang's spray pyrolysis with TAA, acetylacetone and ethanol. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "FTO glass at 2000 rpm for 20 s using 0.15 M titanium diisopropoxide bis(acetylacetonate) in 1-",
+         "supports": "compact TiO2 from TAA, spin coated in the lab"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "X X X TiO2 Spray Pyrolysis Spray pyrolysis tool TAA, acetylacetone, ethanol",
+         "supports": "Chang's step uses TAA"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep [A]: the paper makes only small single cells (6.25 mm2, metal mask) and has no module, so it says nothing about interconnection. A factory module still needs the P1 scribe, so Chang's laser step is kept.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper has no module section; the monolithic interconnection (laser scribing) is assumed from Chang.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "cell (monocrystalline silicon) and meter. The active cell area was all fixed at about 6.25 mm2 using",
+         "supports": "lab single cells only, no module"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: the device has a mesoporous TiO2 scaffold made from a commercial Dyesol TiO2 paste, which matches Chang's nc-TiO2 ink (Dyesol), terpineol and ethylcellulose. The lab spin coating of the diluted paste is replaced by Chang's screen printing and sintering. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "coating at 5000 rpm for 30 s using a commercial TiO2 paste (Dyesol 30 NRD, Dyesol) diluted in",
+         "supports": "mesoporous TiO2 from commercial Dyesol paste"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "X X X Scaffold Print Screen printer TiO2 ink, terpineol, ethylcellulose",
+         "supports": "Chang's scaffold step"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep the PbI2 and DMF lines: the perovskite's lead source is PbI2 (as a DMF·HI·PbI2 adduct) in DMF. Per layer_map, the lab one-step spin coating is replaced by Chang's blade-coat plus dip-coat route [A]. The HI used to make the adduct and the ethanol used to wash it are not costed: there is no tier-1 source.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "stack detail not in the library: the DMF·HI·PbI2 adduct is 'prepared as introduced in our previous work[6]' (only a short recipe is given on p12). HI and ethanol washing are not costed. A two-step dip conversion of a Cs (fully inorganic) perovskite is assumed, not shown.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "our previous work[6]. mixing 5 g PbI2 and 4 ml HI in DMF and stirring overnight to ensure complete",
+         "supports": "PbI2 + HI adduct in DMF; process from previous work"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 3,
+         "quote": "a one-step spin-coating method with the precursor solution containing 1 M N,N-Dimethylformamide",
+         "supports": "lab one-step spin coating"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep [A]: this P2 scribe through the absorber is still needed so that the printed carbon can contact the FTO of the next cell. The paper has no module, so this is taken from Chang.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper has no module; the interconnection scheme is assumed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "X X X X Laser pattern PbI2 Laser",
+         "supports": "Chang Seq C has this laser step"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Remove: both devices are carbon-based cells without a hole transport material, so the P3HT/Li-TFSI/tBP/chlorobenzene step goes. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 2,
+         "quote": "perovskite solar cells (C-PSCs) without hole transport material (HTM) are currently disadvantaged",
+         "supports": "no HTM in the device"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 4,
+         "quote": "painting a commercial carbon paste on the CsPbI3 and Cs0.95Na0.05PbI3 films, followed by annealing at",
+         "supports": "carbon is coated directly on both perovskite films"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Remove [A]: there is no HTM layer to scribe. The P2 opening is made by 'Laser pattern PbI2', and cell separation (P3) is assumed to come from the patterned screen print of the carbon, as Chang's evaporation mask does for silver. Fix round: the step name is exact ('Laser pattern HTM' is row 11 of inputs/chang_seqC_steps.csv, tool 'Laser System'), but the step has no material lines in inputs/chang_seqC_lines.csv, so the names gate finds no line to remove. The row is kept unchanged on purpose: removing the step must remove its Laser System tool time, not material lines; code should apply remove_step to the steps table.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Gate names fails because 'Laser pattern HTM' exists in chang_seqC_steps.csv but has no line in chang_seqC_lines.csv (tool-only step); the student/code must apply this removal to the step's Laser System tool time. Also assumes no second laser scribe is needed for a printed carbon electrode; the paper has no module to confirm this.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 2,
+         "quote": "perovskite solar cells (C-PSCs) without hole transport material (HTM) are currently disadvantaged",
+         "supports": "no HTM layer"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Remove: the back contact is a printed commercial carbon paste, not evaporated silver. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "Deposition of carbon electrode. A commercial carbon paste purchased from Guangzhou Seaside",
+         "supports": "back contact is carbon"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 2,
+         "quote": "this issue, proposal has been put forward to replace the organic HTM and the metal electrode with a carbon",
+         "supports": "carbon replaces the metal electrode"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Carbon electrode print",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "New step for the carbon back electrode, which Chang has no step for. Tool 'Screen print, Sinter' [A]: the paper prints or paints the paste and then anneals it (120 °C, 30 min), and layer_map says to add a screen-print step like Scaffold Print. The step sits after the perovskite and replaces the silver evaporation.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The deposition method is ambiguous ('printing' in the methods, 'painting' in the main text); screen printing is assumed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Screen print, Sinter",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "simply deposited by printing the carbon paint on CsPbI3 films at room temperature, followed by",
+         "supports": "carbon is printed"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 4,
+         "quote": "painting a commercial carbon paste on the CsPbI3 and Cs0.95Na0.05PbI3 films, followed by annealing at",
+         "supports": "carbon painted and annealed (method ambiguous)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "carbon_electrode",
+       "new_step": "Carbon electrode print",
+       "new_item": "Carbon electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 3.27,
+       "new_price_low": 3.27,
+       "new_price_high": 3.27,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "[C] Usage formula: usage = 1 m2 of carbon layer per 1 m2 of module (low = nominal = high = 1), because the source price is a layer cost per m2 (rule 14); price 3.27 USD/m2 = 3.27E+00 quoted from bhati2025a Table 2, at a reference capacity of 5.00E+05 m2/yr, with a 46.8 % price decrease per 10x volume. No range is given. Price year = OpenAlex year 2025 - 1 = 2024. Tier-1 sources searched: chang2017a Table 8, chang2017b, liu2025a, li2018a, song2017a/2018a, kajal2021a (carbon modules, but no material table in the library) and weerasinghe2024a; only bhati2025a gives a number for carbon. Fix round: label changed from [V] to [C] because the usage 1 is the rule-14 layer-cost convention, not a quoted number.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range). The price year is assumed. bhati2025a does not say what the carbon layer cost includes (paste only, or also printing and wastage); the new step has no other lines, so no double count with Chang lines. The commercial paste (Guangzhou Seaside) composition and thickness are not given.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Carbon 46.8% 5.00E+05 3.27E+00",
+         "supports": "3.27 USD/m2 at 5.00E+05 m2/yr, 46.8% per 10x"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Cost data and scaling assumptions for different materials based on literature.",
+         "supports": "Table 2 is a cost table"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep [A]: the lab devices were tested non-encapsulated, but a factory module on rigid FTO glass still needs ribbon, glass/EVA/edge-seal encapsulation and solder, as in Chang. It is not a flexible module, so the lines are not changed.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The paper's devices are non-encapsulated; module encapsulation is assumed from Chang.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 5,
+         "quote": "the performance and stability testing were non-encapsulated.",
+         "supports": "lab devices not encapsulated"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: every factory module needs a junction box, test and packaging, as in Chang Seq C. [A]",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "X X X X J-box, test and package Module tester Junction box, packaging.",
+         "supports": "step in Seq C"
+        }
+       ]
+      },
+      {
+       "case": "Cs0.95Na0.05PbI3",
+       "action": "remove_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Remove MAI: the Na-doped perovskite has no MA; its A-site comes from 0.95 M CsI and 0.05 M NaI. The dip-coat step and its IPA are kept as Chang's conversion route [A]. CsI and NaI are added as their own add_line rows with null numbers (fix round, gate complete), so this case is a lower bound.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "stack detail not in the library: the DMF·HI·PbI2 preparation is from previous work [6]. No tier-1 price for CsI or NaI; Cs/Na precursor cost is missing (lower bound).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "and 1M CsI in DMF solvent at room temperature. The solution was spin-coated on the substrates",
+         "supports": "CsI is the A-site source, no MAI"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "except replacing xM CsI with NaI in the precursor solution.",
+         "supports": "Na-doped case uses NaI instead of part of CsI"
+        }
+       ]
+      },
+      {
+       "case": "Cs0.95Na0.05PbI3",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "CsI_Na5_device",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Fix round (gate complete): the Cs source of Cs0.95Na0.05PbI3 is CsI (0.95 M of the A-site), so a CsI line is added in the A-site step that replaces MAI [A]. Usage and price are null: no tier-1 table in library/ (chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1, song2017a/2018a, kajal2021a) gives a CsI price or usage; the only price is a lab-scale Sigma-Aldrich catalogue price (chen2021a, tier 2), which per rule 7 is used only in the scenario case Cs0.95Na0.05PbI3_labCsI_scenario. The case cost is a lower bound.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "CsI usage and price missing (null): no factory-scale source in library/. Lower bound. Dip conversion with CsI is assumed; stack detail not in the library: the DMF·HI·PbI2 preparation is from previous work [6].",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "and 1M CsI in DMF solvent at room temperature. The solution was spin-coated on the substrates",
+         "supports": "CsI is the Cs source"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "except replacing xM CsI with NaI in the precursor solution.",
+         "supports": "Na-doped case keeps CsI for the rest of the A-site"
+        }
+       ]
+      },
+      {
+       "case": "Cs0.95Na0.05PbI3",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "NaI_Na5_device",
+       "new_step": "Dip coat MAI",
+       "new_item": "NaI",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Fix round (gate complete): the Na source of Cs0.95Na0.05PbI3 is NaI (0.05 M replacing CsI), added in the A-site step [A]. Usage and price are null: no tier-1 table in library/ gives NaI; the only price is a Sigma-Aldrich price in chen2021a (tier 2, lab scale), used only in the scenario case. The case cost is a lower bound.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "NaI usage and price missing (null): no factory-scale source in library/. Lower bound.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "except replacing xM CsI with NaI in the precursor solution.",
+         "supports": "NaI is the Na source"
+        }
+       ]
+      },
+      {
+       "case": "CsPbI3",
+       "action": "remove_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Remove MAI: the undoped CsPbI3 has no MA; its A-site comes from 1 M CsI. The dip-coat step and its IPA are kept as Chang's conversion route [A]. CsI is added as its own add_line row with null numbers (fix round, gate complete), so this case is a lower bound.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "stack detail not in the library: the DMF·HI·PbI2 preparation is from previous work [6]. No tier-1 price for CsI; Cs precursor cost is missing (lower bound).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "and 1M CsI in DMF solvent at room temperature. The solution was spin-coated on the substrates",
+         "supports": "CsI is the A-site source, no MAI"
+        }
+       ]
+      },
+      {
+       "case": "CsPbI3",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "CsI_CsPbI3_device",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Fix round (gate complete): the Cs source of CsPbI3 is 1 M CsI, so a CsI line is added in the A-site step that replaces MAI [A]. Usage and price are null: no tier-1 table in library/ (chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1, song2017a/2018a, kajal2021a) gives a CsI price or usage; the only price is a lab-scale Sigma-Aldrich catalogue price (chen2021a, tier 2), which per rule 7 is used only in the scenario case CsPbI3_labCsI_scenario. The case cost is a lower bound.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "CsI usage and price missing (null): no factory-scale source in library/. Lower bound. Dip conversion with CsI is assumed; stack detail not in the library: the DMF·HI·PbI2 preparation is from previous work [6].",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "and 1M CsI in DMF solvent at room temperature. The solution was spin-coated on the substrates",
+         "supports": "CsI is the Cs source"
+        }
+       ]
+      },
+      {
+       "case": "CsPbI3_labCsI_scenario",
+       "action": "replace_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "CsI_CsPbI3",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": 0.808,
+       "new_usage_low": 0.346,
+       "new_usage_high": 3.46,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.08,
+       "new_price_low": 2.08,
+       "new_price_high": 2.08,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed; lab_process_replaced",
+       "why": "[C] Scenario (rule 7). Price formula: 2080 USD/kg (chen2021a, Sigma-Aldrich, tier 2) / 1000 g/kg = 2.08 USD/g (low = high = nominal, no range). Usage formula: ratio r = 10 x 0.18 / 3.12 = 0.577 g CsI per g PbI2 (chen2021a CsI 0.18 g/m2 and PbI2 3.12 g/m2 at Cs0.1, scaled x10 to full Cs); usage = r x Chang PbI2 1.4 (0.6-6) g/m2 = 0.808 (0.346-3.46) g/m2. Assumes Cs scales linearly with the A-site fraction. Price year 2021 - 1 = 2020. Tier-1 tables searched (chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1, song2017a/2018a, kajal2021a, dauskardt2026a): none gives a CsI price. Fix round: label changed from [A] to [C] because all numbers are computed from quoted numbers with the formulas above; the assumptions stay in check_reason.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Lab-scale catalogue price from a tier-2 paper; no range; usage derived from a ratio for a different perovskite (linear Cs scaling assumed); dip conversion with CsI is assumed; the DMF·HI·PbI2 process is from previous work, not in the library.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chang2017a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+         "supports": "CsI 2080 USD/kg; 0.18 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PbI2 (Perovskite 1 µm) 1028 3.12 3.21 (b)",
+         "supports": "PbI2 3.12 g/m2 for the ratio"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "price is a Sigma-Aldrich catalogue price (lab scale)"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Material cost for perovskite solar modules based on 1 µmCs0.1FA0.9PbI3 film with device structure as shown in Fig. 2a; recover value of recycled components from perovskite solar modules; and material",
+         "supports": "composition Cs0.1FA0.9PbI3 for the ratio"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "PbI2 Coat PbI2 g 1.4 (0.6-6) [9 ] 0.7 (0.4-1.4) [32 ]",
+         "supports": "PbI2 usage 1.4 (0.6-6) g/m2"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "and 1M CsI in DMF solvent at room temperature. The solution was spin-coated on the substrates",
+         "supports": "1:1 CsI to DMF·HI·PbI2"
+        }
+       ]
+      },
+      {
+       "case": "Cs0.95Na0.05PbI3_labCsI_scenario",
+       "action": "replace_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "CsI_Na5",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": 0.767,
+       "new_usage_low": 0.329,
+       "new_usage_high": 3.29,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.08,
+       "new_price_low": 2.08,
+       "new_price_high": 2.08,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed; lab_process_replaced",
+       "why": "[C] Scenario (rule 7). Price formula: 2080 USD/kg (chen2021a, Sigma-Aldrich, tier 2) / 1000 = 2.08 USD/g (no range). Usage formula: 0.95 x 0.577 x Chang PbI2 1.4 (0.6-6) g/m2 = 0.767 (0.329-3.29) g/m2, where 0.577 = 10 x 0.18 / 3.12 (chen2021a CsI/PbI2 mass ratio at Cs0.1) and 0.95 = 1 - x with x = 0.05 of CsI replaced by NaI. Price year 2021 - 1 = 2020. No tier-1 table has CsI. Fix round: label changed from [A] to [C] because all numbers are computed from quoted numbers; the assumptions stay in check_reason.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Lab-scale catalogue price from a tier-2 paper; no range; usage derived from a ratio for a different perovskite (linear Cs scaling assumed); dip conversion assumed; the DMF·HI·PbI2 process is from previous work, not in the library.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chang2017a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+         "supports": "CsI price and usage at Cs0.1"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PbI2 (Perovskite 1 µm) 1028 3.12 3.21 (b)",
+         "supports": "PbI2 usage for ratio"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "lab catalogue price"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "PbI2 Coat PbI2 g 1.4 (0.6-6) [9 ] 0.7 (0.4-1.4) [32 ]",
+         "supports": "PbI2 usage"
+        },
+        {
+         "study_id": "xiang2019a",
+         "page": 12,
+         "quote": "except replacing xM CsI with NaI in the precursor solution.",
+         "supports": "x = 0.05 of CsI replaced by NaI, so 0.95 Cs"
+        }
+       ]
+      },
+      {
+       "case": "Cs0.95Na0.05PbI3_labCsI_scenario",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "NaI_Na5",
+       "new_step": "Dip coat MAI",
+       "new_item": "NaI",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.183,
+       "new_price_low": 0.183,
+       "new_price_high": 0.183,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "The NaI dopant (0.05 M) price is 183 USD/kg = 0.183 USD/g [C], a Sigma-Aldrich price in chen2021a (tier 2; there NaI is a recycling reagent). Usage is null: no source in the library gives a NaI usage per m2 or a mass ratio to PbI2 that does not depend on molar masses. Price year 2021 - 1 = 2020. No tier-1 table has NaI.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Usage missing (null); lab-scale tier-2 price; no range.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "NaI 183 2.7 0.49 (b)",
+         "supports": "NaI 183 USD/kg"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "lab catalogue price"
+        }
+       ]
+      }
+     ],
+     "new_tools": [],
+     "stack_notes": "Stack (substrate up): FTO glass / compact TiO2 (TAA in 1-butanol, spin) / mesoporous TiO2 (Dyesol 30NRD, spin) / Cs0.95Na0.05PbI3 (main) or CsPbI3 (alternative), one-step spin from DMF·HI·PbI2 + CsI (+NaI) in DMF / printed carbon paste (no HTM). These are lab cells of 6.25 mm2 with no module and no encapsulation. Gaps for the student: (1) The DMF·HI·PbI2 adduct is 'prepared as introduced in our previous work[6]'; that paper is not in the library. The HI and the ethanol for washing are not costed. (2) The library has no tier-1 price for CsI or NaI. Fix round (gate complete): the device cases CsPbI3 and Cs0.95Na0.05PbI3 now carry explicit CsI (and NaI) add_line rows in 'Dip coat MAI' with null usage and price and needs_human_check true, so both device cases are lower bounds. The *_labCsI_scenario cases add CsI (and NaI, usage null) at Sigma-Aldrich prices from chen2021a (tier 2, lab scale), with the CsI usage derived from chen2021a's CsI/PbI2 ratio times Chang's PbI2 usage. Please check whether Kajal 2021 SI Tables ST3/ST4 (not in the library) or another factory model gives CsI, NaI or carbon paste usage. (3) The carbon deposition is ambiguous ('printing' vs 'painting'); screen printing is assumed. The paste composition and thickness are not given. (4) Chang's two-step dip conversion (IPA) is kept for a fully inorganic Cs perovskite, per layer_map; whether this is feasible is not shown in the library. (5) The laser scribes and encapsulation are assumed from Chang, because the paper has no module. (6) 'Laser pattern HTM' is a tool-only step (in chang_seqC_steps.csv, no lines in chang_seqC_lines.csv); the remove_step row is kept and the names gate may still fail on it. The student/code must remove that step's Laser System tool time from the steps table.",
+     "summary": "Starting from Chang Sequence C, the factory keeps the FTO glass, glass cleaning, TAA spray-pyrolysis compact TiO2, the P1 laser, the screen-printed mesoporous TiO2 scaffold, the PbI2 blade coat with its P2 laser, the dip-coat step, glass/EVA encapsulation and the J-box. The lab spin coating is replaced by Chang's scalable processes (flag lab_process_replaced). Because the device is an HTM-free carbon cell, Coat HTM and Laser pattern HTM are removed (the latter is a tool-only step, so its removal has to act on the steps table). Silver evaporation is replaced by a new 'Carbon electrode print' step on Chang's screen-print/sinter tool, costed with the bhati2025a Table 2 carbon electrode layer cost of 3.27 USD/m2 at 5.00E+05 m2/yr (tier 1, no range, year assumed 2024), usage 1 m2/m2 [C]. MAI is removed for both perovskites. In this fix round the device cases now name their A-site sources: CsI in CsPbI3, and CsI plus NaI in Cs0.95Na0.05PbI3, as add_line rows in the dip-coat step with null usage and price, because no tier-1 source prices them; both device cases are therefore lower bounds. Two scenario cases price CsI at 2.08 USD/g (Sigma-Aldrich via chen2021a, tier 2, lab scale) with a usage of 0.81 or 0.77 g/m2 from a CsI/PbI2 ratio [C], and NaI at 0.183 USD/g with usage missing. No new tool types were needed."
+    }
+   }
+  ]
+ }
+}
