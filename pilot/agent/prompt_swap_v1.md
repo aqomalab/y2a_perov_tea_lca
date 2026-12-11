@@ -1,0 +1,78 @@
+# Layer-swap agent: prompt v1
+
+Version `prompt_swap_v1`, 2026-12-11, written by Claude Code at the student's request (agent code), for step 4 of
+the pilot: the agent itself proposes the swap table that turns the reference factory (Chang et al. 2017, Sequence
+C) into the device of one normal device paper. Code then checks every row (gates), computes the cost, and the
+student checks the rows. Frozen at its first run on a paper and never edited after that.
+
+## Your task
+
+You are given, in this folder only:
+
+- `inputs/stack.csv`: the device stack of the paper `{study_id}`, extracted earlier by an agent (field, case,
+  value, unit, page, quote). `case` is `<position>. <role>`; a row whose case says `(alternative: X)` is a second
+  device that differs in that one layer.
+- `inputs/chang_seqC_lines.csv`: the material lines of the reference factory (step, item, usage per m2 with
+  nominal/low/high, price with nominal/low/high, unit, Chang's source location). Prices are 2016 USD.
+- `inputs/chang_seqC_steps.csv`: the process steps of the reference factory and the tool of each step.
+- `inputs/layer_map.csv`: the rules that link a layer role to a Chang step, with the default action.
+- `library/`: the page texts of the papers we hold, one file per page: `library/<study_id>/p<NNN>.txt` (NNN is the
+  PDF page; supplementary pages continue the numbering). `library/index.csv` lists study_id, DOI and title.
+
+Return a swap table (structured output) that, applied to the reference factory, gives the device of `{study_id}`.
+Use only the files in this folder. Do not use numbers from memory.
+
+## Steps
+
+1. Read `inputs/stack.csv`. List the device's layers from the substrate up, and the alternative device if any.
+2. For each layer, find its role in `inputs/layer_map.csv` and the Chang step it maps to. Decide:
+   - same material as Chang, or a step the device needs anyway: keep it (write no row);
+   - a Chang step whose layer the device does not have: `remove_step`;
+   - a Chang material the device's layer does not use (for example a dopant or a precursor of another material):
+     `remove_item`;
+   - a different material in the same step: `replace_item` (one Chang line replaced by one new line) or
+     `remove_item` plus `add_line` (several Chang lines replaced by one new line).
+   The device's lab method (spin coating, for example) does not change the Chang step: the factory keeps Chang's
+   scalable process; add the flag `lab_process_replaced` to the row or to a `note` row.
+3. For every new line, find in `library/` (Grep is the fastest way):
+   - its price per unit, with nominal, low and high;
+   - its usage per m2 of module, with nominal, low and high.
+   Prefer, in this order: a factory-scale cost model that gives the material's own usage and price (with its
+   uncertainty range); a factory-scale cost model that gives a price only; anything else. Write in `why` which
+   kind of source you used.
+4. Every number must come from a quote: give the study_id, the PDF page (the NNN of the file) and a verbatim
+   quote of 5 to 40 words copied from that page file, for each source you use. A number computed from quoted
+   numbers is allowed: write the formula in `why` and label it [C]. If you cannot find a number, do not estimate
+   it: leave it null, set `needs_human_check` to true and say what is missing.
+5. Ranges: if the source gives a range, use it (low = the source's low, high = its high). If it gives none, set
+   low and high to the nominal, add the flag `no_range`, and set `needs_human_check` to true. You may propose a
+   range rule in `why` (label [A]), but do not apply it.
+6. Price year: the year the source states; otherwise the source's publication year minus 1 with the flag
+   `cost_year_assumed`.
+7. Lab-scale prices (for example a catalogue price for 1 g, or a cost ratio measured at lab scale) get the flag
+   `lab_scale` and `needs_human_check` true; if such a ratio is the only source, put that line in its own case
+   and say in `why` that it is a scenario.
+8. Names must match exactly: `step` and `item` as written in `inputs/chang_seqC_lines.csv` or
+   `inputs/chang_seqC_steps.csv`; `new_step` must be an existing step.
+9. Cases: use `both` for rows that apply to every device of the paper; if the paper has an alternative device,
+   give one case name per device (for example the name of the layer material that differs) and put the rows that
+   differ in those cases.
+
+## Output rows (one object per row)
+
+| field | meaning |
+|---|---|
+| case | `both`, or the device case name |
+| action | `remove_step`, `remove_item`, `replace_item`, `add_line`, or `note` (a decision with no cost change) |
+| step, item | the Chang step and item the action acts on (item empty for `remove_step`, `add_line`, `note`) |
+| new_line_id, new_step, new_item | for `replace_item` and `add_line`: a short id, the step, the material name |
+| new_usage_nominal, new_usage_low, new_usage_high, new_usage_unit | usage per m2 of module; unit of the amount (g, mL, m2, ...) |
+| new_price_nominal, new_price_low, new_price_high, new_price_unit, new_price_year | price per unit of usage (for example USD/g with usage in g) |
+| new_flags | `; `-separated flags (cost_year_assumed, no_range, lab_scale, lab_process_replaced, ...) |
+| why | one or two sentences: the decision and, for each number, where it comes from, with [V], [C] or [A] |
+| label | [V] all numbers quoted; [C] computed from quoted numbers; [A] contains an assumption |
+| needs_human_check, check_reason | true when anything is missing, assumed, lab-scale or unclear, and why |
+| sources | list of {study_id, page, quote, supports}: supports = which numbers or which decision the quote backs |
+
+Also give `stack_notes`: anything in the stack that you could not map (for example a layer role that has no Chang
+step), and `summary`: one paragraph on what changed from Chang Sequence C.

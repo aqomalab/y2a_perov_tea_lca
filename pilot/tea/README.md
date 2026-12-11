@@ -178,3 +178,23 @@ little below the Monte Carlo's (26.6) because u is cut at 0.001 and 0.999; the m
 
 In plain words (PCBM case): the PCBM price explains about half of the cost uncertainty; the silver evaporator
 (its price and its throughput) about 40 %; everything else about 10 %.
+
+## Layer-swap agent (2026-12-11)
+
+`run_swap_agent.py chen2019a` with `pilot/agent/prompt_swap_v1.md` (frozen at this first run). The agent writes the
+swap table itself from the device stack, Chang Seq C, `layer_map_v1.csv` and a library of the page texts of the 70
+papers we hold. It works in a temporary folder outside the repo; reading /Users is denied and every tool call is
+audited (0 outside the workspace), so it could not see our own swap table. Code gates every row (names, quote,
+numbers, range), then computes the cost and compares with the student-checked `swaps/chen2019a_v1.csv`.
+
+Result [C, `pilot/out/chen2019a_swap_v1*.{csv,json}`]: 10 rows in 125 s (23 tool calls); 5 rows needs_human_check
+(each also flagged by the agent: no range for NiO, lab-scale NMPFP ratio, solvent proxies, assumed price year).
+
+| Evaluation | Match |
+|---|---|
+| Actions | 6 of 10. Same: scaffold removed, acetylacetone, Li-TFSI and tBP removed, P3HT replaced by PCBM / NMPFP. Different: NiOx (agent: TAA replaced by NiO, ethanol kept as the spray solvent; reference: NiOx line added, TAA and ethanol removed) |
+| Numbers | 17 of 24. PCBM and NMPFP: all usage, price and year values match after unit conversion (agent mg and USD/mg). NiO: other source (li2018a factory model, NiO 200 (150-400) USD/kg, 0.667 g/m2, no usage range); line cost 0.175 vs 0.178 USD2025/m2 |
+| Cost (nominal, median) | 4 of 4 within 5 %: PCBM 109.4 / 127.8 vs 108.0 / 127.0; NMPFP 93.7 / 109.1 vs 92.3 / 107.7 USD2025/m2. The gap is the ethanol the agent kept |
+
+The agent also found a source we had not used (li2018a) and flagged both solvent differences on its own. One run
+on one paper is not an accuracy estimate; the next papers are the test.

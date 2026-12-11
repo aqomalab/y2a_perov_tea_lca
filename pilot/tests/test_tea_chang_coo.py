@@ -186,5 +186,41 @@ class SobolTest(unittest.TestCase):
             self.assertGreaterEqual(d["ST"] + d["ST_conf"] + d["S1_conf"], d["S1"], d["input"])
 
 
+
+class SwapAgentGateTest(unittest.TestCase):
+    """Gates of run_swap_agent.py on toy agent rows (no model call)."""
+
+    def row(self, **kw):
+        r = {"case": "both", "action": "replace_item", "step": "Coat HTM", "item": "P3HT", "new_line_id": "x",
+             "new_step": "Coat HTM", "new_item": "PCBM", "new_usage_nominal": 0.104, "new_usage_low": 0.099,
+             "new_usage_high": 0.109, "new_usage_unit": "g", "new_price_nominal": 0.15, "new_price_low": 0.058,
+             "new_price_high": 0.36, "new_price_unit": "USD/mg", "new_price_year": 2016, "new_flags": "",
+             "why": "", "label": "[V]", "needs_human_check": False, "check_reason": "",
+             "sources": [{"study_id": "toy", "page": 1, "quote": "PCBM 0.104 (0.099-0.109) 0.15 (0.058-0.36)",
+                          "supports": "all"}]}
+        r.update(kw)
+        return r
+
+    def test_gates(self):
+        import run_swap_agent as sa
+        lib = {"toy": ["Table: PCBM 0.104 (0.099-0.109) 0.15 (0.058-0.36) per m2"]}
+        good, = sa.gate_rows([self.row()], lib)
+        self.assertEqual((good["gate_quote"], good["gate_numbers"], good["gate_range"], good["gate_names"]),
+                         ("pass", "pass", "pass", "pass"))
+        self.assertEqual(good["check_status"], "agent_only")
+        bad_quote, = sa.gate_rows([self.row(sources=[{"study_id": "toy", "page": 1, "quote": "PCBM is cheap",
+                                                       "supports": "all"}])], lib)
+        self.assertTrue(bad_quote["gate_quote"].startswith("fail"))
+        self.assertEqual(bad_quote["check_status"], "needs_human_check")
+        bad_num, = sa.gate_rows([self.row(new_price_high=0.5)], lib)
+        self.assertTrue(bad_num["gate_numbers"].startswith("fail"))
+        bad_name, = sa.gate_rows([self.row(item="Unobtainium")], lib)
+        self.assertTrue(bad_name["gate_names"].startswith("fail"))
+        flagged, = sa.gate_rows([self.row(needs_human_check=True)], lib)
+        self.assertEqual(flagged["check_status"], "needs_human_check")
+        self.assertTrue(sa.in_quotes(150, ["costs 150 USD/g"]))
+        self.assertFalse(sa.in_quotes(15, ["costs 150 USD/g"]))
+
+
 if __name__ == "__main__":
     unittest.main()
