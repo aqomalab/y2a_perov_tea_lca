@@ -178,6 +178,12 @@ when both per W and per m2 appear (proposed: the unit of the total manufacturing
 
 What this changes (Claude's reading, to confirm with Havid): the agent should also (a) build a cost estimate for a normal device paper that reports no cost, from its device stack and sourced material prices (every assumed price with a source and the label [A], CLAUDE.md 3.1), and (b) compare a paper's own cost with other sources, set a cost range and run a Monte Carlo. This goes beyond extraction (prompts v1 to v3) and is close to the year-3 field map of CLAUDE.md A17; CLAUDE.md is not changed by this note.
 
+### Answer from Havid (WeChat, 2026-12-10 23:21, screenshot sent by the student 2026-12-11)
+
+| Question | Answer |
+|---|---|
+| What to submit on 16 Dec | "You can prepare extraction+small tea demo, but in the mean time, you can also try to complete Agentic Scientist to run full TEA, if success and can submit for competition, it will be higher impact just small tea for 1-2 paper" |
+
 ### Student's decisions (chat, 2026-12-10)
 
 | Question | Decision |

@@ -480,10 +480,11 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
-def load_rules():
-    fields = {r["field"]: r for r in read_csv(FIELDS_CSV)}
+def load_rules(fields_csv=FIELDS_CSV, units_csv=UNITS_CSV):
+    """Rules of the extraction gates; stack_gates.py passes the device-stack rule files instead."""
+    fields = {r["field"]: r for r in read_csv(fields_csv)}
     units = {}
-    for r in read_csv(UNITS_CSV):
+    for r in read_csv(units_csv):
         units.setdefault(r["field"], {})[r["unit"]] = (float(r["min"]), float(r["max"]))
     papers = {r["study_id"]: r for r in read_csv(PAPERS_CSV)}
     return fields, units, papers

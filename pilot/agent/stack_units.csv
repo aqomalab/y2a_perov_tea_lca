@@ -1,0 +1,6 @@
+field,unit,min,max,label,note
+device_area,cm2,0.001,20000,[A],Loose bounds to catch unit slips; lab cells are about 0.05 to 1 cm2
+device_efficiency,%,0.1,40,[A],
+layer_thickness,nm,0.1,10000000,[A],Substrates and glass can be mm thick (1 mm = 1000000 nm)
+layer_thickness,um,0.0001,10000,[A],
+layer_thickness,mm,0.0000001,10,[A],

@@ -33,7 +33,8 @@ def study_list(label):
 
 def population(version, studies=None):
     rows = []
-    for gated in sorted((PILOT / "out").glob(f"*_{version}_gated.csv")):
+    for gated in sorted(g for g in (PILOT / "out").glob(f"*_{version}_gated.csv")
+                        if version.startswith("stack_") or "_stack_" not in g.name):  # keep stack rows apart
         if studies is not None and gated.name[: -len(f"_{version}_gated.csv")] not in studies:
             continue
         for n, r in enumerate(csv.DictReader(open(gated, encoding="utf-8")), start=1):

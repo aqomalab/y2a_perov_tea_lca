@@ -46,5 +46,32 @@ class RunPipelineTest(unittest.TestCase):
         self.assertIn("PDF page 7 + k", line)
 
 
+class StackStepTest(unittest.TestCase):
+    """Device-stack rows for the layer-swap cost (added 2026-12-11)."""
+
+    def test_prompt_file_per_kind(self):
+        self.assertEqual(rp.prompt_file("v3").name, "prompt_extract_v3.md")
+        self.assertEqual(rp.prompt_file("stack_v1").name, "prompt_stack_v1.md")
+
+    def test_stack_prompt_names_the_stack_rules(self):
+        ex = rp.extract_prompt("chen2019a", {"doi": "10.1/x", "fulltext_file": "fulltext/R0219.pdf"}, "stack_v1")
+        self.assertIn("prompt_stack_v1.md", ex)
+        self.assertIn("stack_fields.csv", ex)
+        self.assertNotIn("full-text agent included", ex)
+
+    def test_role_gate(self):
+        sys.path.insert(0, str(rp.TOOLS))
+        import stack_gates as sg
+        rows = [{"field": "layer_material", "case": "3. ETL"},
+                {"field": "layer_thickness", "case": "3. ETL"},
+                {"field": "layer_thickness", "case": "4. perovskite"},          # no material row for it
+                {"field": "layer_material", "case": "3. ETL (alternative: PCBM)"},
+                {"field": "layer_material", "case": "electron layer"},          # not the agreed form
+                {"field": "layer_cost_statement", "case": "all"},
+                {"field": "device_efficiency", "case": "champion cell"}]
+        got = [r for r, _ in sg.role_gate(rows)]
+        self.assertEqual(got, ["pass", "pass", "fail", "pass", "fail", "skip", "skip"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -5,6 +5,8 @@ Usage (from the repo folder):
     python3 -I pilot/run_pipeline.py 4 chen2019a                    test set 4, extraction prompt v3
     python3 -I pilot/run_pipeline.py 4 chen2019a --prompt v4        another extraction prompt
     python3 -I pilot/run_pipeline.py 4 chen2019a --dry-run          print the plan, call nothing
+    python3 -I pilot/run_pipeline.py 4 chen2019a --stack            also extract the device stack (prompt_stack_v1)
+                                                                    of every paper given, for the layer-swap cost
 
 Before: each paper has a row in pilot/papers.csv and its PDF in pilot/fulltext/ (downloads stay manual: publishers
 and WebVPN block scripts). An SI file, if any, is pilot/fulltext/<record>_SI.pdf.
@@ -109,7 +111,13 @@ def fulltext_prompt(sid, paper):
 
 def extract_prompt(sid, paper, version):
     _, line = files_line(paper)
-    prompt = PILOT / "agent" / f"prompt_extract_{version}.md"
+    prompt = prompt_file(version)
+    if version.startswith("stack_"):
+        return (f"{HEADLESS_NOTE}\n\nFollow {prompt.relative_to(REPO)} (read it first, and pilot/agent/stack_fields.csv, "
+                f"pilot/agent/stack_units.csv, and the Columns table of pilot/agent/prompt_extract_v3.md for the column "
+                f"meanings). Paper: study_id {sid}, DOI {paper['doi']}, listed in pilot/papers.csv. {line}\n"
+                f"Return the rows as your structured output, one object per row with exactly those columns; this script "
+                f"writes the CSV, runs the gates and logs the run.")
     return (f"{HEADLESS_NOTE}\n\nFollow {prompt.relative_to(REPO)} (read it first, and pilot/agent/fields.csv and "
             f"pilot/agent/units.csv). Paper: study_id {sid}, DOI {paper['doi']}, listed in pilot/papers.csv. {line}\n"
             f"Do steps 1 and 2 of the prompt. Instead of writing the CSV (step 3), return its rows as your structured "
@@ -175,6 +183,51 @@ def parallel(jobs):
         return {sid: f.result() for sid, f in futures.items()}
 
 
+def prompt_file(version):
+    """agent/prompt_extract_<v>.md for cost extraction, agent/prompt_<stack_v>.md for the device stack."""
+    name = f"prompt_{version}.md" if version.startswith("stack_") else f"prompt_extract_{version}.md"
+    return PILOT / "agent" / name
+
+
+def extraction_step(title, version, to_run, label, papers, timing, why):
+    """One extraction pass (cost rows or device-stack rows): model call, CSV, gates, check page of every row, log."""
+    pfile = prompt_file(version)
+    gate_tool = TOOLS / ("stack_gates.py" if version.startswith("stack_") else "gates.py")
+    print(f"{title} of {len(to_run)} paper(s): {', '.join(to_run) or '-'}")
+    todo = [s for s in to_run if not (PILOT / "out" / f"{s}_{version}.csv").exists()]
+    if todo:
+        results = parallel({s: (extract_prompt(s, papers[s], version), EXTRACT_SCHEMA) for s in todo})
+        for sid, (out, secs, err) in results.items():
+            timing[("extract", version, sid)] = secs
+            if err or not out.get("rows"):
+                print(f"   {sid}: FAILED after {secs:.0f} s: {err or 'no rows'}")
+                continue
+            write_extract_csv(PILOT / "out" / f"{sid}_{version}.csv", out["rows"])
+            print(f"   {sid}: {len(out['rows'])} rows ({secs:.0f} s)")
+            run_tool(gate_tool, PILOT / "out" / f"{sid}_{version}.csv")
+    done = [s for s in to_run if (PILOT / "out" / f"{s}_{version}_gated.csv").exists()]
+    if not done:
+        return
+    set_label = f"{version}_{label}"
+    studies = PILOT / "eval" / f"extract_{set_label}_studies.txt"
+    if not studies.exists():
+        studies.write_text("\n".join(done) + "\n", encoding="utf-8")
+    run_tool(TOOLS / "make_extract_check_page.py", set_label)
+    hc = total = 0
+    for s in done:
+        with open(PILOT / "out" / f"{s}_{version}_gated.csv", newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        total += len(rows)
+        hc += sum(r["check_status"] == "needs_human_check" for r in rows)
+    if todo:
+        secs = [timing[("extract", version, s)] for s in todo if ("extract", version, s) in timing]
+        log(f"{title.split('. ', 1)[1]} of {label} by run_pipeline.py ({why})",
+            f"{pfile.relative_to(REPO)} (sha256 {sha256(pfile)})", "; ".join(todo),
+            f"pilot/out/<study_id>_{version}.csv -> _gated.csv; page pilot/out/extract_check_page_{set_label}.html (every row)",
+            f"{total} rows in {len(done)} papers; needs_human_check {hc}; {sum(secs):.0f} s in all, "
+            f"{max(secs, default=0):.0f} s the longest paper. Student's check of every row to come")
+
+
 def main(argv):
     args = [a for a in argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in argv
@@ -188,7 +241,7 @@ def main(argv):
     missing = [s for s in sids if s not in papers or not (PILOT / papers[s]["fulltext_file"]).exists()]
     if missing:
         sys.exit(f"not in papers.csv or no PDF: {missing}")
-    extract_prompt_file = PILOT / "agent" / f"prompt_extract_{version}.md"
+    extract_prompt_file = prompt_file(version)
     if not extract_prompt_file.exists():
         sys.exit(f"no {extract_prompt_file.relative_to(REPO)}")
     timing = {}
@@ -240,40 +293,12 @@ def main(argv):
                                                          for s in todo if s in ft_rows)
             + f"; {sum(secs):.0f} s in all, {max(secs, default=0):.0f} s the longest paper. Student's check to come")
 
-    print(f"3. Extraction (prompt_extract_{version}) of {len(included)} included paper(s): {', '.join(included) or '-'}")
-    todo = [s for s in included if not (PILOT / "out" / f"{s}_{version}.csv").exists()]
-    if todo:
-        results = parallel({s: (extract_prompt(s, papers[s], version), EXTRACT_SCHEMA) for s in todo})
-        for sid, (out, secs, err) in results.items():
-            timing[("extract", sid)] = secs
-            if err or not out.get("rows"):
-                print(f"   {sid}: FAILED after {secs:.0f} s: {err or 'no rows'}")
-                continue
-            write_extract_csv(PILOT / "out" / f"{sid}_{version}.csv", out["rows"])
-            print(f"   {sid}: {len(out['rows'])} rows ({secs:.0f} s)")
-            run_tool(TOOLS / "gates.py", PILOT / "out" / f"{sid}_{version}.csv")
-    done = [s for s in included if (PILOT / "out" / f"{s}_{version}_gated.csv").exists()]
-    if done:
-        set_label = f"{version}_{label}"
-        studies = PILOT / "eval" / f"extract_{set_label}_studies.txt"
-        if not studies.exists():
-            studies.write_text("\n".join(done) + "\n", encoding="utf-8")
-        run_tool(TOOLS / "make_extract_check_page.py", set_label)
-        hc = total = 0
-        for s in done:
-            with open(PILOT / "out" / f"{s}_{version}_gated.csv", newline="", encoding="utf-8") as f:
-                rows = list(csv.DictReader(f))
-            total += len(rows)
-            hc += sum(r["check_status"] == "needs_human_check" for r in rows)
-        if todo:
-            secs = [timing[("extract", s)] for s in todo if ("extract", s) in timing]
-            log(f"Extraction of {label} by run_pipeline.py (papers the full-text agent included, before the student's "
-                f"full-text check)", f"{extract_prompt_file.relative_to(REPO)} (sha256 {sha256(extract_prompt_file)})",
-                "; ".join(todo), f"pilot/out/<study_id>_{version}.csv -> _gated.csv; page "
-                f"pilot/out/extract_check_page_{set_label}.html (every row)",
-                f"{total} rows in {len(done)} papers; needs_human_check {hc}; {sum(secs):.0f} s in all, "
-                f"{max(secs, default=0):.0f} s the longest paper. Student's check of every row to come")
-    ran = any(k[0] in ("fulltext", "extract") for k in timing)
+    extraction_step(f"3. Extraction (prompt_extract_{version})", version, included, label, papers, timing,
+                    "papers the full-text agent included, before the student's full-text check")
+    if "--stack" in argv:
+        extraction_step("3b. Device stack (prompt_stack_v1)", "stack_v1", sids, label, papers, timing,
+                        "device stack of every paper given, for the layer-swap cost estimate")
+    ran = bool(timing)
     print("4. " + ("Logged in notes/agent_runs.csv." if ran else "Nothing new was run, so nothing new was logged.")
           + " Next: the student checks the full-text page, then every extracted row.")
 

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraction check stack_v1_set4</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+.big { font-size:20px; font-weight:650; }
+.vgrid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; margin:8px 0; }
+.vgrid button { padding:10px 8px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; cursor:pointer; }
+.vgrid button.on { background:var(--n); color:#fff; border-color:var(--n); }
+.vgrid button.on[data-v="correct"] { background:var(--y); border-color:var(--y); }
+input[type=text], select { font:inherit; padding:6px 8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); width:100%; box-sizing:border-box; }
+#fix { display:none; margin:8px 0; }
+#fix.show { display:block; }
+#missed-form { display:none; margin:8px 0; gap:8px; }
+#missed-form.show { display:grid; }
+.missed-list { font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Extraction check &middot; prompt stack_v1_set4</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <select id="filter" style="width:auto"><option value="sample">要检查的行（抽样）</option><option value="all">全部行</option><option value="module_cost">只看 module_cost</option><option value="hc">只看需人工检查</option><option value="todo">只看还没判的</option></select>
+  <select id="jump" style="width:auto"></select>
+  <button id="btn-criteria">怎么判</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>怎么判</h2>
+<ul>
+<li><b>Y · 对</b>（correct）：数值（或类别）、单位、情景、页码都对</li>
+<li><b>数值错</b>（wrong_value）：数字或类别错了</li>
+<li><b>单位错</b>（wrong_unit）：单位错了</li>
+<li><b>情景错</b>（wrong_case）：数是对的，但属于另一个情景或方案</li>
+<li><b>位置错</b>（wrong_location）：数对，但页码或表格写错了</li>
+<li><b>引用不支持</b>（not_supported）：引用的原话不能支持这个值（inferred 行：推断错了）</li>
+<li><b>应为未报告</b>（should_be_not_reported）：论文没给这个值，agent 应该写 not_reported</li>
+<li><b>其实有报告</b>（should_be_reported）：agent 写了 not_reported，但论文里有</li>
+</ul>
+<p>按<b>生成这一行的 prompt 版本</b>（这里是 stack_v1_set4，见 <code>pilot/agent/prompt_stack_v1.md</code>）的规则判断。
+规则没写清楚、agent 的选择也说得通：照常给判断，在备注里写 <b>Rule gap:</b> 加上缺口。规则写了但 agent 没做到，仍然算错。</p>
+<p>判错时，在"正确的值"里写原文真正的值和位置（例如 <i>63.01 USD/m2, p. 6 Table 4</i>）。</p>
+<p>agent <b>完全漏掉</b>的项（比如漏了一个情景的成本）：点 <b>+ 漏掉的项</b>，填字段、情景和正确的值。</p>
+<p class="warn">module_cost 只算<b>出厂制造成本</b>；MSP、售价、系统成本、LCOE 都不算。只算论文<b>自己</b>的值。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <div class="box"><b>字段 · 情景</b><span id="fieldcase"></span></div>
+    <div class="box"><b>Agent 提取的值</b><span class="big" id="value"></span></div>
+    <div class="box"><b>位置和引用</b><span id="where"></span></div>
+    <div class="box"><b>Agent 备注</b><span id="note-agent"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>这一行对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="vgrid" id="verdicts"></div>
+    <div id="fix">正确的值（和位置）：<input type="text" id="correct" placeholder="例如 63.01 USD/m2, p. 6 Table 4"></div>
+    <textarea id="snote" placeholder="备注（可不填）；规则缺口写 Rule gap: ..."></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="add-missed">+ 漏掉的项</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+    <div id="missed-form">
+      <select id="m-field"></select>
+      <input type="text" id="m-case" placeholder="情景 case（例如 Seq E, median）">
+      <input type="text" id="m-value" placeholder="正确的值、单位和位置（例如 37 USD/m2, p. 6 Table 4）">
+      <button id="m-save">保存漏掉的项</button>
+    </div>
+    <div class="missed-list" id="missed-list"></div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move. Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"row_id": 1, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "device_architecture", "case": "all", "value": "p-i-n", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Figure 1 caption", "quote": "Cross-sectional SEM image of the p-i-n planar heterojunction PSCs with NMPFP as the ETL", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Also called inverted planar; structure FTO/NiOx/MAPbI3/PCBM(or NMPFP)/Ag (p. 4, Section 3)."}, {"row_id": 2, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "device_area", "case": "champion cell, NMPFP ETL", "value": "0.16", "value_low": "", "value_high": "", "unit_printed": "cm2", "unit": "cm2", "pdf_page": "3", "source_loc": "Section 2.2", "quote": "All the devices were tested under AM 1.5 G sun light (100 mW·cm−2) using a metal mask of 0.16 cm2 with a scan rate of 0.01 V·s−1.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Aperture (metal mask) area used for J-V measurement; active area not stated. Substrate area ~1.2 cm × 1.5 cm (Section 2.4). Applies to all devices incl. PCBM."}, {"row_id": 3, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "device_efficiency", "case": "champion cell, NMPFP ETL", "value": "13.83", "value_low": "", "value_high": "", "unit_printed": "%", "unit": "%", "pdf_page": "5", "source_loc": "Section 4 Conclusions", "quote": "With this ETL design, the best efficiency of 13.83% was achieved with a negligible hysteresis.", "evidence": "quoted", "check_status": "needs_human_check", "gate_notes": "quote is on PDF page 6, not on page 5", "note": "Same value in abstract and Table 1 (p. 4). Text on p. 4 says Table 1 summarises 'average data', but the table values equal the best-cell values; conclusion and abstract call 13.83% the best."}, {"row_id": 4, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "device_efficiency", "case": "PCBM ETL device (alternative: PCBM)", "value": "13.87", "value_low": "", "value_high": "", "unit_printed": "%", "unit": "%", "pdf_page": "4", "source_loc": "Section 3; Table 1", "quote": "The PCBM based solar cells show a high PCE of 13.87%, while the NMPFP based PSCs show a Jsc of 19.48 mA·cm−2", "evidence": "quoted", "check_status": "needs_human_check", "gate_notes": "the agent flagged this row itself (see note)", "note": "Two readings: Table 1 is introduced as 'average data', but 13.87% is also the reverse-scan PCE of the PCBM device in Fig. S5 (best cell). Forward scan of PCBM device 11.63% (p. 4)."}, {"row_id": 5, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "efficiency_type", "case": "all", "value": "cell", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.2", "quote": "All the devices were tested under AM 1.5 G sun light (100 mW·cm−2) using a metal mask of 0.16 cm2", "evidence": "inferred", "check_status": "needs_human_check", "gate_notes": "inferred value: a person must confirm it", "note": "Lab cells measured with a 0.16 cm2 mask; paper does not use the word 'cell efficiency' but no module is made."}, {"row_id": 6, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "1. substrate", "value": "glass", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "The FTO glass was etched by a laser machine (Universal Laser Systems, VLS2.30)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "FTO-coated glass; supplier not stated. Laser-etched and ultrasonically cleaned (detergent, water, ethanol)."}, {"row_id": 7, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "1. substrate", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 8, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "1. substrate", "value": "not stated", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "Purchased substrate; not deposited in the paper."}, {"row_id": 9, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "2. TCO", "value": "FTO", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "The FTO glass was etched by a laser machine (Universal Laser Systems, VLS2.30)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Sheet resistance and supplier not stated."}, {"row_id": 10, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "2. TCO", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 11, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "2. TCO", "value": "not stated", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "Comes on the purchased FTO glass."}, {"row_id": 12, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "3. HTL", "value": "NiOx", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section 3", "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Precursor as printed (Section 2.4): nickel acetylacetonate in acetonitrile/ethanol (volume ratio 95 : 5), 25 mL, 0.01 to 0.05 mol·L−1."}, {"row_id": 13, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "3. HTL", "value": "20", "value_low": "", "value_high": "", "unit_printed": "nm", "unit": "nm", "pdf_page": "4", "source_loc": "Section 3", "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Printed as approximate (~20 nm)."}, {"row_id": 14, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "3. HTL", "value": "spray pyrolysis", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section 3", "quote": "The ultrathin NiOx film (~20 nm) that was used as an HTL on a FTO-coated glass substrate by spray pyrolysis", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Section 2.4: solution sprayed by an air nozzle onto FTO glass on a 500 °C hot plate, then 500 °C for 20 min; 25 mL solution, 0.01 to 0.05 mol·L−1 nickel acetylacetonate."}, {"row_id": 15, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "4. perovskite", "value": "MAPbI3", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section 3", "quote": "The perovskite MAPbI3 film was prepared by an anti-solvent process with chlorobenzene (CBZ)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Precursors as printed (Section 2.4): MAI (0.200 g) and PbI2 (0.578 g) in anhydrous N,N-dimethylformamide (1 mL), 45% (w); anti-solvent anhydrous chlorobenzene (140 μL)."}, {"row_id": 16, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "4. perovskite", "value": "400", "value_low": "", "value_high": "", "unit_printed": "nm", "unit": "nm", "pdf_page": "4", "source_loc": "Section 3", "quote": "The thicknesses of the perovskite layer and the ETL are approximately 400 nm and 80 nm, respectively.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Approximate, read from cross-sectional SEM (Fig. 1a) but stated in the text."}, {"row_id": 17, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "4. perovskite", "value": "spin", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "The substrate was then spun at 5000 r·min−1 and after 4 s anhydrous chlorobenzene (140 μL) was quickly dropped onto the center of the substrate.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Spin coating with anti-solvent; 25 μL of 45% (w) MAPbI3 solution per substrate (~1.2 cm × 1.5 cm); dried at 100 °C for 10 min."}, {"row_id": 18, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "5. ETL", "value": "NMPFP", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "N-methyl-2-pentyl-[60]fullerene pyrrolidine, synthesised in-house from C60 (360 mg), sarcosine (89.09 mg) and hexanal (0.25 g) in 150 mL chlorobenzene, yield 45.1% (Section 2.3). Dissolved in o-dichlorobenzene."}, {"row_id": 19, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "5. ETL", "value": "80", "value_low": "", "value_high": "", "unit_printed": "nm", "unit": "nm", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Approximate (~80 nm); also stated on p. 4. The 40 nm on p. 5 is for electron-only test devices, not the solar cell."}, {"row_id": 20, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "5. ETL", "value": "spin", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Solution 20 mg·mL−1 in o-dichlorobenzene; 2000 r·min−1, 30 s."}, {"row_id": 21, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "5. ETL (alternative: PCBM)", "value": "PCBM", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "[6,6]-phenyl-C61-butyric acid methyl ester, purchased from Lumtec, Taiwan (Section 2.1). Dissolved in o-dichlorobenzene."}, {"row_id": 22, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "5. ETL (alternative: PCBM)", "value": "80", "value_low": "", "value_high": "", "unit_printed": "nm", "unit": "nm", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Approximate (~80 nm), same deposition for PCBM and NMPFP."}, {"row_id": 23, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "5. ETL (alternative: PCBM)", "value": "spin", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.4", "quote": "fullerene thin film (~80 nm) was deposited on the top of the perovskite layer by spin coating a solution of 20 mg·mL−1 PCBM or NMPFP at 2000 r·min−1 for 30 s.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Solution 20 mg·mL−1 in o-dichlorobenzene; 2000 r·min−1, 30 s."}, {"row_id": 24, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_material", "case": "6. back contact", "value": "Ag", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section 3", "quote": "The inverted planar perovskite solar cells were fabricated with the structure of FTO/NiOx/MAPbI3/PCBM(or NMPFP)/Ag.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Silver cathode."}, {"row_id": 25, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_thickness", "case": "6. back contact", "value": "100", "value_low": "", "value_high": "", "unit_printed": "nm", "unit": "nm", "pdf_page": "4", "source_loc": "Section 2.4 (continued)", "quote": "completed by thermal evaporation of a 100-nm-thick film of silver as the cathode.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Printed as '100-nm-thick'."}, {"row_id": 26, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_deposition", "case": "6. back contact", "value": "evaporation", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section 2.4 (continued)", "quote": "completed by thermal evaporation of a 100-nm-thick film of silver as the cathode.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Thermal evaporation."}, {"row_id": 27, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_cost_statement", "case": "5. ETL", "value": "resulting in one-fourth of the manufacturing cost compared to PCBM in a lab scale such as 1 g", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 1 Introduction (end)", "quote": "resulting in one-fourth of the manufacturing cost compared to PCBM in a lab scale such as 1 g.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Relative cost of NMPFP vs PCBM at lab synthesis scale (1 g); no absolute price given. Not converted."}, {"row_id": 28, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_cost_statement", "case": "5. ETL", "value": "synthesized via the Prato reaction of C60 directly with cheap hexanal and sarcosine", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "1", "source_loc": "Abstract", "quote": "N-methyl- 2-pentyl-[60]fullerene pyrrolidine (NMPFP), synthesized via the Prato reaction of C60 directly with cheap hexanal and sarcosine", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Qualitative statement about cheap precursors; no number. Quote spans a hyphenated line break 'N-methyl-\\n2-pentyl' in the page text."}, {"row_id": 29, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_cost_statement", "case": "5. ETL (alternative: PCBM)", "value": "the high manufacturing cost due to its complex synthesis retards the industrialization of the PSCs", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "1", "source_loc": "Abstract", "quote": "However, the high manufacturing cost due to its complex synthesis retards the industrialization of the PSCs.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "About PCBM; qualitative, no number."}, {"row_id": 30, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_cost_statement", "case": "5. ETL (alternative: PCBM)", "value": "besides the inevitable cost of C60 itself, the other reactant of 1-phenyl-1-(3-(methoxy)propyl)diazomethane obtained by multi-step reactions boosts the total cost", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 1 Introduction", "quote": "besides the inevitable cost of C60 itself, the other reactant of 1-phenyl-1-(3-(methoxy)propyl)diazomethane obtained by multi-step reactions boosts the total cost.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "About the cost drivers of PCBM synthesis; qualitative, no number."}, {"row_id": 31, "in_sample": true, "study_id": "chen2019a", "doi": "10.3866/pku.whxb201803131", "short_title": "Chen et al. 2019: Low-Cost Fullerene Derivative as an Efficient Electron Transport Layer for Planar Perovskite Solar Cells", "pdf": "../fulltext/R0219.pdf", "field": "layer_cost_statement", "case": "5. ETL (alternative: PCBM)", "value": "due to drawbacks of its high production cost and poor resistance to moisture", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 1 Introduction", "quote": "it is less than an ideal ETL for the commercialization of the PSCs due to drawbacks of its high production cost and poor resistance to moisture", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "About PCBM; qualitative, no number."}]</script>
+<script id="verdict-data" type="application/json">[["correct", "Y · 对", "数值（或类别）、单位、情景、页码都对"], ["wrong_value", "数值错", "数字或类别错了"], ["wrong_unit", "单位错", "单位错了"], ["wrong_case", "情景错", "数是对的，但属于另一个情景或方案"], ["wrong_location", "位置错", "数对，但页码或表格写错了"], ["not_supported", "引用不支持", "引用的原话不能支持这个值（inferred 行：推断错了）"], ["should_be_not_reported", "应为未报告", "论文没给这个值，agent 应该写 not_reported"], ["should_be_reported", "其实有报告", "agent 写了 not_reported，但论文里有"]]</script>
+<script id="field-data" type="application/json">["device_architecture", "device_area", "device_efficiency", "efficiency_type", "layer_material", "layer_thickness", "layer_deposition", "layer_cost_statement"]</script>
+<script>
+const ROWS = JSON.parse(document.getElementById("data").textContent);
+const VERDICTS = JSON.parse(document.getElementById("verdict-data").textContent);
+const FIELDS = JSON.parse(document.getElementById("field-data").textContent);
+const VERSION = "stack_v1_set4", KEY = "extract-check-" + VERSION;
+let store = { rows: {}, missed: {} };
+try { store = Object.assign(store, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+let i = 0, view = ROWS.map((_, n) => n).filter(n => ROWS[n].in_sample);
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function key(r) { return r.study_id + "#" + r.row_id; }
+const TODO = ROWS.filter(r => r.in_sample);
+function done() { return TODO.filter(r => (store.rows[key(r)] || {}).verdict).length; }
+VERDICTS.forEach(([v, label, help]) => {
+  const b = document.createElement("button"); b.dataset.v = v; b.title = help; b.textContent = label;
+  b.onclick = () => { setField("verdict", v); show(); }; $("verdicts").appendChild(b); });
+FIELDS.forEach(f => { const o = document.createElement("option"); o.value = o.textContent = f; $("m-field").appendChild(o); });
+const studies = [...new Set(ROWS.map(r => r.study_id))];
+studies.forEach(s => { const o = document.createElement("option"); o.value = s; o.textContent = "跳到 " + s; $("jump").appendChild(o); });
+function applyFilter() {
+  const f = $("filter").value, cur = ROWS[view[i]];
+  view = ROWS.map((_, n) => n).filter(n => { const r = ROWS[n];
+    return (f === "sample" && r.in_sample) || f === "all" || (f === "module_cost" && r.field === "module_cost") || (f === "hc" && r.check_status === "needs_human_check")
+      || (f === "todo" && r.in_sample && !(store.rows[key(r)] || {}).verdict); });
+  if (!view.length) { alert("没有符合的行"); $("filter").value = "all"; return applyFilter(); }
+  const k = view.indexOf(ROWS.indexOf(cur)); i = k >= 0 ? k : 0; show(); }
+$("filter").onchange = applyFilter;
+$("jump").onchange = e => { const k = view.findIndex(n => ROWS[n].study_id === e.target.value); if (k >= 0) { i = k; show(); } else alert("这个筛选下没有这篇的行"); };
+function show() {
+  const r = ROWS[view[i]], a = store.rows[key(r)] || {};
+  const n = ROWS.filter(x => x.study_id === r.study_id), k = n.indexOf(r) + 1;
+  $("meta").textContent = `${r.in_sample ? "" : "（不在抽样里）"}Row ${i + 1} of ${view.length} (筛选) · ${r.study_id} row ${k} of ${n.length} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("jump").value = r.study_id;
+  $("fieldcase").innerHTML = `<b style="display:inline">${esc(r.field)}</b> · ${esc(r.case)}`;
+  let v = r.value === "" ? "(空)" : r.value;
+  if (r.value_low || r.value_high) v += `  [${r.value_low} – ${r.value_high}]`;
+  $("value").textContent = v + (r.unit ? "  " + r.unit : "") + (r.unit_printed && r.unit_printed !== r.unit ? `  (印的是 ${r.unit_printed})` : "");
+  const link = r.pdf_page ? `<a target="_blank" href="${esc(r.pdf)}#page=${esc(r.pdf_page)}">PDF 第 ${esc(r.pdf_page)} 页</a>` : "无页码";
+  $("where").innerHTML = `${link} · ${esc(r.source_loc)} · evidence: ${esc(r.evidence)}<br><span class="q">${esc(r.quote) || "(无引用)"}</span>`;
+  $("note-agent").textContent = r.note || "—";
+  $("gates").innerHTML = r.check_status === "needs_human_check"
+    ? `<span class="fail">需要人工检查：${esc(r.gate_notes) || "agent 自己标的（见备注）"}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll("#verdicts button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", !!a.verdict && a.verdict !== "correct");
+  $("correct").value = a.correct_value || "";
+  $("snote").value = a.note || "";
+  const m = store.missed[r.study_id] || [];
+  $("missed-list").innerHTML = m.length ? `${esc(r.study_id)} 漏掉的项：` + m.map((x, j) =>
+    `<br>${j + 1}. ${esc(x.field)} · ${esc(x.case)} · ${esc(x.correct_value)} <a href="#" data-j="${j}">删除</a>`).join("") : "";
+  $("missed-list").querySelectorAll("a").forEach(el => el.onclick = e => { e.preventDefault();
+    store.missed[r.study_id].splice(+el.dataset.j, 1); save(); show(); });
+  $("count").textContent = `${done()}/${TODO.length}`;
+  $("bar").style.width = (100 * done() / TODO.length) + "%";
+}
+function setField(k, v) { const id = key(ROWS[view[i]]); store.rows[id] = { ...(store.rows[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+$("correct").oninput = e => setField("correct_value", e.target.value);
+$("snote").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < view.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+$("add-missed").onclick = () => $("missed-form").classList.toggle("show");
+$("m-save").onclick = () => {
+  const s = ROWS[view[i]].study_id, x = { field: $("m-field").value, case: $("m-case").value.trim(), correct_value: $("m-value").value.trim() };
+  if (!x.correct_value) { alert("请填正确的值"); return; }
+  (store.missed[s] = store.missed[s] || []).push(x); save();
+  $("m-case").value = ""; $("m-value").value = ""; $("missed-form").classList.remove("show"); show(); };
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  if (e.key.toLowerCase() === "y") { setField("verdict", "correct"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = TODO.length - done();
+  if (missing && !confirm(`${missing} rows are not checked yet. Export anyway?`)) return;
+  const bad = ROWS.filter(r => { const a = store.rows[key(r)] || {}; return a.verdict && a.verdict !== "correct" && !a.correct_value; });
+  if (bad.length && !confirm(`${bad.length} rows are marked wrong without the right value. Export anyway?`)) return;
+  const cols = ["row_id", "study_id", "field", "case", "value", "value_low", "value_high", "unit", "pdf_page",
+                "source_loc", "quote", "evidence", "check_status", "gate_notes", "student_verdict", "correct_value",
+                "student_note", "checked_at"];
+  const lines = [cols.join(",")];
+  ROWS.forEach(r => { const a = store.rows[key(r)] || {};
+    if (!r.in_sample && !a.verdict) return;
+    lines.push(cols.map(c => c === "student_verdict" ? a.verdict || "" : c === "correct_value" ? a.correct_value || ""
+      : c === "student_note" ? a.note || "" : c === "checked_at" ? a.at || "" : r[c]).map(cell).join(",")); });
+  studies.forEach(s => (store.missed[s] || []).forEach((x, j) => {
+    const row = { row_id: "missed-" + (j + 1), study_id: s, field: x.field, case: x.case, student_verdict: "missed", correct_value: x.correct_value };
+    lines.push(cols.map(c => row[c] || "").map(cell).join(",")); }));
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `extract_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

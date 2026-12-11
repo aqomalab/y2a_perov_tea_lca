@@ -241,7 +241,8 @@ def build_rows(label):
         sys.exit(f"no committed sample for {base}: nothing to complete")
     papers = {r["study_id"]: r for r in csv.DictReader(open(PILOT / "papers.csv", encoding="utf-8"))}
     rows = []
-    for gated in sorted((PILOT / "out").glob(f"*_{version}_gated.csv")):
+    for gated in sorted(g for g in (PILOT / "out").glob(f"*_{version}_gated.csv")
+                        if version.startswith("stack_") or "_stack_" not in g.name):  # keep stack rows apart
         if studies is not None and gated.name[: -len(f"_{version}_gated.csv")] not in studies:
             continue
         for n, r in enumerate(csv.DictReader(open(gated, encoding="utf-8")), start=1):
@@ -252,14 +253,17 @@ def build_rows(label):
 
 
 def main(argv):
-    if len(argv) != 2 or not re.fullmatch(r"v\d+(_set\d+(_rest)?)?", argv[1]):
+    if len(argv) != 2 or not re.fullmatch(r"(stack_)?v\d+(_set\d+(_rest)?)?", argv[1]):
         sys.exit(__doc__)
     version = argv[1]  # the label; the prompt version is the part before "_set"
     rows = build_rows(version)
     if not rows:
         sys.exit(f"no pilot/out/*_{version}_gated.csv found")
-    fields = [r["field"] for r in csv.DictReader(open(PILOT / "agent" / "fields.csv", encoding="utf-8"))]
-    guide = (GUIDE.replace("prompt_extract___VERSION__.md", f"prompt_extract_{version.split('_set')[0]}.md")
+    stack = version.startswith("stack_")   # device-stack rows (prompt_stack_v1.md), added 2026-12-11
+    fields_csv = PILOT / "agent" / ("stack_fields.csv" if stack else "fields.csv")
+    fields = [r["field"] for r in csv.DictReader(open(fields_csv, encoding="utf-8"))]
+    prompt_name = f"prompt_{version.split('_set')[0]}.md" if stack else f"prompt_extract_{version.split('_set')[0]}.md"
+    guide = (GUIDE.replace("prompt_extract___VERSION__.md", prompt_name)
              .replace("__VERDICTS__", "\n".join(f"<li><b>{label}</b>（{v}）：{help}</li>" for v, label, help in VERDICTS))
              .replace("__VERSION__", version))
     dump = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")  # noqa: E731

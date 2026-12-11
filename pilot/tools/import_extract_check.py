@@ -69,7 +69,7 @@ def main(argv):
     if len(argv) != 2:
         sys.exit(__doc__)
     export = Path(argv[1])
-    version = re.search(r"_(v\d+(?:_set\d+(?:_rest)?)?)", export.name).group(1)  # a later test set is labelled v2_set2
+    version = re.search(r"_((?:stack_)?v\d+(?:_set\d+(?:_rest)?)?)", export.name).group(1)  # a later test set is labelled v2_set2
     rest = version.endswith("_rest")
     with open(export, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))

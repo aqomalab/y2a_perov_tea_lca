@@ -1,0 +1,16 @@
+layer_role,position_rule,chang2017_step,action,label,note
+substrate,any,FTO Glass Receipt,keep if FTO glass; replace price if ITO or other glass (price needs a source),[A],Chang Table 4 (PDF p10): FTO Glass Receipt; the substrate and the TCO come as one bought item
+TCO,any,FTO Glass Receipt,same row as substrate,[A],Counted once with the substrate
+ETL,substrate side (n-i-p),TiO2 Spray Pyrolysis,keep if TiO2; else replace material (same spray tool),[A],The first transport layer on the glass goes to the spray-pyrolysis step
+HTL,substrate side (p-i-n),TiO2 Spray Pyrolysis,replace material (for example NiOx by spray pyrolysis),[A],Same position in the stack as TiO2 in Chang; precursor price needs a source
+mesoporous scaffold,any,Scaffold Print,keep if present; remove step if the device has none,[A],
+perovskite,any,Perovskite PbI2 coat + Laser pattern PbI2 + Dip coat MAI,keep (lab spin coating replaced by Chang's scalable two-step route),[A],Assumption: a lab perovskite is made in the factory the way Chang makes it; composition changes (for example FA or Cs) are not costed in v1 and are flagged
+HTL,top side (n-i-p),Coat HTM,replace material (same blade coater),[A],Chang uses P3HT with Li-TFSI and tBP
+ETL,top side (p-i-n),Coat HTM,replace material (same blade coater),[A],For example PCBM or a new fullerene; usage per m2 kept from Chang's HTM line unless the paper or a source gives another
+interlayer,any,none,add a blade-coat line like Coat HTM,[A],needs_human_check: Chang has no such step
+back contact,Au,Evaporation of Gold contact,keep,[A],
+back contact,Ag,Evaporation of Silver contact,keep,[A],
+back contact,carbon,none,add a screen-print line like Scaffold Print,[A],needs_human_check: Chang has no carbon electrode step
+encapsulation,any,Ribbon and encapsulate,keep,[A],
+(no layer),any,J-box test and package,keep,[A],
+(no layer),any,FTO patterning / Glass Cleaning / laser steps / Chemical lift off / Sacrificial metal mask,keep if in the chosen Chang sequence,[A],Which steps belong to Seq C is read from Table 4 by the student (hand sheet columns in_seq_A/B/C)

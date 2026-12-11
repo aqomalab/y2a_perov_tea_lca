@@ -1,0 +1,9 @@
+field,kind,allowed_values,definition
+device_architecture,category,n-i-p|p-i-n|carbon-based|other|not stated,"Layer order of the device the paper reports: n-i-p (electron transport layer on the substrate side), p-i-n (hole transport layer on the substrate side), carbon-based (carbon back electrode, usually no hole transport layer)"
+device_area,number,,Active or aperture area of the reported device; say which in note
+device_efficiency,number,,Power conversion efficiency of a reported device; one row per device the paper compares (case names the device)
+efficiency_type,category,cell|module aperture|module total area|not stated,What the efficiency refers to
+layer_material,text,,"Material of one layer, as the paper names it (for example SnO2, PCBM, spiro-OMeTAD, Au). case = '<position>. <role>' counting from the substrate, for example '3. ETL'"
+layer_thickness,number,,Thickness of that layer as printed; same case as its layer_material row
+layer_deposition,category,spin|blade|slot-die|inkjet|spray|vapour|evaporation|sputter|screen printing|chemical bath|dip|spray pyrolysis|ALD|other|not stated,How that layer is made; same case as its layer_material row
+layer_cost_statement,text,,"Any statement in the paper about the cost or price of a material or of the device (absolute or relative, for example 'one-fourth of the manufacturing cost'); same case as its layer if it is about one layer, 'all' otherwise"
