@@ -81,17 +81,27 @@ class ToyModelTest(unittest.TestCase):
 
 
 class HandSheetTest(unittest.TestCase):
+    HAND = Path(__file__).resolve().parents[2] / "hand" / "chang2017_materials.xlsx"
+
     def test_reads_only_the_chosen_sequence(self):
         import tempfile
-        from openpyxl import load_workbook
-        hand = Path(__file__).resolve().parents[2] / "hand" / "chang2017_materials.xlsx"
-        if not hand.exists():
+        from openpyxl import Workbook, load_workbook
+        if not self.HAND.exists():
             self.skipTest("no hand sheet")
-        wb = load_workbook(hand)            # the template's own headers; toy values, saved to a temp file
-        ws = wb["materials"]
-        ws.append([])                       # keep row 2 untouched
-        ws["A2"], ws["D2"], ws["E2"], ws["F2"], ws["I2"], ws["J2"] = "glass", "X", "FTO glass", 1, "m2", 12
-        ws["A3"], ws["B3"], ws["E3"], ws["F3"], ws["J3"] = "gold", "X", "Au", 5, 46
+        head = [c.value for c in load_workbook(self.HAND)["materials"][1]]   # the sheet's own headers
+        wb = Workbook()
+        ws = wb.active
+        ws.title = "materials"
+        ws.append(head)
+        col = {h: i for i, h in enumerate(head)}
+        for vals in ({"process_step": "glass", "in_seq_C": "X", "material": "FTO glass", "usage_nominal": 1,
+                      "price_nominal_USD_per_unit": 12},
+                     {"process_step": "gold", "in_seq_A": "X", "material": "Au", "usage_nominal": 5,
+                      "price_nominal_USD_per_unit": 46}):
+            row = [None] * len(head)
+            for k, v in vals.items():
+                row[col[k]] = v
+            ws.append(row)
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "toy.xlsx"
             wb.save(path)
@@ -100,6 +110,12 @@ class HandSheetTest(unittest.TestCase):
         self.assertEqual(lines[0]["price_year"], 2016)
         self.assertIn("cost_year_assumed", lines[0]["flags"])
 
+    def test_hand_sheet_seq_c_equals_table9_check(self):
+        """CLAUDE.md 3.5: Python on the student-checked sheet gives the Seq C material sum, within 0.1 %."""
+        if not self.HAND.exists():
+            self.skipTest("no hand sheet")
+        total = model.nominal_cost(model.load_hand_sheet(self.HAND, "C"), FLAT)[0]
+        self.assertAlmostEqual(total, 62.189, delta=62.189 * 0.001)
 
 if __name__ == "__main__":
     unittest.main()

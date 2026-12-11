@@ -1,0 +1,9 @@
+case,quantity,model_USD_per_m2,chang2017_USD_per_m2,difference_pct
+fractional tools (base),nominal,90.7,90,0.8
+fractional tools (base),p10,86.99,87,-0.0
+fractional tools (base),median,107.52,107,0.5
+fractional tools (base),p90,140.11,140,0.1
+whole tools (rounded up),nominal,96.76,90,7.5
+whole tools (rounded up),p10,91.54,87,5.2
+whole tools (rounded up),median,112.89,107,5.5
+whole tools (rounded up),p90,146.55,140,4.7

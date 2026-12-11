@@ -1,0 +1,13 @@
+step,depreciation_USD_per_m2,building_USD_per_m2,spares_USD_per_m2,upkeep_USD_per_m2,labour_USD_per_m2,electricity_USD_per_m2,total_USD_per_m2
+Glass Cleaning,0.499,0.037,0.14,0.069,0.218,0.512,1.475
+TiO2 Spray Pyrolysis,0.491,0.015,0.137,0.055,0.268,0.094,1.06
+Pattern FTO and TiO2,0.436,0.007,0.122,0.015,0.026,0.042,0.648
+Scaffold Print,0.78,0.025,0.218,0.035,0.118,0.107,1.283
+Perovskite PbI2 coat,0.3,0.011,0.084,0.035,0.114,0.152,0.697
+Laser pattern PbI2,0.436,0.007,0.122,0.015,0.026,0.042,0.648
+Dip coat MAI,0.104,0.001,0.029,0.011,0.089,0.01,0.243
+Coat HTM,0.3,0.011,0.084,0.035,0.114,0.152,0.697
+Laser pattern HTM,0.436,0.007,0.122,0.015,0.026,0.042,0.648
+Evaporation of Silver contact,9.247,0.047,2.589,0.264,0.08,4.48,16.706
+Ribbon and encapsulate,2.105,0.028,0.295,0.07,0.373,0.4,3.271
+"J-box, test and package",0.641,0.017,0.0,0.027,0.197,0.256,1.138
