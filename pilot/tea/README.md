@@ -440,3 +440,10 @@ bars a tier-3 usage, so Celik 2020's Mo usage is a rule gap for a later version,
 laser and FTO patterning steps "keep" (as in the test set 2 check, where layer_map keeps them); judged "delete", 9 rows
 become wrong decisions and the score is 88 of 99 = 88.9 % (`eval/swap_check_swap_v4_final_laserdelete.csv`). Costs are
 all lower bounds: cao2022a 395.5-397.6, tong2019a 65.6-88.8, fan2024a 93.9-119.8 USD2025/m2. Sample: 3 papers.
+
+**Laser scribing: keep (student's decision, 2026-12-12, in chat: "激光划线保留").** The laser and FTO patterning
+steps of Chang's line stay in the swap table (a module needs its interconnects even if the lab cell had none). The
+final-test score is therefore 97 of 99 = 98.0 %; the "delete" count (88.9 %, `eval/swap_check_swap_v4_final_laserdelete.csv`)
+is kept only to show how much this one rule moves the score. Note: the test set 2 missed-decision notes for bouich2022a
+and zou2022a list "Laser pattern PbI2 / HTM 该删没删" as one of several items; under this rule that item is not an
+error, but each paper still has other missed items, so the missed count of test set 2 does not change.
