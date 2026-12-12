@@ -260,22 +260,26 @@ def build():
     for lab, name in sets:
         c, n, pct = total(lab)
         items.append((name, pct, MUTED if pct < 95 else TEAL, f"{pct:.1f} %  ({c}/{n})"))
-    for tag, name in [("swap_v3_test", "Cost agent, test set 1"), ("swap_v4_test2", "Cost agent, test set 2")]:
-        c, n, missed = swap_score(tag)
+    # cost agent FIRST-PASS scores (before the fix rounds of 2026-12-12 changed those outputs): test set 1 from the
+    # score file at commit 5b740d8, test set 2 from notes/predictions.md (2026-12-11 row); final test computed live
+    first_pass = [("Cost agent, test set 1", 62, 65, 1), ("Cost agent, test set 2", 78, 81, 3)]
+    for name, c, n, m in first_pass:
         pct = 100 * c / n
         items.append((name, pct, MUTED if pct < 95 else TEAL, f"{pct:.1f} %  ({c}/{n})"))
+    c, n, m = swap_score("swap_v4_final")
+    items.append(("Cost agent, FINAL test (frozen)", 100 * c / n, TEAL, f"{100 * c / n:.1f} %  ({c}/{n})"))
     hbars(s, 0.6, 2.25, 8.4, items, 100, pass_line=95, label_w=2.9, right=2.4)
     s.box(0.6, 5.75, 8.4, 0.9, paras=[(
         "Rows judged correct by the student, on papers the agent had never seen. Cost agent counting each missed "
         "decision as an error: " + "; ".join(
             f"test set {k + 1} {100 * c / (n + m):.1f} % ({c}/{n + m})"
-            for k, (c, n, m) in enumerate(swap_score(t) for t in ("swap_v3_test", "swap_v4_test2"))) + ".",
+            for k, (_, c, n, m) in enumerate(first_pass)) + f"; final test {100 * c / (n + m):.1f} % ({c}/{n + m}).",
         12, MUTED, False, False)])
     you_write(s, 9.3, 2.2, 3.4, 4.4, "【你写：怎么查的（随机种子、每行都查还是抽样）、95 % 是 Havid 定的线、"
                                      "没过线的那组为什么——承认弱点反而加分】", size=13)
     source(s, "pilot/eval/accuracy_v2.csv, accuracy_v2_set2.csv, accuracy_v3_set3_all.csv (evaluate.py); "
-              "swap_check_swap_v3_test_score.csv, swap_check_swap_v4_test2_score.csv (score_swap_check.py). "
-              "Unsure rows left out. [C]")
+              "cost agent test sets 1-2: first pass (git 5b740d8; notes/predictions.md); final test: "
+              "swap_check_swap_v4_final.csv (score_swap_check.py). Unsure rows left out. [C]")
     slides.append(s)
 
     # 8 testing: injected errors
@@ -289,7 +293,7 @@ def build():
     false_alarm = sum(r["gates_failed"] != "none" for r in controls)
     for k, (big, small, col) in enumerate([(f"{caught}/{len(planted)}", "planted errors caught\nby the code gates", TEAL),
                                            (f"{false_alarm}/{len(controls)}", "false alarms on\ncorrect rows", TEAL),
-                                           ("115", "unit tests pass\n(python3 -m unittest)", DARK)]):
+                                           ("116", "unit tests pass\n(python3 -m unittest)", DARK)]):
         x = 0.6 + k * 2.75
         s.box(x, 2.15, 2.5, 2.0, fill=PANEL)
         s.box(x + 0.1, 2.2, 2.3, 1.05, big, size=44, bold=True, color=col, font=HEAD, anchor="ctr", align="ctr")
@@ -302,7 +306,7 @@ def build():
               color=WHITE, align="ctr", anchor="ctr", inset=0.01)
     you_write(s, 0.6, 4.45, 8.1, 2.2, "【你写：这个测试怎么做的（把已知正确的行故意改错，看门能不能拦下）；"
                                       "漏掉的那一个是代码已知的局限，说清楚，下一步怎么补】")
-    source(s, "pilot/demo/injected_errors.csv (tools/demo_injected_errors.py); 115 tests in pilot/tests, run 2026-12-12. [C]")
+    source(s, "pilot/demo/injected_errors.csv (tools/demo_injected_errors.py); 116 tests in pilot/tests, run 2026-12-12. [C]")
     slides.append(s)
 
     # 9 result: cost of device papers
@@ -310,10 +314,8 @@ def build():
     header(s, 9, "RESULT: COST FROM A NORMAL DEVICE PAPER", "impact 20")
     title_slot(s)
     cost_items = []
-    for sid, name in [("zhang2024b", "zhang2024b"), ("zou2022a", "zou2022a"), ("bouich2022a", "bouich2022a")]:
+    for sid, name in [("cao2022a", "cao2022a"), ("tong2019a", "tong2019a"), ("fan2024a", "fan2024a")]:
         for r in read_csv(PILOT / "out" / f"{sid}_swap_v4_cost.csv"):
-            if sid == "zou2022a" and r["case"] not in ("control", "Py"):
-                continue          # the 4 Py cases have the same cost; one is shown
             v = float(r["nominal_USD2025_per_m2"])
             lb = r["lower_bound"] == "yes"
             cost_items.append((f"{name} · {r['case']}", v, AMBER if lb else TEAL,
@@ -324,8 +326,8 @@ def build():
     hbars(s, 0.6, 2.45, 8.8, cost_items, 420, bar_h=0.4, gap=0.17, label_w=3.4, unit="", right=2.1)
     you_write(s, 9.6, 2.0, 3.1, 4.6, "【你写：这个数说明什么、对谁有用（比如实验室选电极）。"
                                      "“下限”＝有材料没找到价格，所以真实成本更高——要讲】", size=13)
-    source(s, "pilot/out/<paper>_swap_v4_cost.csv (run_swap_agent.py, 2026-12-12); agent output, rows checked by the "
-              "student except the rows added on 2026-12-12. [C]")
+    source(s, "pilot/out/<paper>_swap_v4_cost.csv (run_swap_agent.py, final test 2026-12-12); agent output, every row "
+              "checked by the student (97/99 correct). [C]")
     slides.append(s)
 
     # 10 impact and limits
