@@ -1,0 +1,849 @@
+{
+ "id": "https://openalex.org/W4226119391",
+ "doi": "https://doi.org/10.1016/j.cej.2022.135458",
+ "title": "All green solvent engineering of organic–inorganic hybrid perovskite layer for high-performance solar cells",
+ "display_name": "All green solvent engineering of organic–inorganic hybrid perovskite layer for high-performance solar cells",
+ "alternate_titles": [],
+ "publication_year": 2022,
+ "publication_date": "2022-02-22",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4226119391",
+  "doi": "https://doi.org/10.1016/j.cej.2022.135458"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1016/j.cej.2022.135458",
+  "doi": "https://doi.org/10.1016/j.cej.2022.135458",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1016/j.cej.2022.135458",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S149937609",
+   "display_name": "Chemical Engineering Journal",
+   "issn_l": "1385-8947",
+   "issn": [
+    "1385-8947",
+    "1873-3212"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-1",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320990"
+   ],
+   "host_organization_lineage_names": [
+    "Elsevier BV"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Chemical Engineering Journal",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4226119391"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://doi.org/10.2139/ssrn.3993294",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5108658317",
+    "display_name": "Xiaobing Cao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xiaobing Cao",
+   "raw_affiliation_strings": [
+    "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5059686351",
+    "display_name": "Lei Hao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lei Hao",
+   "raw_affiliation_strings": [
+    "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5074069050",
+    "display_name": "Zijin Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0262-1364",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0262-1364"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zijin Liu",
+   "raw_affiliation_strings": [
+    "School of Textile Materials and Engineering, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Textile Materials and Engineering, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5043394243",
+    "display_name": "Gengyang Su",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Gengyang Su",
+   "raw_affiliation_strings": [
+    "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5078699325",
+    "display_name": "Xin Hai He",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1018-3512",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1018-3512"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Xin He",
+   "raw_affiliation_strings": [
+    "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5112659855",
+    "display_name": "Qingguang Zeng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3453-3804",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3453-3804",
+     "https://orcid.org/0000-0002-9922-8712"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4210151615",
+     "display_name": "Wuyi University",
+     "ror": "https://ror.org/0488wz367",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qingguang Zeng",
+   "raw_affiliation_strings": [
+    "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Applied Physics and Materials, Wuyi University, Jiangmen, Guangdong 529020, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4210151615"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5075037129",
+    "display_name": "Jinquan Wei",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5827-2231",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5827-2231"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I4391767896",
+     "display_name": "State Key Laboratory of New Ceramics and Fine Processing",
+     "ror": "https://ror.org/01t8xrx60",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4391767896",
+      "https://openalex.org/I99065089"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I99065089",
+     "display_name": "Tsinghua University",
+     "ror": "https://ror.org/03cve4549",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I99065089"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jinquan Wei",
+   "raw_affiliation_strings": [
+    "State Key Lab of New Ceramics and Fine Processing, Education Ministry Key Laboratory for Advanced Materials Processing Technology, School of Materials Science and Engineering, Tsinghua University, Beijing 100084, PR China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "State Key Lab of New Ceramics and Fine Processing, Education Ministry Key Laboratory for Advanced Materials Processing Technology, School of Materials Science and Engineering, Tsinghua University, Beijing 100084, PR China",
+     "institution_ids": [
+      "https://openalex.org/I4391767896",
+      "https://openalex.org/I99065089"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 3,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5075037129",
+  "https://openalex.org/A5078699325"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I4210151615",
+  "https://openalex.org/I4391767896",
+  "https://openalex.org/I99065089"
+ ],
+ "apc_list": {
+  "value": 3910,
+  "currency": "USD",
+  "value_usd": 3910
+ },
+ "apc_paid": null,
+ "fwci": 3.9414,
+ "has_fulltext": false,
+ "cited_by_count": 63,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.95377272,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 97,
+  "max": 98
+ },
+ "biblio": {
+  "volume": "437",
+  "issue": null,
+  "first_page": "135458",
+  "last_page": "135458"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9994999766349792,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10107",
+   "display_name": "Ferroelectric and Piezoelectric Materials",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.871999979019165
+  },
+  {
+   "id": "https://openalex.org/keywords/organic-inorganic-hybrid-perovskites",
+   "display_name": "organic-inorganic hybrid perovskites",
+   "score": 0.8920000195503235
+  },
+  {
+   "id": "https://openalex.org/keywords/fapbi3",
+   "display_name": "FAPbI3",
+   "score": 0.7279999852180481
+  },
+  {
+   "id": "https://openalex.org/keywords/mapbbr3",
+   "display_name": "MAPbBr3",
+   "score": 0.8769999742507935
+  },
+  {
+   "id": "https://openalex.org/keywords/triethyl-phosphate",
+   "display_name": "triethyl phosphate",
+   "score": 0.878000020980835
+  },
+  {
+   "id": "https://openalex.org/keywords/dibutyl-ether",
+   "display_name": "dibutyl ether",
+   "score": 0.9729999899864197
+  },
+  {
+   "id": "https://openalex.org/keywords/antisolvent",
+   "display_name": "antisolvent",
+   "score": 0.8740000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/solvent-toxicity",
+   "display_name": "solvent toxicity",
+   "score": 0.6119999885559082
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-film-crystallization",
+   "display_name": "perovskite film crystallization",
+   "score": 0.8190000057220459
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.7390000224113464
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C2780471494",
+   "wikidata": "https://www.wikidata.org/wiki/Q146505",
+   "display_name": "Solvent",
+   "level": 2,
+   "score": 0.8070391416549683
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6868840456008911
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.5581722259521484
+  },
+  {
+   "id": "https://openalex.org/C203036418",
+   "wikidata": "https://www.wikidata.org/wiki/Q284256",
+   "display_name": "Crystallization",
+   "level": 2,
+   "score": 0.5220277905464172
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.5049992203712463
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.3659413754940033
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.3383834660053253
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.27641311287879944
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1016/j.cej.2022.135458",
+   "doi": "https://doi.org/10.1016/j.cej.2022.135458",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.cej.2022.135458",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S149937609",
+    "display_name": "Chemical Engineering Journal",
+    "issn_l": "1385-8947",
+    "issn": [
+     "1385-8947",
+     "1873-3212"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Chemical Engineering Journal",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "doi:10.2139/ssrn.3993294",
+   "doi": "https://doi.org/10.2139/ssrn.3993294",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.3993294",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.2139/ssrn.3993294",
+  "doi": "https://doi.org/10.2139/ssrn.3993294",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.2139/ssrn.3993294",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210172589",
+   "display_name": "SSRN Electronic Journal",
+   "issn_l": "1556-5068",
+   "issn": [
+    "1556-5068"
+   ],
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/I1318003438",
+   "host_organization_name": "RELX Group (Netherlands)",
+   "host_organization_lineage": [
+    "https://openalex.org/I1318003438"
+   ],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "submittedVersion",
+  "is_accepted": false,
+  "is_published": false,
+  "raw_source_name": null,
+  "raw_type": "posted-content"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9090999960899353,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  },
+  {
+   "score": 0.5925999879837036,
+   "display_name": "Responsible consumption and production",
+   "id": "https://metadata.un.org/sdg/12"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "grobid_xml": false,
+  "pdf": false
+ },
+ "content_urls": null,
+ "referenced_works_count": 55,
+ "referenced_works": [
+  "https://openalex.org/W1994858745",
+  "https://openalex.org/W2011472471",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2062571793",
+  "https://openalex.org/W2070449229",
+  "https://openalex.org/W2070589101",
+  "https://openalex.org/W2075511306",
+  "https://openalex.org/W2098911987",
+  "https://openalex.org/W2106706072",
+  "https://openalex.org/W2123857657",
+  "https://openalex.org/W2129970907",
+  "https://openalex.org/W2132189412",
+  "https://openalex.org/W2197824282",
+  "https://openalex.org/W2269355212",
+  "https://openalex.org/W2314462761",
+  "https://openalex.org/W2321578105",
+  "https://openalex.org/W2549518562",
+  "https://openalex.org/W2739277643",
+  "https://openalex.org/W2770413462",
+  "https://openalex.org/W2791109213",
+  "https://openalex.org/W2800294230",
+  "https://openalex.org/W2800436328",
+  "https://openalex.org/W2800683926",
+  "https://openalex.org/W2850973227",
+  "https://openalex.org/W2884760671",
+  "https://openalex.org/W2905264563",
+  "https://openalex.org/W2914113412",
+  "https://openalex.org/W2914596984",
+  "https://openalex.org/W2923019151",
+  "https://openalex.org/W2934047558",
+  "https://openalex.org/W2952213661",
+  "https://openalex.org/W2965122300",
+  "https://openalex.org/W2971092695",
+  "https://openalex.org/W2994707272",
+  "https://openalex.org/W2997923868",
+  "https://openalex.org/W2999781650",
+  "https://openalex.org/W3000414929",
+  "https://openalex.org/W3006679867",
+  "https://openalex.org/W3021907800",
+  "https://openalex.org/W3025922687",
+  "https://openalex.org/W3042437306",
+  "https://openalex.org/W3047906196",
+  "https://openalex.org/W3080891749",
+  "https://openalex.org/W3088349018",
+  "https://openalex.org/W3088739094",
+  "https://openalex.org/W3089650593",
+  "https://openalex.org/W3107256123",
+  "https://openalex.org/W3111080430",
+  "https://openalex.org/W3130174494",
+  "https://openalex.org/W3130196049",
+  "https://openalex.org/W3172269439",
+  "https://openalex.org/W3179103525",
+  "https://openalex.org/W3184528316",
+  "https://openalex.org/W3207095334",
+  "https://openalex.org/W4236284781"
+ ],
+ "related_works": [
+  "https://openalex.org/W3191890120",
+  "https://openalex.org/W4393279692",
+  "https://openalex.org/W2739277643",
+  "https://openalex.org/W2999781650",
+  "https://openalex.org/W4385429823",
+  "https://openalex.org/W4410823660",
+  "https://openalex.org/W3134313854",
+  "https://openalex.org/W4401733696",
+  "https://openalex.org/W3000414929"
+ ],
+ "abstract_inverted_index": null,
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4226119391",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 20
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 17
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 8
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2022-05-05T00:00:00"
+}

@@ -1,0 +1,13 @@
+{
+ "study_id": "fan2024a",
+ "record_id": "fan2024a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "costs (≈0.343 USD m−2 compared to 0.754 USD m−2 for Ag,",
+ "page": 2,
+ "note": "This is a device paper on Mo electrodes for 1 cm2 p-i-n cells. Its only cost figure is an electrode material cost per m2, cited to ref. [5] and to SI Table S1, which is not in the file. It does not build a cost estimate for making the cell or module. E3 does not fit because the paper is not a review. If SI Table S1 turns out to contain the authors' own cost model, the student should re-check this paper.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

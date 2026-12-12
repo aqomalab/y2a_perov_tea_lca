@@ -1,0 +1,1848 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_line_id": "L01",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "ITO glass (substrate+TCO)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 12.8,
+   "new_price_low": 12.8,
+   "new_price_high": 12.8,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "Device is built on bought ITO glass [V fan2024a p8], so Chang's FTO glass is replaced. Price = bhati2025a Table 2 'Substrate+TCO ITO glass' layer cost printed as 1.28E+01, i.e. 1.28 x 10^1 = 12.8 USD/m2 [C], at a reference capacity of 1.00E+06 m2/yr, with a 43.6 % price decrease per 10x volume [V]. Usage 1 m2/m2. Year = 2025-1 (OpenAlex), assumed. Fix v3: label changed from [V] to [C] because 12.8 is the decimal form of the quoted 1.28E+01.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range in the source (no_range); price year assumed; layer cost at reference capacity, not scaled. Step has no other lines, so no double count.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "further purification. ITO substrate (Advanced Election Technology Co.,",
+     "supports": "substrate is bought ITO glass"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+     "supports": "price 1.28E+01 = 12.8 USD/m2, 43.6 %/10x, reference capacity 1e6 m2/yr"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Table 2 also includes the reference annual production capacity and the price at the reference production capacity",
+     "supports": "meaning of the columns"
+    }
+   ],
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's Glass Cleaning step and lines: the paper cleans its ITO glass with detergent, water, acetone and ethanol [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "TheITOglasssubstratesweresequentiallycleaned using detergent, ultra-pure water, acetone, and ethanol.",
+     "supports": "substrate is cleaned: keep step"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_line_id": "L02",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "PTAA",
+   "new_usage_nominal": 0.015,
+   "new_usage_low": 0.015,
+   "new_usage_high": 0.015,
+   "new_usage_unit": "g",
+   "new_price_nominal": 352.5,
+   "new_price_low": 352.5,
+   "new_price_high": 352.5,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2020,
+   "new_flags": "lab_scale; lab_process_replaced; no_range; cost_year_assumed",
+   "why": "HTL on the substrate side (p-i-n) maps to the spray step (layer_map); PTAA replaces the TiO2 precursor TAA; lab spin coating replaced by Chang's step. No tier-1 paper has PTAA (searched chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1, chang2020a, dauskardt2026a, song2017a/2018a): tier 2 chen2021a Table 1: 352500 USD/kg -> 352.5 USD/g [C], usage 0.015 g/m2 (8 nm) [V]; catalogue sale price (Solaris Chem). Year 2021-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 catalogue price (lab_scale, rule 7a); no range; spray pyrolysis tool for a polymer HTL is the layer_map default, not a demonstrated route.",
+   "sources": [
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "PTAA (8 nm) 352500 0.015 5.29 (a)",
+     "supports": "price 352500 USD/kg, usage 0.015 g/m2"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "Module materials Price ($/kg) Weight (g/m2) Cost($/m2) Reference",
+     "supports": "units"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar,",
+     "supports": "catalogue (lab-scale) price"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "UV–Ozone treatment, a PTAA solution (2 mg mL−1 in CB) was spin-",
+     "supports": "HTL is PTAA in chlorobenzene"
+    }
+   ],
+   "price_source_study": "chen2021a",
+   "usage_source_study": "chen2021a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Ethanol",
+   "new_line_id": "L03",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "Chlorobenzene",
+   "new_usage_nominal": 15.4,
+   "new_usage_low": 7.3,
+   "new_usage_high": 29.3,
+   "new_usage_unit": "mL",
+   "new_price_nominal": 0.03,
+   "new_price_low": 0.02,
+   "new_price_high": 0.06,
+   "new_price_unit": "USD/mL",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "The paper's PTAA solvent is chlorobenzene (CB) [V], so Chang's ethanol in this step is replaced. Usage and price taken from chang2017a Table 8 'Coat HTM Chlorobenzene' 15.4 (7.3-29.3) mL, 0.03 (0.02-0.06) USD/mL [V]; transferring the HTM-coat solvent usage to the PTAA layer is an assumption [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Solvent usage per m2 for the PTAA layer is assumed equal to Chang's HTM-coat chlorobenzene usage.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Coat HTM Chlorobenzene mL 15.4 (7.3-29.3) [35 ] 0.03 (0.02-0.06) [32 ]",
+     "supports": "usage and price of chlorobenzene with ranges"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "UV–Ozone treatment, a PTAA solution (2 mg mL−1 in CB) was spin-",
+     "supports": "solvent is chlorobenzene"
+    }
+   ],
+   "price_source_study": "chang2017a",
+   "usage_source_study": "chang2017a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Acetylacetone is a TiO2 precursor additive; the device's HTL is PTAA, no TiO2 [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "ITO/PTAA/PVSK/C60/SnO2/ITO/Mo, the ITO buﬀer layer was deposited",
+     "supports": "stack has no TiO2"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep P1 laser step (now patterns ITO/PTAA): the paper makes only 1 cm2 single cells, so no other interconnection is shown; per layer_map v2 the factory still makes modules with P1-P3 lasers.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "The eﬀective area of cells is 1 cm2.",
+     "supports": "single cells only; no module interconnection described"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Coat OAI interlayer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "OAI/DMF solution is coated on PTAA as a separate pass [V]; Chang has no such step, so a new solution-coating step with Chang's blade coater is added (layer_map: interlayer -> blade-coat step).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Chang has no interlayer step; blade coater for a wetting treatment is an assumption.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "Technology, ZB1010JRT). After the substrate cooled down, OAI/DMF so-",
+     "supports": "OAI solution coated on PTAA"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Blade Coater and Drier"
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L04",
+   "new_step": "Coat OAI interlayer",
+   "new_item": "n-octylammonium iodide (OAI)",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "No price or usage for OAI found in any tier-1 or tier-2 paper of the library (searched 'octylammonium', 'OAI'); left null, so this layer is a lower bound. The DMF solvent of this pass is also not costed.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "OAI price and usage missing in library; DMF solvent for this pass not costed.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "Technology, ZB1010JRT). After the substrate cooled down, OAI/DMF so-",
+     "supports": "material OAI in DMF"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Planar p-i-n device with no mesoporous scaffold [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "ITO/PTAA/PVSK/C60/SnO2/ITO/Mo, the ITO buﬀer layer was deposited",
+     "supports": "no mesoporous layer in the stack"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep Chang's two-step route (PbI2 coat + laser + MAI dip) for the lab one-step spin coating with CB antisolvent; PbI2 and DMF lines kept (device uses PbI2 in DMF:DMSO). DMSO co-solvent and antisolvent CB not costed.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "DMSO and the 200 uL CB antisolvent are not in the factory route; composition differs from Chang's MAPbI3.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "perovskite precursors"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "spin-coated onto glass/ITO/PTAA at 1000 rpm for 10 s, subsequently",
+     "supports": "lab process is spin coating"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L05",
+   "new_step": "Perovskite PbI2 coat",
+   "new_item": "PbBr2",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 13.6,
+   "new_price_low": 13.6,
+   "new_price_high": 13.6,
+   "new_price_unit": "EUR/g",
+   "new_price_year": 2024,
+   "new_flags": "lab_scale; no_range",
+   "why": "Br on the B-site halide (PbBr2) gets a line (layer_map v2). No tier-1 paper has PbBr2 (searched chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1); tier-2 principe2026a Table 9 retail price 68.00 EUR/5 g -> 13.6 EUR/g [C], year 2024 stated. No factory usage per m2 found (principe's 4.0 mg per 1 cm2 lab cell is a spin-coating amount, not used): usage null.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 catalogue price (lab_scale); usage per m2 missing, so the line is not costed until a usage is found.",
+   "sources": [
+    {
+     "study_id": "principe2026a",
+     "page": 15,
+     "quote": "PbBr2 TCI Europe N.V. 68.00 €/5 g 4.0 mg",
+     "supports": "price 68 EUR per 5 g"
+    },
+    {
+     "study_id": "principe2026a",
+     "page": 15,
+     "quote": "Retail prices in 2024 and quantity of materials required to produce an inverted",
+     "supports": "price year 2024, retail"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "device uses PbBr2"
+    }
+   ],
+   "price_source_study": "principe2026a",
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep this laser step: single-cell paper, factory makes modules (layer_map v2); no other interconnection is described.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "The eﬀective area of cells is 1 cm2.",
+     "supports": "single cells only"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Dip coat MAI",
+   "item": "MAI",
+   "new_line_id": "L06",
+   "new_step": "Dip coat MAI",
+   "new_item": "FAI",
+   "new_usage_nominal": 0.14,
+   "new_usage_low": 0.13,
+   "new_usage_high": 0.15,
+   "new_usage_unit": "g",
+   "new_price_nominal": 1.14,
+   "new_price_low": 0.73,
+   "new_price_high": 1.7,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed; lab_process_replaced",
+   "why": "The device has no MAI; FA is its main A-site cation (277 mg FAI) [V], so MAI is replaced by FAI. Tier-1 chang2017b Table S8 (CSIRO R2R coat): FAI 0.14 (0.13-0.15) g/m2, 1.14 (0.73-1.7) USD/g [V]. Year 2017-1 assumed.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "CSIRO's FAI usage is for a recipe where FAI is a minor additive to PbI2; this device has FAI:PbI2 = 277:821 mg, so the usage is probably low.",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+     "supports": "usage and price of FAI with ranges"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "PVSK precursor solution was prepared by mixing 22.5 mg CsI, 277 mg",
+     "supports": "FAI is the main A-site salt; no MAI"
+    }
+   ],
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L07",
+   "new_step": "Dip coat MAI",
+   "new_item": "CsI",
+   "new_usage_nominal": 0.18,
+   "new_usage_low": 0.18,
+   "new_usage_high": 0.18,
+   "new_usage_unit": "g",
+   "new_price_nominal": 2.08,
+   "new_price_low": 2.08,
+   "new_price_high": 2.08,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2020,
+   "new_flags": "lab_scale; no_range; cost_year_assumed",
+   "why": "Cs A-site salt (layer_map v2). No tier-1 paper has CsI (searched chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1, song2017a/2018a); tier-2 chen2021a Table 1: 2080 USD/kg -> 2.08 USD/g [C], 0.18 g/m2 for a 1 um Cs0.1FA0.9PbI3 film [V]; Sigma-Aldrich sale price. Year 2021-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 catalogue price (lab_scale, rule 7a); no range; usage for chen2021a's 1 um film with 10 % Cs, device has 22.5 mg CsI per mL.",
+   "sources": [
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+     "supports": "price 2080 USD/kg, usage 0.18 g/m2"
+    },
+    {
+     "study_id": "chen2021a",
+     "page": 8,
+     "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar,",
+     "supports": "catalogue price"
+    }
+   ],
+   "price_source_study": "chen2021a",
+   "usage_source_study": "chen2021a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L08",
+   "new_step": "Dip coat MAI",
+   "new_item": "MABr",
+   "new_usage_nominal": 0.11,
+   "new_usage_low": 0.11,
+   "new_usage_high": 0.11,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.4,
+   "new_price_low": 0.4,
+   "new_price_high": 0.4,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "MA/Br salt (layer_map v2). Tier-1 li2018a Table 1: CH3NH3Br 400 USD/kg -> 0.4 USD/g [C], 0.11 g/m2 [V]. Year 2018-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range in source; li2018a usage is for its own perovskite recipe, the device uses only 3.68 mg MABr per mL (likely over-counted).",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Perovskite layer CH3NH3Br 400 0.11 0.044",
+     "supports": "price 400 USD/kg, usage 0.11 g/m2"
+    },
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+     "supports": "units"
+    }
+   ],
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L09",
+   "new_step": "Dip coat MAI",
+   "new_item": "MACl",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Cl additive (layer_map v2: halides get a line). No price or usage for MACl in any tier-1 or tier-2 paper of the library (searched 'MACl', 'methylammonium chloride', 'CH3NH3Cl'); null, lower bound.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "MACl price and usage missing in library.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "device uses MACl"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Coat phenformin passivation",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Phenformin hydrochloride solution is coated and annealed on the perovskite as its own pass [V]; new solution step with Chang's blade coater (layer_map: interlayer).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Chang has no passivation step; tool choice assumed.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "formin hydrochloride/TFEA (or IPA) (1 mg mL−1) precursor was spin-",
+     "supports": "separate solution-coated passivation layer"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Blade Coater and Drier"
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L10",
+   "new_step": "Coat phenformin passivation",
+   "new_item": "phenformin hydrochloride",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "No price or usage for phenformin hydrochloride in any tier-1 or tier-2 paper (searched 'phenformin'); null, lower bound. TFEA/IPA solvent also not costed.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Phenformin price and usage missing; solvent not costed.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "nology), phenformin hydrochloride (Aladdin), n-octylammonium iodide",
+     "supports": "material"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "L11",
+   "new_step": "Coat HTM",
+   "new_item": "C60",
+   "new_usage_nominal": 0.1008,
+   "new_usage_low": 0.1008,
+   "new_usage_high": 0.1008,
+   "new_usage_unit": "g",
+   "new_price_nominal": 21.4,
+   "new_price_low": 21.4,
+   "new_price_high": 21.4,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+   "why": "Top-side ETL of a p-i-n device maps to Coat HTM (layer_map); C60 replaces P3HT. Tier-1 liu2025a Table 1: consumption 0.0504 g/m2, price 21.4 USD/g (printed '$ g−2'; cost 2.16 USD/m2 confirms per g), utilisation 0.50 -> usage 0.0504/0.50 = 0.1008 g/m2 [C]. Year 2025-1 assumed. [A] proposal: li2018a (tier 1) gives 160 USD/g, could bound a range.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; device and liu2025a both evaporate C60 (25 nm), but Chang's step is a blade coater: student should decide whether the Evaporator tool fits better.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "2 0.0504 g 21.4 $ ­g−2 0.50 2.16",
+     "supports": "C60 consumption, price, utilisation, cost"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Materials Consumptions Price Utilization",
+     "supports": "column meaning"
+    },
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Recombination layer C60 160,000 0.026 4.100",
+     "supports": "alternative tier-1 price for a proposed range [A]"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "quent annealing step at 100°C for 5 min. After that, a 25 nm-thick C60",
+     "supports": "ETL is 25 nm C60"
+    }
+   ],
+   "price_source_study": "liu2025a",
+   "usage_source_study": "liu2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Li-TFSI is a P3HT dopant; the C60 layer is evaporated pure, no dopant in the paper [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "layerwasthermallyevaporatedontothepassivatedPVSKfilmatarateof 0.2 Å s−1 under high vacuum",
+     "supports": "C60 evaporated, no dopants"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "tBP is a P3HT additive; the C60 layer has none [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "quent annealing step at 100°C for 5 min. After that, a 25 nm-thick C60",
+     "supports": "ETL is pure C60"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Chang's chlorobenzene line in Coat HTM is kept as the coating solvent for C60 in the blade-coat route [A]; the lab (and liu2025a) evaporates C60 without solvent.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Chlorobenzene kept only because the factory route is Chang's blade coater; remove it if the step is switched to evaporation.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by",
+     "supports": "factory-scale C60 route is evaporation"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "ALD SnO2 buffer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "≈6 nm SnO2 by ALD on C60 is a separate layer [V]; no Chang tool does ALD, so a new tool type 'ALD (bhati2025a Table 3)' is used.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "New tool type has null floor area, downtime and staff: step cost is a lower bound.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "≈6nmSnO2 was deposited on the top of C60 with the ALD deposition",
+     "supports": "ALD SnO2 layer"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "ALD (bhati2025a Table 3)"
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L12",
+   "new_step": "ALD SnO2 buffer",
+   "new_item": "SnOx (deposition material)",
+   "new_usage_nominal": 0.0125,
+   "new_usage_low": 0.0125,
+   "new_usage_high": 0.0125,
+   "new_usage_unit": "cm3",
+   "new_price_nominal": 24.3,
+   "new_price_low": 24.3,
+   "new_price_high": 24.3,
+   "new_price_unit": "USD/cm3",
+   "new_price_year": 2024,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "Tier-1 liu2025a Table 1 SnOx on C60: 0.01 cm3/m2 at 24.3 USD/cm3, utilisation 0.80 -> usage 0.01/0.80 = 0.0125 cm3/m2 [C] (cost 0.304 USD/m2 matches). Year 2025-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "liu2025a deposits SnOx by RPD; the device's ALD precursor TDMASn has no price in the library (chang2020a and bhati2025b name TDMASn as the costliest precursor, without a number), so this may be low.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "2 0.01 ­cm3 24.3 $ 0.80 0.304",
+     "supports": "SnOx consumption, price, utilisation, cost"
+    },
+    {
+     "study_id": "bhati2025b",
+     "page": 3,
+     "quote": "(TDMASn) used for the ALD of the ETL layer of SnO2 for the",
+     "supports": "TDMASn is a major cost (no number)"
+    }
+   ],
+   "price_source_study": "liu2025a",
+   "usage_source_study": "liu2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep this laser step (P2 before the back contact): single-cell paper, factory makes modules (layer_map v2).",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "The eﬀective area of cells is 1 cm2.",
+     "supports": "single cells only"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Rigid ITO-glass device; the paper states no encapsulation, so Chang's glass/EVA/edge seal, ribbon and solder lines are kept. Fix v3: the fan2024a quote is on p8 (not p9).",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "TheITOglasssubstratesweresequentiallycleaned using detergent, ultra-pure water, acetone, and ethanol.",
+     "supports": "rigid glass substrate"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Encapsulate Glass/Eva/Edge Seal m2 1 (1-1) 10.4 (9.9-16) [28 ]",
+     "supports": "kept Chang line"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: every module needs a J-box, test and packaging; nothing in the paper changes it.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "J-box, Test, Pack J-box Each 1.4 (1.4-1.4) 6.1 (5.8-9.1) [28 ]",
+     "supports": "kept Chang line"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Gate 'complete' asked for a potassium (K) source; the perovskite has no K: the full precursor list is CsI, FAI, MABr, PbI2, PbBr2 and MACl in DMF:DMSO, and no potassium salt appears in the materials list (grep 'potassium', 'KI', 'KBr', 'KCl' on fan2024a: no hit). The 'K' most likely comes from the label 'PVSK' (= perovskite). No K line is added.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Gate flagged a K source that the device does not contain (probably parsed from 'PVSK'); student to confirm.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "PVSK precursor solution was prepared by mixing 22.5 mg CsI, 277 mg",
+     "supports": "precursor list (part 1): Cs, FA, no K"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "precursor list (part 2): MA, Pb, Br, Cl, no K"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "≈150 nm ITO buffer sputtered on SnO2 [V]; Chang has no sputter tool, so new tool type 'Magnetron sputtering (bhati2025a Table 3)'.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "New tool has null floor area, downtime and staff: lower bound.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "QAM-4W-STS) under conditions of 90 W/0.5 Pa/150 nm. Subsequently,",
+     "supports": "sputtered 150 nm ITO buffer"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "ITO/PTAA/PVSK/C60/SnO2/ITO/Mo, the ITO buﬀer layer was deposited",
+     "supports": "main device has ITO buffer"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Magnetron sputtering (bhati2025a Table 3)"
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L13",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "ITO (sputter material)",
+   "new_usage_nominal": 0.375,
+   "new_usage_low": 0.375,
+   "new_usage_high": 0.375,
+   "new_usage_unit": "cm3",
+   "new_price_nominal": 9,
+   "new_price_low": 9,
+   "new_price_high": 9,
+   "new_price_unit": "USD/cm3",
+   "new_price_year": 2024,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "Tier-1 liu2025a Table 1 sputtered top ITO: 0.3 cm3/m2, 9.00 USD/cm3, utilisation 0.80 -> 0.3/0.80 = 0.375 cm3/m2 [C] (cost 3.38 USD/m2 matches). Year 2025-1 assumed. liu's 0.3 cm3/m2 implies ~300 nm vs the device's 150 nm (not scaled).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; liu2025a's ITO is thicker (top electrode) than this 150 nm buffer, probably over-counted.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "ITO2 0.3 ­cm3 9.00 $ 0.80 3.38",
+     "supports": "ITO consumption, price, utilisation, cost"
+    },
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "tion of Cu by thermal evaporating and ITO by magnetron sputtering;",
+     "supports": "ITO sputtered in the liu2025a factory"
+    }
+   ],
+   "price_source_study": "liu2025a",
+   "usage_source_study": "liu2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Sputter Ti seed",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "≈3 nm Ti seed sputtered between ITO and Mo [V]; separate pass, new step with the sputter tool type.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "New tool has null floor area, downtime and staff: lower bound.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 2,
+     "quote": "was further optimized by employing the titanium (Ti) (≈3nm)",
+     "supports": "Ti seed layer"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Magnetron sputtering (bhati2025a Table 3)"
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L14",
+   "new_step": "Sputter Ti seed",
+   "new_item": "Ti (sputter target)",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "No Ti price or usage in any tier-1 or tier-2 paper of the library; null (3 nm layer, material cost likely small).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Ti price and usage missing in library.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 2,
+     "quote": "was further optimized by employing the titanium (Ti) (≈3nm)",
+     "supports": "material Ti"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Ti/Mo",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "L15",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Mo",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.0127,
+   "new_price_low": 0.0127,
+   "new_price_high": 0.0127,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+   "why": "Mo (≈600 nm) replaces Ag as back contact in Chang's contact step. No tier-1 paper has Mo (searched chang2017a T8, chang2017b S8, bhati2025a T2, liu2025a T1, li2018a T1); tier-2 londono2025a: 1.1 g molybdenum = 1.40 US cents -> 0.014/1.1 = 0.0127 USD/g [C], large-scale market price. No usage per m2 in tier 1/2 (fan2024a's 0.343 USD/m2 is tier 3): usage null. Year 2025-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 price of Mo raw material (for MoS2 synthesis), not a sputter target; usage missing; paper says Mo must be sputtered (high melting point), so Chang's evaporator may be the wrong tool.",
+   "sources": [
+    {
+     "study_id": "londono2025a",
+     "page": 2,
+     "quote": "Molybdenum 1.1 g 1.40¢ [39]",
+     "supports": "price"
+    },
+    {
+     "study_id": "londono2025a",
+     "page": 2,
+     "quote": "All the cost inventories reflect the market prices and were obtained from industrial suppliers for large-scale procurement.",
+     "supports": "market (not catalogue) price"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 2,
+     "quote": "ing point of Mo dictated its deposition via a sputtering pro-",
+     "supports": "Mo is sputtered"
+    }
+   ],
+   "price_source_study": "londono2025a",
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Ag",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Gate 'complete' asked for a potassium (K) source; the perovskite has no K: the full precursor list is CsI, FAI, MABr, PbI2, PbBr2 and MACl in DMF:DMSO, and no potassium salt appears in the materials list (grep 'potassium', 'KI', 'KBr', 'KCl' on fan2024a: no hit). The 'K' most likely comes from the label 'PVSK' (= perovskite). No K line is added.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Gate flagged a K source that the device does not contain (probably parsed from 'PVSK'); student to confirm.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "PVSK precursor solution was prepared by mixing 22.5 mg CsI, 277 mg",
+     "supports": "precursor list (part 1): Cs, FA, no K"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "precursor list (part 2): MA, Pb, Br, Cl, no K"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Ag",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The Ag comparison device keeps the ITO buffer (ITO/PTAA/PVSK/C60/SnO2/ITO/Ag, Figure 5) [V per stack extraction]; same new sputter step.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "New tool has null inputs; Ag device structure taken from the figure context, check.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "Compared with the Ag electrode device, the Mo electrode device demon-",
+     "supports": "Ag comparison device"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "QAM-4W-STS) under conditions of 90 W/0.5 Pa/150 nm. Subsequently,",
+     "supports": "ITO buffer by sputtering"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Magnetron sputtering (bhati2025a Table 3)"
+  },
+  {
+   "case": "Ag",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L16",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "ITO (sputter material)",
+   "new_usage_nominal": 0.375,
+   "new_usage_low": 0.375,
+   "new_usage_high": 0.375,
+   "new_usage_unit": "cm3",
+   "new_price_nominal": 9,
+   "new_price_low": 9,
+   "new_price_high": 9,
+   "new_price_unit": "USD/cm3",
+   "new_price_year": 2024,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "As L13: liu2025a 0.3 cm3/m2 / 0.80 utilisation = 0.375 cm3/m2 [C], 9.00 USD/cm3; year 2025-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; liu2025a's ITO thicker than the 150 nm buffer.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "ITO2 0.3 ­cm3 9.00 $ 0.80 3.38",
+     "supports": "ITO consumption, price, utilisation"
+    }
+   ],
+   "price_source_study": "liu2025a",
+   "usage_source_study": "liu2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "Ag",
+   "action": "note",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Ag (≈150 nm) is thermally evaporated as in Chang: keep Chang's Silver and Mask lines. No Ti seed added: the text does not say a seed is used with Ag.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Whether the Ag device has a Ti seed is not stated.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "10−6 Torr). The Ag electrode (≈150 nm) was thermally evaporated under",
+     "supports": "Ag evaporated"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Au/Mo",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Gate 'complete' asked for a potassium (K) source; the perovskite has no K: the full precursor list is CsI, FAI, MABr, PbI2, PbBr2 and MACl in DMF:DMSO, and no potassium salt appears in the materials list (grep 'potassium', 'KI', 'KBr', 'KCl' on fan2024a: no hit). The 'K' most likely comes from the label 'PVSK' (= perovskite). No K line is added.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Gate flagged a K source that the device does not contain (probably parsed from 'PVSK'); student to confirm.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "PVSK precursor solution was prepared by mixing 22.5 mg CsI, 277 mg",
+     "supports": "precursor list (part 1): Cs, FA, no K"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "precursor list (part 2): MA, Pb, Br, Cl, no K"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Au/Mo",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The Au seed sits between the ITO underlayer and Mo, so this device has the ITO buffer [V]; same new sputter step.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "New tool has null inputs: lower bound.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 5,
+     "quote": "Supporting Information). Herein, a seed layer (3 nm Au or Ti)",
+     "supports": "seed layer between underlayer (ITO) and Mo"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Magnetron sputtering (bhati2025a Table 3)"
+  },
+  {
+   "case": "Au/Mo",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L17",
+   "new_step": "Sputter ITO buffer",
+   "new_item": "ITO (sputter material)",
+   "new_usage_nominal": 0.375,
+   "new_usage_low": 0.375,
+   "new_usage_high": 0.375,
+   "new_usage_unit": "cm3",
+   "new_price_nominal": 9,
+   "new_price_low": 9,
+   "new_price_high": 9,
+   "new_price_unit": "USD/cm3",
+   "new_price_year": 2024,
+   "new_flags": "no_range; cost_year_assumed",
+   "why": "As L13: liu2025a 0.3/0.80 = 0.375 cm3/m2 [C], 9.00 USD/cm3; year 2025-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "No range; liu2025a's ITO thicker than the 150 nm buffer.",
+   "sources": [
+    {
+     "study_id": "liu2025a",
+     "page": 4,
+     "quote": "ITO2 0.3 ­cm3 9.00 $ 0.80 3.38",
+     "supports": "ITO consumption, price, utilisation"
+    }
+   ],
+   "price_source_study": "liu2025a",
+   "usage_source_study": "liu2025a",
+   "new_tool": ""
+  },
+  {
+   "case": "Au/Mo",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "Evaporate Au seed",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "3 nm Au seed is thermally evaporated [V]: new step on Chang's Evaporator tool.",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "was thermally evaporated at a rate of 1 Å s−1 under high vacuum (<4 ×",
+     "supports": "Au seed evaporated"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "Evaporator"
+  },
+  {
+   "case": "Au/Mo",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_line_id": "L18",
+   "new_step": "Evaporate Au seed",
+   "new_item": "Gold",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 46,
+   "new_price_low": 36,
+   "new_price_high": 100,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Price from tier-1 chang2017a Table 8 'Gold Evap Gold' 46 (36-100) USD/g [V]; year 2017-1 assumed. Chang's 5 g/m2 is for a full Au contact, not a 3 nm seed, so usage is left null.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Usage for a 3 nm Au seed not in library.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+     "supports": "gold price with range"
+    }
+   ],
+   "price_source_study": "chang2017a",
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Au/Mo",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "L19",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Mo",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.0127,
+   "new_price_low": 0.0127,
+   "new_price_high": 0.0127,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+   "why": "As L15: Mo replaces Ag; tier-2 londono2025a 1.40 US cents / 1.1 g = 0.0127 USD/g [C]; usage null.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 raw Mo price, not a target; usage missing; Mo is sputtered, evaporator may be wrong tool.",
+   "sources": [
+    {
+     "study_id": "londono2025a",
+     "page": 2,
+     "quote": "Molybdenum 1.1 g 1.40¢ [39]",
+     "supports": "price"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 2,
+     "quote": "ing point of Mo dictated its deposition via a sputtering pro-",
+     "supports": "Mo sputtered"
+    }
+   ],
+   "price_source_study": "londono2025a",
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Mo no ITO buffer",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Gate 'complete' asked for a potassium (K) source; the perovskite has no K: the full precursor list is CsI, FAI, MABr, PbI2, PbBr2 and MACl in DMF:DMSO, and no potassium salt appears in the materials list (grep 'potassium', 'KI', 'KBr', 'KCl' on fan2024a: no hit). The 'K' most likely comes from the label 'PVSK' (= perovskite). No K line is added.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Gate flagged a K source that the device does not contain (probably parsed from 'PVSK'); student to confirm.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "PVSK precursor solution was prepared by mixing 22.5 mg CsI, 277 mg",
+     "supports": "precursor list (part 1): Cs, FA, no K"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "FAI, 3.68 mg MABr, 821.1 mg PbI2,13mgPbBr2, and 18.1 mg MACl",
+     "supports": "precursor list (part 2): MA, Pb, Br, Cl, no K"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Mo no ITO buffer",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "L20",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Mo",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.0127,
+   "new_price_low": 0.0127,
+   "new_price_high": 0.0127,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2024,
+   "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+   "why": "Simplified device ITO/PTAA/PVSK/C60/SnO2/Mo [V]: Mo replaces Ag directly on SnO2; price as L15 (londono2025a, 0.0127 USD/g [C]); usage null.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Tier-2 raw Mo price; usage missing (power-gradient Mo total thickness not stated); evaporator may be wrong tool.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "ture of ITO/PTAA/PVSK/C60/SnO2/Mo demonstrated a PCE of",
+     "supports": "simplified device"
+    },
+    {
+     "study_id": "londono2025a",
+     "page": 2,
+     "quote": "Molybdenum 1.1 g 1.40¢ [39]",
+     "supports": "price"
+    }
+   ],
+   "price_source_study": "londono2025a",
+   "usage_source_study": null,
+   "new_tool": ""
+  },
+  {
+   "case": "Mo no ITO buffer",
+   "action": "note",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "No ITO buffer step and no seed step in this case: the paper omits the ITO buffer and names no seed for the simplified device; Mo is deposited by a power-gradient sputter instead.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Whether a Ti seed is used in the simplified device is not stated.",
+   "sources": [
+    {
+     "study_id": "fan2024a",
+     "page": 8,
+     "quote": "layer could be omitted and the device with a simplified struc-",
+     "supports": "ITO buffer omitted"
+    },
+    {
+     "study_id": "fan2024a",
+     "page": 9,
+     "quote": "was deposited via a power gradient enhancement sputtering deposition",
+     "supports": "power-gradient Mo sputter"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": ""
+  }
+ ],
+ "new_tools": [
+  {
+   "tool": "Magnetron sputtering (bhati2025a Table 3)",
+   "tool_cost_MUSD": {
+    "nominal": 3.5,
+    "low": 3.5,
+    "high": 3.5
+   },
+   "facility_pct_of_tool": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "floor_m2": null,
+   "spares_pct_capex_per_yr": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "power_kW": {
+    "nominal": 500,
+    "low": 500,
+    "high": 500
+   },
+   "throughput_m2_per_h": {
+    "nominal": 76,
+    "low": 76,
+    "high": 76
+   },
+   "downtime_pct": null,
+   "staff_operation": null,
+   "staff_maintenance": null,
+   "price_year": 2024,
+   "why": "Chang has no sputter tool. bhati2025a Table 3 'Sputtering': facility 1.0E-01 of tool cost (= 10 % [C]), spares 1.0E-01 capex/yr (= 10 %/yr [C]), 500 kW, base cost 3.5 M USD, 76 m2/h [V]. Year 2025-1 assumed. Used for the ITO buffer and the Ti seed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Floor area, downtime, operators and maintenance staff not given in the library: null, step cost is a lower bound; no ranges; price year assumed.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Sputtering Vapor deposition 1.0E−01 1.0E−01 5.0E+02 3.5E+00 7.6E+01",
+     "supports": "facility, spares, power, tool cost, throughput"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Equipment Processing step Facility cost (% of tool cost) Spare parts (% capex/year) Electricity usage (kW) Base cost ($M) Throughput (m2/h)",
+     "supports": "column meaning"
+    }
+   ]
+  },
+  {
+   "tool": "ALD (bhati2025a Table 3)",
+   "tool_cost_MUSD": {
+    "nominal": 4.5,
+    "low": 4.5,
+    "high": 4.5
+   },
+   "facility_pct_of_tool": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "floor_m2": null,
+   "spares_pct_capex_per_yr": {
+    "nominal": 4,
+    "low": 4,
+    "high": 4
+   },
+   "power_kW": {
+    "nominal": 500,
+    "low": 500,
+    "high": 500
+   },
+   "throughput_m2_per_h": {
+    "nominal": 120,
+    "low": 120,
+    "high": 120
+   },
+   "downtime_pct": null,
+   "staff_operation": null,
+   "staff_maintenance": null,
+   "price_year": 2024,
+   "why": "Chang has no ALD tool. bhati2025a Table 3 'ALD': facility 1.0E-01 (= 10 % [C]), spares 4.0E-02 (= 4 %/yr [C]), 500 kW, 4.5 M USD, 120 m2/h [V]. Year 2025-1 assumed.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "Floor area, downtime and staff missing: lower bound; throughput not tied to a film thickness (device: 60 cycles, ≈6 nm); no ranges.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "ALD Vapor deposition 1.0E−01 4.0E−02 5.0E+02 4.5E+00 1.2E+02",
+     "supports": "facility, spares, power, tool cost, throughput"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Equipment Processing step Facility cost (% of tool cost) Spare parts (% capex/year) Electricity usage (kW) Base cost ($M) Throughput (m2/h)",
+     "supports": "column meaning"
+    }
+   ]
+  }
+ ],
+ "stack_notes": "Device: ITO glass / PTAA / OAI (wetting treatment) / Cs-FA-MA Pb(I,Br,Cl) perovskite / phenformin HCl passivation / C60 25 nm (evaporated) / SnO2 ≈6 nm (ALD, TDMASn) / ITO buffer 150 nm (sputtered) / Ti seed 3 nm (sputtered) / Mo 600 nm (sputtered). Cases: 'Ti/Mo' (main, 22.25 %), 'Ag' (…/ITO/Ag, evaporated), 'Au/Mo' (Au seed evaporated), 'Mo no ITO buffer' (…/SnO2/Mo, power-gradient Mo). Fix round v3: (a) L01 relabelled [C] (12.8 = 1.28E+01); (b) the encapsulation note's fan2024a quote moved to p8, where it is; (c) gate 'complete' asked for a K (potassium) source in all four cases. The device has no K: the precursor list (CsI, FAI, MABr, PbI2, PbBr2, MACl) has no potassium salt and fan2024a has no 'potassium/KI/KBr/KCl' anywhere; the gate probably reads the K of 'PVSK'. A note row per case records this; the student should confirm and perhaps fix the gate's parser. Not mapped or not costed: (1) OAI, phenformin HCl, MACl, Ti: no price or usage anywhere in the library. (2) PbBr2 usage, Mo usage, Au-seed usage: missing. (3) TDMASn (the ALD precursor) has no price in the library; SnOx is costed with liu2025a's RPD SnOx line. (4) DMSO co-solvent, CB antisolvent, DMF (OAI) and TFEA/IPA (phenformin) solvents not costed. (5) The paper's Mo vs Ag cost (≈0.343 vs 0.754 USD/m2) points to SI Table S1 and ref [5]; the SI is not in library/ and the paper is tier 3 anyway. Student should look up SI Table S1 (basis of the Mo cost), Figure S15 (simplified device) and whether the Ag and simplified devices use a Ti seed. A simplified Ag device (…/SnO2/Ag, Figure 5c) also exists; it is not a separate case here. (6) Tool choices to check: C60 put in Chang's blade-coat 'Coat HTM' step (layer_map), though both the paper and liu2025a evaporate it; Mo put in Chang's evaporator step though the paper says Mo must be sputtered; PTAA put in the spray-pyrolysis step (layer_map default).",
+ "summary": "Starting from Chang Sequence C (FTO glass, spray TiO2, printed scaffold, PbI2/MAI two-step perovskite, P3HT HTM, evaporated Ag), the fan2024a p-i-n device needs these changes. In all cases: FTO glass becomes ITO glass (bhati2025a layer cost 1.28E+01 = 12.8 USD/m2). The spray step now holds PTAA (tier-2 chen2021a catalogue price) in chlorobenzene. The scaffold print is removed. The perovskite keeps Chang's two-step route: MAI is replaced by FAI (chang2017b), CsI (chen2021a, tier 2), MABr (li2018a) and MACl (no source) are added to the MAI dip, and PbBr2 (principe2026a price, no usage) goes in the PbI2 coat; no potassium is used (note rows in each case answer the 'complete' gate). Two new blade-coat steps are added for the OAI wetting layer and the phenformin passivation (materials not priced). In the Coat HTM step, P3HT/Li-TFSI/tBP become C60 (liu2025a, 0.1008 g/m2 at 21.4 USD/g). A new ALD SnO2 step is added, using liu2025a's SnOx line and bhati2025a's ALD tool. Lasers, cleaning, encapsulation and J-box stay. Back-contact cases: 'Ti/Mo' adds a sputtered ITO buffer (liu2025a ITO) and a Ti seed (unpriced), both on a new sputter tool from bhati2025a, and swaps Ag for Mo (tier-2 londono2025a price, no usage). 'Ag' adds only the ITO buffer and keeps Chang's silver. 'Au/Mo' adds the ITO buffer, an evaporated Au seed (Chang gold price, no usage) and Mo. 'Mo no ITO buffer' only swaps Ag for Mo. Several lines have null numbers, and the new tools have no floor area, downtime or staff, so every case is a lower bound."
+}

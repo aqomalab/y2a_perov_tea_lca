@@ -1,0 +1,13 @@
+{
+ "study_id": "cao2022a",
+ "record_id": "cao2022a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Finally, it enables a PCE of 18.65% (x=0) and 20.13% (x=0.05) basing on a typical device",
+ "page": 2,
+ "note": "This is device and green-solvent processing work on lab perovskite cells (0.12 cm2). The text has no cost model and no cost number in any unit. It mentions industrial production only in words.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

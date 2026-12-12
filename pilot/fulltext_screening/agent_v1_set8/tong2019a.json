@@ -1,0 +1,13 @@
+{
+ "study_id": "tong2019a",
+ "record_id": "tong2019a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "Owing to the improved film quality, a PCE of 10.91% was achieved for n-i-p structured",
+ "page": 2,
+ "note": "This is a device and materials paper about vapour-grown CsPbBr3 films: efficiency, film quality and stability. The full text, including the references, gives no cost figure of any kind. No other code fits.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

@@ -1,0 +1,2107 @@
+{
+ "id": "https://openalex.org/W4390919385",
+ "doi": "https://doi.org/10.1002/adma.202309844",
+ "title": "Physically and Chemically Stable Molybdenum‐Based Composite Electrodes for p–i–n Perovskite Solar Cells",
+ "display_name": "Physically and Chemically Stable Molybdenum‐Based Composite Electrodes for p–i–n Perovskite Solar Cells",
+ "alternate_titles": [],
+ "publication_year": 2024,
+ "publication_date": "2024-01-25",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4390919385",
+  "doi": "https://doi.org/10.1002/adma.202309844",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/38227203"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1002/adma.202309844",
+  "doi": "https://doi.org/10.1002/adma.202309844",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adma.202309844",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202309844",
+  "source": {
+   "id": "https://openalex.org/S99352657",
+   "display_name": "Advanced Materials",
+   "issn_l": "0935-9648",
+   "issn": [
+    "0935-9648",
+    "1521-4095"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Materials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4390919385"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "bronze",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202309844",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5060460072",
+    "display_name": "Rundong Fan",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0002-5225-2157",
+    "observed_orcids": [
+     "https://orcid.org/0009-0002-5225-2157"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Rundong Fan",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101669849",
+    "display_name": "Wei Feng Sun",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2707-2982",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2707-2982"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wei Sun",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5075501084",
+    "display_name": "Congmeng Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4950-8302",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4950-8302"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210128819",
+     "display_name": "Institute of Electrical Engineering",
+     "ror": "https://ror.org/033js6g46",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210128819"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210165038",
+     "display_name": "University of Chinese Academy of Sciences",
+     "ror": "https://ror.org/05qbk4x57",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210165038"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Congmeng Li",
+   "raw_affiliation_strings": [
+    "Institute of Electrical Engineering, Chinese Academy of Sciences, Beijing, 100190 P. R. China",
+    "School of Engineering Science, University of Chinese Academy of Sciences, Beijing, 100049 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Electrical Engineering, Chinese Academy of Sciences, Beijing, 100190 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210128819"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Engineering Science, University of Chinese Academy of Sciences, Beijing, 100049 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I4210165038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100684172",
+    "display_name": "Yihua Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6475-099X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6475-099X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yihua Chen",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5031495221",
+    "display_name": "Haipeng Xie",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1220-4778",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1220-4778"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I139660479",
+     "display_name": "Central South University",
+     "ror": "https://ror.org/00f1zfq44",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I139660479"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Haipeng Xie",
+   "raw_affiliation_strings": [
+    "Institute of Super-Microstructure and Ultrafast Process in Advance Materials, School of Physics and Electronics, Central South University, Changsha, Hunan, 410012 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Institute of Super-Microstructure and Ultrafast Process in Advance Materials, School of Physics and Electronics, Central South University, Changsha, Hunan, 410012 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I139660479"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5057036098",
+    "display_name": "Yongli Gao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-9765-5246",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-9765-5246"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I5388228",
+     "display_name": "University of Rochester",
+     "ror": "https://ror.org/022kthw22",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I5388228"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yongli Gao",
+   "raw_affiliation_strings": [
+    "Department of Physics and Astronomy, University of Rochester, Rochester, NY, 14627 USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Physics and Astronomy, University of Rochester, Rochester, NY, 14627 USA",
+     "institution_ids": [
+      "https://openalex.org/I5388228"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100616306",
+    "display_name": "Yue Ma",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8672-4090",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8672-4090"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yue Ma",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5016579672",
+    "display_name": "Zongyang Peng",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zongyang Peng",
+   "raw_affiliation_strings": [
+    "College of Chemistry and Molecular Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "College of Chemistry and Molecular Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5108824397",
+    "display_name": "Zijian Huang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Zijian Huang",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5102819591",
+    "display_name": "Ruiyang Yin",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0003-4638-9437",
+    "observed_orcids": [
+     "https://orcid.org/0009-0003-4638-9437",
+     "https://orcid.org/0000-0002-3222-1727"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ruiyang Yin",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5029258522",
+    "display_name": "Fengtao Pei",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8130-1782",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8130-1782"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Fengtao Pei",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101829163",
+    "display_name": "Wentao Zhou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7442-0460",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7442-0460"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wentao Zhou",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5018423731",
+    "display_name": "Yuetong Wu",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0004-7268-5587",
+    "observed_orcids": [
+     "https://orcid.org/0009-0004-7268-5587"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Yuetong Wu",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101996029",
+    "display_name": "Huifen Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1133-3065",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1133-3065"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Huifen Liu",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101487149",
+    "display_name": "Kailin Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-1753-3105",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-1753-3105"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kailin Li",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5083574784",
+    "display_name": "Tinglu Song",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3907-7956",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3907-7956"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Tinglu Song",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5003764136",
+    "display_name": "Dechun Zou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-8241-4992",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-8241-4992"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dechun Zou",
+   "raw_affiliation_strings": [
+    "College of Chemistry and Molecular Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "College of Chemistry and Molecular Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5023195588",
+    "display_name": "Huachao Zai",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1202-7804",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1202-7804"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Huachao Zai",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100423895",
+    "display_name": "Hui Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5063-2511",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5063-2511"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210159876",
+     "display_name": "Institute of Physics",
+     "ror": "https://ror.org/05cvf7v30",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210159876"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210165038",
+     "display_name": "University of Chinese Academy of Sciences",
+     "ror": "https://ror.org/05qbk4x57",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210165038"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hui Li",
+   "raw_affiliation_strings": [
+    "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing, 100190 P. R. China",
+    "School of Engineering Science, University of Chinese Academy of Sciences, Beijing, 100049 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing, 100190 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210159876"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Engineering Science, University of Chinese Academy of Sciences, Beijing, 100049 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I4210165038"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100340193",
+    "display_name": "Qi Henry Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9647-5873",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9647-5873"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I125839683",
+     "display_name": "Beijing Institute of Technology",
+     "ror": "https://ror.org/01skt4w74",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I125839683",
+      "https://openalex.org/I890469752"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qi Chen",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, Beijing Institute of Technology, Beijing, 100081 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I125839683"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5115596389",
+    "display_name": "Qian Wang",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0001-3034-5267",
+    "observed_orcids": [
+     "https://orcid.org/0009-0001-3034-5267"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qian Wang",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5026093852",
+    "display_name": "Huanping Zhou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0070-5540",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0070-5540"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I20231570",
+     "display_name": "Peking University",
+     "ror": "https://ror.org/02v51f717",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Huanping Zhou",
+   "raw_affiliation_strings": [
+    "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-0070-5540",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Materials Science and Engineering, Peking University, Beijing, 100871 P. R. China",
+     "institution_ids": [
+      "https://openalex.org/I20231570"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 8,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5026093852"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I20231570"
+ ],
+ "apc_list": {
+  "value": 5780,
+  "currency": "USD",
+  "value_usd": 5780
+ },
+ "apc_paid": null,
+ "fwci": 1.6421,
+ "has_fulltext": true,
+ "cited_by_count": 19,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.82835028,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": false
+ },
+ "cited_by_percentile_year": {
+  "min": 94,
+  "max": 95
+ },
+ "biblio": {
+  "volume": "36",
+  "issue": "18",
+  "first_page": "e2309844",
+  "last_page": "e2309844"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9990000128746033,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10275",
+   "display_name": "2D Materials and Applications",
+   "score": 9.999999747378752e-05,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/molybdenum-electrodes",
+   "display_name": "molybdenum electrodes",
+   "score": 0.8880000114440918
+  },
+  {
+   "id": "https://openalex.org/keywords/perovskite-solar-cells",
+   "display_name": "perovskite solar cells",
+   "score": 0.8859999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/inverted-perovskite-solar-cells",
+   "display_name": "inverted perovskite solar cells",
+   "score": 0.828000009059906
+  },
+  {
+   "id": "https://openalex.org/keywords/electrode-stability",
+   "display_name": "electrode stability",
+   "score": 0.8119999766349792
+  },
+  {
+   "id": "https://openalex.org/keywords/multilayer-electrodes",
+   "display_name": "multilayer electrodes",
+   "score": 0.6359999775886536
+  },
+  {
+   "id": "https://openalex.org/keywords/device-aging",
+   "display_name": "device aging",
+   "score": 0.5249999761581421
+  },
+  {
+   "id": "https://openalex.org/keywords/high-temperature-stability",
+   "display_name": "high-temperature stability",
+   "score": 0.574999988079071
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.8893834352493286
+  },
+  {
+   "id": "https://openalex.org/C17525397",
+   "wikidata": "https://www.wikidata.org/wiki/Q176140",
+   "display_name": "Electrode",
+   "level": 2,
+   "score": 0.8279595375061035
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.680801510810852
+  },
+  {
+   "id": "https://openalex.org/C549387045",
+   "wikidata": "https://www.wikidata.org/wiki/Q1053",
+   "display_name": "Molybdenum",
+   "level": 2,
+   "score": 0.5898301005363464
+  },
+  {
+   "id": "https://openalex.org/C171560689",
+   "wikidata": "https://www.wikidata.org/wiki/Q193086",
+   "display_name": "Halide",
+   "level": 2,
+   "score": 0.5671002864837646
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.4836353063583374
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.47084495425224304
+  },
+  {
+   "id": "https://openalex.org/C506065880",
+   "wikidata": "https://www.wikidata.org/wiki/Q716",
+   "display_name": "Titanium",
+   "level": 2,
+   "score": 0.4279237985610962
+  },
+  {
+   "id": "https://openalex.org/C544153396",
+   "wikidata": "https://www.wikidata.org/wiki/Q11426",
+   "display_name": "Metal",
+   "level": 2,
+   "score": 0.42172253131866455
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.38727250695228577
+  },
+  {
+   "id": "https://openalex.org/C179104552",
+   "wikidata": "https://www.wikidata.org/wiki/Q11165",
+   "display_name": "Inorganic chemistry",
+   "level": 1,
+   "score": 0.18068069219589233
+  },
+  {
+   "id": "https://openalex.org/C191897082",
+   "wikidata": "https://www.wikidata.org/wiki/Q11467",
+   "display_name": "Metallurgy",
+   "level": 1,
+   "score": 0.16072651743888855
+  },
+  {
+   "id": "https://openalex.org/C147789679",
+   "wikidata": "https://www.wikidata.org/wiki/Q11372",
+   "display_name": "Physical chemistry",
+   "level": 1,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1002/adma.202309844",
+   "doi": "https://doi.org/10.1002/adma.202309844",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/adma.202309844",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202309844",
+   "source": {
+    "id": "https://openalex.org/S99352657",
+    "display_name": "Advanced Materials",
+    "issn_l": "0935-9648",
+    "issn": [
+     "0935-9648",
+     "1521-4095"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced Materials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmid:38227203",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38227203",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advanced materials (Deerfield Beach, Fla.)",
+   "raw_type": "Journal Article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1002/adma.202309844",
+  "doi": "https://doi.org/10.1002/adma.202309844",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1002/adma.202309844",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202309844",
+  "source": {
+   "id": "https://openalex.org/S99352657",
+   "display_name": "Advanced Materials",
+   "issn_l": "0935-9648",
+   "issn": [
+    "0935-9648",
+    "1521-4095"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-scientific",
+    "cwts-core",
+    "dongbi-a",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320595",
+   "host_organization_name": "Wiley",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320595"
+   ],
+   "host_organization_lineage_names": [
+    "Wiley"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Advanced Materials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G5118098438",
+   "display_name": null,
+   "funder_award_id": "52125206",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8703932027",
+   "display_name": null,
+   "funder_award_id": "52202241",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8713083625",
+   "display_name": null,
+   "funder_award_id": "2020YFB1506400",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G8777155022",
+   "display_name": null,
+   "funder_award_id": "2020YFB1506400",
+   "funder_id": "https://openalex.org/F4320335777",
+   "funder_display_name": "National Key Research and Development Program of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320316083",
+   "display_name": "Tencent",
+   "ror": "https://ror.org/00hhjss72"
+  },
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320335777",
+   "display_name": "National Key Research and Development Program of China",
+   "ror": null
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4390919385.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4390919385.grobid-xml"
+ },
+ "referenced_works_count": 47,
+ "referenced_works": [
+  "https://openalex.org/W1543655293",
+  "https://openalex.org/W1970127494",
+  "https://openalex.org/W1979348555",
+  "https://openalex.org/W1979544533",
+  "https://openalex.org/W1981368803",
+  "https://openalex.org/W1984689770",
+  "https://openalex.org/W2023184495",
+  "https://openalex.org/W2035912055",
+  "https://openalex.org/W2036113194",
+  "https://openalex.org/W2044591029",
+  "https://openalex.org/W2083222334",
+  "https://openalex.org/W2094789248",
+  "https://openalex.org/W2123466866",
+  "https://openalex.org/W2150687058",
+  "https://openalex.org/W2197620748",
+  "https://openalex.org/W2215756378",
+  "https://openalex.org/W2293060823",
+  "https://openalex.org/W2326617415",
+  "https://openalex.org/W2398920238",
+  "https://openalex.org/W2550668923",
+  "https://openalex.org/W2777197086",
+  "https://openalex.org/W2809208727",
+  "https://openalex.org/W2810762539",
+  "https://openalex.org/W2886986407",
+  "https://openalex.org/W2904737662",
+  "https://openalex.org/W2906665598",
+  "https://openalex.org/W2922321003",
+  "https://openalex.org/W2936462168",
+  "https://openalex.org/W2950530769",
+  "https://openalex.org/W2990862213",
+  "https://openalex.org/W3029074675",
+  "https://openalex.org/W3030066040",
+  "https://openalex.org/W3047475458",
+  "https://openalex.org/W3084374295",
+  "https://openalex.org/W3158672421",
+  "https://openalex.org/W3165351888",
+  "https://openalex.org/W4200208129",
+  "https://openalex.org/W4206409632",
+  "https://openalex.org/W4206430780",
+  "https://openalex.org/W4225289887",
+  "https://openalex.org/W4225773966",
+  "https://openalex.org/W4281954262",
+  "https://openalex.org/W4289812250",
+  "https://openalex.org/W4302362518",
+  "https://openalex.org/W4308603243",
+  "https://openalex.org/W4319841215",
+  "https://openalex.org/W4385565059"
+ ],
+ "related_works": [
+  "https://openalex.org/W4387300398",
+  "https://openalex.org/W7124856871",
+  "https://openalex.org/W2336455545",
+  "https://openalex.org/W2215756378",
+  "https://openalex.org/W7154615513",
+  "https://openalex.org/W4285253959",
+  "https://openalex.org/W3025859708",
+  "https://openalex.org/W4312141656",
+  "https://openalex.org/W7221550993",
+  "https://openalex.org/W4214736068"
+ ],
+ "abstract_inverted_index": {
+  "Metal": [
+   0
+  ],
+  "halide": [
+   1
+  ],
+  "perovskite": [
+   2,
+   104
+  ],
+  "solar": [
+   3
+  ],
+  "cells": [
+   4
+  ],
+  "(PSCs)": [
+   5
+  ],
+  "have": [
+   6,
+   31
+  ],
+  "garnered": [
+   7
+  ],
+  "much": [
+   8
+  ],
+  "attention": [
+   9
+  ],
+  "in": [
+   10,
+   17,
+   101,
+   194
+  ],
+  "recent": [
+   11
+  ],
+  "years.": [
+   12
+  ],
+  "Despite": [
+   13
+  ],
+  "the": [
+   14,
+   33,
+   57,
+   73,
+   81,
+   89,
+   134,
+   146,
+   156,
+   170,
+   181
+  ],
+  "remarkable": [
+   15
+  ],
+  "advancements": [
+   16
+  ],
+  "PSCs": [
+   18,
+   132,
+   150
+  ],
+  "utilizing": [
+   19
+  ],
+  "traditional": [
+   20
+  ],
+  "metal": [
+   21
+  ],
+  "electrodes,": [
+   22
+  ],
+  "challenges": [
+   23
+  ],
+  "such": [
+   24
+  ],
+  "as": [
+   25
+  ],
+  "stability": [
+   26
+  ],
+  "concerns": [
+   27
+  ],
+  "and": [
+   28,
+   46,
+   69,
+   84,
+   93,
+   125,
+   166
+  ],
+  "elevated": [
+   29
+  ],
+  "costs": [
+   30
+  ],
+  "necessitated": [
+   32
+  ],
+  "exploration": [
+   34
+  ],
+  "of": [
+   35,
+   77,
+   117,
+   141,
+   169
+  ],
+  "innovative": [
+   36
+  ],
+  "electrode": [
+   37,
+   51,
+   184,
+   192
+  ],
+  "designs": [
+   38
+  ],
+  "to": [
+   39,
+   54,
+   120,
+   189
+  ],
+  "facilitate": [
+   40
+  ],
+  "industrial": [
+   41
+  ],
+  "commercialization.": [
+   42
+  ],
+  "Herein,": [
+   43
+  ],
+  "a": [
+   44,
+   113,
+   129
+  ],
+  "physically": [
+   45
+  ],
+  "chemically": [
+   47
+  ],
+  "stable": [
+   48,
+   191
+  ],
+  "molybdenum": [
+   49
+  ],
+  "(Mo)": [
+   50
+  ],
+  "is": [
+   52,
+   100,
+   109,
+   144
+  ],
+  "developed": [
+   53
+  ],
+  "fundamentally": [
+   55
+  ],
+  "tackle": [
+   56
+  ],
+  "instability": [
+   58
+  ],
+  "factors": [
+   59
+  ],
+  "introduced": [
+   60
+  ],
+  "by": [
+   61,
+   112
+  ],
+  "electrodes.": [
+   62,
+   154
+  ],
+  "The": [
+   63,
+   106
+  ],
+  "combined": [
+   64
+  ],
+  "spatially": [
+   65
+  ],
+  "resolved": [
+   66
+  ],
+  "element": [
+   67
+  ],
+  "analyses": [
+   68
+  ],
+  "theoretical": [
+   70
+  ],
+  "study": [
+   71
+  ],
+  "demonstrate": [
+   72
+  ],
+  "high": [
+   74
+  ],
+  "diffusion": [
+   75
+  ],
+  "barrier": [
+   76
+  ],
+  "Mo": [
+   78,
+   99,
+   122,
+   153,
+   183
+  ],
+  "ions": [
+   79
+  ],
+  "within": [
+   80
+  ],
+  "device.": [
+   82
+  ],
+  "Structural": [
+   83
+  ],
+  "morphology": [
+   85
+  ],
+  "characterization": [
+   86
+  ],
+  "also": [
+   87
+  ],
+  "reveals": [
+   88
+  ],
+  "negligible": [
+   90,
+   159
+  ],
+  "plastic": [
+   91
+  ],
+  "deformation": [
+   92
+  ],
+  "halide-metal": [
+   94
+  ],
+  "reaction": [
+   95
+  ],
+  "during": [
+   96
+  ],
+  "aging": [
+   97
+  ],
+  "when": [
+   98
+  ],
+  "contact": [
+   102
+  ],
+  "with": [
+   103
+  ],
+  "(PVSK).": [
+   105
+  ],
+  "electrode/underlayer": [
+   107
+  ],
+  "junction": [
+   108
+  ],
+  "further": [
+   110
+  ],
+  "stabilized": [
+   111
+  ],
+  "thin": [
+   114
+  ],
+  "seed": [
+   115
+  ],
+  "layer": [
+   116
+  ],
+  "titanium": [
+   118
+  ],
+  "(Ti)": [
+   119
+  ],
+  "improve": [
+   121
+  ],
+  "film's": [
+   123
+  ],
+  "uniformity": [
+   124
+  ],
+  "adhesion.": [
+   126
+  ],
+  "Based": [
+   127
+  ],
+  "on": [
+   128,
+   152
+  ],
+  "corresponding": [
+   130
+  ],
+  "p-i-n": [
+   131
+  ],
+  "(ITO/PTAA/PVSK/C60/SnO2/ITO/Ti/Mo),": [
+   133
+  ],
+  "champion": [
+   135
+  ],
+  "sample": [
+   136
+  ],
+  "could": [
+   137
+  ],
+  "deliver": [
+   138
+  ],
+  "an": [
+   139,
+   186
+  ],
+  "efficiency": [
+   140
+  ],
+  "22.25%,": [
+   142
+  ],
+  "which": [
+   143
+  ],
+  "among": [
+   145
+  ],
+  "highest": [
+   147
+  ],
+  "value": [
+   148,
+   172
+  ],
+  "for": [
+   149
+  ],
+  "based": [
+   151
+  ],
+  "Meanwhile,": [
+   155
+  ],
+  "device": [
+   157
+  ],
+  "shows": [
+   158
+  ],
+  "performance": [
+   160
+  ],
+  "decay": [
+   161
+  ],
+  "after": [
+   162,
+   173
+  ],
+  "2000": [
+   163
+  ],
+  "h": [
+   164,
+   175
+  ],
+  "operation,": [
+   165
+  ],
+  "retains": [
+   167
+  ],
+  "91%": [
+   168
+  ],
+  "initial": [
+   171
+  ],
+  "1300": [
+   174
+  ],
+  "at": [
+   176
+  ],
+  "50-60": [
+   177
+  ],
+  "°C.": [
+   178
+  ],
+  "In": [
+   179
+  ],
+  "summary,": [
+   180
+  ],
+  "multilayer": [
+   182
+  ],
+  "opens": [
+   185
+  ],
+  "effective": [
+   187
+  ],
+  "avenue": [
+   188
+  ],
+  "all-round": [
+   190
+  ],
+  "design": [
+   193
+  ],
+  "high-performance": [
+   195
+  ],
+  "PSCs.": [
+   196
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390919385",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 8
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 7
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 4
+  }
+ ],
+ "updated_date": "2026-12-08T11:01:30.141942",
+ "created_date": "2024-01-17T00:00:00"
+}

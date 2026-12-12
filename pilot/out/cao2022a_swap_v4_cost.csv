@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+FAMA_x0.05,397.58,299.94,446.57,822.34,3.313,yes,KCl (number missing); DI Water (number missing); Triethyl phosphate (TEP) (number missing); MACl (number missing); PEAI (number missing); IPA (number missing); FK209 (number missing); Acetonitrile (number missing)
+FAPbI3_x0,397.52,299.89,446.51,822.28,3.313,yes,"KCl (number missing); DI Water (number missing); Triethyl phosphate (TEP) (number missing); MACl (number missing); PEAI (number missing); IPA (number missing); FK209 (number missing); Acetonitrile (number missing); possible missing material: no material line names a Br source, but the perovskite is (FAPbI3)0.95(MAPbBr3)0.05"
+MAPbI3,395.52,297.99,444.57,820.48,3.296,yes,Triethyl phosphate (TEP) (number missing); FK209 (number missing); Acetonitrile (number missing)

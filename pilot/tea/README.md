@@ -422,3 +422,21 @@ of the CURRENT outputs: test set 1 69/69 = 100 % (1 missed decision), test set 2
 dev 9/9 [C, `tools/score_swap_check.py`]. These are after fix rounds whose gates were written from the student's
 errors on the same papers, so they are not first-pass test accuracies; the first-pass scores stay 95.4 % (test 1)
 and 96.3 % (test 2). A clean test needs new papers.
+
+## Final test of the frozen agent (2026-12-12)
+
+Agent frozen at commit 156520b (prompt_swap_v4, fix_v3, gates incl. place, lookup, scale); no change after the run.
+Papers drawn with seed 20261212 from the saved OpenAlex device candidates (`tools/draw_final_test.py`,
+`search/final_test_seed20261212.csv`, committed before the papers were opened); the third redrawn with seed 20261213
+because the first draw was a SCAPS simulation (student: experimental papers only). cao2022a (n-i-p Spiro/Au, SSRN
+preprint), tong2019a (CsPbBr3, carbon), fan2024a (p-i-n, Mo electrodes, via XMU WebVPN). Check page
+`out/swap_check_page_swap_v4_final.html` (101 rows); verdicts typed from chat into `eval/swap_check_swap_v4_final.csv`.
+
+Result [C, `tools/score_swap_check.py swap_v4_final`]: **97 of 99 judged rows correct (98.0 %)**, 2 unsure (tong2019a
+cleaning and mesoporous layer, SI or figure needed), 0 missed decisions; fan2024a's three Ag -> Mo rows were first
+unsure, then judged correct by the student (londono2025a is tier 2, allowed when chen2021a lacks Mo; prompt v4 rule 3
+bars a tier-3 usage, so Celik 2020's Mo usage is a rule gap for a later version, not an agent error). Prediction: about 90 %. The 2 errors are usages left empty that could be computed from the library
+(fan2024a #11 PbBr2 by the PbBr2/PbI2 ratio, #42 Au seed layer from Chang's 100 nm basis). The student judged the
+laser and FTO patterning steps "keep" (as in the test set 2 check, where layer_map keeps them); judged "delete", 9 rows
+become wrong decisions and the score is 88 of 99 = 88.9 % (`eval/swap_check_swap_v4_final_laserdelete.csv`). Costs are
+all lower bounds: cao2022a 395.5-397.6, tong2019a 65.6-88.8, fan2024a 93.9-119.8 USD2025/m2. Sample: 3 papers.
