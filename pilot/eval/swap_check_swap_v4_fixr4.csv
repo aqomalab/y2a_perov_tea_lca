@@ -1,0 +1,3 @@
+study_id,row_no,verdict,correct_value,note,entered_by
+zhang2024b,8,correct,,价格和用量都取自 chen2021a：2.08 USD/g，0.18 g/m²，年份 2020，标了 lab_scale。chen2021a 是 Cs0.1，这里是 Cs0.05，用量可能偏高约一倍，但规则是照引文取值，可以接受,"Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+zhang2024b,9,correct,,66.06/470.23 = 0.1405，× 1.4 (0.6–6) = 0.197 (0.0843–0.843) g/m²，验算无误。价格 14.72 USD/g，年份 2024，标了 lab_scale,"Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"

@@ -1,0 +1,911 @@
+{
+ "fix round": {
+  "seconds": 125,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liang2020a_v8au35h5/library/li2018a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liang2020a_v8au35h5/library/principe2026a/p015.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "li2018a|principe2026a",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liang2020a_v8au35h5/inputs/source_tiers.csv",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "functional unit|FU\\b|PbBr2",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liang2020a_v8au35h5/library/principe2026a",
+     "output_mode": "content",
+     "-C": 1
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "MAI|PbI2|FAI|MABr",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liang2020a_v8au35h5/inputs",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "note",
+       "step": "FTO Glass Receipt",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: the device is built on bought FTO glass, the same item as Chang's FTO Glass Receipt (substrate and TCO counted once) [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "Solar cells were fabricated on FTO glass substrates with a sheet resistance of ~8 Ω sq-1.",
+         "supports": "substrate is FTO glass, same as Chang"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: the paper cleans the FTO glass before use (soapy water, DI water, IPA); the factory keeps Chang's in-line glass washer and its DI water/ethanol/acetone lines [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "removed from the FTO-coated substrate via a three-step cleaning process (soapy water, deionized (DI) water and isopropanol (IPA) for 15 min each).",
+         "supports": "substrate is cleaned: keep Glass Cleaning"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: compact TiO2 from a titanium diisopropoxide bis(acetylacetonate) (TiAcac) precursor, which I take to be Chang's 'TAA' [A]; the lab dip coating (in IPA) is replaced by Chang's spray pyrolysis (TAA, acetylacetone, ethanol).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "chang2017a does not spell out 'TAA' in the library pages; confirm TAA = titanium diisopropoxide bis(acetylacetonate) (TiAcac).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "precursor dip-coating solution was prepared by mixing 6 mL of titanium diisopropoxidebis(acetylacetonate) (TiAcac) solution with 54 mL of IPA.",
+         "supports": "ETL precursor TiAcac"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "X X X TiO2 Spray Pyrolysis Spray pyrolysis tool TAA, acetylacetone, ethanol",
+         "supports": "Chang's compact TiO2 step uses TAA"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep (P1 laser): the paper makes single lab cells and patterns the FTO by Zn/HCl etching, with no module interconnection; the factory module is assumed to keep Chang's laser-scribed monolithic interconnection [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Paper has no module; laser interconnection is assumed from Chang Seq C, not stated by the paper.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "One side of the FTO glasses were etched using zinc power and 4 M HCl solution.",
+         "supports": "lab FTO patterning by etching (single cell)"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 10,
+         "quote": "laser processes are used in Sequence C to replace the need for a sacrificial metal layer for patterning the FTO layer",
+         "supports": "Seq C uses laser patterning for the module"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: the mesoporous TiO2 is a Dyesol nanoparticle TiO2 paste, as Chang's screen-printed nc-TiO2 ink (priced from the Dyesol web site); lab spin coating of the ethanol-diluted paste is replaced by Chang's screen print and sinter [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "using 30 nm particle Ti paste (mixed titaniumoxide paste [Dyesol 30 NR-D] and ethanol with the ratio of 150 mg: 1 mL).",
+         "supports": "mesoporous TiO2 from Dyesol paste"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Scaffold print nc-TiO2 ink g 4.9 (2.5-10) [9 ] 0.9 (0.5-1.8) [33 ]",
+         "supports": "Chang scaffold ink line kept"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep Chang's blade-coated PbI2/DMF lines; the device's FA85MA15PbI85Br15 one-step spin coating (PbI2, PbBr2, FAI, MABr in DMF:DMSO, chlorobenzene antisolvent) is replaced by Chang's scalable two-step route [A]. Fix round: the B-site/halide salt PbBr2 is added in this step (price from principe2026a, usage null); the A-site salts FAI and MABr are placed in 'Dip coat MAI' as layer_map_v2 requires. DMSO and the antisolvent remain uncosted.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "DMSO and chlorobenzene antisolvent of the one-step route not costed; PbBr2 usage per m2 missing (see its row).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "1.1 mM (508 mg mL-1) of PbI2, 0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO",
+         "supports": "device perovskite composition and lab route"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep (P2 laser): part of the monolithic module interconnection assumed from Chang Seq C; the paper makes only single cells [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Paper has no module; interconnection is assumed from Chang.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 1,
+         "quote": "Spiro-OMeTAD/Au structured solar cell devices are designed and fabricated.",
+         "supports": "paper makes cells, not modules"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Dip coat MAI",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep: A-site salt step of Chang's two-step route [A]. Fix round (gate place): the device's A-site salts FAI and MABr are now added as lines in this step (FAI from chang2017b, MABr from li2018a, both tier 1); Chang's MAI line is kept although the device's MA comes from MABr (possible small overcount of MA).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Device has no MAI (MA comes from MABr); student to decide whether to remove Chang's MAI line now that FAI and MABr have lines in this step.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "1.1 mM (508 mg mL-1) of PbI2, 0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO",
+         "supports": "device uses FAI and MABr, not MAI"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fai",
+       "new_step": "Dip coat MAI",
+       "new_item": "FAI (formamidinium iodide)",
+       "new_tool": "",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "lab_process_replaced",
+       "why": "Fix round (gate place): FAI is an A-site salt, so it moves from 'Perovskite PbI2 coat' to 'Dip coat MAI' per layer_map_v2; numbers unchanged. Tier-1 chang2017b Table S8 gives usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g [V]; price year 2016 (Dyesol web site accessed 2016-08-29).",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "chang2017b's FAI usage is for its own PbI2+FAI recipe; the device's FA85 composition uses about 1 mol FAI per mol PbI2, so usage may be underestimated.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage 0.14 (0.13-0.15) g/m2, price 1.14 (0.73-1.7) USD/g"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 19,
+         "quote": "[16] Dyesol web site, http://www.dyesol.com/products/dsc-materials/perovskite-precursors/ formamidinium-iodide.html, accessed: 2016-08-29.",
+         "supports": "price year 2016"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "1.1 mM (508 mg mL-1) of PbI2, 0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO",
+         "supports": "device FA source is FAI"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "pbbr2",
+       "new_step": "Perovskite PbI2 coat",
+       "new_item": "PbBr2 (lead bromide)",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": 13.6,
+       "new_price_low": 13.6,
+       "new_price_high": 13.6,
+       "new_price_unit": "EUR/g",
+       "new_price_year": 2024,
+       "new_flags": "lab_scale; no_range",
+       "why": "Fix round (gate lookup): no PbBr2 in any tier-1 table (bhati2025a T2 p4, liu2025a T1 p4, chang2017a T8 p12, chang2017b TS8 p15, li2018a T1 p5, song2017a, song2018a); tier-2 principe2026a Table 9 gives a 2024 retail price 68.00 EUR per 5 g, so price = 68.00 / 5 = 13.6 EUR/g [C], year 2024 as stated. Usage left null: principe gives only 4.0 mg per lab cell of 1 cm2 active area (spin coating, includes waste) and 3.21e-4 g per kWh, neither a factory usage per m2 of module.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 retail catalogue price (5 g pack, lab scale, no range); PbBr2 usage per m2 of module not in library, so the line is not costed and the perovskite step is a lower bound.",
+       "price_source_study": "principe2026a",
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "PbBr2 TCI Europe N.V. 68.00 €/5 g 4.0 mg",
+         "supports": "price 68.00 EUR per 5 g; 4.0 mg per lab cell"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "Retail prices in 2024 and quantity of materials required to produce an inverted",
+         "supports": "price year 2024; amounts are per lab cell"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "1.1 mM (508 mg mL-1) of PbI2, 0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO",
+         "supports": "PbBr2 is a Br source of the device perovskite"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "mabr",
+       "new_step": "Dip coat MAI",
+       "new_item": "MABr (methylammonium bromide)",
+       "new_tool": "",
+       "new_usage_nominal": 0.11,
+       "new_usage_low": 0.11,
+       "new_usage_high": 0.11,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.4,
+       "new_price_low": 0.4,
+       "new_price_high": 0.4,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2017,
+       "new_flags": "no_range; cost_year_assumed",
+       "why": "Fix round (gates place and lookup): MABr is an A-site salt, so it goes in 'Dip coat MAI'. Tier-1 li2018a Table 1 gives CH3NH3Br (MABr) at 400 $/kg and 0.11 g/m2; price = 400 / 1000 = 0.4 USD/g [C]; usage 0.11 g/m2 [V]. No range given: low = high = nominal. Price year = 2018 (OpenAlex) - 1 = 2017.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range in li2018a; li2018a's usage is for its own perovskite recipe, not the device's FA85MA15 composition.",
+       "price_source_study": "li2018a",
+       "usage_source_study": "li2018a",
+       "sources": [
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Perovskite layer CH3NH3I 450 (240–920) 0.14 0.066 Perovskite layer CH3NH3Br 400 0.11 0.044",
+         "supports": "MABr price 400 $/kg, usage 0.11 g/m2"
+        },
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+         "supports": "units: $/kg and g/m2"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "1.1 mM (508 mg mL-1) of PbI2, 0.183 mM (67.1 mg) of PbBr2, 1.05 mM (180.5 mg) of FAI, and 0.183 mM (20.4 mg) of MABr were dissolved into a mixture of DMF: DMSO",
+         "supports": "MABr is a Br/MA source of the device perovskite"
+        }
+       ]
+      },
+      {
+       "case": "MoS2 (P-2)",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat MoS2 buffer layer",
+       "new_item": "",
+       "new_tool": "Blade Coater and Drier",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "New step between the perovskite and the HTM: the MoS2 nanoflake buffer (IPA dispersion, spin coated, then annealed 100 °C 1 h after the perovskite anneal, method P-2). Chang has no such step; tool taken as Chang's Blade Coater and Drier per layer_map 'interlayer' rule [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step; blade coating of an MoS2 dispersion at factory scale is an assumption (no tier-1 source in the library).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "In the second method, the TMD layer was spin coated and annealed after annealing the perovskite layer at 100 °C for 1 h.",
+         "supports": "P-2 buffer layer process (coat plus anneal)"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "these exfoliated 2D MCs in IPA dispersions are spin-coated onto the perovskite layer and immediately annealed to remove IPA solvent",
+         "supports": "solution-coated layer from IPA dispersion"
+        }
+       ]
+      },
+      {
+       "case": "MoS2 (P-2)",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "mos2_flakes",
+       "new_step": "Coat MoS2 buffer layer",
+       "new_item": "MoS2 nanoflakes",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.577,
+       "new_price_low": 2.577,
+       "new_price_high": 2.577,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2024,
+       "new_flags": "cost_year_assumed; no_range",
+       "why": "No tier-1 paper has MoS2 (searched bhati2025a Table 2 p4, liu2025a Table 1 p4, chang2017a Table 8 p12, chang2017b Table S8 p15, li2018a Table 1 p5, song2017a, song2018a, chang2020a, all other tier-1 folders). Tier-2 londono2025a Table 1 gives the material and energy cost to make 1 g of MoS2: 1.40+77.5+2.37+1.02+0.63+99.5+60.8+14.4+0.08 = 257.7 ¢/g = 2.577 USD/g [C]. Usage per m2 not found in any tier-1 or tier-2 source: null. Price year = 2025-1 (OpenAlex). The paper's own 0.85 €/g Sigma-Aldrich catalogue price is tier 3 (lab scale) and not used.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 price only; londono's inventory is a chemical (hydrazine/ethylenediamine) synthesis route, not the paper's liquid-phase exfoliation, and excludes labour/capex; usage per m2 missing (no layer thickness or loading in the library), so this line is not costed.",
+       "price_source_study": "londono2025a",
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "londono2025a",
+         "page": 2,
+         "quote": "Table 1 presents the cost inventories of material and energy required to produce 1 gram of LD-material.",
+         "supports": "the inventory is per 1 g of MoS2"
+        },
+        {
+         "study_id": "londono2025a",
+         "page": 2,
+         "quote": "MoS2 Molybdenum 1.1 g 1.40¢ [39] Hydrazine 20.2 g 77.5¢ [37] Sodium hydroxide 11.5 g 2.37¢ [40] Elemental sulfur 0.5 g 1.02¢ [41]",
+         "supports": "cost items 1.40, 77.5, 2.37, 1.02 ¢"
+        },
+        {
+         "study_id": "londono2025a",
+         "page": 2,
+         "quote": "0.6 g 0.63¢ [42] Ethylenediamine 199.0 g 99.5¢ [43] Acetone 100.0 g 60.8¢ [44] Deionized Water 150.0 g 14.4¢ [28] Electricity 0.01 kWh 0.08¢ [29]",
+         "supports": "cost items 0.63, 99.5, 60.8, 14.4, 0.08 ¢"
+        }
+       ]
+      },
+      {
+       "case": "MoS2 (P-2)",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "mos2_ipa",
+       "new_step": "Coat MoS2 buffer layer",
+       "new_item": "IPA",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "mL",
+       "new_price_nominal": 0.006,
+       "new_price_low": 0.003,
+       "new_price_high": 0.012,
+       "new_price_unit": "USD/mL",
+       "new_price_year": 2016,
+       "new_flags": "",
+       "why": "The MoS2 flakes are coated from an IPA dispersion. IPA price 0.006 (0.003-0.012) USD/mL from chang2017a Table 8 (MAI Coat IPA line), Sigma-Aldrich accessed 2016 [V]. Usage of IPA per m2 for this layer is not in the library: null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "IPA usage per m2 for the MoS2 dispersion not found (paper gives only up to 3 mg/mL concentration, tier 3); line not costed until usage is found.",
+       "price_source_study": "chang2017a",
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "MAI Coat IPA mL 14 (7-50) [9 ] 0.006 (0.003-0.012) [32 ]",
+         "supports": "IPA price 0.006 (0.003-0.012) USD/mL"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 21,
+         "quote": "[32] Sigma Aldrich Web Site. http://sigmaaldrich.com. Accessed: 2016-06-08.",
+         "supports": "price year 2016"
+        }
+       ]
+      },
+      {
+       "case": "standard",
+       "action": "note",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The standard PSC has no HTL buffer layer, so the 'Coat MoS2 buffer layer' step and its lines apply only to case 'MoS2 (P-2)'; all 'both' rows apply to the standard device [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 4,
+         "quote": "standard PSC (without HTL buffer) and PSCs with a 2D MoS2 buffer layer prepared by three different approaches as described above.",
+         "supports": "standard device lacks the MoS2 layer"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_line_id": "spiro_layer",
+       "new_step": "Coat HTM",
+       "new_item": "Spiro-OMeTAD (layer cost)",
+       "new_tool": "",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 0.817,
+       "new_price_low": 0.817,
+       "new_price_high": 0.817,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Fix round: relabelled [C] because the gate does not read scientific notation; numbers unchanged. HTL is Spiro-OMeTAD instead of P3HT (same blade coater). Price: bhati2025a Table 2 gives '8.17E−01' in the column '$/m2 at reference manufacturing capacity', so price = 8.17 x 10^-1 = 0.817 USD/m2 [C], at a reference capacity of 5.00E+05 = 500,000 m2/yr with a 64.7 % price decrease per 10x volume. Usage = 1 m2 of layer per m2 of module, by definition of a layer cost per m2 (rule 14) [C]. No range given, so low = high = nominal. No per-gram Spiro price in chang2017a/b, li2018a, liu2025a, song2017a/2018a or chang2020a. Price year = 2025 - 1 (OpenAlex). Range proposal [A, not applied]: use bhati's 10x-volume scaling for low/high.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Layer cost: bhati2025a does not say whether it includes dopants (Li-TFSI, tBP, FK209) and solvent; Chang's Coat HTM keeps Li-TFSI, tBP and chlorobenzene lines (possible double count). No range given. Not scaled to Chang's factory volume.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "HTL Spiro-OMeTAD 64.7% 5.00E+05 8.17E−01",
+         "supports": "8.17E−01 = 0.817 USD/m2 at 5.00E+05 m2/yr, 64.7% per 10x"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Cost data and scaling assumptions for different materials based on literature.",
+         "supports": "Table 2 is bhati's cost input table ($/m2 at reference capacity, i.e. per 1 m2 of layer)"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "(Spiro-OMeTAD, from Sigma-Aldrich) solution (70 mM in chlorobenzene) was spun at 4000 rpm. for 20 s.",
+         "supports": "device HTL is Spiro-OMeTAD in chlorobenzene"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fk209",
+       "new_step": "Coat HTM",
+       "new_item": "FK209 (Co(III) TFSI dopant)",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The Spiro-OMeTAD is doped with FK209 in addition to Li-TFSI and TBP (molar ratio 0.03). No tier-1 or tier-2 paper in the library gives an FK209 price or usage (searched all tier-1 tables listed in rule 3; only device/LCA papers mention FK209): left null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "FK209 price and usage missing; may already be inside bhati2025a's Spiro layer cost.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "The molar ratio of additives for Spiro-OMeTAD was: 0.5, 0.03 and 3.3 for Li-TFSI, FK209 and TBP, respectively.",
+         "supports": "FK209 is a dopant of the device HTL"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep Chang's Li-TFSI, tert-butylpyridine and chlorobenzene lines: the device uses the same dopants and solvent; lab spin coating replaced by Chang's blade coater [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Possible double count with bhati2025a's Spiro layer cost (unclear what it includes).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "The molar ratio of additives for Spiro-OMeTAD was: 0.5, 0.03 and 3.3 for Li-TFSI, FK209 and TBP, respectively.",
+         "supports": "Li-TFSI and TBP used as in Chang"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep (laser after HTM): part of the module interconnection assumed from Chang Seq C; the paper makes only single cells [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Paper has no module; interconnection is assumed from Chang.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 1,
+         "quote": "Spiro-OMeTAD/Au structured solar cell devices are designed and fabricated.",
+         "supports": "paper makes cells, not modules"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "gold",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Gold",
+       "new_tool": "",
+       "new_usage_nominal": 5,
+       "new_usage_low": 3.3,
+       "new_usage_high": 6.7,
+       "new_usage_unit": "g",
+       "new_price_nominal": 46,
+       "new_price_low": 36,
+       "new_price_high": 100,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "",
+       "why": "Back contact is evaporated Au, not Ag: use Chang's own gold line (Seq A), usage 5 (3.3-6.7) g/m2 and price 46 (36-100) USD/g [V]; same evaporator and mask line. Price year 2016 (Kitco spot price accessed 2016-06-08). Chang's usage is for a 100 nm layer at 40 % utilisation; the paper's ~20 nm would give 1 g/m2 by thickness scaling ([A], proposed, not applied).",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Device Au is ~20 nm vs Chang's 100 nm basis; student to decide on thickness scaling (and check '20 nm' is not a typo).",
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+         "supports": "gold usage 5 (3.3-6.7) g/m2 and price 46 (36-100) USD/g"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 22,
+         "quote": "[36] Historical and current Spot Price data for Gold and Silver. http://www.kitco.com. Accessed: 2016-06-08.",
+         "supports": "price year 2016"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 13,
+         "quote": "the gold required to form a 100 nm layer with 40 % material utilization in the evaporator would cost US$175/m2 of module.",
+         "supports": "Chang's gold basis is a 100 nm layer"
+        },
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "Finally, around 20 nm of gold top electrode was thermally evaporated under high vacuum.",
+         "supports": "device back contact is evaporated Au, ~20 nm"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: rigid glass/FTO device, so Chang's glass/EVA/edge-seal encapsulation, ribbon and solder apply; the paper tests unencapsulated lab cells in ambient air and says nothing about module encapsulation [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 6,
+         "quote": "endurance test of 1 h under solar simulator (AM1.5 G including UV) illumination in ambient air at room temperature.",
+         "supports": "lab cell test, no encapsulation stated"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_tool": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: every factory module needs a junction box, test and packaging (layer_map rule) [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "liang2020a",
+         "page": 1,
+         "quote": "further provide the opportunity to fabricate large-area PSCs in view of their commercialization.",
+         "supports": "device aimed at commercial modules"
+        }
+       ]
+      }
+     ],
+     "new_tools": [],
+     "stack_notes": "Stack (substrate up): glass/FTO (bought FTO glass) / compact TiO2 (TiAcac, lab dip coating) / mesoporous TiO2 (Dyesol 30 NR-D, lab spin) / FA85MA15PbI85Br15 (one-step spin, anti-solvent) / [MoS2 nanoflake HTL buffer, case 'MoS2 (P-2)' only] / Spiro-OMeTAD doped with Li-TFSI, FK209, TBP / ~20 nm Au (evaporated). Alternative device: 'standard' = the same stack without the MoS2 buffer. MoSe2 flakes appear only in a flake-size study (Supplementary Fig. 6, not in library) and are not given as a separate device. Items not mappable or not sourced: (1) MoS2 interlayer has no Chang step: added as a new blade-coat step; MoS2 price only from tier-2 londono2025a (chemical synthesis route, not LPE), usage per m2 missing; IPA usage missing. (2) FK209 dopant: no price or usage in any tier-1/2 paper. (3) Perovskite composition (fix round): A-site salts FAI (chang2017b, tier 1) and MABr (li2018a, tier 1, 0.4 USD/g, 0.11 g/m2) are lines in 'Dip coat MAI'; PbBr2 is a line in 'Perovskite PbI2 coat' with a tier-2 retail price from principe2026a (13.6 EUR/g, 2024, lab scale) and null usage (principe gives only per-lab-cell and per-kWh amounts); DMSO and the chlorobenzene anti-solvent are still not costed; Chang's MAI line is kept although the device has no MAI. (4) Au thickness ~20 nm vs Chang's 100 nm basis: scaling proposed, not applied. (5) The paper makes single lab cells, so laser interconnection and encapsulation are taken from Chang Seq C. Supplementary Information is not in the library. Student must look up: a factory-scale PbBr2 price and its usage per m2 of module.",
+     "summary": "The liang2020a device (glass/FTO/c-TiO2/mp-TiO2/FA85MA15PbI85Br15/[MoS2]/Spiro-OMeTAD/Au) is close to Chang Sequence C. These Chang steps are kept, with the lab processes replaced by Chang's scalable ones: FTO glass, glass cleaning, TiO2 spray pyrolysis (TiAcac taken as Chang's TAA), the screen-printed TiO2 scaffold, the two-step perovskite route, all three laser steps, encapsulation and J-box. Cost changes: (1) Perovskite composition. In this fix round the A-site salts were moved to 'Dip coat MAI', as layer_map_v2 requires. FAI comes from tier-1 chang2017b: 0.14 g/m2 at 1.14 USD/g (2016). MABr comes from tier-1 li2018a: 0.11 g/m2 at 0.4 USD/g (computed from 400 $/kg, year assumed 2017). PbBr2 goes in 'Perovskite PbI2 coat' with a tier-2 retail price of 13.6 EUR/g (2024, lab scale) from principe2026a. Its usage per m2 is null, so the perovskite step stays a lower bound. Chang's MAI line stays and is flagged for review. (2) In Coat HTM, P3HT is replaced by Spiro-OMeTAD using the bhati2025a layer cost of 0.817 USD/m2 [C]. Chang's dopant and solvent lines stay, so there may be a double count. FK209 is added with null values. (3) Silver is replaced by gold using Chang's gold line: 5 g/m2 at 46 USD/g. Scaling to the device's ~20 nm is proposed but not applied. (4) For case 'MoS2 (P-2)' only, a new 'Coat MoS2 buffer layer' step is added on the Blade Coater and Drier. Its MoS2 price comes from tier-2 londono2025a and its IPA price from Chang, but neither has a usage per m2. No new tool types were needed."
+    }
+   }
+  ]
+ }
+}

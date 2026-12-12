@@ -1,0 +1,13 @@
+{
+ "study_id": "zou2022a",
+ "record_id": "zou2022a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "hole-transporting layer (HTM) free PSCs with the structure\nFTO/c-TiO2/m-TiO2/MAPbI3/carbon were fabricated",
+ "page": 13,
+ "note": "This is a device paper about surface passivation of carbon-based perovskite cells. It reports efficiency and stability but never gives a manufacturing cost or any cost number. No other code applies.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

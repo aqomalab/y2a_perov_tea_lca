@@ -1,0 +1,1586 @@
+{
+ "id": "https://openalex.org/W4229045720",
+ "doi": "https://doi.org/10.1021/acsmaterialslett.2c00123",
+ "title": "Pyridine Derivatives’ Surface Passivation Enables Efficient and Stable Carbon-Based Perovskite Solar Cells",
+ "display_name": "Pyridine Derivatives’ Surface Passivation Enables Efficient and Stable Carbon-Based Perovskite Solar Cells",
+ "alternate_titles": [],
+ "publication_year": 2022,
+ "publication_date": "2022-05-06",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4229045720",
+  "doi": "https://doi.org/10.1021/acsmaterialslett.2c00123"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1021/acsmaterialslett.2c00123",
+  "doi": "https://doi.org/10.1021/acsmaterialslett.2c00123",
+  "is_oa": false,
+  "landing_page_url": "https://doi.org/10.1021/acsmaterialslett.2c00123",
+  "pdf_url": null,
+  "source": {
+   "id": "https://openalex.org/S4210213087",
+   "display_name": "ACS Materials Letters",
+   "issn_l": "2639-4979",
+   "issn": [
+    "2639-4979"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-b",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-20",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310320006",
+   "host_organization_name": "American Chemical Society",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320006"
+   ],
+   "host_organization_lineage_names": [
+    "American Chemical Society"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "ACS Materials Letters",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4229045720"
+ ],
+ "child_works_count": 1,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "green",
+  "oa_url": "https://pure.tue.nl/ws/files/210833451/acsmaterialslett.2c00123.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5108385543",
+    "display_name": "Kai Zou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3884-0438",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3884-0438"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kai Zou",
+   "raw_affiliation_strings": [
+    "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101874398",
+    "display_name": "Qihua Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-5452-510X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-5452-510X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I83019370",
+     "display_name": "Eindhoven University of Technology",
+     "ror": "https://ror.org/02c2kyt77",
+     "country_code": "NL",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I83019370"
+     ]
+    }
+   ],
+   "countries": [
+    "NL"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Qihua Li",
+   "raw_affiliation_strings": [
+    "Center for Computational Energy Research, Applied Physics, Eindhoven University of Technology, P.O. Box 513, 5600 MB, Eindhoven, The Netherlands",
+    "Materials Simulation and Modelling, Department of Applied Physics, Eindhoven University of Technology, 5600 MB, Eindhoven, The Netherlands"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Computational Energy Research, Applied Physics, Eindhoven University of Technology, P.O. Box 513, 5600 MB, Eindhoven, The Netherlands",
+     "institution_ids": [
+      "https://openalex.org/I83019370"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Materials Simulation and Modelling, Department of Applied Physics, Eindhoven University of Technology, 5600 MB, Eindhoven, The Netherlands",
+     "institution_ids": [
+      "https://openalex.org/I83019370"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Jingquan Fan",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jingquan Fan",
+   "raw_affiliation_strings": [
+    "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": null,
+    "display_name": "Hebing Tang",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Hebing Tang",
+   "raw_affiliation_strings": [
+    "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100620548",
+    "display_name": "Lixin Chen",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5992-481X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5992-481X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lixin Chen",
+   "raw_affiliation_strings": [
+    "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5992-481X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5037141618",
+    "display_name": "Shuxia Tao",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-3658-8497",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-3658-8497"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I83019370",
+     "display_name": "Eindhoven University of Technology",
+     "ror": "https://ror.org/02c2kyt77",
+     "country_code": "NL",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I83019370"
+     ]
+    }
+   ],
+   "countries": [
+    "NL"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Shuxia Tao",
+   "raw_affiliation_strings": [
+    "Center for Computational Energy Research, Applied Physics, Eindhoven University of Technology, P.O. Box 513, 5600 MB, Eindhoven, The Netherlands",
+    "Materials Simulation and Modelling, Department of Applied Physics, Eindhoven University of Technology, 5600 MB, Eindhoven, The Netherlands"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-3658-8497",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Center for Computational Energy Research, Applied Physics, Eindhoven University of Technology, P.O. Box 513, 5600 MB, Eindhoven, The Netherlands",
+     "institution_ids": [
+      "https://openalex.org/I83019370"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Materials Simulation and Modelling, Department of Applied Physics, Eindhoven University of Technology, 5600 MB, Eindhoven, The Netherlands",
+     "institution_ids": [
+      "https://openalex.org/I83019370"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5002083974",
+    "display_name": "Tingting Xu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0896-3701",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0896-3701"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Tingting Xu",
+   "raw_affiliation_strings": [
+    "Frontiers Science Center for Flexible Electronics (FSCFE), Shaanxi Institute of Flexible Electronics (SIFE) & Shaanxi Institute of Biomedical Materials and Engineering (SIBME), Northwestern Polytechnical University (NPU), Xi’an, Shaanxi, 710072, China",
+    "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-0896-3701",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Frontiers Science Center for Flexible Electronics (FSCFE), Shaanxi Institute of Flexible Electronics (SIFE) & Shaanxi Institute of Biomedical Materials and Engineering (SIBME), Northwestern Polytechnical University (NPU), Xi’an, Shaanxi, 710072, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    },
+    {
+     "raw_affiliation_string": "School of Chemistry and Chemical Engineering, Northwestern Polytechnical University, Xi’an, Shaanxi, 710129, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5100352881",
+    "display_name": "Wei Huang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7004-6408",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7004-6408",
+     "https://orcid.org/0009-0006-3744-3480"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I17145004",
+     "display_name": "Northwestern Polytechnical University",
+     "ror": "https://ror.org/01y0j0j86",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Wei Huang",
+   "raw_affiliation_strings": [
+    "Frontiers Science Center for Flexible Electronics (FSCFE), Shaanxi Institute of Flexible Electronics (SIFE) & Shaanxi Institute of Biomedical Materials and Engineering (SIBME), Northwestern Polytechnical University (NPU), Xi’an, Shaanxi, 710072, China"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Frontiers Science Center for Flexible Electronics (FSCFE), Shaanxi Institute of Flexible Electronics (SIFE) & Shaanxi Institute of Biomedical Materials and Engineering (SIBME), Northwestern Polytechnical University (NPU), Xi’an, Shaanxi, 710072, China",
+     "institution_ids": [
+      "https://openalex.org/I17145004"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5002083974",
+  "https://openalex.org/A5037141618"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I17145004",
+  "https://openalex.org/I83019370"
+ ],
+ "apc_list": {
+  "value": 5000,
+  "currency": "USD",
+  "value_usd": 5000
+ },
+ "apc_paid": null,
+ "fwci": 6.0654,
+ "has_fulltext": true,
+ "cited_by_count": 114,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.97981118,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 98,
+  "max": 99
+ },
+ "biblio": {
+  "volume": "4",
+  "issue": "6",
+  "first_page": "1101",
+  "last_page": "1111"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 1.0,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 1.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 0.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/pyridine-derivatives",
+   "display_name": "pyridine derivatives",
+   "score": 0.8650000095367432
+  },
+  {
+   "id": "https://openalex.org/keywords/surface-passivation",
+   "display_name": "surface passivation",
+   "score": 0.9929999709129333
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-based-perovskite-solar-cells",
+   "display_name": "carbon-based perovskite solar cells",
+   "score": 0.9810000061988831
+  },
+  {
+   "id": "https://openalex.org/keywords/organic-inorganic-hybrid-perovskites",
+   "display_name": "organic-inorganic hybrid perovskites",
+   "score": 0.8790000081062317
+  },
+  {
+   "id": "https://openalex.org/keywords/methylammonium-lead-iodide",
+   "display_name": "methylammonium lead iodide",
+   "score": 0.9520000219345093
+  },
+  {
+   "id": "https://openalex.org/keywords/defect-density-reduction",
+   "display_name": "defect density reduction",
+   "score": 0.7450000047683716
+  },
+  {
+   "id": "https://openalex.org/keywords/amino-groups",
+   "display_name": "amino groups",
+   "score": 0.48899999260902405
+  },
+  {
+   "id": "https://openalex.org/keywords/long-term-stability",
+   "display_name": "long-term stability",
+   "score": 0.5759999752044678
+  },
+  {
+   "id": "https://openalex.org/keywords/power-conversion-efficiency",
+   "display_name": "power conversion efficiency",
+   "score": 0.871999979019165
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C33574316",
+   "wikidata": "https://www.wikidata.org/wiki/Q917260",
+   "display_name": "Passivation",
+   "level": 3,
+   "score": 0.974999189376831
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.8160282969474792
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6374245285987854
+  },
+  {
+   "id": "https://openalex.org/C2779485729",
+   "wikidata": "https://www.wikidata.org/wiki/Q210385",
+   "display_name": "Pyridine",
+   "level": 2,
+   "score": 0.5803011655807495
+  },
+  {
+   "id": "https://openalex.org/C171560689",
+   "wikidata": "https://www.wikidata.org/wiki/Q193086",
+   "display_name": "Halide",
+   "level": 2,
+   "score": 0.5370798110961914
+  },
+  {
+   "id": "https://openalex.org/C46000676",
+   "wikidata": "https://www.wikidata.org/wiki/Q804644",
+   "display_name": "Lone pair",
+   "level": 3,
+   "score": 0.49936652183532715
+  },
+  {
+   "id": "https://openalex.org/C206991015",
+   "wikidata": "https://www.wikidata.org/wiki/Q192704",
+   "display_name": "Energy conversion efficiency",
+   "level": 2,
+   "score": 0.46318718791007996
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.377519816160202
+  },
+  {
+   "id": "https://openalex.org/C179104552",
+   "wikidata": "https://www.wikidata.org/wiki/Q11165",
+   "display_name": "Inorganic chemistry",
+   "level": 1,
+   "score": 0.35449856519699097
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.28327226638793945
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.27897292375564575
+  },
+  {
+   "id": "https://openalex.org/C8010536",
+   "wikidata": "https://www.wikidata.org/wiki/Q160398",
+   "display_name": "Crystallography",
+   "level": 1,
+   "score": 0.24073031544685364
+  },
+  {
+   "id": "https://openalex.org/C2779227376",
+   "wikidata": "https://www.wikidata.org/wiki/Q6505497",
+   "display_name": "Layer (electronics)",
+   "level": 2,
+   "score": 0.23620226979255676
+  },
+  {
+   "id": "https://openalex.org/C49040817",
+   "wikidata": "https://www.wikidata.org/wiki/Q193091",
+   "display_name": "Optoelectronics",
+   "level": 1,
+   "score": 0.17655262351036072
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.17239949107170105
+  },
+  {
+   "id": "https://openalex.org/C32909587",
+   "wikidata": "https://www.wikidata.org/wiki/Q11369",
+   "display_name": "Molecule",
+   "level": 2,
+   "score": 0.07704195380210876
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 2,
+ "locations": [
+  {
+   "id": "doi:10.1021/acsmaterialslett.2c00123",
+   "doi": "https://doi.org/10.1021/acsmaterialslett.2c00123",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1021/acsmaterialslett.2c00123",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210213087",
+    "display_name": "ACS Materials Letters",
+    "issn_l": "2639-4979",
+    "issn": [
+     "2639-4979"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320006",
+    "host_organization_name": "American Chemical Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320006"
+    ],
+    "host_organization_lineage_names": [
+     "American Chemical Society"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ACS Materials Letters",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pure.tue.nl:openaire/9aeef763-ef39-418d-ae51-cbc1990b6546",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://research.tue.nl/en/publications/9aeef763-ef39-418d-ae51-cbc1990b6546",
+   "pdf_url": "https://pure.tue.nl/ws/files/210833451/acsmaterialslett.2c00123.pdf",
+   "source": {
+    "id": "https://openalex.org/S4406922641",
+    "display_name": "TU/e Research Portal",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Zou, K, Li, Q, Fan, J, Tang, H, Chen, L, Tao, S, Xu, T & Huang, W 2022, 'Pyridine Derivatives' Surface Passivation Enables Efficient and Stable Carbon-Based Perovskite Solar Cells', ACS Materials Letters, vol. 4, no. 6, pp. 1101-1111. https://doi.org/10.1021/acsmaterialslett.2c00123",
+   "raw_type": "info:eu-repo/semantics/article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "pmh:oai:pure.tue.nl:openaire/9aeef763-ef39-418d-ae51-cbc1990b6546",
+  "doi": null,
+  "is_oa": true,
+  "landing_page_url": "https://research.tue.nl/en/publications/9aeef763-ef39-418d-ae51-cbc1990b6546",
+  "pdf_url": "https://pure.tue.nl/ws/files/210833451/acsmaterialslett.2c00123.pdf",
+  "source": {
+   "id": "https://openalex.org/S4406922641",
+   "display_name": "TU/e Research Portal",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": null,
+   "host_organization_name": null,
+   "host_organization_lineage": [],
+   "host_organization_lineage_names": [],
+   "type": "repository"
+  },
+  "license": "other-oa",
+  "license_id": "https://openalex.org/licenses/other-oa",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Zou, K, Li, Q, Fan, J, Tang, H, Chen, L, Tao, S, Xu, T & Huang, W 2022, 'Pyridine Derivatives' Surface Passivation Enables Efficient and Stable Carbon-Based Perovskite Solar Cells', ACS Materials Letters, vol. 4, no. 6, pp. 1101-1111. https://doi.org/10.1021/acsmaterialslett.2c00123",
+  "raw_type": "info:eu-repo/semantics/article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7",
+   "score": 0.9853000044822693
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G2511116433",
+   "display_name": null,
+   "funder_award_id": "51972274",
+   "funder_id": "https://openalex.org/F4320321392",
+   "funder_display_name": "Northwestern Polytechnical University"
+  },
+  {
+   "id": "https://openalex.org/G2749194043",
+   "display_name": null,
+   "funder_award_id": "2019M653730",
+   "funder_id": "https://openalex.org/F4320321392",
+   "funder_display_name": "Northwestern Polytechnical University"
+  },
+  {
+   "id": "https://openalex.org/G3505871221",
+   "display_name": null,
+   "funder_award_id": "2019M653730",
+   "funder_id": "https://openalex.org/F4320321543",
+   "funder_display_name": "China Postdoctoral Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G3769475008",
+   "display_name": null,
+   "funder_award_id": "15CST04-2",
+   "funder_id": "https://openalex.org/F4320321800",
+   "funder_display_name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+  },
+  {
+   "id": "https://openalex.org/G4068351528",
+   "display_name": null,
+   "funder_award_id": "51972274",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G5453684938",
+   "display_name": null,
+   "funder_award_id": "XN2021159",
+   "funder_id": "https://openalex.org/F4320321392",
+   "funder_display_name": "Northwestern Polytechnical University"
+  },
+  {
+   "id": "https://openalex.org/G5597372986",
+   "display_name": null,
+   "funder_award_id": "2020T013",
+   "funder_id": "https://openalex.org/F4320321392",
+   "funder_display_name": "Northwestern Polytechnical University"
+  },
+  {
+   "id": "https://openalex.org/G7076189483",
+   "display_name": null,
+   "funder_award_id": "2019YFB1503200",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G7398556382",
+   "display_name": null,
+   "funder_award_id": "51972274",
+   "funder_id": "https://openalex.org/F4320321543",
+   "funder_display_name": "China Postdoctoral Science Foundation"
+  },
+  {
+   "id": "https://openalex.org/G8584951330",
+   "display_name": null,
+   "funder_award_id": "2019YFB1503200",
+   "funder_id": "https://openalex.org/F4320321540",
+   "funder_display_name": "Ministry of Science and Technology of the People's Republic of China"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320309475",
+   "display_name": "Northwestern University",
+   "ror": "https://ror.org/000e0be47"
+  },
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320321392",
+   "display_name": "Northwestern Polytechnical University",
+   "ror": "https://ror.org/01y0j0j86"
+  },
+  {
+   "id": "https://openalex.org/F4320321540",
+   "display_name": "Ministry of Science and Technology of the People's Republic of China",
+   "ror": "https://ror.org/027s68j25"
+  },
+  {
+   "id": "https://openalex.org/F4320321543",
+   "display_name": "China Postdoctoral Science Foundation",
+   "ror": "https://ror.org/0426zh255"
+  },
+  {
+   "id": "https://openalex.org/F4320321800",
+   "display_name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+   "ror": "https://ror.org/04jsz6e67"
+  },
+  {
+   "id": "https://openalex.org/F4320322725",
+   "display_name": "China Scholarship Council",
+   "ror": "https://ror.org/04atp4p48"
+  }
+ ],
+ "has_content": {
+  "grobid_xml": true,
+  "pdf": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4229045720.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4229045720.grobid-xml"
+ },
+ "referenced_works_count": 44,
+ "referenced_works": [
+  "https://openalex.org/W1991889838",
+  "https://openalex.org/W2006619554",
+  "https://openalex.org/W2057327293",
+  "https://openalex.org/W2507962131",
+  "https://openalex.org/W2611852394",
+  "https://openalex.org/W2789425555",
+  "https://openalex.org/W2892132462",
+  "https://openalex.org/W2912435386",
+  "https://openalex.org/W2913429748",
+  "https://openalex.org/W2913717747",
+  "https://openalex.org/W2923019151",
+  "https://openalex.org/W2923835578",
+  "https://openalex.org/W2940017382",
+  "https://openalex.org/W2940764717",
+  "https://openalex.org/W2965917109",
+  "https://openalex.org/W2980046541",
+  "https://openalex.org/W2984985386",
+  "https://openalex.org/W2985964705",
+  "https://openalex.org/W2989683796",
+  "https://openalex.org/W3004413263",
+  "https://openalex.org/W3005178170",
+  "https://openalex.org/W3008195047",
+  "https://openalex.org/W3014642024",
+  "https://openalex.org/W3014775954",
+  "https://openalex.org/W3016180535",
+  "https://openalex.org/W3027805537",
+  "https://openalex.org/W3038799050",
+  "https://openalex.org/W3041975454",
+  "https://openalex.org/W3096200338",
+  "https://openalex.org/W3097039744",
+  "https://openalex.org/W3101854003",
+  "https://openalex.org/W3102933936",
+  "https://openalex.org/W3104365370",
+  "https://openalex.org/W3120627823",
+  "https://openalex.org/W3135848094",
+  "https://openalex.org/W3145764625",
+  "https://openalex.org/W3147506810",
+  "https://openalex.org/W3175342719",
+  "https://openalex.org/W3175409304",
+  "https://openalex.org/W3179866831",
+  "https://openalex.org/W3201614108",
+  "https://openalex.org/W4200085906",
+  "https://openalex.org/W4206188804",
+  "https://openalex.org/W4239574994"
+ ],
+ "related_works": [
+  "https://openalex.org/W4408490708",
+  "https://openalex.org/W3145764625",
+  "https://openalex.org/W4320733121",
+  "https://openalex.org/W4312213660",
+  "https://openalex.org/W4400047096",
+  "https://openalex.org/W4411443096",
+  "https://openalex.org/W4416169008",
+  "https://openalex.org/W7119483728",
+  "https://openalex.org/W3202295024",
+  "https://openalex.org/W3112863211"
+ ],
+ "abstract_inverted_index": {
+  "Surface": [
+   0
+  ],
+  "passivation": [
+   1,
+   33,
+   45,
+   71,
+   74,
+   125
+  ],
+  "has": [
+   2
+  ],
+  "been": [
+   3
+  ],
+  "demonstrated": [
+   4
+  ],
+  "to": [
+   5,
+   10,
+   67,
+   109,
+   212
+  ],
+  "be": [
+   6
+  ],
+  "an": [
+   7
+  ],
+  "effective": [
+   8
+  ],
+  "strategy": [
+   9
+  ],
+  "reduce": [
+   11
+  ],
+  "defects": [
+   12
+  ],
+  "of": [
+   13,
+   76,
+   87,
+   190,
+   209,
+   214,
+   232,
+   239
+  ],
+  "hybrid": [
+   14
+  ],
+  "halide": [
+   15
+  ],
+  "perovskite": [
+   16,
+   23,
+   37,
+   62,
+   97,
+   112,
+   160,
+   194
+  ],
+  "films": [
+   17,
+   38
+  ],
+  "for": [
+   18,
+   41,
+   101
+  ],
+  "making": [
+   19
+  ],
+  "efficient": [
+   20
+  ],
+  "and": [
+   21,
+   35,
+   60,
+   79,
+   91,
+   135,
+   176,
+   186
+  ],
+  "stable": [
+   22
+  ],
+  "solar": [
+   24,
+   98,
+   195
+  ],
+  "cells": [
+   25,
+   99,
+   196
+  ],
+  "(PSCs).": [
+   26
+  ],
+  "Especially": [
+   27
+  ],
+  "the": [
+   28,
+   32,
+   36,
+   56,
+   73,
+   102,
+   111,
+   120,
+   124,
+   132,
+   136,
+   146,
+   152,
+   156,
+   170,
+   188,
+   215,
+   233
+  ],
+  "strong": [
+   29,
+   171
+  ],
+  "interaction": [
+   30,
+   172
+  ],
+  "between": [
+   31,
+   173
+  ],
+  "agents": [
+   34
+  ],
+  "is": [
+   39,
+   107
+  ],
+  "favorable": [
+   40
+  ],
+  "achieving": [
+   42
+  ],
+  "a": [
+   43,
+   203
+  ],
+  "durable": [
+   44
+  ],
+  "effect.": [
+   46
+  ],
+  "Pyridine": [
+   47
+  ],
+  "derivatives": [
+   48,
+   81
+  ],
+  "with": [
+   49,
+   55,
+   83,
+   139,
+   145,
+   243
+  ],
+  "bidentate": [
+   50,
+   70
+  ],
+  "anchoring": [
+   51
+  ],
+  "groups": [
+   52,
+   86
+  ],
+  "can": [
+   53,
+   143
+  ],
+  "interact": [
+   54
+  ],
+  "uncoordinated": [
+   57,
+   147
+  ],
+  "Pb": [
+   58,
+   148
+  ],
+  "2+": [
+   59
+  ],
+  "minimize": [
+   61
+  ],
+  "defects.": [
+   63
+  ],
+  "Herein,": [
+   64
+  ],
+  "in": [
+   65,
+   95,
+   155,
+   241
+  ],
+  "order": [
+   66
+  ],
+  "rationally": [
+   68
+  ],
+  "design": [
+   69
+  ],
+  "agents,": [
+   72
+  ],
+  "effects": [
+   75
+  ],
+  "pyridine": [
+   77,
+   133
+  ],
+  "(Py)": [
+   78
+  ],
+  "its": [
+   80
+  ],
+  "(Py-X)": [
+   82
+  ],
+  "different": [
+   84
+  ],
+  "functional": [
+   85,
+   164
+  ],
+  "amino,": [
+   88
+  ],
+  "carboxyl": [
+   89
+  ],
+  "acid,": [
+   90
+  ],
+  "aldehyde": [
+   92
+  ],
+  "are": [
+   93
+  ],
+  "compared": [
+   94,
+   211
+  ],
+  "carbon-based": [
+   96
+  ],
+  "(C-PSCs)": [
+   100,
+   197
+  ],
+  "first": [
+   103
+  ],
+  "time.": [
+   104
+  ],
+  "Py-NH": [
+   105,
+   157,
+   174,
+   200,
+   219
+  ],
+  "2": [
+   106,
+   158,
+   175,
+   201,
+   220
+  ],
+  "found": [
+   108
+  ],
+  "passivate": [
+   110
+  ],
+  "CH": [
+   113,
+   177
+  ],
+  "3": [
+   114,
+   116,
+   118,
+   178,
+   180,
+   182
+  ],
+  "NH": [
+   115,
+   179
+  ],
+  "PbI": [
+   117,
+   181
+  ],
+  "film": [
+   119
+  ],
+  "best": [
+   121
+  ],
+  "among": [
+   122
+  ],
+  "all": [
+   123
+  ],
+  "agents.": [
+   126
+  ],
+  "The": [
+   127,
+   218
+  ],
+  "N": [
+   128
+  ],
+  "atoms": [
+   129
+  ],
+  "on": [
+   130
+  ],
+  "both": [
+   131
+  ],
+  "ring": [
+   134
+  ],
+  "amino": [
+   137
+  ],
+  "group": [
+   138
+  ],
+  "lone": [
+   140
+  ],
+  "pair": [
+   141
+  ],
+  "electrons": [
+   142
+  ],
+  "combine": [
+   144
+  ],
+  "2+,": [
+   149
+  ],
+  "effectively": [
+   150
+  ],
+  "reducing": [
+   151
+  ],
+  "defect": [
+   153
+  ],
+  "density": [
+   154,
+   163
+  ],
+  "-treated": [
+   159
+  ],
+  "film.": [
+   161
+  ],
+  "First-principles": [
+   162
+  ],
+  "theory": [
+   165
+  ],
+  "(DFT)": [
+   166
+  ],
+  "calculations": [
+   167
+  ],
+  "reveal": [
+   168
+  ],
+  "that": [
+   169
+  ],
+  "strengthens": [
+   183
+  ],
+  "Pb–I": [
+   184
+  ],
+  "bond": [
+   185
+  ],
+  "hinders": [
+   187
+  ],
+  "formation": [
+   189
+  ],
+  "I": [
+   191
+  ],
+  "vacancies.": [
+   192
+  ],
+  "Carbon-based": [
+   193
+  ],
+  "passivated": [
+   198,
+   221
+  ],
+  "by": [
+   199
+  ],
+  "achieve": [
+   202
+  ],
+  "champion": [
+   204
+  ],
+  "power": [
+   205
+  ],
+  "conversion": [
+   206
+  ],
+  "efficiency": [
+   207,
+   235
+  ],
+  "(PCE)": [
+   208
+  ],
+  "14.75%,": [
+   210
+  ],
+  "11.55%": [
+   213
+  ],
+  "control": [
+   216
+  ],
+  "device.": [
+   217
+  ],
+  "C-PSCs": [
+   222
+  ],
+  "also": [
+   223
+  ],
+  "exhibit": [
+   224
+  ],
+  "good": [
+   225
+  ],
+  "long-term": [
+   226
+  ],
+  "stability,": [
+   227
+  ],
+  "retaining": [
+   228
+  ],
+  "more": [
+   229
+  ],
+  "than": [
+   230
+  ],
+  "90%": [
+   231
+  ],
+  "initial": [
+   234
+  ],
+  "after": [
+   236
+  ],
+  "30": [
+   237
+  ],
+  "days": [
+   238
+  ],
+  "storage": [
+   240
+  ],
+  "air": [
+   242
+  ],
+  "35–45%": [
+   244
+  ],
+  "relative": [
+   245
+  ],
+  "humidity.": [
+   246
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4229045720",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 22
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 37
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 30
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 20
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 5
+  }
+ ],
+ "updated_date": "2026-12-04T08:57:22.847569",
+ "created_date": "2022-05-08T00:00:00"
+}

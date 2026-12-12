@@ -326,6 +326,57 @@ class SwapAgentGateTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             run_swap.cost_case([{"action": "remove_step", "step": "Laser pattern XYZ"}], t, n=50)
 
+    def test_place_and_lookup_gates(self):
+        """Gates place and lookup (2026-12-12, from the student's check of the 15 fix-round rows): an A-site salt in
+        the PbI2 coat fails 'place'; a salt with an empty price fails 'lookup' when a tier-1 page has it in a table
+        row, only warns when 'why' names that page, and passes when no page has it; a salt in a layer of its own
+        and a price-filled row with an empty usage are not failed."""
+        import run_swap_agent as sa
+        lib = {"t1": ["Perovskite layer CH3NH3Br 400 0.11 0.044 Electrode Cu 9.0"],
+               "t2": ["CsI (Perovskite 1 um) 2080 0.18 0.37 (b)"], "t3": ["PbBr2 68 5 13.6"]}
+        tiers = {"t1": {"tier": "1"}, "t2": {"tier": "2"}, "t3": {"tier": "3"}}
+        def r(**kw):
+            base = {"case": "both", "action": "add_line", "step": "", "item": "", "new_step": "Dip coat MAI",
+                    "new_item": "", "why": "", "new_usage_nominal": None, "new_price_nominal": None,
+                    "check_status": "agent_only"}
+            return {**base, **kw}
+        rows = sa.gate_place_lookup([
+            r(new_item="FAI", new_step="Perovskite PbI2 coat", new_usage_nominal=0.14, new_price_nominal=1.14),
+            r(new_item="MABr (methylammonium bromide)"),
+            r(new_item="MABr", why="li2018a? no: t1 p1 gives a cost per m2, not a price"),
+            r(new_item="CsI (Cs source)"),
+            r(new_item="PbBr2", new_step="Perovskite PbI2 coat"),
+            r(new_item="KI", new_step="Coat KI interlayer", new_price_nominal=0.5),
+            r(new_item="NaI", new_price_nominal=0.183),
+            r(new_item="Spiro-OMeTAD", new_step="Coat HTM")], lib, tiers)
+        g = [(x["gate_place"][:4], x["gate_lookup"][:4]) for x in rows]
+        self.assertEqual(g[0], ("fail", "pass"))           # FAI in the PbI2 coat
+        self.assertEqual(g[1], ("pass", "fail"))           # MABr: tier-1 row exists
+        self.assertEqual(g[2], ("pass", "warn"))           # 'why' names t1 p1
+        self.assertEqual(g[3][1], "fail")                  # CsI: only tier 2 has it -> still must be used
+        self.assertTrue("t2 p1" in rows[3]["gate_lookup"])
+        self.assertEqual(g[4], ("pass", "pass"))           # PbBr2: only tier 3 -> empty is right
+        self.assertEqual(g[5][0], "pass")                  # KI in its own layer
+        self.assertEqual(g[6][1], "pass")                  # price filled, usage empty
+        self.assertEqual(g[7], ("n/a", "n/a"))             # not a perovskite salt
+        self.assertEqual(rows[1]["check_status"], "needs_human_check")
+        self.assertTrue(sa.fixable(rows, []))              # failures go back to the fix round
+        big = sa.gate_place_lookup([r(new_item="PbBr2", new_step="Perovskite PbI2 coat", new_usage_nominal=40,
+                                      new_usage_unit="g", new_price_nominal=14.7),
+                                    r(new_item="PbBr2", new_step="Perovskite PbI2 coat", new_usage_nominal=181,
+                                      new_usage_unit="mg", new_price_nominal=14.7)], lib, tiers)
+        self.assertEqual([x["gate_scale"][:4] for x in big], ["fail", "pass"])   # 40 g/m2 > PbI2 line 6 g/m2
+        lib2 = {"chen2021a": ["CsI (Perovskite 1 um) 2080 0.18 0.37"], "principe2026a": ["CsI Sigma-Aldrich 96.90 EUR/25 g 0.94 mg"]}
+        t2 = {"chen2021a": {"tier": "2"}, "principe2026a": {"tier": "2"}}
+        pick = sa.gate_place_lookup([r(new_item="CsI", new_usage_nominal=0.18, new_usage_unit="g", new_price_nominal=4.2,
+                                       price_source_study="principe2026a"),
+                                     r(new_item="CsI", new_usage_nominal=0.18, new_usage_unit="g", new_price_nominal=2.08,
+                                       price_source_study="chen2021a")], lib2, t2)
+        self.assertEqual([x["gate_lookup"][:4] for x in pick], ["fail", "pass"])   # chen2021a first among tier 2
+        mix = sa.gate_place_lookup([r(new_item="CsI", new_usage_nominal=9.4, new_usage_unit="g", new_price_nominal=2.08,
+                                      price_source_study="chen2021a", usage_source_study="principe2026a")], lib2, t2)
+        self.assertTrue(mix[0]["gate_lookup"].startswith("fail: usage"))           # no mixing of tier-2 sources
+
     def test_completeness_gate(self):
         """xiang2019a case: MAI removed, perovskite Cs0.95Na0.05PbI3, no Cs or Na line -> the case fails 'complete'
         and its cost is a lower bound; a null-number CsI row and a NaI row make it pass."""
@@ -345,6 +396,14 @@ class SwapAgentGateTest(unittest.TestCase):
         # a kept step left with no material line fails too
         empty = [self.row(action="remove_item", step="Dip coat MAI", item=i, new_item="") for i in ("MAI", "IPA")]
         self.assertTrue(any("Dip coat MAI" in x for x in sa.completeness(empty, "x", [])["both"]))
+        # a note that names the ions but says "not costed" does not count (zhang2024b, 2026-12-12) ...
+        q = [{"study_id": "x", "page": 1, "quote": "q"}]
+        note = lambda why: self.row(case="Cs0.95Na0.05PbI3", action="note", step="", item="", new_item="", why=why,
+                                    sources=q)
+        self.assertIn("Cs0.95Na0.05PbI3", sa.completeness([rm, note("Cs and Na not costed [A]")], "x", stack))
+        # ... a note that says the ion source is not needed, with a quote, does
+        self.assertEqual(sa.completeness([rm, note("No separate Cs or Na salt is needed: not needed (quote)")],
+                                         "x", stack).get("Cs0.95Na0.05PbI3"), None)
         rows, tools = sa.run_gates({"rows": [rm], "new_tools": []}, {"toy": ["x"]})
         self.assertTrue(sa.fixable([], [], m))
 

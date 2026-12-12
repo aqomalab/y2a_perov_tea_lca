@@ -44,7 +44,7 @@ zhou2021a,3,not_a_factory_price,2021,lab synthesis cost of a hole-transport mate
 sharifi2016a,3,device_or_other_paper,2016,"device, simulation or application paper: lab prices at most",[A],needs_human_check
 li2024a,3,device_or_other_paper,2024,"device, simulation or application paper: lab prices at most",[A],needs_human_check
 hadi2021a,3,not_a_factory_price,2021,LCA-based tool,[A],needs_human_check
-principe2026a,3,not_a_factory_price,2026,LCA of lab cells,[A],needs_human_check
+principe2026a,2,compiled_or_unclassified,2026,"Student decision 2026-12-12 in chat (""那就是选第2集"", after Claude's recommendation): tier 2, not 3. Table 9 p15 lists 2024 retail catalogue prices (Sigma-Aldrich, TCI, Greatcell), the same kind of price as chen2021a (tier 2); the paper is a life cycle AND economic assessment. Was: tier 3, not_a_factory_price, LCA of lab cells",[A],student_checked
 wang2026a,3,device_or_other_paper,2026,"device, simulation or application paper: lab prices at most",[A],needs_human_check
 faujdar2025a,3,device_or_other_paper,2025,"device, simulation or application paper: lab prices at most",[A],needs_human_check
 sharma2022a,3,device_or_other_paper,2022,"device, simulation or application paper: lab prices at most",[A],needs_human_check

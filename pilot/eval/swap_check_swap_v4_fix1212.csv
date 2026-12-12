@@ -1,0 +1,4 @@
+study_id,row_no,verdict,correct_value,note,entered_by
+zhang2024b,8,wrong_decision,"CsI in Dip coat MAI; 2.08 USD/g, usage 0.18 g/m2, year 2020, flag lab_scale (chen2021a p8)",放错了工序，应该放 Dip coat MAI。而且 agent 说二级里也没有，这不对：chen2021a 有 CsI，应填 2.08 USD/g、0.18 g/m²，年份 2020，标 lab_scale。这是 v4 agent，同一个漏洞又出现了,"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"
+zhang2024b,9,unsure,,见文末的问题 [PbBr2：一级来源和 chen2021a 里都没有 PbBr2。唯一的价格在 R0205（Príncipe 2026）p15 的 Table 9，是 2024 年 Sigma/TCI 的零售价，PbBr2 为 68 €/5 g。它算不算二级，取决于它是否在二级名单里（principe2026a 现为 tier 3）。算的话判数值错，不算的话判对。二级来源里都没有 PbBr2 的用量，最后还是下限。],"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"
+zhang2024b,10,correct,,小问题：chang2017b p19 写明了访问日期 2016，严格说不该标 cost_year_assumed，但年份的数值一样,"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"

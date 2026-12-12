@@ -1,0 +1,1660 @@
+{
+ "id": "https://openalex.org/W4292859974",
+ "doi": "https://doi.org/10.3390/nano12172901",
+ "title": "Manufacture of High-Efficiency and Stable Lead-Free Solar Cells through Antisolvent Quenching Engineering",
+ "display_name": "Manufacture of High-Efficiency and Stable Lead-Free Solar Cells through Antisolvent Quenching Engineering",
+ "alternate_titles": [],
+ "publication_year": 2022,
+ "publication_date": "2022-08-23",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4292859974",
+  "doi": "https://doi.org/10.3390/nano12172901",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/36079939",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/9457650"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.3390/nano12172901",
+  "doi": "https://doi.org/10.3390/nano12172901",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3390/nano12172901",
+  "pdf_url": "https://www.mdpi.com/2079-4991/12/17/2901/pdf?version=1661416636",
+  "source": {
+   "id": "https://openalex.org/S2764646681",
+   "display_name": "Nanomaterials",
+   "issn_l": "2079-4991",
+   "issn": [
+    "2079-4991"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310310987",
+   "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310310987"
+   ],
+   "host_organization_lineage_names": [
+    "Multidisciplinary Digital Publishing Institute"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nanomaterials",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4292859974"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.mdpi.com/2079-4991/12/17/2901/pdf?version=1661416636",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5036308176",
+    "display_name": "Amal Bouich",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6745-8831",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6745-8831"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60053951",
+     "display_name": "Universitat Politècnica de València",
+     "ror": "https://ror.org/01460j859",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60053951"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I88060688",
+     "display_name": "Universidad Politécnica de Madrid",
+     "ror": "https://ror.org/03n6nwv02",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I88060688"
+     ]
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/formal-analysis",
+     "display_name": "Formal analysis"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/validation",
+     "display_name": "Validation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-original-draft",
+     "display_name": "Writing – original draft"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Amal Bouich",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada a las Ingenierías Aeronáutica y Naval, ETSI Aeronáutica y del Espacio, Universidad Politécnica de Madrid, Pz. Cardenal Cisneros, 3, 28040 Madrid, Spain",
+    "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain",
+    "Instituto de Energía Solar, ETSI Telecomunicación, Universidad Politécnica de Madrid, Ciudad Universitaria, s/n, 28040 Madrid, Spain"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-6745-8831",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada a las Ingenierías Aeronáutica y Naval, ETSI Aeronáutica y del Espacio, Universidad Politécnica de Madrid, Pz. Cardenal Cisneros, 3, 28040 Madrid, Spain",
+     "institution_ids": [
+      "https://openalex.org/I88060688"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain",
+     "institution_ids": [
+      "https://openalex.org/I60053951"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Instituto de Energía Solar, ETSI Telecomunicación, Universidad Politécnica de Madrid, Ciudad Universitaria, s/n, 28040 Madrid, Spain",
+     "institution_ids": [
+      "https://openalex.org/I88060688"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5029141033",
+    "display_name": "Júlia Marí-Guaita",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-6295-3091",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-6295-3091"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60053951",
+     "display_name": "Universitat Politècnica de València",
+     "ror": "https://ror.org/01460j859",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60053951"
+     ]
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/data-curation",
+     "display_name": "Data curation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/software",
+     "display_name": "Software"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-original-draft",
+     "display_name": "Writing – original draft"
+    }
+   ],
+   "raw_author_name": "Julia Marí-Guaita",
+   "raw_affiliation_strings": [
+    "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain",
+     "institution_ids": [
+      "https://openalex.org/I60053951"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5060363377",
+    "display_name": "Bernabé Marí Soucase",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0001-419X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0001-419X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I60053951",
+     "display_name": "Universitat Politècnica de València",
+     "ror": "https://ror.org/01460j859",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I60053951"
+     ]
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/investigation",
+     "display_name": "Investigation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/supervision",
+     "display_name": "Supervision"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Bernabé Marí Soucase",
+   "raw_affiliation_strings": [
+    "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Escuela Técnica Superior de Ingeniería del Diseño, Universitat Politècnica de València, 46022 València, Spain",
+     "institution_ids": [
+      "https://openalex.org/I60053951"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5012888726",
+    "display_name": "Pablo Palacios",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0001-7867-8880",
+    "observed_orcids": [
+     "https://orcid.org/0000-0001-7867-8880"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I88060688",
+     "display_name": "Universidad Politécnica de Madrid",
+     "ror": "https://ror.org/03n6nwv02",
+     "country_code": "ES",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I88060688"
+     ]
+    }
+   ],
+   "countries": [
+    "ES"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [
+    {
+     "id": "https://openalex.org/contributor-roles/methodology",
+     "display_name": "Methodology"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/validation",
+     "display_name": "Validation"
+    },
+    {
+     "id": "https://openalex.org/contributor-roles/writing-review-editing",
+     "display_name": "Writing – review & editing"
+    }
+   ],
+   "raw_author_name": "Pablo Palacios",
+   "raw_affiliation_strings": [
+    "Departamento de Física Aplicada a las Ingenierías Aeronáutica y Naval, ETSI Aeronáutica y del Espacio, Universidad Politécnica de Madrid, Pz. Cardenal Cisneros, 3, 28040 Madrid, Spain",
+    "Instituto de Energía Solar, ETSI Telecomunicación, Universidad Politécnica de Madrid, Ciudad Universitaria, s/n, 28040 Madrid, Spain"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0001-7867-8880",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Departamento de Física Aplicada a las Ingenierías Aeronáutica y Naval, ETSI Aeronáutica y del Espacio, Universidad Politécnica de Madrid, Pz. Cardenal Cisneros, 3, 28040 Madrid, Spain",
+     "institution_ids": [
+      "https://openalex.org/I88060688"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Instituto de Energía Solar, ETSI Telecomunicación, Universidad Politécnica de Madrid, Ciudad Universitaria, s/n, 28040 Madrid, Spain",
+     "institution_ids": [
+      "https://openalex.org/I88060688"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 2,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5036308176",
+  "https://openalex.org/A5060363377"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I60053951",
+  "https://openalex.org/I88060688"
+ ],
+ "apc_list": {
+  "value": 2400,
+  "currency": "CHF",
+  "value_usd": 2513
+ },
+ "apc_paid": {
+  "value": 2400,
+  "currency": "CHF",
+  "value_usd": 2513
+ },
+ "fwci": 3.0217,
+ "has_fulltext": true,
+ "cited_by_count": 52,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.92765197,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 96,
+  "max": 97
+ },
+ "biblio": {
+  "volume": "12",
+  "issue": "17",
+  "first_page": "2901",
+  "last_page": null
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9970999956130981,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9970999956130981,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10024",
+   "display_name": "TiO2 Photocatalysis and Solar Cells",
+   "score": 0.0003000000142492354,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10590",
+   "display_name": "Chalcogenide Semiconductor Thin Films",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/lead-free-perovskites",
+   "display_name": "lead-free perovskites",
+   "score": 0.8999999761581421
+  },
+  {
+   "id": "https://openalex.org/keywords/masni3",
+   "display_name": "CH3NH3SnI3",
+   "score": 0.9750000238418579
+  },
+  {
+   "id": "https://openalex.org/keywords/chlorobenzene",
+   "display_name": "chlorobenzene",
+   "score": 0.7860000133514404
+  },
+  {
+   "id": "https://openalex.org/keywords/toluene",
+   "display_name": "toluene",
+   "score": 0.9990000128746033
+  },
+  {
+   "id": "https://openalex.org/keywords/diethyl-ether",
+   "display_name": "diethyl ether",
+   "score": 0.9380000233650208
+  },
+  {
+   "id": "https://openalex.org/keywords/thin-film-morphology",
+   "display_name": "thin film morphology",
+   "score": 0.7129999995231628
+  },
+  {
+   "id": "https://openalex.org/keywords/grain-size",
+   "display_name": "grain size",
+   "score": 0.8640000224113464
+  },
+  {
+   "id": "https://openalex.org/keywords/annealing",
+   "display_name": "annealing",
+   "score": 0.9290000200271606
+  },
+  {
+   "id": "https://openalex.org/keywords/moisture-stability",
+   "display_name": "humidity stability",
+   "score": 0.5580000281333923
+  },
+  {
+   "id": "https://openalex.org/keywords/photoelectric-conversion-efficiency",
+   "display_name": "photoelectric conversion efficiency",
+   "score": 0.8370000123977661
+  },
+  {
+   "id": "https://openalex.org/keywords/scaps-1d-simulation",
+   "display_name": "SCAPS-1D simulation",
+   "score": 0.8349999785423279
+  },
+  {
+   "id": "https://openalex.org/keywords/organic-inorganic-hybrid-solar-cells",
+   "display_name": "organic-inorganic hybrid solar cells",
+   "score": 0.5830000042915344
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.7952717542648315
+  },
+  {
+   "id": "https://openalex.org/C2776041390",
+   "wikidata": "https://www.wikidata.org/wiki/Q407768",
+   "display_name": "Chlorobenzene",
+   "level": 3,
+   "score": 0.7386329770088196
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.6333427429199219
+  },
+  {
+   "id": "https://openalex.org/C46275449",
+   "wikidata": "https://www.wikidata.org/wiki/Q2458815",
+   "display_name": "Crystallinity",
+   "level": 2,
+   "score": 0.6108067035675049
+  },
+  {
+   "id": "https://openalex.org/C26771246",
+   "wikidata": "https://www.wikidata.org/wiki/Q321095",
+   "display_name": "Scanning electron microscope",
+   "level": 2,
+   "score": 0.603137731552124
+  },
+  {
+   "id": "https://openalex.org/C203036418",
+   "wikidata": "https://www.wikidata.org/wiki/Q284256",
+   "display_name": "Crystallization",
+   "level": 2,
+   "score": 0.5712041854858398
+  },
+  {
+   "id": "https://openalex.org/C19067145",
+   "wikidata": "https://www.wikidata.org/wiki/Q1137203",
+   "display_name": "Thin film",
+   "level": 2,
+   "score": 0.5294520258903503
+  },
+  {
+   "id": "https://openalex.org/C2778142098",
+   "wikidata": "https://www.wikidata.org/wiki/Q15779",
+   "display_name": "Toluene",
+   "level": 2,
+   "score": 0.4916144013404846
+  },
+  {
+   "id": "https://openalex.org/C2777855556",
+   "wikidata": "https://www.wikidata.org/wiki/Q4339544",
+   "display_name": "Annealing (glass)",
+   "level": 2,
+   "score": 0.48362815380096436
+  },
+  {
+   "id": "https://openalex.org/C2780077769",
+   "wikidata": "https://www.wikidata.org/wiki/Q413433",
+   "display_name": "Polyvinylpyrrolidone",
+   "level": 2,
+   "score": 0.4813888370990753
+  },
+  {
+   "id": "https://openalex.org/C200447597",
+   "wikidata": "https://www.wikidata.org/wiki/Q334104",
+   "display_name": "Supersaturation",
+   "level": 2,
+   "score": 0.4741358458995819
+  },
+  {
+   "id": "https://openalex.org/C59061564",
+   "wikidata": "https://www.wikidata.org/wiki/Q7783071",
+   "display_name": "Thermal stability",
+   "level": 2,
+   "score": 0.4274784028530121
+  },
+  {
+   "id": "https://openalex.org/C121745418",
+   "wikidata": "https://www.wikidata.org/wiki/Q585536",
+   "display_name": "Quenching (fluorescence)",
+   "level": 3,
+   "score": 0.415367066860199
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.273690789937973
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.1733373999595642
+  },
+  {
+   "id": "https://openalex.org/C178790620",
+   "wikidata": "https://www.wikidata.org/wiki/Q11351",
+   "display_name": "Organic chemistry",
+   "level": 1,
+   "score": 0.10953819751739502
+  },
+  {
+   "id": "https://openalex.org/C120665830",
+   "wikidata": "https://www.wikidata.org/wiki/Q14620",
+   "display_name": "Optics",
+   "level": 1,
+   "score": 0.10771283507347107
+  },
+  {
+   "id": "https://openalex.org/C185592680",
+   "wikidata": "https://www.wikidata.org/wiki/Q2329",
+   "display_name": "Chemistry",
+   "level": 0,
+   "score": 0.10617026686668396
+  },
+  {
+   "id": "https://openalex.org/C188027245",
+   "wikidata": "https://www.wikidata.org/wiki/Q750446",
+   "display_name": "Polymer chemistry",
+   "level": 1,
+   "score": 0.09564381837844849
+  },
+  {
+   "id": "https://openalex.org/C91881484",
+   "wikidata": "https://www.wikidata.org/wiki/Q191807",
+   "display_name": "Fluorescence",
+   "level": 2,
+   "score": 0.08971443772315979
+  },
+  {
+   "id": "https://openalex.org/C161790260",
+   "wikidata": "https://www.wikidata.org/wiki/Q82264",
+   "display_name": "Catalysis",
+   "level": 2,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C121332964",
+   "wikidata": "https://www.wikidata.org/wiki/Q413",
+   "display_name": "Physics",
+   "level": 0,
+   "score": 0.0
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.0
+  }
+ ],
+ "mesh": [],
+ "locations_count": 6,
+ "locations": [
+  {
+   "id": "doi:10.3390/nano12172901",
+   "doi": "https://doi.org/10.3390/nano12172901",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/nano12172901",
+   "pdf_url": "https://www.mdpi.com/2079-4991/12/17/2901/pdf?version=1661416636",
+   "source": {
+    "id": "https://openalex.org/S2764646681",
+    "display_name": "Nanomaterials",
+    "issn_l": "2079-4991",
+    "issn": [
+     "2079-4991"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nanomaterials",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:9457650",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9457650/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nanomaterials (Basel)",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:36079939",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/36079939",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nanomaterials (Basel, Switzerland)",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:riunet.upv.es:10251/194432",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/10251/194432",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400639",
+    "display_name": "RiuNet (Universitat Politècnica de València)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I60053951",
+    "host_organization_name": "Universitat Politècnica de València",
+    "host_organization_lineage": [
+     "https://openalex.org/I60053951"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": null,
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:oa.upm.es:76584",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://oa.upm.es/76584/",
+   "pdf_url": "https://oa.upm.es/76584/1/nanomaterials-12-02901-v2-3.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306402421",
+    "display_name": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I88060688",
+    "host_organization_name": "Universidad Politécnica de Madrid",
+    "host_organization_lineage": [
+     "https://openalex.org/I88060688"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "acceptedVersion",
+   "is_accepted": true,
+   "is_published": false,
+   "raw_source_name": "Nanomaterials, ISSN 2079-4991, 2022-08-23, Vol. 12, No. 17",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:438f1a9ce6af4aafa05c2147fce944f0",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/438f1a9ce6af4aafa05c2147fce944f0",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nanomaterials, Vol 12, Iss 17, p 2901 (2022)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.3390/nano12172901",
+  "doi": "https://doi.org/10.3390/nano12172901",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.3390/nano12172901",
+  "pdf_url": "https://www.mdpi.com/2079-4991/12/17/2901/pdf?version=1661416636",
+  "source": {
+   "id": "https://openalex.org/S2764646681",
+   "display_name": "Nanomaterials",
+   "issn_l": "2079-4991",
+   "issn": [
+    "2079-4991"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core",
+    "doaj",
+    "jufo-1",
+    "ki-jl-1",
+    "norway-1",
+    "poland-100",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310310987",
+   "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310310987"
+   ],
+   "host_organization_lineage_names": [
+    "Multidisciplinary Digital Publishing Institute"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nanomaterials",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "display_name": "Affordable and clean energy",
+   "score": 0.75,
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G100543663",
+   "display_name": null,
+   "funder_award_id": "PID2019",
+   "funder_id": "https://openalex.org/F4320321837",
+   "funder_display_name": "Ministerio de Economía y Competitividad"
+  },
+  {
+   "id": "https://openalex.org/G122704205",
+   "display_name": null,
+   "funder_award_id": "PID2019-107137RB-C21",
+   "funder_id": "https://openalex.org/F4320321837",
+   "funder_display_name": "Ministerio de Economía y Competitividad"
+  },
+  {
+   "id": "https://openalex.org/G3474106608",
+   "display_name": null,
+   "funder_award_id": "PID2019-107137RB-C22",
+   "funder_id": "https://openalex.org/F4320335322",
+   "funder_display_name": "European Regional Development Fund"
+  },
+  {
+   "id": "https://openalex.org/G4858382161",
+   "display_name": null,
+   "funder_award_id": "PID2019-107137RB-C21",
+   "funder_id": "https://openalex.org/F4320335598",
+   "funder_display_name": "Agencia Estatal de Investigación"
+  },
+  {
+   "id": "https://openalex.org/G8470525917",
+   "display_name": null,
+   "funder_award_id": "PID2019-107137RB-C21",
+   "funder_id": "https://openalex.org/F4320335322",
+   "funder_display_name": "European Regional Development Fund"
+  },
+  {
+   "id": "https://openalex.org/G8684520763",
+   "display_name": null,
+   "funder_award_id": "PID2019",
+   "funder_id": "https://openalex.org/F4320335598",
+   "funder_display_name": "Agencia Estatal de Investigación"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320321837",
+   "display_name": "Ministerio de Economía y Competitividad",
+   "ror": "https://ror.org/034900433"
+  },
+  {
+   "id": "https://openalex.org/F4320335322",
+   "display_name": "European Regional Development Fund",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320335598",
+   "display_name": "Agencia Estatal de Investigación",
+   "ror": "https://ror.org/003x0zc53"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4292859974.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4292859974.grobid-xml"
+ },
+ "referenced_works_count": 36,
+ "referenced_works": [
+  "https://openalex.org/W602378614",
+  "https://openalex.org/W1424884538",
+  "https://openalex.org/W1956425296",
+  "https://openalex.org/W1986717625",
+  "https://openalex.org/W2015620390",
+  "https://openalex.org/W2026998815",
+  "https://openalex.org/W2138389980",
+  "https://openalex.org/W2140042874",
+  "https://openalex.org/W2141393197",
+  "https://openalex.org/W2154429694",
+  "https://openalex.org/W2156995813",
+  "https://openalex.org/W2284612341",
+  "https://openalex.org/W2328119761",
+  "https://openalex.org/W2329168976",
+  "https://openalex.org/W2331385569",
+  "https://openalex.org/W2332570151",
+  "https://openalex.org/W2334658948",
+  "https://openalex.org/W2405808918",
+  "https://openalex.org/W2417083007",
+  "https://openalex.org/W2536338856",
+  "https://openalex.org/W2550552823",
+  "https://openalex.org/W2569869883",
+  "https://openalex.org/W2602866473",
+  "https://openalex.org/W2752570282",
+  "https://openalex.org/W2754855085",
+  "https://openalex.org/W2759853218",
+  "https://openalex.org/W2760532875",
+  "https://openalex.org/W2787536052",
+  "https://openalex.org/W2795461799",
+  "https://openalex.org/W2850973227",
+  "https://openalex.org/W3129036993",
+  "https://openalex.org/W3210688485",
+  "https://openalex.org/W4200621257",
+  "https://openalex.org/W4213077259",
+  "https://openalex.org/W4225249973",
+  "https://openalex.org/W4289890585"
+ ],
+ "related_works": [
+  "https://openalex.org/W4313013336",
+  "https://openalex.org/W4411617003",
+  "https://openalex.org/W2971718851",
+  "https://openalex.org/W3207144045",
+  "https://openalex.org/W7220990365",
+  "https://openalex.org/W2944778732",
+  "https://openalex.org/W4410347311",
+  "https://openalex.org/W3118175787",
+  "https://openalex.org/W4315629160",
+  "https://openalex.org/W4285411498"
+ ],
+ "abstract_inverted_index": {
+  "Antisolvent": [
+   0
+  ],
+  "quenching": [
+   1,
+   232
+  ],
+  "has": [
+   2
+  ],
+  "shown": [
+   3
+  ],
+  "to": [
+   4,
+   104,
+   114,
+   130,
+   141,
+   172,
+   237
+  ],
+  "significantly": [
+   5
+  ],
+  "enhance": [
+   6
+  ],
+  "several": [
+   7
+  ],
+  "perovskite": [
+   8,
+   239
+  ],
+  "films": [
+   9,
+   57
+  ],
+  "used": [
+   10
+  ],
+  "in": [
+   11
+  ],
+  "solar": [
+   12,
+   184
+  ],
+  "cells;": [
+   13
+  ],
+  "however,": [
+   14
+  ],
+  "no": [
+   15
+  ],
+  "studies": [
+   16
+  ],
+  "have": [
+   17,
+   39
+  ],
+  "been": [
+   18
+  ],
+  "conducted": [
+   19
+  ],
+  "on": [
+   20,
+   23,
+   40,
+   84,
+   179
+  ],
+  "its": [
+   21
+  ],
+  "impact": [
+   22,
+   75
+  ],
+  "MASnI3.": [
+   24
+  ],
+  "Here,": [
+   25
+  ],
+  "we": [
+   26,
+   165
+  ],
+  "investigated": [
+   27
+  ],
+  "the": [
+   28,
+   41,
+   54,
+   77,
+   85,
+   91,
+   94,
+   106,
+   117,
+   124,
+   135,
+   144,
+   174,
+   180,
+   189,
+   203,
+   217
+  ],
+  "role": [
+   29
+  ],
+  "that": [
+   30
+  ],
+  "different": [
+   31,
+   78
+  ],
+  "antisolvents,": [
+   32
+  ],
+  "i.e.,": [
+   33
+  ],
+  "diethyl": [
+   34
+  ],
+  "ether,": [
+   35
+  ],
+  "toluene,": [
+   36,
+   222
+  ],
+  "and": [
+   37,
+   50,
+   71,
+   128,
+   133,
+   146
+  ],
+  "chlorobenzene,": [
+   38
+  ],
+  "growth": [
+   42
+  ],
+  "of": [
+   43,
+   53,
+   76,
+   93,
+   126,
+   148,
+   176,
+   182,
+   199,
+   212
+  ],
+  "MASnI3": [
+   44,
+   95,
+   204,
+   218
+  ],
+  "films.": [
+   45,
+   97
+  ],
+  "The": [
+   46,
+   74,
+   109,
+   120
+  ],
+  "crystallinity,": [
+   47
+  ],
+  "morphology,": [
+   48
+  ],
+  "topography,": [
+   49
+  ],
+  "optical": [
+   51
+  ],
+  "properties": [
+   52
+  ],
+  "obtained": [
+   55,
+   121,
+   215
+  ],
+  "thin": [
+   56,
+   96,
+   149
+  ],
+  "were": [
+   58
+  ],
+  "characterized": [
+   59
+  ],
+  "by": [
+   60
+  ],
+  "X-ray": [
+   61
+  ],
+  "diffraction": [
+   62
+  ],
+  "(XRD),": [
+   63
+  ],
+  "scanning": [
+   64
+  ],
+  "electron": [
+   65
+  ],
+  "microscopy": [
+   66
+  ],
+  "(SEM),": [
+   67
+  ],
+  "photoluminescence": [
+   68
+  ],
+  "(PL)": [
+   69
+  ],
+  "measurements,": [
+   70
+  ],
+  "UV-visible": [
+   72
+  ],
+  "spectroscopy.": [
+   73
+  ],
+  "antisolvent": [
+   79,
+   111,
+   231
+  ],
+  "treatments": [
+   80
+  ],
+  "was": [
+   81,
+   102,
+   112,
+   139,
+   214
+  ],
+  "evaluated": [
+   82
+  ],
+  "based": [
+   83
+  ],
+  "surface": [
+   86
+  ],
+  "homogeneity": [
+   87
+  ],
+  "as": [
+   88,
+   90,
+   151,
+   233
+  ],
+  "well": [
+   89
+  ],
+  "structure": [
+   92
+  ],
+  "In": [
+   98
+  ],
+  "addition,": [
+   99
+  ],
+  "thermal": [
+   100
+  ],
+  "annealing": [
+   101
+  ],
+  "optimized": [
+   103
+  ],
+  "control": [
+   105
+  ],
+  "crystallization": [
+   107
+  ],
+  "process.": [
+   108,
+   119
+  ],
+  "applied": [
+   110
+  ],
+  "modified": [
+   113
+  ],
+  "better": [
+   115,
+   226
+  ],
+  "manage": [
+   116
+  ],
+  "supersaturation": [
+   118
+  ],
+  "results": [
+   122,
+   229
+  ],
+  "support": [
+   123,
+   230
+  ],
+  "use": [
+   125
+  ],
+  "chlorobenzene": [
+   127
+  ],
+  "toluene": [
+   129
+  ],
+  "reduce": [
+   131
+  ],
+  "pinholes": [
+   132
+  ],
+  "increase": [
+   134
+  ],
+  "grain": [
+   136
+  ],
+  "size.": [
+   137
+  ],
+  "Toluene": [
+   138
+  ],
+  "found": [
+   140
+  ],
+  "further": [
+   142
+  ],
+  "improve": [
+   143,
+   238
+  ],
+  "morphology": [
+   145
+  ],
+  "stability": [
+   147
+  ],
+  "films,": [
+   150
+  ],
+  "it": [
+   152
+  ],
+  "showed": [
+   153,
+   225
+  ],
+  "less": [
+   154
+  ],
+  "degradation": [
+   155
+  ],
+  "after": [
+   156
+  ],
+  "four": [
+   157
+  ],
+  "weeks": [
+   158
+  ],
+  "under": [
+   159,
+   241
+  ],
+  "dark": [
+   160
+  ],
+  "with": [
+   161,
+   207,
+   221
+  ],
+  "60%": [
+   162
+  ],
+  "humidity.": [
+   163
+  ],
+  "Furthermore,": [
+   164
+  ],
+  "performed": [
+   166
+  ],
+  "a": [
+   167,
+   193,
+   234
+  ],
+  "simulation": [
+   168
+  ],
+  "using": [
+   169,
+   202
+  ],
+  "SCAPS-1D": [
+   170
+  ],
+  "software": [
+   171
+  ],
+  "observe": [
+   173
+  ],
+  "effect": [
+   175
+  ],
+  "these": [
+   177
+  ],
+  "antisolvents": [
+   178
+  ],
+  "performance": [
+   181
+  ],
+  "MASnI3-based": [
+   183
+  ],
+  "cells.": [
+   185
+  ],
+  "We": [
+   186
+  ],
+  "also": [
+   187,
+   224
+  ],
+  "produced": [
+   188
+  ],
+  "device": [
+   190,
+   205,
+   219
+  ],
+  "FTO/TiO2/MASnI3/Spiro-OMeTAD/Au,": [
+   191
+  ],
+  "obtaining": [
+   192
+  ],
+  "remarkable": [
+   194
+  ],
+  "photoconversion": [
+   195
+  ],
+  "efficiency": [
+   196
+  ],
+  "(PCE)": [
+   197
+  ],
+  "improvement": [
+   198,
+   211
+  ],
+  "5.11%": [
+   200
+  ],
+  "when": [
+   201
+  ],
+  "treated": [
+   206,
+   220
+  ],
+  "chlorobenzene.": [
+   208
+  ],
+  "A": [
+   209
+  ],
+  "PCE": [
+   210
+  ],
+  "9.44%": [
+   213
+  ],
+  "for": [
+   216
+  ],
+  "which": [
+   223
+  ],
+  "stability.": [
+   227
+  ],
+  "Our": [
+   228
+  ],
+  "reproducible": [
+   235
+  ],
+  "method": [
+   236
+  ],
+  "devices": [
+   240
+  ],
+  "ambient": [
+   242
+  ],
+  "conditions.": [
+   243
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4292859974",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 6
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 11
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 10
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 15
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 10
+  }
+ ],
+ "updated_date": "2026-12-11T08:11:17.765722",
+ "created_date": "2022-08-24T00:00:00"
+}

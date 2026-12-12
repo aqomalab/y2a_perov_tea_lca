@@ -4,6 +4,8 @@ Usage (from the repo folder):
     python3 -I pilot/tools/make_swap_check_page.py swap_v2 liang2020a arora2019a weerasinghe2024a remec2025a
     python3 -I pilot/tools/make_swap_check_page.py swap_v3 --label test rabhi2024a xiang2019a penacamargo2020a
 (--label names a set of papers checked apart: page, answers and export get "<version>_<label>")
+    python3 -I pilot/tools/make_swap_check_page.py swap_v4 --label fix1212 --rows zhang2024b:8-10 zhang2024b
+(--rows shows only the listed rows, with their row numbers on the full page; "+" joins ranges: 8+10-11)
 Reads pilot/out/<study_id>_<version>.csv (the gated swap table), <study_id>_<version>_new_tools.csv and
 <study_id>_<version>_cost.csv; writes pilot/out/swap_check_page_<version>.html. Agent code (Claude), 2026-12-11.
 
@@ -47,6 +49,15 @@ def papers():
 
 def main(argv):
     version, sids = argv[1], argv[2:]
+    only = {}   # --rows liang2020a:9-11,remec2025a:8+10-11 : show only these row numbers (row_no kept)
+    if "--rows" in sids:
+        i = sids.index("--rows")
+        for part in sids[i + 1].split(","):
+            sid, spec = part.split(":")
+            for piece in spec.split("+"):
+                a, _, b = piece.partition("-")
+                only.setdefault(sid, set()).update(range(int(a), int(b or a) + 1))
+        sids = sids[:i] + sids[i + 2:]
     tag = version
     if sids[:1] == ["--label"]:
         tag, sids = f"{version}_{sids[1]}", sids[2:]
@@ -73,6 +84,8 @@ def main(argv):
                                                    for k in t if k.endswith("_nominal")),
                           "gates": f"quote {t['gate_quote']}; numbers {t['gate_numbers']}; range {t['gate_range']}",
                           "tool_sources": t["sources"], "sources": []})
+        if sid in only:
+            cards = [c for c in cards if c["row_no"] in only[sid]]
         for c in cards:
             for s in c["sources"]:
                 pdf = p.get(s.get("source_study"), {}).get("fulltext_file", "")
@@ -130,7 +143,7 @@ function render() {
       total++; const k = d.study_id + "#" + c.row_no, a = store[k] || {}; if (a.verdict) done++;
       const el = document.createElement("div");
       el.className = "card" + (a.verdict ? " done" : "") + (c.check_status === "needs_human_check" ? " flag" : "");
-      const gates = c.gates ?? ["gate_names","gate_quote","gate_numbers","gate_range","gate_unit","gate_tool","gate_source","gate_year"]
+      const gates = c.gates ?? ["gate_names","gate_quote","gate_numbers","gate_range","gate_unit","gate_tool","gate_source","gate_year","gate_place","gate_lookup","gate_scale"]
         .filter(g => c[g] && c[g] !== "pass" && c[g] !== "n/a").map(g => g.slice(5) + ": " + c[g]).join("; ");
       const src = c.sources.map(s => `<div class="q">${esc(s.study)} p${esc(s.page)} ${s.link ? `<a target="_blank" href="${esc(s.link)}">打开 PDF</a>` : ""}<br>“${esc(s.quote)}”</div>`).join("")
         + (c.tool_sources ? `<div class="q">${esc(c.tool_sources)}</div>` : "");

@@ -1,5 +1,5 @@
 study_id,rows,correct,unsure,wrong_decision,wrong_value,wrong_source,wrong_unit,missed,accuracy_pct
 rabhi2024a,20,20,0,0,0,0,0,0,100.0
-xiang2019a,22,19,0,0,3,0,0,0,86.4
-penacamargo2020a,23,23,0,0,0,0,0,1,100.0
-ALL,65,62,0,0,3,0,0,1,95.4
+xiang2019a,22,22,0,0,0,0,0,0,100.0
+penacamargo2020a,27,27,0,0,0,0,0,1,100.0
+ALL,69,69,0,0,0,0,0,1,100.0

@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>换层表核对 swap_v4_fixr4</title>
+<style>
+body{font-family:-apple-system,"PingFang SC",sans-serif;max-width:1100px;margin:20px auto;padding:0 16px;color:#222}
+h2{margin-top:36px;border-bottom:2px solid #333}
+.card{border:1px solid #ccc;border-radius:8px;padding:10px 14px;margin:12px 0}
+.card.done{border-color:#2a7;background:#f4fbf6}.card.flag{border-left:6px solid #e90}
+.meta{color:#555;font-size:13px}.q{background:#f6f6f6;padding:6px 8px;margin:4px 0;font-size:13px}
+.gate{font-size:12px;color:#a33}.v label{margin-right:12px;font-size:14px}
+table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #ccc;padding:3px 6px}
+#bar{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #ddd;z-index:2}
+textarea,input[type=text]{width:100%;box-sizing:border-box}
+</style></head><body>
+<div id="bar"><b>换层表核对（swap_v4_fixr4）</b> · 已判 <span id="done">0</span>/<span id="total">0</span>
+ · <button id="export">导出 CSV</button>
+ <div class="meta">每一行选一个判定。判"对"表示：该删的删了、该换的换对了、数值和单位和原文一致、来源合适。橙色左边框 = 门或 agent 标了 needs_human_check。</div></div>
+<div id="root"></div>
+<script>
+const DATA = [{"study_id": "zhang2024b", "doi": "10.1038/s41467-024-46620-1", "cards": [{"row_no": 8, "case": "both", "action": "add_line", "step": "", "item": "", "new_line_id": "CSI1", "new_step": "Dip coat MAI", "new_tool": "", "new_category": "material", "new_item": "CsI (Cs source of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3)", "new_usage_nominal": "0.18", "new_usage_low": "0.18", "new_usage_high": "0.18", "new_usage_unit": "g", "new_price_nominal": "2.08", "new_price_low": "2.08", "new_price_high": "2.08", "new_price_unit": "USD/g", "new_price_year": "2020", "new_source_loc": "chen2021a p8 (CsI price 2080 $/kg and usage 0.18 g/m2); chen2021a p8 (units: $/kg and g per m2 of module); chen2021a p8 (price is a Sigma-Aldrich catalogue price (lab_scale)); zhang2024b p10 (CsI is a precursor of the device's perovskite)", "new_flags": "lab_scale; no_range; cost_year_assumed", "why": "Fix round 3: price and usage now from chen2021a Table 1 p8 (student's rule 2026-12-12: chen2021a first when its table names the material; replaces principe2026a, whose lab per-cell usage failed gate_scale). CsI (Perovskite 1 um) 2080 $/kg -> price = 2080 / 1000 = 2.08 USD/g [C]; usage 0.18 g/m2 [V], per m2 of module for a 1 um Cs0.1FA0.9PbI3 film, below Chang's PbI2 line. Price is a Sigma-Aldrich sale price (note b), so lab_scale (rule 7a). No year stated: chen2021a OpenAlex 2021 - 1 = 2020. No CsI in any tier-1 table (bhati2025a T2 p4, liu2025a T1 p4, chang2017a T8 p12, chang2017b S6-S8 p14-15, li2018a T1 p5, song2017a, song2018a).", "source_study": "chen2021a", "source_pdf": "fulltext/R0018.pdf", "source_page": "8", "source_quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)", "label": "[C]", "needs_human_check": "True", "check_reason": "Tier-2 catalogue (Sigma-Aldrich) price; usage is for chen2021a's Cs0.1 film, while this device has Cs0.05 (about half the Cs), so the usage may be ~2x too high. No range.", "price_source_study": "chen2021a", "usage_source_study": "chen2021a", "gate_names": "pass", "gate_quote": "pass", "gate_numbers": "computed: new_price_nominal, new_price_low, new_price_high", "gate_range": "pass", "gate_unit": "pass", "gate_tool": "n/a", "gate_source": "warn: price from tier 2 (chen2021a); check that no tier-1 source has it; warn: usage from tier 2 (chen2021a); check that no tier-1 source has it", "gate_year": "pass", "gate_place": "pass", "gate_lookup": "pass", "gate_scale": "pass", "check_status": "needs_human_check", "extractor": "agent (claude-opus-5-5, prompt_swap_v4)", "sources": [{"study": "chen2021a", "page": "8", "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)", "link": "../fulltext/R0018.pdf#page=8"}, {"study": "chen2021a", "page": "8", "quote": "Module materials Price ($/kg) Weight (g/m2) Cost($/m2) Reference", "link": "../fulltext/R0018.pdf#page=8"}, {"study": "chen2021a", "page": "8", "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar,", "link": "../fulltext/R0018.pdf#page=8"}, {"study": "zhang2024b", "page": "10", "quote": "15.59 mg CsI, 166.64 mg formamidinium iodide, and 19.15 mg", "link": "../fulltext/zhang2024b.pdf#page=10"}]}, {"row_no": 9, "case": "both", "action": "add_line", "step": "", "item": "", "new_line_id": "PBBR", "new_step": "Perovskite PbI2 coat", "new_tool": "", "new_category": "material", "new_item": "PbBr2 (Br source of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3)", "new_usage_nominal": "0.197", "new_usage_low": "0.0843", "new_usage_high": "0.843", "new_usage_unit": "g", "new_price_nominal": "14.7204", "new_price_low": "14.7204", "new_price_high": "14.7204", "new_price_unit": "USD/g", "new_price_year": "2024", "new_source_loc": "principe2026a p15 (PbBr2 price 68.00 EUR per 5 g); principe2026a p15 (price year 2024); chang2017a p12 (Chang PbI2 usage 1.4 (0.6-6) g/m2, base of the ratio); zhang2024b p10 (PbBr2:PbI2 mass ratio 66.06/470.23); zhang2024b p8 (PbBr2 used in the device)", "new_flags": "lab_scale; no_range; fx_EUR_to_USD", "why": "Fix round 3 (gate_scale): usage is now a ratio to Chang's PbI2 line instead of principe2026a's lab per-cell amount. Ratio = PbBr2/PbI2 mass in the device's precursor = 66.06 mg / 470.23 mg = 0.1405; usage = Chang PbI2 1.4 (0.6-6) g/m2 x 0.1405 = 0.197 (0.0843-0.843) g/m2 [C] (chang2017a Table 8, tier 1). The ratio is a composition from the device paper, not a price. Price unchanged (passed): principe2026a Table 9 (tier 2, 2024 retail) PbBr2 68.00 EUR/5 g -> 13.6 EUR/g [C]. No PbBr2 in any tier-1 table or in chen2021a. MABr not a separate line. [C] Code converted the price from EUR to USD at 0.9239 EUR per USD (World Bank PA.NUS.FCRF, 2024 average, pilot/tea/fx_annual.csv).", "source_study": "principe2026a", "source_pdf": "fulltext/R0205.pdf", "source_page": "15", "source_quote": "PbBr2 TCI Europe N.V. 68.00 €/5 g 4.0 mg", "label": "[C]", "needs_human_check": "True", "check_reason": "Tier-2 lab catalogue price (5 g pack), no price range; usage assumes the factory PbI2 coat keeps the lab PbBr2:PbI2 mass ratio (composition ratio from the device paper). Chang's PbI2 line is kept at full usage, so total lead halide may be slightly overstated.", "price_source_study": "principe2026a", "usage_source_study": "chang2017a", "gate_names": "pass", "gate_quote": "pass", "gate_numbers": "computed: new_usage_nominal, new_usage_low, new_usage_high, new_price_nominal, new_price_low, new_price_high", "gate_range": "pass", "gate_unit": "pass", "gate_tool": "n/a", "gate_source": "warn: price from tier 2 (principe2026a); check that no tier-1 source has it", "gate_year": "pass", "gate_place": "pass", "gate_lookup": "pass", "gate_scale": "pass", "check_status": "needs_human_check", "extractor": "agent (claude-opus-5-5, prompt_swap_v4)", "sources": [{"study": "principe2026a", "page": "15", "quote": "PbBr2 TCI Europe N.V. 68.00 €/5 g 4.0 mg", "link": "../fulltext/R0205.pdf#page=15"}, {"study": "principe2026a", "page": "15", "quote": "– Retail prices in 2024 and quantity of materials required to produce an inverted", "link": "../fulltext/R0205.pdf#page=15"}, {"study": "chang2017a", "page": "12", "quote": "PbI2 Coat PbI2 g 1.4 (0.6-6) [9 ] 0.7 (0.4-1.4) [32 ]", "link": "../fulltext/chang2017a.pdf#page=12"}, {"study": "zhang2024b", "page": "10", "quote": "was prepared by dissolving 470.23 mg PbI2, 66.06 mg PbBr2,", "link": "../fulltext/zhang2024b.pdf#page=10"}, {"study": "zhang2024b", "page": "8", "quote": "Ltd. Lead diiodide (PbI2, 99.99%) and lead dibromide (PbBr2, 99%) were", "link": "../fulltext/zhang2024b.pdf#page=8"}]}], "cost": [{"case": "SWCNT_PEN", "nominal_USD2025_per_m2": "58.53", "p10": "56.6", "median": "71.26", "p90": "94.16", "nominal_USD2025_per_W_at_12pct": "0.488", "lower_bound": "yes", "not_costed": "KI (number missing); choline chloride (number missing); PEN film substrate (plain) (number missing); equipment of step SWCNT front electrode transfer (tool 'SWCNT film transfer line' not usable); SWCNT film (85 % T, front) (number missing); equipment of step SWCNT back electrode transfer (tool 'SWCNT film transfer line' not usable); SWCNT film (85 % T, back) (number missing)"}, {"case": "SWCNT_glass", "nominal_USD2025_per_m2": "75.02", "p10": "74.06", "median": "89.19", "p90": "111.46", "nominal_USD2025_per_W_at_12pct": "0.625", "lower_bound": "yes", "not_costed": "KI (number missing); choline chloride (number missing); equipment of step SWCNT front electrode transfer (tool 'SWCNT film transfer line' not usable); SWCNT film (85 % T, front) (number missing); equipment of step SWCNT back electrode transfer (tool 'SWCNT film transfer line' not usable); SWCNT film (85 % T, back) (number missing)"}, {"case": "control_ITO_Ag", "nominal_USD2025_per_m2": "107.62", "p10": "104.97", "median": "127.06", "p90": "157.84", "nominal_USD2025_per_W_at_12pct": "0.897", "lower_bound": "yes", "not_costed": "KI (number missing); choline chloride (number missing); BCP (number missing)"}]}], VERDICTS = [["correct", "对", "决定、数值、单位、来源都对"], ["wrong_decision", "决定错", "这一步不该删 / 不该换 / 不该加，或者换错了工序"], ["wrong_value", "数值错", "用量、价格、范围或价格年份错了"], ["wrong_source", "来源不支持", "引文对不上这个数，或者来源不合适（例如实验室价格当工厂价格）"], ["wrong_unit", "单位错", "单位或换算错了"], ["unsure", "不确定", "要问 Havid 或查更多资料"]], VERSION = "swap_v4_fixr4", KEY = "swap_check_" + VERSION;
+let store = {}; try { store = Object.assign(store, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function num(c, side) {
+  if (!c["new_" + side + "_nominal"]) return "";
+  return `${side === "usage" ? "用量" : "价格"} ${esc(c["new_" + side + "_nominal"])} (${esc(c["new_" + side + "_low"])}–${esc(c["new_" + side + "_high"])}) ${esc(c["new_" + side + "_unit"])}`;
+}
+function render() {
+  const root = document.getElementById("root"); root.innerHTML = ""; let total = 0, done = 0;
+  for (const d of DATA) {
+    const h = document.createElement("div");
+    const cost = d.cost.map(c => `<tr><td>${esc(c.case)}</td><td>${esc(c.nominal_USD2025_per_m2)}</td><td>${esc(c.p10)}–${esc(c.p90)}</td><td>${esc(c.lower_bound)}</td><td>${esc(c.not_costed)}</td></tr>`).join("");
+    h.innerHTML = `<h2>${esc(d.study_id)} <span class="meta">${esc(d.doi)}</span></h2>
+      <table><tr><th>情景</th><th>名义值 USD2025/m²</th><th>P10–P90</th><th>下限?</th><th>没算进去的</th></tr>${cost}</table>`;
+    root.appendChild(h);
+    for (const c of d.cards) {
+      total++; const k = d.study_id + "#" + c.row_no, a = store[k] || {}; if (a.verdict) done++;
+      const el = document.createElement("div");
+      el.className = "card" + (a.verdict ? " done" : "") + (c.check_status === "needs_human_check" ? " flag" : "");
+      const gates = c.gates ?? ["gate_names","gate_quote","gate_numbers","gate_range","gate_unit","gate_tool","gate_source","gate_year","gate_place","gate_lookup","gate_scale"]
+        .filter(g => c[g] && c[g] !== "pass" && c[g] !== "n/a").map(g => g.slice(5) + ": " + c[g]).join("; ");
+      const src = c.sources.map(s => `<div class="q">${esc(s.study)} p${esc(s.page)} ${s.link ? `<a target="_blank" href="${esc(s.link)}">打开 PDF</a>` : ""}<br>“${esc(s.quote)}”</div>`).join("")
+        + (c.tool_sources ? `<div class="q">${esc(c.tool_sources)}</div>` : "");
+      el.innerHTML = `<div><b>#${c.row_no} [${esc(c.case)}] ${esc(c.action)}</b> ${esc(c.step)} ${c.item ? "· " + esc(c.item) : ""}
+        ${c.new_step && c.action !== "remove_step" ? " → 工序 " + esc(c.new_step) : ""} ${c.new_tool ? " · 设备 " + esc(c.new_tool) : ""}
+        ${c.new_item ? " → <b>" + esc(c.new_item) + "</b>" : ""}</div>
+        <div class="meta">${num(c, "usage")} ${num(c, "price")} ${c.new_price_year ? "· 价格年份 " + esc(c.new_price_year) : ""} ${c.new_flags ? "· flags: " + esc(c.new_flags) : ""} ${c.price_source_study ? "· 价格来源 " + esc(c.price_source_study) : ""} ${c.tool_inputs ? esc(c.tool_inputs) : ""} · ${esc(c.label)} · ${esc(c.check_status)}</div>
+        <div>${esc(c.why)}</div>${c.check_reason ? `<div class="meta">agent 自己标的原因：${esc(c.check_reason)}</div>` : ""}
+        ${src}${gates ? `<div class="gate">门：${esc(gates)}</div>` : ""}
+        <div class="v">${VERDICTS.map(([v, lab, tip]) => `<label title="${esc(tip)}"><input type="radio" name="${esc(k)}" value="${v}" ${a.verdict === v ? "checked" : ""}> ${esc(lab)}</label>`).join("")}</div>
+        <input type="text" placeholder="正确的值（如果错了）" value="${esc(a.correct_value || "")}" data-f="correct_value">
+        <input type="text" placeholder="备注" value="${esc(a.note || "")}" data-f="note">`;
+      el.querySelectorAll("input[type=radio]").forEach(x => x.onchange = () => { store[k] = {...(store[k] || {}), verdict: x.value}; save(); render(); });
+      el.querySelectorAll("input[type=text]").forEach(x => x.onchange = () => { store[k] = {...(store[k] || {}), [x.dataset.f]: x.value}; save(); });
+      root.appendChild(el);
+    }
+    const m = document.createElement("div"), mk = d.study_id + "#missed";
+    m.innerHTML = `<div class="card"><b>${esc(d.study_id)}：agent 漏掉的决定</b>（每行一条；没有就留空）<textarea rows="3">${esc((store[mk] || {}).note || "")}</textarea></div>`;
+    m.querySelector("textarea").onchange = e => { store[mk] = {verdict: "missed", note: e.target.value}; save(); };
+    root.appendChild(m);
+  }
+  document.getElementById("done").textContent = done; document.getElementById("total").textContent = total;
+}
+document.getElementById("export").onclick = () => {
+  const q = s => '"' + String(s ?? "").replace(/"/g, '""') + '"';
+  const lines = ["study_id,row_no,verdict,correct_value,note"];
+  for (const [k, a] of Object.entries(store)) { const [sid, no] = k.split("#"); lines.push([sid, no, a.verdict, a.correct_value, a.note].map(q).join(",")); }
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], {type: "text/csv"}));
+  link.download = `swap_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+render();
+</script></body></html>

@@ -48,13 +48,15 @@ import cpi  # noqa: E402
 import gates  # noqa: E402
 import model  # noqa: E402
 import pdftext  # noqa: E402
+import price_lookup  # noqa: E402
 import run_chang_validation as ref  # noqa: E402
 import run_swap  # noqa: E402
 import fx  # noqa: E402
 
 MODEL = "claude-opus-5-5"
-VERSION = "swap_v3"          # --prompt v1 / v2 give swap_v1 / swap_v2 (earlier runs; outputs kept)
+VERSION = "swap_v4"          # --prompt v1 / v2 / v3 give the earlier versions (outputs kept)
 PROMPT = PILOT / "agent" / f"prompt_{VERSION}.md"
+LAYER_MAP = "layer_map_v2.csv"   # v2 (2026-12-12): perovskite ions need lines; laser steps stay. v1: earlier runs
 FIX_PROMPT = PILOT / "agent" / "prompt_swap_fix_v3.md"   # v2: first v3 runs (raw_fixv2); v1: first v2 runs (raw_fix1)
 TIMEOUT_S = 2400
 OUT = PILOT / "out"
@@ -64,9 +66,9 @@ SWAP_COLUMNS = ["case", "action", "step", "item", "new_line_id", "new_step", "ne
                 "why", "source_study", "source_pdf", "source_page", "source_quote"]
 EXTRA_COLUMNS = ["label", "needs_human_check", "check_reason", "price_source_study", "usage_source_study",
                  "gate_names", "gate_quote", "gate_numbers", "gate_range", "gate_unit", "gate_tool", "gate_source",
-                 "gate_year", "check_status", "extractor"]
+                 "gate_year", "gate_place", "gate_lookup", "gate_scale", "check_status", "extractor"]
 GATES = ("gate_names", "gate_quote", "gate_numbers", "gate_range", "gate_unit", "gate_tool", "gate_source",
-         "gate_year")
+         "gate_year", "gate_place", "gate_lookup", "gate_scale")
 TIERS_FILE = PILOT / "agent" / "source_tiers.csv"   # [A] tiers by Claude, 2026-12-11; years from OpenAlex
 EQ_PARAMS = chang_coo.EQ_PARAMS
 FX = fx.load()
@@ -197,7 +199,7 @@ def build_workspace(study_id):
     write_csv(ws / "inputs" / "chang_seqC_steps.csv",
               [{"step": "FTO Glass Receipt", "tool": "none (bought item)"}]
               + [{"step": s, "tool": t} for s, t in chang_coo.SEQ_C_STEPS], ["step", "tool"])
-    shutil.copy(TEA / "layer_map_v1.csv", ws / "inputs" / "layer_map.csv")
+    shutil.copy(TEA / LAYER_MAP, ws / "inputs" / "layer_map.csv")
     if VERSION not in ("swap_v1", "swap_v2"):
         write_csv(ws / "inputs" / "source_tiers.csv", list(tiers().values()),
                   ["study_id", "tier", "kind", "pub_year_openalex", "reason"])
@@ -436,7 +438,7 @@ def gate_rows(rows, library_pages, tools_ok=None):
             except Exception as e:  # noqa: BLE001  (any failure is a gate failure, shown to the student)
                 r["gate_names"] = f"fail: {e}"
     for r in rows:
-        gate_fail = any(str(r[g]).startswith(("fail", "warn")) for g in GATES)
+        gate_fail = any(str(r.get(g, "")).startswith(("fail", "warn")) for g in GATES)
         r["check_status"] = "needs_human_check" if (gate_fail or r["needs_human_check"]) else "agent_only"
     return rows
 
@@ -660,8 +662,9 @@ def fixable(rows, new_tools, missing=None):
                         and not str(t["gate_quote"]).startswith("fail")}
     out = []
     for r in rows:
-        msgs = [f"{g}: {r[g]}" for g in GATES if str(r[g]).startswith("fail") and not
-                (g in ("gate_numbers", "gate_range") and "missing" in str(r[g]) and r["needs_human_check"]) and not
+        msgs = [f"{g}: {r.get(g)}" for g in GATES if str(r.get(g, "")).startswith("fail") and not
+                (g in ("gate_numbers", "gate_range") and "missing" in str(r.get(g)) and r.get("needs_human_check"))
+                and not
                 (g == "gate_tool" and r.get("new_tool") in unusable_flagged)]
         if msgs:
             out.append({"row": {k: r.get(k) for k in ("case", "action", "step", "item", "new_step", "new_item",
@@ -708,8 +711,12 @@ def completeness(rows, study_id, stack=None):
         gone = {(r["step"], r["item"]) for r in crow if r["action"] in ("remove_item", "replace_item")}
         names = [(x["step"], x["item"]) for x in base if x["step"] not in removed_steps and (x["step"], x["item"]) not in gone]
         names += [(r.get("new_step"), r.get("new_item") or "") for r in crow if r["action"] in ("replace_item", "add_line")]
-        # a note row that names a material and gives a quote counts as "not needed" (fix prompt v3)
-        noted = " ".join(r["why"] for r in crow if r["action"] == "note")
+        # a note row counts only if it says the material is NOT NEEDED (fix prompt v3) and has a quote. A note that
+        # names the ions but says they are "not costed" does not count: that let the zhang2024b perovskite pass
+        # (found by the student, 2026-12-12)
+        noted = " ".join(r["why"] for r in crow if r["action"] == "note" and r.get("sources")
+                         and re.search(r"not needed|not required|not used in|not present in", r["why"], re.I)
+                         and not re.search(r"not costed|not counted|ignored|neglect", r["why"], re.I))
         hits = [r["value"] for r in pk if r["value"] and r["value"].replace(" ", "") in c.replace(" ", "")]
         comp = max(hits, key=len) if hits else main
         msgs = []
@@ -726,9 +733,127 @@ def completeness(rows, study_id, stack=None):
     return out
 
 
+# perovskite precursor salts (layer_map_v2): A-site salts go in Dip coat MAI, lead and tin halides in the PbI2 coat
+A_SALT = re.compile(r"^(?:(?:FA|MA|GA|Cs|Rb|Na|K)(?:I|Br|Cl)\b|CH3NH3(?:I|Br|Cl)\b|"
+                    r"(?:formamidinium|methylammonium|guanidinium|caesium|cesium|rubidium|sodium|potassium) "
+                    r"(?:iodide|bromide|chloride))", re.I)
+B_SALT = re.compile(r"^(?:(?:Pb|Sn)(?:I2|Br2|Cl2)\b|(?:lead|tin)(?:\(II\))? (?:iodide|bromide|chloride))")
+STEP_A, STEP_B = "Dip coat MAI", "Perovskite PbI2 coat"
+# among tier-2 sources, these come first when they have the material in a table row (student's rule, 2026-12-12, in chat:
+# "这个选成2021A", after the fix round took CsI from chen2021a in three papers and from principe2026a in zhang2024b:
+# chen2021a gives a usage per m2 as well as the price; principe2026a gives amounts per 1 cm2 lab cell)
+TIER2_FIRST = ("chen2021a",)
+
+
+def table_hits(terms, pages):
+    """Pages where a name is followed by two numbers, as in a table row ("CsI (Perovskite 1 um) 2080
+    0.18 0.37", li2018a "CH3NH3Br 400 0.11 0.044"). Stricter than tools/price_lookup.py, so a figure axis does not count."""
+    out = []
+    for no, text in enumerate(pages, 1):
+        flat = " ".join(text.split())
+        for term in terms:
+            # name, up to 40 characters without a digit (a "(Perovskite 1 um)" note or a supplier name: principe2026a
+            # Table 9 "PbBr2 TCI Europe N.V. 68.00 EUR/5 g 4.0 mg"), then two numbers at most 8 characters apart
+            pat = re.compile(r"(?<![A-Za-z0-9])" + re.escape(term) + r"(?![a-z0-9])(?:\s*\([^)]{0,40}\))?[^\d]{0,40}?"
+                             r"(\d[\d,.]*)\s*[^\d]{0,8}?(\d[\d,.]*)", re.I if len(term) > 4 else 0)
+            m = pat.search(flat)
+            if m:
+                out.append((no, flat[max(0, m.start() - 40): m.end() + 60]))
+                break
+    return out
+
+
+def gate_place_lookup(rows, library_pages, tier_table):
+    """Two row gates added 2026-12-12 after the student's check of the 15 rows added by the fix round (5 of 11
+    judged rows correct; every error was one of these two kinds):
+    place  - a perovskite precursor salt must sit in its layer_map_v2 step (A-site salts in Dip coat MAI, lead and
+             tin halides in Perovskite PbI2 coat); liang2020a #9 and #11, penacamargo2020a #11, zhang2024b #8 did not;
+    lookup - a precursor salt whose price is left empty fails when a tier-1 page of the library has the
+             salt in a table row (tier 2 when no tier-1 page has it: rule 3 of the prompt); liang2020a #11 and
+             penacamargo2020a #14 (MABr, li2018a p5), remec2025a #11 and zhang2024b #8 (CsI, chen2021a p8) left it
+             empty. If the row's 'why' names that page (the agent read it and says why it is not usable), the gate
+             only warns, and the student decides."""
+    lib = {}
+    for sid, pages in library_pages.items():
+        t = tier_table.get(sid, {}).get("tier")
+        if t in ("1", "2"):
+            lib.setdefault(t, {})[sid] = pages
+    # gate scale (added 2026-12-12 after the fix round with principe2026a as tier 2: zhang2024b took its per-cell
+    # amounts, 4.0 mg PbBr2 and 0.94 mg CsI per 1 cm2 lab cell, times 10,000 cm2/m2 = 40 and 9.4 g/m2, and the cost
+    # rose from 55 to 700 USD2025/m2). Plausibility (CLAUDE.md 1.8 item 3): one precursor salt cannot weigh more per m2
+    # than the upper end of the reference factory's whole PbI2 line, the main mass of the layer [A, the bound]
+    pbi2 = next(x for x in ref.material_lines() if x["step"] == STEP_B and x["item"] == "PbI2")
+    cap_g = float(pbi2["usage_high"]) * {"g": 1, "mg": 1e-3, "kg": 1e3}[pbi2["usage_unit"]]
+    for r in rows:
+        r["gate_place"] = r["gate_lookup"] = r["gate_scale"] = "n/a"
+        if r["action"] not in ("add_line", "replace_item"):
+            continue
+        name = (r.get("new_item") or "").strip()
+        side = "A" if A_SALT.match(name) else "B" if B_SALT.match(name) else None
+        if not side:
+            continue
+        step = r.get("new_step") or r.get("step") or ""
+        want = STEP_A if side == "A" else STEP_B
+        # only the two perovskite steps are checked: a salt in a layer of its own (zhang2024b "Coat KI
+        # interlayer", judged correct by the student) is not a perovskite precursor
+        r["gate_place"] = "pass" if step == want or step not in (STEP_A, STEP_B) else (
+            f"fail: {name.split()[0]} is a {'A-site salt' if side == 'A' else 'lead/tin halide'}: layer_map_v2 puts "
+            f"it in '{want}', not in '{step}'")
+        # only an empty PRICE is checked: a price table row need not give a usage (xiang2019a #22 NaI: price
+        # filled, usage not in the library, judged correct by the student)
+        u, unit = r.get("new_usage_nominal"), (r.get("new_usage_unit") or "").strip()
+        if u is not None and unit in ("g", "mg", "kg"):
+            g = float(u) * {"g": 1, "mg": 1e-3, "kg": 1e3}[unit]
+            r["gate_scale"] = "pass" if g <= cap_g else (
+                f"fail: usage {g:g} g/m2 is above the whole PbI2 line of the reference factory ({pbi2['usage_low']}"
+                f"-{pbi2['usage_high']} g/m2, Chang 2017); a lab per-cell amount scaled to 1 m2? Use a ratio to the PbI2 "
+                f"line, or leave it empty")
+        empty = [k for k in ("usage", "price") if r.get(f"new_{k}_nominal") is None]
+        if "price" not in empty:
+            # price AND usage from the preferred source ("那你就用纯的2021A", student, 2026-12-12): neither side may
+            # come from another tier-2 source when chen2021a has the material in a table row
+            msgs = []
+            for side in ("price", "usage"):
+                src = r.get(f"{side}_source_study") or ""
+                if r.get(f"new_{side}_nominal") is None or tier_table.get(src, {}).get("tier") != "2" or src in TIER2_FIRST:
+                    continue
+                first = [(sid, no, snip) for sid in TIER2_FIRST if sid in lib.get("2", {})
+                         for no, snip in table_hits(price_lookup.terms_for(name), lib["2"][sid])]
+                if first:
+                    sid, no, snip = first[0]
+                    msgs.append(f"fail: {side} from tier-2 {src}, but the student's rule (2026-12-12) takes price and "
+                                f"usage from {sid} when its table row names it: {sid} p{no} \"...{snip}...\"")
+            r["gate_lookup"] = msgs[0] if msgs else "pass"
+            continue
+        terms = price_lookup.terms_for(name)
+        found = []
+        for tier in ("1", "2"):
+            found = [(sid, tier, no, snip) for sid, pages in lib.get(tier, {}).items()
+                     for no, snip in table_hits(terms, pages)]
+            if found:
+                break
+        if not found:
+            r["gate_lookup"] = "pass (no tier-1 or tier-2 table row names it)"
+            continue
+        # pages whose table row shows a currency first (principe2026a p15 "68.00 EUR/5 g" before its reference table on
+        # p8 and its usage per functional unit on p11), so the fix round is pointed at the price
+        money = re.compile(r"€|\$|USD|EUR|RMB|¥|/\s?(?:g|kg|mg)\b")
+        found.sort(key=lambda h: not money.search(h[3]))
+        why = r.get("why") or ""
+        answered = all(sid in why and re.search(rf"p\.?\s?{no}\b", why) for sid, _, no, _ in found)
+        r["gate_lookup"] = (("warn" if answered else "fail") + f": {', '.join(empty)} left empty, but a tier-"
+                            + found[0][1] + " table row names it: "
+                            + "; ".join(f"{sid} p{no} \"...{snip}...\"" for sid, _, no, snip in found[:3]))
+    for r in rows:
+        if any(str(r.get(g, "")).startswith(("fail", "warn")) for g in ("gate_place", "gate_lookup", "gate_scale")):
+            r["check_status"] = "needs_human_check"
+    return rows
+
+
 def run_gates(out, library_pages):
     new_tools = gate_tools(out.get("new_tools", []), library_pages)
     rows = gate_rows(out["rows"], library_pages, tools_ok={t["tool"] for t in new_tools if t["usable"]})
+    rows = gate_place_lookup(rows, library_pages, tiers())
     return rows, new_tools
 
 
@@ -756,16 +881,26 @@ def main(argv):
     fix_path = OUT / f"{study_id}_{VERSION}_raw_fixv3.json"       # fix round with prompt_swap_fix_v3
     prev_fix = OUT / f"{study_id}_{VERSION}_raw_fixv2.json"       # fix round with prompt_swap_fix_v2 (kept)
     # raw_fix1 (prompt_swap_fix_v1) files are kept as history and never used: fix_v1 let gaps become notes
+    # second fix_v3 round, for outputs that already had one, after layer_map_v2 and the tightened gate complete
+    # (2026-12-12, student: "必须建行，改 layer_map" then "补行，跑修错轮")
+    # later rounds (r3, ...: after gates place and lookup, 2026-12-12) are numbered on; none is overwritten
+    rounds = [OUT / f"{study_id}_{VERSION}_raw_fixv3r{n}.json" for n in range(2, 10)]
+    done = [x for x in rounds if x.exists()]
+    fix_r2 = done[-1] if done else rounds[0]                     # the latest later round (name kept for the code below)
     refix = "--refix" in argv   # run only a fix round (fix_v3) on the latest saved output, in a rebuilt workspace
-    base_path = prev_fix if prev_fix.exists() else raw_path       # what --refix starts from
-    tools_path = OUT / f"{study_id}_{VERSION}_tools{'_refix_v3' if refix else ''}.json"
+    base_path = next(x for x in (*reversed(done), fix_path, prev_fix, raw_path) if x.exists()) if raw_path.exists() else raw_path
+    new_fix = (rounds[len(done)] if fix_path.exists() else fix_path)   # where a fix round writes (never overwrites)
+    if refix and new_fix != fix_path:
+        fix_r2 = new_fix
+    rno = new_fix.stem.split("fixv3")[1] if new_fix != fix_path else ""
+    tools_path = OUT / f"{study_id}_{VERSION}_tools{('_refix_v3' + rno) if refix else ''}.json"
     table = cpi.load()
     p = papers()
     library_pages = {sid: pdftext.load_pages_with_si(PILOT / r["fulltext_file"]) for sid, r in p.items()
                      if pdftext.pages_file(PILOT / r["fulltext_file"]).exists()}
     n_fix = 0
-    if refix and (fix_path.exists() or not raw_path.exists()):
-        sys.exit(f"--refix needs {raw_path.name} and no {fix_path.name}")
+    if refix and (new_fix.exists() or not raw_path.exists()):
+        sys.exit(f"--refix needs {raw_path.name} and no {new_fix.name}")
     if not eval_only:
         if raw_path.exists() and not refix:
             sys.exit(f"{raw_path.name} exists: outputs are never overwritten (use --eval-only or --refix)")
@@ -796,11 +931,11 @@ def main(argv):
                                   + "\n\n## The instructions you followed (unchanged)\n\n"
                                   + PROMPT.read_text(encoding="utf-8").replace("{study_id}", study_id))
                     fixed = agent_call(ws, fix_prompt, tools_log, "fix round")
-                    fix_path.write_text(json.dumps(fixed, ensure_ascii=False, indent=1), encoding="utf-8")
+                    new_fix.write_text(json.dumps(fixed, ensure_ascii=False, indent=1), encoding="utf-8")
         finally:
             tools_path.write_text(json.dumps(tools_log, ensure_ascii=False, indent=1), encoding="utf-8")
             shutil.rmtree(ws, ignore_errors=True)
-    final = next(x for x in (fix_path, prev_fix, raw_path) if x.exists())
+    final = next(x for x in (fix_r2, fix_path, prev_fix, raw_path) if x.exists())
     out = json.loads(final.read_text(encoding="utf-8"))
     if final != raw_path:
         first = run_gates(json.loads(raw_path.read_text(encoding="utf-8")), library_pages)
@@ -817,7 +952,7 @@ def main(argv):
     still = fixable(rows, new_tools, missing)
     print(f"gates: {len(rows)} rows, {n_check} needs_human_check, {len(still)} fixable failures left -> {table_path.name}")
     for r in rows:
-        g = [f"{g[5:]} {r[g][:40]}" for g in GATES if str(r[g]).startswith(("fail", "computed"))]
+        g = [f"{g[5:]} {str(r.get(g, ''))[:40]}" for g in GATES if str(r.get(g, "")).startswith(("fail", "computed"))]
         print(f"  {r['case'][:10]:10s} {r['action']:12s} {(r['step'] or r['new_step'])[:28]:28s} "
               f"{(r['new_item'] or r['item'] or r.get('new_tool') or '')[:28]:28s} {r['check_status']:17s} {'; '.join(g)}")
     for c, msgs in missing.items():
@@ -841,10 +976,11 @@ def main(argv):
             csv.writer(f, lineterminator="\n").writerow([
                 date.today().isoformat(), f"Layer-swap agent on {study_id}: the agent proposes the swap table",
                 f"{MODEL} (claude -p, pilot/tea/run_swap_agent.py)",
-                f"prompt_{VERSION}" + (f" + {FIX_PROMPT.stem}" if final == fix_path else
+                f"prompt_{VERSION}" + (f" + {FIX_PROMPT.stem} (round {final.stem.split('fixv3r')[1]})" if final == fix_r2 else
+                                       f" + {FIX_PROMPT.stem}" if final == fix_path else
                                        " + prompt_swap_fix_v2" if final == prev_fix else "")
                 + (" (fix round only, on the latest saved output)" if refix else ""),
-                f"{study_id} stack_v1 + Chang Seq C + layer_map_v1 + library of {len(library_pages)} papers",
+                f"{study_id} stack_v1 + Chang Seq C + {LAYER_MAP[:-4]} + library of {len(library_pages)} papers",
                 str(table_path.relative_to(REPO)),
                 f"{len(rows)} rows, {n_check} needs_human_check; first pass {n_fix} fixable gate failures, "
                 f"{len(still)} left after the fix round; tool calls outside workspace: 0"])

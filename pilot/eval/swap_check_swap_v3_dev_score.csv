@@ -1,0 +1,6 @@
+study_id,rows,correct,unsure,wrong_decision,wrong_value,wrong_source,wrong_unit,missed,accuracy_pct
+liang2020a,3,3,0,0,0,0,0,0,100.0
+arora2019a,2,2,0,0,0,0,0,0,100.0
+remec2025a,3,3,0,0,0,0,0,0,100.0
+weerasinghe2024a,1,1,0,0,0,0,0,0,100.0
+ALL,9,9,0,0,0,0,0,0,100.0

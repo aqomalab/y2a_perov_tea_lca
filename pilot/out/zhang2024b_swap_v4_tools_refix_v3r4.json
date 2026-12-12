@@ -1,0 +1,1713 @@
+{
+ "fix round": {
+  "seconds": 170,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "chen2021a|principe2026a",
+     "path": "inputs/source_tiers.csv",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "CsI|PbBr",
+     "path": "library/chen2021a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "PbI2",
+     "path": "inputs/chang_seqC_lines.csv",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_zhang2024b_svhmh2yz/library/chen2021a/p008.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_zhang2024b_svhmh2yz/library/chen2021a/p007.txt",
+     "limit": 30
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "PbI",
+     "path": "library/chang2017a/p012.txt",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "All three devices are planar p-i-n stacks with no mesoporous scaffold, so Chang's nc-TiO2 scaffold print step is removed. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 4,
+         "quote": "We then fabricated bifacial p-i-n devices using an glass/SWCNT@85%/",
+         "supports": "planar p-i-n main stack, no scaffold"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 5,
+         "quote": "with a con guration of ITO/Cu:NiOx/Perovskite/SnO2/PCBM/BCP/Ag.",
+         "supports": "control stack also has no scaffold"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "TAA",
+       "new_tool": "",
+       "new_line_id": "NIO1",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "NiO (for Cu:NiOx HTL)",
+       "new_usage_nominal": 0.667,
+       "new_usage_low": 0.667,
+       "new_usage_high": 0.667,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.2,
+       "new_price_low": 0.15,
+       "new_price_high": 0.4,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2017,
+       "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+       "why": "The substrate-side HTL Cu:NiOx takes the place of TiO2 in the spray step (layer_map p-i-n HTL rule); lab spin coating of the NP dispersion is replaced by Chang's spray tool. li2018a Table 1 (tier 1) gives NiO 200 (150-400) $/kg -> 0.2 (0.15-0.4) USD/g [C] and 0.667 g/m2 [V] (no usage range). Price year = li2018a OpenAlex 2018 - 1. Alternatives: bhati2025a NiO layer cost 0.158 $/m2; liu2025a sputtered NiOx 0.015 cm3 at 19 $/cm3 (target, different process).",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Usage has no range; 5 mol% Cu dopant (copper nitrate) and NaOH precipitation route not costed; NiO raw material price used for a NP ink.",
+       "price_source_study": "li2018a",
+       "usage_source_study": "li2018a",
+       "sources": [
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "HTM NiO 200 (150–400) 0.667 0.143",
+         "supports": "NiO price 200 (150-400) $/kg and usage 0.667 g/m2"
+        },
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+         "supports": "units of the NiO row"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "the same. Cu:NiOx NPs solution was spin-coated on ITO-based and",
+         "supports": "Cu:NiOx HTL spin-coated (lab process) in all devices"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Acetylacetone",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Acetylacetone is a chelating agent of Chang's TAA TiO2 precursor; the Cu:NiOx layer is made from pre-formed nanoparticles dispersed in water. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "powders. Finally, the black powder was dispersed in deionized water to",
+         "supports": "Cu:NiOx NP ink is a water dispersion, no TAA/acac precursor"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Ethanol",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Ethanol is the solvent of Chang's TiO2 precursor; the Cu:NiOx ink is in deionized water (water not costed, negligible). [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "powders. Finally, the black powder was dispersed in deionized water to",
+         "supports": "solvent of the HTL ink is water"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "Blade Coater and Drier",
+       "new_line_id": "",
+       "new_step": "Coat KI interlayer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "KI interlayer between Cu:NiOx and perovskite has no Chang step; one new solution-coating pass on Chang's blade coater (layer_map interlayer rule). [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step; blade coating of a 2 mg/ml aqueous KI solution assumed for the lab spin coating.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "pared on top of the Cu:NiOx via spin-coating, the spin-coating",
+         "supports": "KI layer exists and is solution-coated"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "KI1",
+       "new_step": "Coat KI interlayer",
+       "new_item": "KI",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "No price or usage for KI in any tier-1 table (searched bhati2025a T2 p4, liu2025a T1 p4, chang2017a T8 p12, chang2017b S6-S8 p14-15, li2018a T1 p5, song2017a, song2018a, martin2021a, kajal2021a, dauskardt2022a/2026a) nor in tier-2 papers; left null. The paper's 2 mg/ml solution is tier-3 and not used.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "KI price and usage per m2 missing in library; line not costed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "concentration of 2 mg/ml (in water), and heated at 100 °C for",
+         "supports": "KI solution (lab recipe only, not used as usage)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep Chang's two-step perovskite route (Perovskite PbI2 coat, Laser pattern PbI2, Dip coat MAI) per layer_map; the lab one-step spin of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3 (PbI2, PbBr2, CsI, FAI, MABr in DMF/DMSO, CB antisolvent) is replaced. The composition is costed by the CsI, PbBr2 and FAI lines of this case; DMSO and CB antisolvent not costed. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Composition differs from Chang's MAPbI3; DMSO and antisolvent not costed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "was prepared by dissolving 470.23 mg PbI2, 66.06 mg PbBr2,",
+         "supports": "perovskite composition differs from MAPbI3"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "coating according to a two-step protocol, 1000 rpm for 10 s and",
+         "supports": "lab spin coating replaced by factory route"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CSI1",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI (Cs source of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3)",
+       "new_usage_nominal": 0.18,
+       "new_usage_low": 0.18,
+       "new_usage_high": 0.18,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.08,
+       "new_price_low": 2.08,
+       "new_price_high": 2.08,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "Fix round 3: price and usage now from chen2021a Table 1 p8 (student's rule 2026-12-12: chen2021a first when its table names the material; replaces principe2026a, whose lab per-cell usage failed gate_scale). CsI (Perovskite 1 um) 2080 $/kg -> price = 2080 / 1000 = 2.08 USD/g [C]; usage 0.18 g/m2 [V], per m2 of module for a 1 um Cs0.1FA0.9PbI3 film, below Chang's PbI2 line. Price is a Sigma-Aldrich sale price (note b), so lab_scale (rule 7a). No year stated: chen2021a OpenAlex 2021 - 1 = 2020. No CsI in any tier-1 table (bhati2025a T2 p4, liu2025a T1 p4, chang2017a T8 p12, chang2017b S6-S8 p14-15, li2018a T1 p5, song2017a, song2018a).",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue (Sigma-Aldrich) price; usage is for chen2021a's Cs0.1 film, while this device has Cs0.05 (about half the Cs), so the usage may be ~2x too high. No range.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+         "supports": "CsI price 2080 $/kg and usage 0.18 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Module materials Price ($/kg) Weight (g/m2) Cost($/m2) Reference",
+         "supports": "units: $/kg and g per m2 of module"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar,",
+         "supports": "price is a Sigma-Aldrich catalogue price (lab_scale)"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "15.59 mg CsI, 166.64 mg formamidinium iodide, and 19.15 mg",
+         "supports": "CsI is a precursor of the device's perovskite"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "PBBR",
+       "new_step": "Perovskite PbI2 coat",
+       "new_item": "PbBr2 (Br source of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3)",
+       "new_usage_nominal": 0.197,
+       "new_usage_low": 0.0843,
+       "new_usage_high": 0.843,
+       "new_usage_unit": "g",
+       "new_price_nominal": 13.6,
+       "new_price_low": 13.6,
+       "new_price_high": 13.6,
+       "new_price_unit": "EUR/g",
+       "new_price_year": 2024,
+       "new_flags": "lab_scale; no_range",
+       "why": "Fix round 3 (gate_scale): usage is now a ratio to Chang's PbI2 line instead of principe2026a's lab per-cell amount. Ratio = PbBr2/PbI2 mass in the device's precursor = 66.06 mg / 470.23 mg = 0.1405; usage = Chang PbI2 1.4 (0.6-6) g/m2 x 0.1405 = 0.197 (0.0843-0.843) g/m2 [C] (chang2017a Table 8, tier 1). The ratio is a composition from the device paper, not a price. Price unchanged (passed): principe2026a Table 9 (tier 2, 2024 retail) PbBr2 68.00 EUR/5 g -> 13.6 EUR/g [C]. No PbBr2 in any tier-1 table or in chen2021a. MABr not a separate line.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 lab catalogue price (5 g pack), no price range; usage assumes the factory PbI2 coat keeps the lab PbBr2:PbI2 mass ratio (composition ratio from the device paper). Chang's PbI2 line is kept at full usage, so total lead halide may be slightly overstated.",
+       "price_source_study": "principe2026a",
+       "usage_source_study": "chang2017a",
+       "sources": [
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "PbBr2 TCI Europe N.V. 68.00 €/5 g 4.0 mg",
+         "supports": "PbBr2 price 68.00 EUR per 5 g"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "– Retail prices in 2024 and quantity of materials required to produce an inverted",
+         "supports": "price year 2024"
+        },
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "PbI2 Coat PbI2 g 1.4 (0.6-6) [9 ] 0.7 (0.4-1.4) [32 ]",
+         "supports": "Chang PbI2 usage 1.4 (0.6-6) g/m2, base of the ratio"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "was prepared by dissolving 470.23 mg PbI2, 66.06 mg PbBr2,",
+         "supports": "PbBr2:PbI2 mass ratio 66.06/470.23"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "Ltd. Lead diiodide (PbI2, 99.99%) and lead dibromide (PbBr2, 99%) were",
+         "supports": "PbBr2 used in the device"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "FAI1",
+       "new_step": "Dip coat MAI",
+       "new_item": "FAI (FA source of Cs0.05FA0.80MA0.15Pb(IxBr1-x)3)",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "FA comes from formamidinium iodide, an organic halide that goes into the organic-cation step (Dip coat MAI) of Chang's two-step route. chang2017b Table S8 (tier 1), R2R Coat - CSIRO: FAI 0.14 (0.13-0.15) g/m2 at 1.14 (0.73-1.7) USD/g [V]. Year = chang2017b OpenAlex 2017 - 1 (prices adjusted for time, no year named).",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "FAI usage is CSIRO's for its own PbI2+FAI recipe, not for this FA-rich (FA0.80) composition; actual FAI use is probably higher and Chang's MAI usage probably too high.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Process Material Unit Usage (Unit/m2) Usage Ref Cost (US$/unit) Cost Ref",
+         "supports": "units: usage per m2, cost in US$ per unit"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "15.59 mg CsI, 166.64 mg formamidinium iodide, and 19.15 mg",
+         "supports": "FAI is a precursor of the device's perovskite"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "Blade Coater and Drier",
+       "new_line_id": "",
+       "new_step": "Coat choline chloride passivation",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Choline chloride passivation layer on the perovskite has no Chang step; own blade-coating pass (layer_map interlayer rule). [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step; blade coating assumed for the lab spin coating (1 mg/mL in IPA).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "hotplate. A passivation layer, choline chloride was then fabricated",
+         "supports": "passivation layer exists"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CHCL1",
+       "new_step": "Coat choline chloride passivation",
+       "new_item": "choline chloride",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "Choline chloride (and its IPA solvent usage) not found in any tier-1 or tier-2 paper (same tables searched as for KI); left null.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Choline chloride price and usage missing in library; line not costed (IPA solvent usage also unknown).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "on top of the perovskite layer at 4000 rpm, 30 s with a solution",
+         "supports": "lab recipe only"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "Blade Coater and Drier",
+       "new_line_id": "",
+       "new_step": "Coat SnO2 ETL",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "The device has two ETLs (SnO2 then PCBM); PCBM goes into Coat HTM (layer_map top ETL rule), so SnO2 needs its own solution-coating pass on a blade coater (one layer per step). [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assignment of SnO2 to a new step and PCBM to Coat HTM is an assumption; blade coating of SnO2 NP dispersion assumed for lab spin coating.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "30 min. The SnO2 layer was prepared with the SnO2 butanol",
+         "supports": "SnO2 ETL from a NP butanol dispersion"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "SNO2",
+       "new_step": "Coat SnO2 ETL",
+       "new_item": "SnO2",
+       "new_usage_nominal": 0.22,
+       "new_usage_low": 0.22,
+       "new_usage_high": 0.22,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.1,
+       "new_price_low": 0.1,
+       "new_price_high": 0.1,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2017,
+       "new_flags": "cost_year_assumed; no_range",
+       "why": "li2018a Table 1 (tier 1): SnO2 100 $/kg -> 0.1 USD/g [C], 0.22 g/m2 [V]; no range given. Year = OpenAlex 2018 - 1. Alternative tier-1: bhati2025a SnO2 layer cost 0.0551 $/m2. Range rule proposal [A, not applied]: +/-50 %.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range for price or usage; butanol solvent of the Avantama dispersion not costed.",
+       "price_source_study": "li2018a",
+       "usage_source_study": "li2018a",
+       "sources": [
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "ETM SnO2 100 0.22 0.024",
+         "supports": "SnO2 price 100 $/kg and usage 0.22 g/m2"
+        },
+        {
+         "study_id": "li2018a",
+         "page": 5,
+         "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+         "supports": "units"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_tool": "",
+       "new_line_id": "PCBM1",
+       "new_step": "Coat HTM",
+       "new_item": "PCBM",
+       "new_usage_nominal": 78,
+       "new_usage_low": 74,
+       "new_usage_high": 82,
+       "new_usage_unit": "mg",
+       "new_price_nominal": 0.15,
+       "new_price_low": 0.062,
+       "new_price_high": 0.37,
+       "new_price_unit": "USD/mg",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed; lab_process_replaced",
+       "why": "Top-side ETL PC61BM replaces P3HT on Chang's blade coater (layer_map). chang2017b Table S8 (tier 1) DUT 1-Step: PCBM 78 (74-82) mg/m2 at 0.15 (0.062-0.37) USD/mg [V]. Year = OpenAlex 2017 - 1 (source says prices adjusted for time but names no year).",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - DUT 1-Step PCBM mg 78 (74-82) [3 ] 0.15 (0.062-0.37) [11 ]",
+         "supports": "PCBM usage and price with ranges"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "employed as the electron transport material, PC61BM (20 mg/ml",
+         "supports": "PCBM ETL in all devices"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Li-TFSI is a P3HT dopant; the PCBM layer is PC61BM in chlorobenzene only, identical in all devices. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "in CB) was spin-coated at 2000 rpm for 20 s, and dried at 100 °C",
+         "supports": "PCBM solution is PCBM in CB only (undoped)"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "the same. Cu:NiOx NPs solution was spin-coated on ITO-based and",
+         "supports": "rest of the process the same for ITO- and SWCNT-based cells"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "tBP is a P3HT additive; the PCBM solution contains only PCBM and CB. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "in CB) was spin-coated at 2000 rpm for 20 s, and dried at 100 °C",
+         "supports": "PCBM layer undoped"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Chang's Chlorobenzene line is kept as the PCBM solvent (paper uses PCBM in CB). [A] proposal, not applied: chang2017b DUT 1-Step uses 3.9 (3.7-4.1) mL CB per m2 with PCBM, less than Chang's 15.4 mL for P3HT.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "CB usage kept from Chang's P3HT line; may overstate solvent use for a PCBM layer.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "in CB) was spin-coated at 2000 rpm for 20 s, and dried at 100 °C",
+         "supports": "PCBM solvent is chlorobenzene"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - DUT 1-Step Chlorobenzene mL 3.9 (3.7-4.1) [3 ] 0.031 (0.017-0.055) [11 ]",
+         "supports": "alternative CB usage (not applied)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Glass Cleaning: glass, PEN and ITO-glass substrates are all cleaned with DI water, acetone and IPA before use (Chang's ethanol line kept in place of IPA). [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "were cleaned with deionized water, acetone, and isopropyl alcohol",
+         "supports": "glass and PEN substrates are cleaned"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "ITO-patterned glass substrates (10 Ω sq−1, Huananxiangcheng Ltd.)",
+         "supports": "control ITO glass also cleaned (sentence continues)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep P1 laser step: the paper's cost analysis assumes the cells are series-interconnected into a module as in thin-film production; here it scribes the front electrode (SWCNT or ITO) and Cu:NiOx. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Paper shows only 0.09 cm2 lab cells; laser scribing of SWCNT films is not shown in the library.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "Here we consider that all devices are interconnected in series to form a",
+         "supports": "monolithic series-connected module assumed"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep P2 laser step for series interconnection (paper assumes a series-connected module). [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Module interconnection is only assumed by the paper; no module was made.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "Here we consider that all devices are interconnected in series to form a",
+         "supports": "series interconnection assumed"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep this laser step (now through the SnO2/PCBM stack) for the series-connected module the paper assumes. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "For SWCNT cases the back electrode is a transferred film; whether P3 isolation of SWCNT needs an extra laser pass after transfer is not in the library.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "Here we consider that all devices are interconnected in series to form a",
+         "supports": "series interconnection assumed"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep J-box, test and package: a module needs it; the paper's lab cells omit packaging but the factory product is a module. [A]",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "stage, the losses caused by the package are neglected and the tem-",
+         "supports": "paper does not describe packaging; Chang's kept"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_tool": "",
+       "new_line_id": "GLS1",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "Front glass (plain, no TCO)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 6.67,
+       "new_price_low": 6.67,
+       "new_price_high": 6.67,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Plain glass replaces FTO glass (the TCO is the SWCNT film). bhati2025a Table 2: front glass 6.67 $/m2 at reference capacity 3.13E+05 m2/yr, 49.2 % price decrease per 10x volume [V]. Usage [C]: usage = 1 m2 glass / 1 m2 module = 1 m2/m2 (rule 14, layer cost per m2 of module; bhati2025a costs per m2). Year = OpenAlex 2025 - 1. The paper's own ~$40/m2 for glass/SWCNT is tier 3, not used.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range; price at a small reference capacity (3.13E+05 m2/yr), not scaled.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Substrate Front glass 49.2% 3.13E+05 6.67E+00",
+         "supports": "glass 6.67 $/m2, 3.13E+05 m2/yr, 49.2 %/10x"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Cost data and scaling assumptions for different materials based on literature.",
+         "supports": "table identity"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 4,
+         "quote": "We then fabricated bifacial p-i-n devices using an glass/SWCNT@85%/",
+         "supports": "plain glass substrate"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "SWCNT film transfer line",
+       "new_line_id": "",
+       "new_step": "SWCNT front electrode transfer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Front transparent electrode is an FCCVD SWCNT film dry-transferred from a membrane filter and HNO3-doped; no Chang tool does this, so a new tool type with unsourced inputs. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No factory-scale SWCNT transfer/doping process or tool data in the library; step not costed (lower bound).",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "SWCNTs lms were prepared according to a oating catalyst CVD",
+         "supports": "SWCNT film made by FCCVD"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "dish, and one drop of HNO3 was dropped on top of the substrate,",
+         "supports": "HNO3 doping after transfer"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CNTF",
+       "new_step": "SWCNT front electrode transfer",
+       "new_item": "SWCNT film (85 % T, front)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "No SWCNT price in any tier-1 or tier-2 paper (dauskardt2026a mentions MWCNT tests only). The paper's ~$110/g is its own lab FCCVD synthesis estimate (tier 3, rule 7) and its 460 ug per 21.23 cm2 (~0.217 g/m2 [C]) is a lab usage: neither used. HNO3 dopant not costed.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "SWCNT price and usage per m2 missing from factory sources; HNO3 doping amount unknown.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "FCCVD) are taken into account. As calculated, the total cost of 1 gram",
+         "supports": "lab synthesis estimate (not used)"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "cm2 (equal to 0.002123 m2). Thus, the cost of SWCNT is ~$24 m−2.While",
+         "supports": "paper's own per-m2 cost (tier 3, not used)"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The back electrode is a transferred SWCNT film, no evaporated metal. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "for 5 min. As for the back SWCNT electrode, the transfer process",
+         "supports": "back electrode is transferred SWCNT"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "devices eliminate the need for expensive radio frequency (RF) sputter-",
+         "supports": "no thermal evaporation for SWCNT devices"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "SWCNT film transfer line",
+       "new_line_id": "",
+       "new_step": "SWCNT back electrode transfer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Back SWCNT film transferred onto PCBM the same way as the front film: own pass on the new transfer tool. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No factory-scale SWCNT transfer tool data in library; step not costed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "is the same as the front SWCNT transfer process. For control cells,",
+         "supports": "back transfer same as front"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CNTB",
+       "new_step": "SWCNT back electrode transfer",
+       "new_item": "SWCNT film (85 % T, back)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "Same as the front SWCNT line: no factory source; paper's own $110/g and ~$24/m2 are tier 3 and not used.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "SWCNT price and usage per m2 missing from factory sources.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "is the same as the front SWCNT transfer process. For control cells,",
+         "supports": "same film as front"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_glass",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's glass/EVA/edge seal encapsulation for the rigid glass module; a bifacial module needs a transparent back cover, which a glass-glass laminate provides. Paper's cells were unencapsulated. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Whether Chang's Glass/Eva/Edge Seal line is a transparent glass-glass laminate suitable for bifacial use is not stated.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "conducted without encapsulation. The stability test was per-",
+         "supports": "lab cells unencapsulated"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_tool": "",
+       "new_line_id": "PEN1",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "PEN film substrate (plain)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "m2",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/m2",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "Flexible device on plain PEN. No PEN price or per-m2 usage in any tier-1/2 paper (grep of library/ for PEN: martin2021a Table 1 lists PEN only as an IPL substrate, hsu2021a and yue2025a give no price). Usage null too (it would be 1 m2 PEN per m2 module once a price source is found). [A] proposal, not applied: bhati2025a front PET 0.208 $/m2 as a proxy.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "PEN substrate price and usage source missing in library; line not costed (lower bound). Usage expected 1 m2/m2.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 5,
+         "quote": "(front side) and 16.6% (back side) with a PEN/SWCNT@85%/Cu:NiOx/",
+         "supports": "flexible device on PEN"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Substrate Front PET 63.1% 5.56E+02 2.08E−01",
+         "supports": "possible PET proxy (not applied)"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "SWCNT film transfer line",
+       "new_line_id": "",
+       "new_step": "SWCNT front electrode transfer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Front SWCNT film transferred onto PEN and HNO3-doped, as on glass. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No factory-scale SWCNT transfer tool data; step not costed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "SWCNTs lms were prepared according to a oating catalyst CVD",
+         "supports": "FCCVD SWCNT film"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CNTF",
+       "new_step": "SWCNT front electrode transfer",
+       "new_item": "SWCNT film (85 % T, front)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "No factory SWCNT price/usage in library; paper's own $110/g (tier 3 lab synthesis estimate) not used.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "SWCNT price and usage per m2 missing.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "FCCVD) are taken into account. As calculated, the total cost of 1 gram",
+         "supports": "lab synthesis estimate (not used)"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "remove_step",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Back electrode of the flexible device is SWCNT@85%, no metal. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 5,
+         "quote": "(front side) and 16.6% (back side) with a PEN/SWCNT@85%/Cu:NiOx/",
+         "supports": "flexible stack ends in SWCNT@85%"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "SWCNT film transfer line",
+       "new_line_id": "",
+       "new_step": "SWCNT back electrode transfer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Back SWCNT transfer onto PCBM, own pass on the new tool. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No factory-scale SWCNT transfer tool data; step not costed.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "is the same as the front SWCNT transfer process. For control cells,",
+         "supports": "back transfer same as front"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "CNTB",
+       "new_step": "SWCNT back electrode transfer",
+       "new_item": "SWCNT film (85 % T, back)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "Same as front SWCNT line; no factory source.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "SWCNT price and usage per m2 missing.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "is the same as the front SWCNT transfer process. For control cells,",
+         "supports": "same film as front"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "replace_item",
+       "step": "Ribbon and encapsulate",
+       "item": "Glass/Eva/Edge Seal",
+       "new_tool": "",
+       "new_line_id": "BARR",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Barrier Film",
+       "new_usage_nominal": 2,
+       "new_usage_low": 2,
+       "new_usage_high": 2,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 1.36,
+       "new_price_low": 0.575,
+       "new_price_high": 3.06,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Flexible PEN module is not glass-encapsulated (rule 12): chang2017b Table S8 R2R encapsulation, barrier film 2 m2/m2 at 1.36 (0.575-3.06) USD/m2 [V]. Year = OpenAlex 2017 - 1.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Barrier Film m2 2 (2-2) [5 ] 1.36 (0.575-3.06) [12 ]",
+         "supports": "barrier film usage and price"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "exible PSC is lightweight (~4.4 g m−2), therefore, an exceptional power-",
+         "supports": "flexible lightweight device (no glass)"
+        }
+       ]
+      },
+      {
+       "case": "SWCNT_PEN",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "ADH1",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Adhesive",
+       "new_usage_nominal": 3,
+       "new_usage_low": 2.5,
+       "new_usage_high": 3.5,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.164,
+       "new_price_low": 0.074,
+       "new_price_high": 0.351,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Barrier-film adhesive from chang2017b Table S8: 3 (2.5-3.5) g/m2 at 0.164 (0.074-0.351) USD/g [V]. Year = OpenAlex 2017 - 1.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "Encapsulate Adhesive g 3 (2.5-3.5) [12 ] 0.164 (0.074-0.351) [12 ]",
+         "supports": "adhesive usage and price"
+        }
+       ]
+      },
+      {
+       "case": "control_ITO_Ag",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_tool": "",
+       "new_line_id": "ITOG",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "ITO glass",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 12.8,
+       "new_price_low": 12.8,
+       "new_price_high": 12.8,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Control cell is on bought ITO-patterned glass. bhati2025a Table 2: ITO glass (substrate+TCO) 1.28E+01 $/m2 -> price = 1.28 x 10^1 = 12.8 USD/m2 [C], at 1.00E+06 m2/yr, 43.6 % decrease per 10x volume. Usage = 1 m2 ITO glass / 1 m2 module (rule 14) [C]. Year = OpenAlex 2025 - 1.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range; reference-capacity price not scaled.",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+         "supports": "ITO glass 1.28E+01 $/m2, 1E6 m2/yr, 43.6 %/10x"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 9,
+         "quote": "ITO-patterned glass substrates (10 Ω sq−1, Huananxiangcheng Ltd.)",
+         "supports": "control on ITO glass"
+        }
+       ]
+      },
+      {
+       "case": "control_ITO_Ag",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_tool": "Blade Coater and Drier",
+       "new_line_id": "",
+       "new_step": "Coat BCP interlayer",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Control has a BCP layer between PCBM and Ag; no Chang step, own blade-coating pass. [A]",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Chang has no interlayer step; blade coating assumed for lab spin coating.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "BCP solution (0.5 mg/mL in IPA) was spin-coated on top of",
+         "supports": "BCP interlayer in control"
+        }
+       ]
+      },
+      {
+       "case": "control_ITO_Ag",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "BCP1",
+       "new_step": "Coat BCP interlayer",
+       "new_item": "BCP",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "no_range",
+       "why": "BCP is named in dauskardt2022a/2026a and rolston2020a but with no price or usage; no tier-1/2 source; left null.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "BCP price and usage per m2 missing in library.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "BCP solution (0.5 mg/mL in IPA) was spin-coated on top of",
+         "supports": "lab recipe only"
+        }
+       ]
+      },
+      {
+       "case": "control_ITO_Ag",
+       "action": "note",
+       "step": "Evaporation of Silver contact",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's silver evaporation: control has a 100 nm thermally evaporated Ag electrode. [V]",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "PC61BM. Finally, a 100 nm thick Ag electrode was deposited in a",
+         "supports": "evaporated Ag back contact"
+        }
+       ]
+      },
+      {
+       "case": "control_ITO_Ag",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_tool": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's glass encapsulation for the rigid monofacial control module. [A]",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 10,
+         "quote": "conducted without encapsulation. The stability test was per-",
+         "supports": "lab cells unencapsulated; factory module keeps Chang encapsulation"
+        }
+       ]
+      }
+     ],
+     "new_tools": [
+      {
+       "tool": "SWCNT film transfer line",
+       "tool_cost_MUSD": null,
+       "facility_pct_of_tool": null,
+       "floor_m2": null,
+       "spares_pct_capex_per_yr": null,
+       "power_kW": null,
+       "throughput_m2_per_h": null,
+       "downtime_pct": null,
+       "staff_operation": null,
+       "staff_maintenance": null,
+       "price_year": null,
+       "why": "Dry transfer of an FCCVD-grown SWCNT film from a membrane filter onto the substrate or PCBM, alcohol wetting, filter removal and HNO3 doping at 60 C. No Chang tool does this and no factory-scale cost model in the library gives tool data; all inputs null, steps using it not costed (lower bound). Chang tool numbers are not copied. Fix round 3: price_year stays null; no source in library/ gives any price for this tool, so there is no year to quote or derive. Per the fix rules it is left null with needs_human_check true and the tool is not deleted; the gate_range failure on the year shows the gap.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "All nine tool inputs and the price year missing in library (no tool price source exists, so gate_range fails on the year by construction); also whether FCCVD film growth is bought-in or in-house is not defined.",
+       "sources": [
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "on a pre-cleaned substrate. Then a drop of alcohol was dropped on the",
+         "supports": "transfer process description"
+        },
+        {
+         "study_id": "zhang2024b",
+         "page": 8,
+         "quote": "dish, and one drop of HNO3 was dropped on top of the substrate,",
+         "supports": "doping part of the process"
+        }
+       ]
+      }
+     ],
+     "stack_notes": "Three devices: SWCNT_glass (main, glass/SWCNT@85%/Cu:NiOx/KI/perovskite/choline chloride/SnO2/PCBM/SWCNT@85%), SWCNT_PEN (same on plain PEN) and control_ITO_Ag (ITO glass/.../PCBM/BCP/Ag, the device of the paper's cost comparison). The stack.csv lists the control as a single-layer alternative, but it differs in three layers (ITO, BCP, Ag); I treated it as its own case. SWCNT variants (@95, @90, @75 back films) and the cost tables S7/S8 are only in the SI, which is not in library/; the student should look up Tables S3, S7 and S8. The paper's own SWCNT numbers (~$110/g, 460 ug per 21.23 cm2, ~$24/m2, glass/SWCNT ~$40/m2) are a tier-3 lab synthesis estimate and are not used. Perovskite Cs0.05FA0.80MA0.15Pb(IxBr1-x)3 on Chang's two-step route: PbI2, DMF and MAI lines kept; FAI (chang2017b Table S8, tier 1) and CsI in Dip coat MAI; PbBr2 in Perovskite PbI2 coat. Fix round 3: CsI now from chen2021a Table 1 (tier 2, Sigma-Aldrich price 2080 $/kg, 0.18 g/m2 for a 1 um Cs0.1 film; the device has Cs0.05, so usage may be ~2x high). PbBr2 usage is now Chang's PbI2 line x the device's PbBr2/PbI2 mass ratio (66.06/470.23) = 0.197 (0.084-0.84) g/m2; price still principe2026a 2024 catalogue (13.6 EUR/g). MABr not a separate line. Still missing factory prices: SWCNT film, KI, choline chloride, BCP, PEN substrate, Cu dopant of NiOx, HNO3 doping, butanol (SnO2 solvent), and all inputs plus price year of the new SWCNT transfer tool (its gate_range failure on the year remains by construction). SnO2 got a new blade-coat step and PCBM went into Coat HTM; this split is an assumption. bhati2025a's CsFAMAPbBrI layer cost (2.01 $/m2) not applied to avoid double counting.",
+     "summary": "From Chang Sequence C: the scaffold print is removed. The TiO2 spray step becomes a Cu:NiOx HTL (NiO from li2018a; acetylacetone and ethanol removed). New blade-coat steps are added for the KI interlayer, choline chloride passivation and SnO2 ETL (SnO2 from li2018a; KI and choline chloride null). Chang's two-step perovskite route is kept, with the CsFAMA mixed-halide composition as lines: PbBr2 in the PbI2 coat (usage as a mass ratio to Chang's PbI2 line, principe2026a catalogue price) and CsI and FAI in the MAI dip (CsI from chen2021a Table 1, catalogue price, flagged; FAI from chang2017b Table S8). In Coat HTM, P3HT becomes PCBM (chang2017b), Li-TFSI and tBP are removed, chlorobenzene kept. Glass cleaning, three laser steps and J-box kept and flagged. SWCNT_glass: FTO glass becomes plain glass (bhati2025a 6.67 $/m2); silver evaporation replaced by front and back SWCNT transfer steps on a new tool type whose inputs, price year and the SWCNT prices are null (lower bound). SWCNT_PEN: same on PEN (null), glass/EVA/edge seal replaced by chang2017b barrier film and adhesive. control_ITO_Ag: ITO glass (bhati2025a 12.8 $/m2), new BCP step (null), Ag evaporation kept."
+    }
+   }
+  ]
+ }
+}

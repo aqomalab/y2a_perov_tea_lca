@@ -1,0 +1,13 @@
+{
+ "study_id": "bouich2022a",
+ "record_id": "bouich2022a",
+ "decision": "exclude",
+ "reason_code": "E2",
+ "quote": "the low-cost techniques used for the manufacture of the devices and because of variable",
+ "page": 12,
+ "note": "This is a device paper on MASnI3 films treated with antisolvents, with SCAPS-1D simulation and 0.1 cm2 lab cells. It only calls the techniques \"low-cost\" in words and gives no cost number or cost model.",
+ "cost_evidence": [],
+ "cost_basis": "none",
+ "scale": "lab",
+ "device": "single junction"
+}

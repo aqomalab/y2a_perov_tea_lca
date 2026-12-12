@@ -1,0 +1,563 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "note",
+   "step": "FTO Glass Receipt",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the device is built on bought FTO-coated glass, the same as Chang's FTO Glass line (substrate and TCO are one bought item) [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 2,
+     "quote": "Fluorine tin oxide-coated glass (FTO) was used as a substrate with Sheet Resistance of",
+     "supports": "substrate is FTO glass, same as Chang"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep: the paper washes the FTO substrates (soap, ethanol, acetone, isopropanol, UV-ozone), so the factory keeps Chang's in-line glass washing step with its DI water, ethanol and acetone lines [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 2,
+     "quote": "The FTO substrates were washed for 15 min in soap, ethanol, acetone, and isopropanol.",
+     "supports": "substrate is cleaned; keep Glass Cleaning"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The compact TiO2 is sprayed (same as Chang's step, kept with its TAA and ethanol lines), but the paper's precursor is titanium diisopropoxide bis(acetylacetonate) diluted in ethanol only, with no added acetylacetone, so Chang's acetylacetone line is removed [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "The paper may simply not mention a stabiliser; acetylacetone in Chang's spray recipe could be a process additive the factory keeps (small cost, about 0.07 USD/m2 nominal). Also check that Chang's 'TAA' is the same chemical as the paper's titanium diisopropoxide bis(acetylacetonate) (Chang does not spell out TAA in the library pages).",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "deposited using titanium diisopropoxide bis (acetylacetonate) diluted in ethanol with",
+     "supports": "precursor solution: TAA in ethanol, no acetylacetone listed"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "Spray pyrolysis was used to deposit the first TiO2 electron blocking layer.",
+     "supports": "same spray pyrolysis step as Chang"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "X X X TiO2 Spray Pyrolysis Spray pyrolysis tool TAA, acetylacetone, ethanol",
+     "supports": "Chang's spray step materials"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Keep [A]: the paper makes only 0.1 cm2 lab pixels and patterns the FTO by zinc powder and HCl etching; it has no module or interconnection, so the factory module keeps Chang's Sequence C laser patterning (P1), which Chang uses to replace chemical/mask patterning of the FTO.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "Zinc powder was sprinkled over the area of the FTO substrate that we wished to etch",
+     "supports": "lab FTO patterning by chemical etch, replaced by factory laser"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 10,
+     "quote": "The cells were concealed in a metal aperture with an area of 0.1cm2",
+     "supports": "lab cells only, no module stated"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 10,
+     "quote": "laser processes are used in Sequence C to replace the need for a sacrificial metal layer for patterning the FTO layer",
+     "supports": "Chang Seq C uses laser patterning of FTO"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Remove: the device is planar, compact TiO2 directly under MASnI3 with no mesoporous TiO2 scaffold [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "2.3. Device Preparation: Gold/Spiro OMeTAD/MASnI3/Compact–TiO2/FTO/Glass",
+     "supports": "stack has no mesoporous layer"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 10,
+     "quote": "The results of four planar devices named Sx (x = (1, 2, 3, 4)) containing four separated",
+     "supports": "planar device"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Perovskite PbI2 coat",
+   "item": "PbI2",
+   "new_line_id": "SnI2",
+   "new_step": "Perovskite PbI2 coat",
+   "new_item": "SnI2",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "g",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "USD/g",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced; missing_price; missing_usage",
+   "why": "The absorber is MASnI3 made from SnI2 and MAI, so Chang's PbI2 line is replaced by SnI2 (Chang's blade-coat + MAI dip route kept, DMF, MAI and IPA lines kept). No price or usage for SnI2 found: searched tier-1 bhati2025a Table 2 (only Pb perovskites), liu2025a Table 1, chang2017a Table 8, chang2017b Table S8, li2018a Table 1, song2017a, song2018a (names SnI2 scarcity only, no price), and no tier-2 paper has it; wang2025b/fehr2023a are tier 3. Left null.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "SnI2 price and usage per m2 not found in any tier-1 or tier-2 source in the library; line costs zero, so the perovskite cost is a lower bound. A molar-equivalent scaling of Chang's PbI2 usage (1.4 g/m2) would need molar masses from a quoted source.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "a 1 M solution of MASnI3 was prepared by dissolving equimolar ratios of MAI and",
+     "supports": "perovskite precursors MAI + SnI2"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 2,
+     "quote": "Tin (II) iodide (SnI2) was purchased from Alfa Aesar, Haverhill, MA, USA,",
+     "supports": "SnI2 is the metal halide used"
+    },
+    {
+     "study_id": "song2018a",
+     "page": 3,
+     "quote": "scarcity of tin iodide (SnI2) and organic ETLs/HTLs.",
+     "supports": "tier-1 paper names SnI2 but gives no price"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "PbI2 Coat PbI2 g 1.4 (0.6-6) [9 ] 0.7 (0.4-1.4) [32 ]",
+     "supports": "Chang line being replaced"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "The lab one-step spin coating of MASnI3 (DMF/DMSO, antisolvent drip: toluene for S1/S2, chlorobenzene for S3/S4) is replaced by Chang's scalable two-step route (blade-coat metal halide, laser pattern, dip MAI) [A]. The antisolvent is the only difference between the paper's devices and is not part of Chang's route, so one case 'both' covers all devices. Tin perovskite and spiro were processed in a glove box; Chang's tools include no inert atmosphere.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Sn2+ perovskite is oxidation sensitive and was made in a glove box; Chang's cost model includes no glove box or inert atmosphere, so an inert-atmosphere cost may be missing. DMSO co-solvent not costed.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "The deposition and annealing processes were carried out in a glove box where all",
+     "supports": "glove box processing"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 11,
+     "quote": "We did not include any glove box or inert atmosphere requirements for any of the equipment as",
+     "supports": "Chang excludes inert atmosphere"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "Different antisolvents were dripped onto the MASnI3 thin films, and",
+     "supports": "antisolvent is a lab spin-coating detail, not costed"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep [A]: the paper has no module; the factory module needs Chang's P2 interconnection scribe after the metal-halide coat, part of the kept two-step perovskite route.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 10,
+     "quote": "The cells were concealed in a metal aperture with an area of 0.1cm2",
+     "supports": "lab cells only, no module interconnection described"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "spiro_layer",
+   "new_step": "Coat HTM",
+   "new_item": "Spiro-OMeTAD (HTL layer cost)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.817,
+   "new_price_low": 0.817,
+   "new_price_high": 0.817,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed; lab_process_replaced",
+   "why": "The HTL is Spiro-OMeTAD doped with Li-TFSI and tBP in chlorobenzene, so Chang's P3HT is replaced; Chang's blade coater and Li-TFSI, tBP, chlorobenzene lines are kept. Only tier-1 number: bhati2025a Table 2 Spiro-OMeTAD 8.17E-01 USD/m2 at reference capacity 5.00E+05 m2/yr, 64.7 % price decrease per 10x volume [V]; usage 1 m2/m2 (rule 14). No range given (no_range). Year: bhati2025a OpenAlex 2025 - 1 = 2024 (cost_year_assumed).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "No range in source. Bhati does not say what the layer cost includes: Chang's Coat HTM keeps Li-TFSI, tBP and chlorobenzene lines (possible double count). Reference capacity 5e5 m2/yr is below Chang's 830,000 m2/yr; not scaled. Paper's Li-TFSI stock solvent acetonitrile is not costed.",
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "HTL Spiro-OMeTAD 64.7% 5.00E+05 8.17E−01",
+     "supports": "layer cost 0.817 USD/m2, reference capacity 5e5 m2/yr, 64.7% decrease per 10x"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Cost data and scaling assumptions for different materials based on literature.",
+     "supports": "Table 2 meaning (columns: % price decrease per 10X, reference capacity, $/m2 at reference capacity)"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "(6) Afterwards, 50 µL of the Spiro-OMetad solution was deposited by spin coating at",
+     "supports": "HTL is Spiro-OMeTAD"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "28.8 µL of 4-tert-butylpyridine and 17.5 µL of a stock solution of 520 mg mL−1 of",
+     "supports": "tBP and Li-TFSI dopants kept"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Coat HTM P3HT g 0.23 (0.11-0.44) [35 ] 78 (40-160) [32 ]",
+     "supports": "Chang line being replaced"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep [A]: the paper has no module; the factory module keeps Chang's P3 scribe for series interconnection.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "bouich2022a",
+     "page": 10,
+     "quote": "The cells were concealed in a metal aperture with an area of 0.1cm2",
+     "supports": "lab cells only, no module interconnection described"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "gold",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Gold",
+   "new_usage_nominal": 5,
+   "new_usage_low": 3.3,
+   "new_usage_high": 6.7,
+   "new_usage_unit": "g",
+   "new_price_nominal": 46,
+   "new_price_low": 36,
+   "new_price_high": 100,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "",
+   "why": "The back contact is thermally evaporated gold, so Chang's silver line is replaced by Chang's own Sequence A gold line (same evaporator, mask line kept): usage 5 (3.3-6.7) g/m2, price 46 (36-100) USD/g, chang2017a Table 8 [V]; price year 2016 from Chang's spot-price reference accessed 2016-06-08 [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Chang's gold usage is for a 100 nm layer at 40 % utilisation; the paper's gold is about 50 nm, which would roughly halve usage (not applied: device thickness is a lab number). Gold dominates module cost.",
+   "price_source_study": "chang2017a",
+   "usage_source_study": "chang2017a",
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]",
+     "supports": "usage 5 (3.3-6.7) g/m2 and price 46 (36-100) USD/g"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 22,
+     "quote": "[36] Historical and current Spot Price data for Gold and Silver. http://www.kitco.com. Accessed:",
+     "supports": "price source of gold (accessed 2016-06-08 on the next line) -> price year 2016"
+    },
+    {
+     "study_id": "chang2017a",
+     "page": 13,
+     "quote": "the gold required to form a 100 nm layer with 40 % material utilization in the evaporator would cost US$175/m2 of module.",
+     "supports": "Chang's gold usage basis is 100 nm"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 10,
+     "quote": "and that of the Spiro-OMeTAD layer was around 100 nm. The gold layer had a thickness of",
+     "supports": "device back contact is gold (about 50 nm on next line)"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 3,
+     "quote": "was thermally evaporated on the top of the device.",
+     "supports": "gold is thermally evaporated, same evaporator tool"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep [A]: rigid FTO-glass device (not flexible); the paper states no encapsulation for its lab cells, so the factory keeps Chang's glass/EVA/edge-seal encapsulation, ribbon and solder.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 11,
+     "quote": "We assumed the same encapsulation as CdTe modules, with EVA fill, edge seal and a glass back sheet,",
+     "supports": "Chang's glass module encapsulation applies to a glass-substrate device"
+    },
+    {
+     "study_id": "bouich2022a",
+     "page": 2,
+     "quote": "Fluorine tin oxide-coated glass (FTO) was used as a substrate with Sheet Resistance of",
+     "supports": "rigid glass substrate"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep [A]: every factory module needs a junction box, test and packaging (Chang's module concept); the paper does not describe a module.",
+   "label": "[A]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "new_tool": "",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 11,
+     "quote": "The module is 1200 mm x 600 mm without a frame, and a junction box is included for interconnections with other",
+     "supports": "module concept with junction box"
+    }
+   ]
+  }
+ ],
+ "new_tools": [],
+ "stack_notes": "All layers map to Chang steps; no new step needed. Points for the student: (1) SnI2 (replacing PbI2) has no price or usage in any tier-1 or tier-2 paper in library/ (searched bhati2025a Table 2, liu2025a Table 1, chang2017a Table 8, chang2017b Table S8, li2018a Table 1, song2017a, song2018a); the line is null, so the perovskite cost is a lower bound. A source for SnI2 bulk price is needed. (2) Spiro-OMeTAD is only available as a bhati2025a layer cost per m2 (no range; may include dopants already in Chang's Coat HTM lines). (3) Gold usage is Chang's 100 nm basis; the device uses ~50 nm. (4) Tin perovskite and spiro were made in a glove box; Chang has no inert-atmosphere cost. (5) Not costed: DMSO co-solvent of the perovskite ink, acetonitrile stock solvent of Li-TFSI, antisolvent (toluene or chlorobenzene), Hellmanex/IPA/UV-ozone cleaning extras. (6) Stack TiO2 deposition text is ambiguous (spray pyrolysis vs spin) — kept as Chang's spray pyrolysis. (7) The devices S1-S4 differ only in the antisolvent, which Chang's two-step route does not use, so a single case 'both' is used.",
+ "summary": "The bouich2022a device (glass/FTO/compact TiO2/MASnI3/Spiro-OMeTAD/Au, planar n-i-p, lab cells only) is obtained from Chang Sequence C by: removing the Scaffold Print step (no mesoporous TiO2); removing acetylacetone from TiO2 spray pyrolysis (paper uses TAA in ethanol only; flagged); replacing PbI2 by SnI2 in the perovskite coat step (price and usage not found, null, lower bound; Chang's two-step blade/dip route, DMF, MAI and IPA kept with lab_process_replaced); replacing P3HT by Spiro-OMeTAD as bhati2025a layer cost 0.817 USD/m2 (2024 assumed, no range, possible double count with kept Li-TFSI/tBP/chlorobenzene); and replacing silver by gold in the evaporation step using Chang's own Sequence A gold line (5 g/m2, 46 USD/g, 2016), which will dominate cost. FTO glass receipt, glass cleaning, the three laser scribes, glass/EVA encapsulation and J-box/test/package are kept with notes, since the paper has no module and uses rigid FTO glass. No new tools."
+}

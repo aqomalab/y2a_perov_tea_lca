@@ -1,0 +1,1996 @@
+{
+ "id": "https://openalex.org/W4392886384",
+ "doi": "https://doi.org/10.1038/s41467-024-46620-1",
+ "title": "High-performance bifacial perovskite solar cells enabled by single-walled carbon nanotubes",
+ "display_name": "High-performance bifacial perovskite solar cells enabled by single-walled carbon nanotubes",
+ "alternate_titles": [],
+ "publication_year": 2024,
+ "publication_date": "2024-03-12",
+ "publication_date_precision": "day",
+ "ids": {
+  "openalex": "https://openalex.org/W4392886384",
+  "doi": "https://doi.org/10.1038/s41467-024-46620-1",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/38472279",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10933432"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.1038/s41467-024-46620-1",
+  "doi": "https://doi.org/10.1038/s41467-024-46620-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-46620-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-024-46620-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "parent_works": [],
+ "lineage": [
+  "https://openalex.org/W4392886384"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "article",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref",
+  "doaj",
+  "pubmed"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.nature.com/articles/s41467-024-46620-1.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5100661158",
+    "display_name": "Jing Zhang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5601-1599",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5601-1599",
+     "https://orcid.org/0009-0009-6731-8244"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jing Zhang",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5008729435",
+    "display_name": "Xian‐Gang Hu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-4944-7634",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-4944-7634"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I149594827",
+     "display_name": "Xidian University",
+     "ror": "https://ror.org/05s92vm98",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I149594827"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210126304",
+     "display_name": "Institute of Metal Research",
+     "ror": "https://ror.org/03pa1rf77",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405273327",
+     "display_name": "Shenyang National Laboratory for Materials Science",
+     "ror": "https://ror.org/05nkvrx25",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Xian-Gang Hu",
+   "raw_affiliation_strings": [
+    "Advanced Interdisciplinary Research Center for Flexible Electronics, Academy of Advanced Interdisciplinary Research, Xidian University, Xi'an, 710071, PR China",
+    "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-4944-7634",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Interdisciplinary Research Center for Flexible Electronics, Academy of Advanced Interdisciplinary Research, Xidian University, Xi'an, 710071, PR China",
+     "institution_ids": [
+      "https://openalex.org/I149594827"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304",
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5065318062",
+    "display_name": "Kangyu Ji",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-1278-3212",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-1278-3212"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I241749",
+     "display_name": "University of Cambridge",
+     "ror": "https://ror.org/013meh722",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Kangyu Ji",
+   "raw_affiliation_strings": [
+    "Cavendish Laboratory, University of Cambridge, 19 J J Thomson Avenue, Cambridge, CB3 0HE, UK"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-1278-3212",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Cavendish Laboratory, University of Cambridge, 19 J J Thomson Avenue, Cambridge, CB3 0HE, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5101318890",
+    "display_name": "Songru Zhao",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Songru Zhao",
+   "raw_affiliation_strings": [
+    "Centre for Environment and Sustainability, Thomas Telford (AA) building, University of Surrey, Guildford, Surrey, GU2 7XH, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Centre for Environment and Sustainability, Thomas Telford (AA) building, University of Surrey, Guildford, Surrey, GU2 7XH, UK",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5038777286",
+    "display_name": "Dongtao Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3917-5388",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3917-5388"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dongtao Liu",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100754953",
+    "display_name": "Bowei Li",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8647-4068",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8647-4068"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Bowei Li",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5001641371",
+    "display_name": "Peng‐Xiang Hou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-7585-513X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-7585-513X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210126304",
+     "display_name": "Institute of Metal Research",
+     "ror": "https://ror.org/03pa1rf77",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405273327",
+     "display_name": "Shenyang National Laboratory for Materials Science",
+     "ror": "https://ror.org/05nkvrx25",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Peng-Xiang Hou",
+   "raw_affiliation_strings": [
+    "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China. pxhou@imr.ac.cn"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-7585-513X",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China. pxhou@imr.ac.cn",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304",
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100353357",
+    "display_name": "Chang Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3016-3997",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3016-3997"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210126304",
+     "display_name": "Institute of Metal Research",
+     "ror": "https://ror.org/03pa1rf77",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405273327",
+     "display_name": "Shenyang National Laboratory for Materials Science",
+     "ror": "https://ror.org/05nkvrx25",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ],
+   "countries": [
+    "CN"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Chang Liu",
+   "raw_affiliation_strings": [
+    "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-3016-3997",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304",
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5022948128",
+    "display_name": "Lirong Liu",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-2872-0870",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-2872-0870",
+     "https://orcid.org/0009-0009-7247-8461"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Lirong Liu",
+   "raw_affiliation_strings": [
+    "Centre for Environment and Sustainability, Thomas Telford (AA) building, University of Surrey, Guildford, Surrey, GU2 7XH, UK"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Centre for Environment and Sustainability, Thomas Telford (AA) building, University of Surrey, Guildford, Surrey, GU2 7XH, UK",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5077878068",
+    "display_name": "Samuel D. Stranks",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-8303-7292",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-8303-7292"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I241749",
+     "display_name": "University of Cambridge",
+     "ror": "https://ror.org/013meh722",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Samuel D. Stranks",
+   "raw_affiliation_strings": [
+    "Cavendish Laboratory, University of Cambridge, 19 J J Thomson Avenue, Cambridge, CB3 0HE, UK",
+    "Department of Chemical Engineering & Biotechnology, University of Cambridge, Philippa Fawcett Drive, Cambridge, CB3 0AS, UK"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-8303-7292",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Cavendish Laboratory, University of Cambridge, 19 J J Thomson Avenue, Cambridge, CB3 0HE, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Chemical Engineering & Biotechnology, University of Cambridge, Philippa Fawcett Drive, Cambridge, CB3 0AS, UK",
+     "institution_ids": [
+      "https://openalex.org/I241749"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100406789",
+    "display_name": "Hui–Ming Cheng",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-5387-4241",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-5387-4241"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I19820366",
+     "display_name": "Chinese Academy of Sciences",
+     "ror": "https://ror.org/034t30j35",
+     "country_code": "CN",
+     "type": "government",
+     "lineage": [
+      "https://openalex.org/I19820366"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210126304",
+     "display_name": "Institute of Metal Research",
+     "ror": "https://ror.org/03pa1rf77",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4210145761",
+     "display_name": "Shenzhen Institutes of Advanced Technology",
+     "ror": "https://ror.org/04gh4er46",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210145761"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405255904",
+     "display_name": "Shenzhen University of Advanced Technology",
+     "ror": "https://ror.org/03hz5th67",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I4405255904"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I4405273327",
+     "display_name": "Shenyang National Laboratory for Materials Science",
+     "ror": "https://ror.org/05nkvrx25",
+     "country_code": "CN",
+     "type": "facility",
+     "lineage": [
+      "https://openalex.org/I4405273327"
+     ]
+    }
+   ],
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Hui-Ming Cheng",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. cheng@imr.ac.cn",
+    "Faculty of Materials Science and Energy Engineering, Shenzhen University of Advanced Technology, 291 Louming Road, Shenzhen, 518107, PR China. cheng@imr.ac.cn",
+    "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China. cheng@imr.ac.cn",
+    "Shenzhen Key Lab of Energy Materials for Carbon Neutrality, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, 1068 Xueyuan Road, Shenzhen, 518055, PR China. cheng@imr.ac.cn"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-5387-4241",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. cheng@imr.ac.cn",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Faculty of Materials Science and Energy Engineering, Shenzhen University of Advanced Technology, 291 Louming Road, Shenzhen, 518107, PR China. cheng@imr.ac.cn",
+     "institution_ids": [
+      "https://openalex.org/I4405255904"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang, 110016, PR China. cheng@imr.ac.cn",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210126304",
+      "https://openalex.org/I4405273327"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Shenzhen Key Lab of Energy Materials for Carbon Neutrality, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, 1068 Xueyuan Road, Shenzhen, 518055, PR China. cheng@imr.ac.cn",
+     "institution_ids": [
+      "https://openalex.org/I19820366",
+      "https://openalex.org/I4210145761"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5100364686",
+    "display_name": "S. Ravi P. Silva",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0356-1319",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0356-1319"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I38877650",
+     "display_name": "Zhengzhou University",
+     "ror": "https://ror.org/04ypx8c21",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I38877650"
+     ]
+    }
+   ],
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "S. Ravi P. Silva",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. s.silva@surrey.ac.uk",
+    "State Centre for International Cooperation on Designer Low-carbon & Environmental Materials (CDLCEM), School of Materials Science and Engineering, Zhengzhou University, Zhengzhou, 450001, PR China. s.silva@surrey.ac.uk"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-0356-1319",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. s.silva@surrey.ac.uk",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "raw_affiliation_string": "State Centre for International Cooperation on Designer Low-carbon & Environmental Materials (CDLCEM), School of Materials Science and Engineering, Zhengzhou University, Zhengzhou, 450001, PR China. s.silva@surrey.ac.uk",
+     "institution_ids": [
+      "https://openalex.org/I38877650"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5083536745",
+    "display_name": "Wei Zhang",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-2678-8372",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-2678-8372"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I28290843",
+     "display_name": "University of Surrey",
+     "ror": "https://ror.org/00ks66431",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "id": "https://openalex.org/I38877650",
+     "display_name": "Zhengzhou University",
+     "ror": "https://ror.org/04ypx8c21",
+     "country_code": "CN",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I38877650"
+     ]
+    }
+   ],
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Wei Zhang",
+   "raw_affiliation_strings": [
+    "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. wz0003@surrey.ac.uk",
+    "State Centre for International Cooperation on Designer Low-carbon & Environmental Materials (CDLCEM), School of Materials Science and Engineering, Zhengzhou University, Zhengzhou, 450001, PR China. wz0003@surrey.ac.uk"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0002-2678-8372",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Advanced Technology Institute (ATI), University of Surrey, Guildford, Surrey, GU2 7XH, UK. wz0003@surrey.ac.uk",
+     "institution_ids": [
+      "https://openalex.org/I28290843"
+     ]
+    },
+    {
+     "raw_affiliation_string": "State Centre for International Cooperation on Designer Low-carbon & Environmental Materials (CDLCEM), School of Materials Science and Engineering, Zhengzhou University, Zhengzhou, 450001, PR China. wz0003@surrey.ac.uk",
+     "institution_ids": [
+      "https://openalex.org/I38877650"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 2,
+ "institutions_distinct_count": 9,
+ "corresponding_author_ids": [
+  "https://openalex.org/A5001641371",
+  "https://openalex.org/A5083536745",
+  "https://openalex.org/A5100364686",
+  "https://openalex.org/A5100406789"
+ ],
+ "corresponding_institution_ids": [
+  "https://openalex.org/I19820366",
+  "https://openalex.org/I28290843",
+  "https://openalex.org/I38877650",
+  "https://openalex.org/I4210126304",
+  "https://openalex.org/I4210145761",
+  "https://openalex.org/I4405255904",
+  "https://openalex.org/I4405273327"
+ ],
+ "apc_list": {
+  "value": 6790,
+  "currency": "USD",
+  "value_usd": 6790
+ },
+ "apc_paid": {
+  "value": 6790,
+  "currency": "USD",
+  "value_usd": 6790
+ },
+ "fwci": 9.4445,
+ "has_fulltext": true,
+ "cited_by_count": 109,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.99154899,
+  "is_in_top_1_percent": true,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 99,
+  "max": 100
+ },
+ "biblio": {
+  "volume": "15",
+  "issue": "1",
+  "first_page": "2245",
+  "last_page": "2245"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T10247",
+  "display_name": "Perovskite Materials and Applications",
+  "score": 0.9940999746322632,
+  "subfield": {
+   "id": "https://openalex.org/subfields/2208",
+   "display_name": "Electrical and Electronic Engineering"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/22",
+   "display_name": "Engineering"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/3",
+   "display_name": "Physical Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "score": 0.9940999746322632,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "score": 0.0006000000284984708,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10083",
+   "display_name": "Graphene research and applications",
+   "score": 0.0005000000237487257,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/single-walled-carbon-nanotubes",
+   "display_name": "single-walled carbon nanotubes",
+   "score": 0.9980000257492065
+  },
+  {
+   "id": "https://openalex.org/keywords/carbon-nanotube-electrodes",
+   "display_name": "carbon nanotube electrodes",
+   "score": 0.8450000286102295
+  },
+  {
+   "id": "https://openalex.org/keywords/transparent-electrodes",
+   "display_name": "transparent electrodes",
+   "score": 0.5709999799728394
+  },
+  {
+   "id": "https://openalex.org/keywords/optical-transmittance",
+   "display_name": "optical transmittance",
+   "score": 0.8140000104904175
+  },
+  {
+   "id": "https://openalex.org/keywords/flexible-solar-cells",
+   "display_name": "flexible solar cells",
+   "score": 0.7329999804496765
+  },
+  {
+   "id": "https://openalex.org/keywords/mechanical-durability",
+   "display_name": "mechanical durability",
+   "score": 0.8379999995231628
+  },
+  {
+   "id": "https://openalex.org/keywords/low-cost-photovoltaics",
+   "display_name": "low-cost photovoltaics",
+   "score": 0.7710000276565552
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C513720949",
+   "wikidata": "https://www.wikidata.org/wiki/Q1778729",
+   "display_name": "Carbon nanotube",
+   "level": 2,
+   "score": 0.8660809993743896
+  },
+  {
+   "id": "https://openalex.org/C192562407",
+   "wikidata": "https://www.wikidata.org/wiki/Q228736",
+   "display_name": "Materials science",
+   "level": 0,
+   "score": 0.6765059232711792
+  },
+  {
+   "id": "https://openalex.org/C155011858",
+   "wikidata": "https://www.wikidata.org/wiki/Q3036449",
+   "display_name": "Perovskite (structure)",
+   "level": 2,
+   "score": 0.6056186556816101
+  },
+  {
+   "id": "https://openalex.org/C171250308",
+   "wikidata": "https://www.wikidata.org/wiki/Q11468",
+   "display_name": "Nanotechnology",
+   "level": 1,
+   "score": 0.5441107153892517
+  },
+  {
+   "id": "https://openalex.org/C140205800",
+   "wikidata": "https://www.wikidata.org/wiki/Q5860",
+   "display_name": "Carbon fibers",
+   "level": 3,
+   "score": 0.4689459502696991
+  },
+  {
+   "id": "https://openalex.org/C42360764",
+   "wikidata": "https://www.wikidata.org/wiki/Q83588",
+   "display_name": "Chemical engineering",
+   "level": 1,
+   "score": 0.3226798176765442
+  },
+  {
+   "id": "https://openalex.org/C159985019",
+   "wikidata": "https://www.wikidata.org/wiki/Q181790",
+   "display_name": "Composite material",
+   "level": 1,
+   "score": 0.15067437291145325
+  },
+  {
+   "id": "https://openalex.org/C104779481",
+   "wikidata": "https://www.wikidata.org/wiki/Q50707",
+   "display_name": "Composite number",
+   "level": 2,
+   "score": 0.08165284991264343
+  },
+  {
+   "id": "https://openalex.org/C127413603",
+   "wikidata": "https://www.wikidata.org/wiki/Q11023",
+   "display_name": "Engineering",
+   "level": 0,
+   "score": 0.06412476301193237
+  }
+ ],
+ "mesh": [],
+ "locations_count": 8,
+ "locations": [
+  {
+   "id": "doi:10.1038/s41467-024-46620-1",
+   "doi": "https://doi.org/10.1038/s41467-024-46620-1",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-024-46620-1",
+   "pdf_url": "https://www.nature.com/articles/s41467-024-46620-1.pdf",
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  {
+   "id": "pmh:oai:pubmedcentral.nih.gov:10933432",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10933432",
+   "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10933432/pdf/41467_2024_Article_46620.pdf",
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nat Commun",
+   "raw_type": "Text"
+  },
+  {
+   "id": "pmid:38472279",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/38472279",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306525036",
+    "display_name": "PubMed",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature communications",
+   "raw_type": "Journal Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/365779",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/365779",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/97472a4e-c027-403b-931a-88e333eab9fa/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/365820",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/365820",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/c9114f31-066d-45a6-8bf7-303d16b7cb5b/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  {
+   "id": "pmh:oai:RePEc:nat:natcom:v:15:y:2024:i:1:d:10.1038_s41467-024-46620-1",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://www.nature.com/articles/s41467-024-46620-1",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401271",
+    "display_name": "RePEc: Research Papers in Economics",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I77793887",
+    "host_organization_name": "Federal Reserve Bank of St. Louis",
+    "host_organization_lineage": [
+     "https://openalex.org/I77793887"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  {
+   "id": "pmh:oai:alma.44SUR_INST:11209690620002346",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/High-performance-bifacial-perovskite-solar-cells-enabled/99920566302346",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400680",
+    "display_name": "University of Surrey Open Research repository",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I28290843",
+    "host_organization_name": "University of Surrey",
+    "host_organization_lineage": [
+     "https://openalex.org/I28290843"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  {
+   "id": "pmh:oai:doaj.org/article:9dd702316db04fef8ced16f22c78354b",
+   "doi": null,
+   "is_oa": false,
+   "landing_page_url": "https://doaj.org/article/9dd702316db04fef8ced16f22c78354b",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306401280",
+    "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nature Communications, Vol 15, Iss 1, Pp 1-12 (2024)",
+   "raw_type": "article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.1038/s41467-024-46620-1",
+  "doi": "https://doi.org/10.1038/s41467-024-46620-1",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/s41467-024-46620-1",
+  "pdf_url": "https://www.nature.com/articles/s41467-024-46620-1.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.9853000044822693,
+   "display_name": "Affordable and clean energy",
+   "id": "https://metadata.un.org/sdg/7"
+  }
+ ],
+ "study_designs": [],
+ "awards": [
+  {
+   "id": "https://openalex.org/G367224153",
+   "display_name": null,
+   "funder_award_id": "UF/150033",
+   "funder_id": "https://openalex.org/F4320320006",
+   "funder_display_name": "Royal Society"
+  },
+  {
+   "id": "https://openalex.org/G3847647524",
+   "display_name": null,
+   "funder_award_id": "62304163",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G4298533165",
+   "display_name": null,
+   "funder_award_id": "UF150033",
+   "funder_id": "https://openalex.org/F4320325807",
+   "funder_display_name": "Tata Sons"
+  },
+  {
+   "id": "https://openalex.org/G434337789",
+   "display_name": null,
+   "funder_award_id": "HORIZON2020",
+   "funder_id": "https://openalex.org/F4320320300",
+   "funder_display_name": "European Commission"
+  },
+  {
+   "id": "https://openalex.org/G5041262783",
+   "display_name": null,
+   "funder_award_id": "EP/V027131/1",
+   "funder_id": "https://openalex.org/F4320320240",
+   "funder_display_name": "Research Councils UK"
+  },
+  {
+   "id": "https://openalex.org/G6014946080",
+   "display_name": null,
+   "funder_award_id": "No. 52188101",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G6460860224",
+   "display_name": null,
+   "funder_award_id": "52188101",
+   "funder_id": "https://openalex.org/F4320321001",
+   "funder_display_name": "National Natural Science Foundation of China"
+  },
+  {
+   "id": "https://openalex.org/G6900642152",
+   "display_name": null,
+   "funder_award_id": "192097",
+   "funder_id": "https://openalex.org/F4320320006",
+   "funder_display_name": "Royal Society"
+  },
+  {
+   "id": "https://openalex.org/G7522615211",
+   "display_name": "High-Efficiency Flexible and Scalable Halide-Perovskite Solar Modules",
+   "funder_award_id": "EP/V027131/1",
+   "funder_id": "https://openalex.org/F4320334627",
+   "funder_display_name": "Engineering and Physical Sciences Research Council"
+  },
+  {
+   "id": "https://openalex.org/G8311252861",
+   "display_name": "Perovskite Scintillators for X-Ray Imaging",
+   "funder_award_id": "957513",
+   "funder_id": "https://openalex.org/F4320338335",
+   "funder_display_name": "H2020 European Research Council"
+  },
+  {
+   "id": "https://openalex.org/G8362752756",
+   "display_name": "HYbrid PERovskites for Next GeneratION Solar Cells and Lighting",
+   "funder_award_id": "756962",
+   "funder_id": "https://openalex.org/F4320338335",
+   "funder_display_name": "H2020 European Research Council"
+  }
+ ],
+ "funders": [
+  {
+   "id": "https://openalex.org/F4320320006",
+   "display_name": "Royal Society",
+   "ror": "https://ror.org/03wnrjx87"
+  },
+  {
+   "id": "https://openalex.org/F4320320240",
+   "display_name": "Research Councils UK",
+   "ror": "https://ror.org/00dq2kk65"
+  },
+  {
+   "id": "https://openalex.org/F4320320300",
+   "display_name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32"
+  },
+  {
+   "id": "https://openalex.org/F4320321001",
+   "display_name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94"
+  },
+  {
+   "id": "https://openalex.org/F4320325807",
+   "display_name": "Tata Sons",
+   "ror": "https://ror.org/000628g58"
+  },
+  {
+   "id": "https://openalex.org/F4320334627",
+   "display_name": "Engineering and Physical Sciences Research Council",
+   "ror": "https://ror.org/0439y7842"
+  },
+  {
+   "id": "https://openalex.org/F4320338335",
+   "display_name": "H2020 European Research Council",
+   "ror": "https://ror.org/0472cxd90"
+  }
+ ],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4392886384.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4392886384.grobid-xml"
+ },
+ "referenced_works_count": 67,
+ "referenced_works": [
+  "https://openalex.org/W1970181484",
+  "https://openalex.org/W1983211933",
+  "https://openalex.org/W2015357699",
+  "https://openalex.org/W2027127007",
+  "https://openalex.org/W2033193531",
+  "https://openalex.org/W2053023917",
+  "https://openalex.org/W2088864062",
+  "https://openalex.org/W2098018106",
+  "https://openalex.org/W2117194622",
+  "https://openalex.org/W2134737155",
+  "https://openalex.org/W2137901878",
+  "https://openalex.org/W2149893115",
+  "https://openalex.org/W2284117193",
+  "https://openalex.org/W2301558318",
+  "https://openalex.org/W2303908931",
+  "https://openalex.org/W2316830575",
+  "https://openalex.org/W2575308268",
+  "https://openalex.org/W2597762035",
+  "https://openalex.org/W2606613861",
+  "https://openalex.org/W2748164359",
+  "https://openalex.org/W2754394893",
+  "https://openalex.org/W2757432773",
+  "https://openalex.org/W2763826028",
+  "https://openalex.org/W2765214932",
+  "https://openalex.org/W2793585705",
+  "https://openalex.org/W2800183872",
+  "https://openalex.org/W2805735848",
+  "https://openalex.org/W2809245018",
+  "https://openalex.org/W2810183061",
+  "https://openalex.org/W2813958288",
+  "https://openalex.org/W2883708814",
+  "https://openalex.org/W2889814654",
+  "https://openalex.org/W2901518119",
+  "https://openalex.org/W2908065395",
+  "https://openalex.org/W2914622301",
+  "https://openalex.org/W2923788008",
+  "https://openalex.org/W2945603550",
+  "https://openalex.org/W2946551649",
+  "https://openalex.org/W2953765133",
+  "https://openalex.org/W2954057925",
+  "https://openalex.org/W2956824787",
+  "https://openalex.org/W2981524611",
+  "https://openalex.org/W2982485323",
+  "https://openalex.org/W2996469781",
+  "https://openalex.org/W2998641431",
+  "https://openalex.org/W3047414622",
+  "https://openalex.org/W3092449587",
+  "https://openalex.org/W3107502106",
+  "https://openalex.org/W3120141057",
+  "https://openalex.org/W3149601247",
+  "https://openalex.org/W3176255018",
+  "https://openalex.org/W4200625522",
+  "https://openalex.org/W4206019942",
+  "https://openalex.org/W4210917592",
+  "https://openalex.org/W4247555041",
+  "https://openalex.org/W4282832769",
+  "https://openalex.org/W4285491712",
+  "https://openalex.org/W4286542844",
+  "https://openalex.org/W4289170353",
+  "https://openalex.org/W4308635813",
+  "https://openalex.org/W4316039598",
+  "https://openalex.org/W4319030105",
+  "https://openalex.org/W4366501396",
+  "https://openalex.org/W4366519517",
+  "https://openalex.org/W4382542491",
+  "https://openalex.org/W4384207183",
+  "https://openalex.org/W4386834974"
+ ],
+ "related_works": [
+  "https://openalex.org/W3216004784",
+  "https://openalex.org/W4409106825",
+  "https://openalex.org/W2885097946",
+  "https://openalex.org/W4231164560",
+  "https://openalex.org/W4404621371",
+  "https://openalex.org/W4244182586",
+  "https://openalex.org/W4210917592",
+  "https://openalex.org/W2239960500",
+  "https://openalex.org/W3176255018",
+  "https://openalex.org/W2953765133"
+ ],
+ "abstract_inverted_index": {
+  "Bifacial": [
+   0
+  ],
+  "perovskite": [
+   1,
+   55,
+   144
+  ],
+  "solar": [
+   2
+  ],
+  "cells": [
+   3
+  ],
+  "have": [
+   4,
+   39,
+   120
+  ],
+  "shown": [
+   5
+  ],
+  "great": [
+   6
+  ],
+  "promise": [
+   7
+  ],
+  "for": [
+   8,
+   53,
+   138
+  ],
+  "increasing": [
+   9
+  ],
+  "power": [
+   10,
+   88
+  ],
+  "output": [
+   11
+  ],
+  "by": [
+   12
+  ],
+  "capturing": [
+   13
+  ],
+  "light": [
+   14
+  ],
+  "from": [
+   15
+  ],
+  "both": [
+   16,
+   62
+  ],
+  "sides.": [
+   17
+  ],
+  "However,": [
+   18
+  ],
+  "the": [
+   19,
+   29,
+   41,
+   133
+  ],
+  "suboptimal": [
+   20
+  ],
+  "optical": [
+   21
+  ],
+  "transmittance": [
+   22
+  ],
+  "of": [
+   23,
+   43,
+   83,
+   91,
+   105,
+   135
+  ],
+  "back": [
+   24,
+   65
+  ],
+  "metal": [
+   25
+  ],
+  "electrodes": [
+   26,
+   137
+  ],
+  "together": [
+   27
+  ],
+  "with": [
+   28,
+   34,
+   79,
+   100
+  ],
+  "complex": [
+   30
+  ],
+  "fabrication": [
+   31
+  ],
+  "process": [
+   32
+  ],
+  "associated": [
+   33
+  ],
+  "front": [
+   35,
+   63
+  ],
+  "transparent": [
+   36
+  ],
+  "conducting": [
+   37
+  ],
+  "oxides": [
+   38
+  ],
+  "hindered": [
+   40
+  ],
+  "development": [
+   42
+  ],
+  "efficient": [
+   44
+  ],
+  "bifacial": [
+   45,
+   54,
+   77,
+   118,
+   143
+  ],
+  "PSCs.": [
+   46,
+   129
+  ],
+  "Here,": [
+   47
+  ],
+  "we": [
+   48,
+   114
+  ],
+  "present": [
+   49
+  ],
+  "a": [
+   50,
+   80,
+   87,
+   101,
+   121
+  ],
+  "novel": [
+   51
+  ],
+  "approach": [
+   52
+  ],
+  "devices": [
+   56,
+   99,
+   119
+  ],
+  "using": [
+   57
+  ],
+  "single-walled": [
+   58,
+   67
+  ],
+  "carbon": [
+   59,
+   68
+  ],
+  "nanotubes": [
+   60,
+   69
+  ],
+  "as": [
+   61
+  ],
+  "and": [
+   64,
+   74,
+   86,
+   109,
+   141
+  ],
+  "electrodes.": [
+   66
+  ],
+  "offer": [
+   70
+  ],
+  "high": [
+   71,
+   102
+  ],
+  "transparency,": [
+   72
+  ],
+  "conductivity,": [
+   73
+  ],
+  "stability,": [
+   75
+  ],
+  "enabling": [
+   76
+  ],
+  "PSCs": [
+   78
+  ],
+  "bifaciality": [
+   81
+  ],
+  "factor": [
+   82
+  ],
+  "over": [
+   84,
+   92
+  ],
+  "98%": [
+   85
+  ],
+  "generation": [
+   89
+  ],
+  "density": [
+   90
+  ],
+  "36%.": [
+   93
+  ],
+  "We": [
+   94
+  ],
+  "also": [
+   95
+  ],
+  "fabricate": [
+   96
+  ],
+  "flexible,": [
+   97
+  ],
+  "all-carbon-electrode-based": [
+   98
+  ],
+  "power-per-weight": [
+   103
+  ],
+  "value": [
+   104
+  ],
+  "73.75": [
+   106
+  ],
+  "W": [
+   107
+  ],
+  "g-1": [
+   108
+  ],
+  "excellent": [
+   110
+  ],
+  "mechanical": [
+   111
+  ],
+  "durability.": [
+   112
+  ],
+  "Furthermore,": [
+   113
+  ],
+  "show": [
+   115
+  ],
+  "that": [
+   116
+  ],
+  "our": [
+   117
+  ],
+  "much": [
+   122
+  ],
+  "lower": [
+   123
+  ],
+  "material": [
+   124
+  ],
+  "cost": [
+   125
+  ],
+  "than": [
+   126
+  ],
+  "conventional": [
+   127
+  ],
+  "monofacial": [
+   128
+  ],
+  "Our": [
+   130
+  ],
+  "work": [
+   131
+  ],
+  "demonstrates": [
+   132
+  ],
+  "potential": [
+   134
+  ],
+  "SWCNT": [
+   136
+  ],
+  "efficient,": [
+   139
+  ],
+  "stable,": [
+   140
+  ],
+  "low-cost": [
+   142
+  ],
+  "photovoltaics.": [
+   145
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392886384",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 42
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 44
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 23
+  }
+ ],
+ "updated_date": "2026-12-07T08:38:52.554165",
+ "created_date": "2024-03-17T00:00:00"
+}

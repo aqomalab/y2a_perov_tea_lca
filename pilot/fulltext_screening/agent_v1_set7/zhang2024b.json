@@ -1,0 +1,24 @@
+{
+ "study_id": "zhang2024b",
+ "record_id": "zhang2024b",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Table S7 and S8, the material cost of an all-carbon-electrode-based",
+ "page": 8,
+ "note": "Device paper with its own material-cost analysis: Tables S7 and S8 in the SI compare the all-SWCNT bifacial cell with an ITO/Ag cell, and the Methods build an own SWCNT electrode cost per m2. The full cost tables are in the SI, which is not in this file. The main text gives only a relative result (about 70 % lower) and the electrode-layer cost. The cost covers materials only and is lab scale. UNC (SI tables needed) or E2 could also apply if the student decides that a materials-only comparison is not a manufacturing cost.",
+ "cost_evidence": [
+  {
+   "quote": "cm2 (equal to 0.002123 m2). Thus, the cost of SWCNT is ~$24 m−2.While",
+   "page": 9,
+   "what": "own cost of the SWCNT electrode film, USD per m2 (from FCCVD raw materials and energy); with glass, the glass/SWCNT substrate is about 40 USD per m2"
+  },
+  {
+   "quote": "bifacial PSC is about 70% lower than that of a monofacial device (whose",
+   "page": 8,
+   "what": "material cost of the all-carbon-electrode bifacial cell relative to the ITO/Ag monofacial cell, percent lower (absolute values in SI Tables S7 and S8, not in this file)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "lab",
+ "device": "single junction"
+}

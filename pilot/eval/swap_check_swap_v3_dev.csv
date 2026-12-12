@@ -1,0 +1,10 @@
+study_id,row_no,verdict,correct_value,note,entered_by
+liang2020a,9,correct,,"学生：v3_fixr3（12 行，全部判""对""） [replaces the verdict on the earlier version of this row: wrong_decision; kept in the fix1212 file or git history]","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+liang2020a,10,correct,,"学生：v3_fixr3（12 行，全部判""对""） [replaces the verdict on the earlier version of this row: unsure; kept in the fix1212 file or git history]","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+liang2020a,11,correct,,"学生：v3_fixr3（12 行，全部判""对""） [replaces the verdict on the earlier version of this row: wrong_decision; kept in the fix1212 file or git history]","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+arora2019a,7,correct,,bhati p4 的 CsFAMAPbBrI 层成本是 2.01 USD/m²，用量 1 m²/m²，年份 2024，来源和数值都对，用它替换 PbI2 那一行也合理。可能与保留的 DMF 重复计算，agent 已经标了,"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"
+arora2019a,8,correct,,MA 已经包含在层成本里,"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"
+remec2025a,8,correct,,"学生：v3_fixr3（12 行，全部判""对""） [replaces the verdict on the earlier version of this row: unsure; kept in the fix1212 file or git history]","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+remec2025a,10,correct,,,"Claude, typed from the student's chat verdicts 2026-12-12 (fix-round rows, page swap_check_page_*_fix1212)"
+remec2025a,11,correct,,"学生：v3_fixr3（12 行，全部判""对""） [replaces the verdict on the earlier version of this row: wrong_value; kept in the fix1212 file or git history]","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"
+weerasinghe2024a,10,correct,,"学生：v3_fixr3（12 行，全部判""对""）","Claude, typed from the student's chat verdicts 2026-12-12 (fix round 3/4 rows, pages swap_check_page_*_fixr3/_fixr4)"

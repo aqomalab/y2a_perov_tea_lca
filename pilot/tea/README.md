@@ -330,3 +330,95 @@ judged correct: `layer_map_v1` keeps Chang's two-step route for every perovskite
 penacamargo2020a); counting it, 62 of 66 = 93.9 %. Before the completeness gate and its fix round: 62 of 64 = 96.9 %
 (2 missed). Note: dauskardt2026a p88 (tier 1) shows a CsI cost per g only in a log-scale figure (purchase quantity
 vs cost), not as a number: not usable without a figure read.
+
+**v4 on test set 2 (2026-12-12).** `prompt_swap_v4` (rule 7 split: a catalogue price goes in the main case,
+flagged; only a lab cost ratio gets its own scenario case) on 3 unseen papers: bouich2022a (MASnI3, Spiro/Au),
+zou2022a (carbon, pyridine passivation), zhang2024b (SWCNT electrodes). Student check [C,
+`score_swap_check.py swap_v4_test2`]: 78 of 81 judged rows correct (96.3 %), 1 unsure, 3 missed decisions
+(78 of 84 = 92.9 %). Prediction: about 95 %. Errors: zhang2024b keeps the perovskite as a `note` ("FA, Cs, Br not
+costed") although FAI and MABr are in tier-1 tables; chlorobenzene usage taken from the wrong Chang line; the BCP
+catalogue price in chen2021a p8 not used (rule 7a not followed). Missed: inert atmosphere for Sn not in
+`not_costed`; solvents and dopants (acetonitrile, Cu nitrate, butanol, IPA, HNO3) only mentioned in check_reason.
+Gate weakness found by the student: gate `complete` accepted a `note` row that names the ions, so the zhang2024b
+perovskite passed. Rule confirmed by the student: laser steps of Chang Seq C stay for single-cell papers
+(a factory makes modules; `layer_map_v1`); 4 verdicts first given the other way were changed.
+
+**Gate `complete` tightened and `layer_map_v2` (2026-12-12).** A `note` now counts for gate `complete` only if it
+says the material is not needed, has a quote and does not say "not costed". `layer_map_v2.csv` (student decision
+2026-12-12): every ion of the perovskite other than iodide needs a material line (A-site salts in Dip coat MAI,
+B-site and lead halides in Perovskite PbI2 coat), with numbers from the source tiers or null; laser steps stay for
+single-cell papers. v1 allowed "composition not costed" notes, so earlier verdicts of "correct" on those notes
+were right under v1. Re-gating the 11 saved outputs (no agent call): gate `complete` now fails in liang2020a,
+arora2019a, remec2025a, penacamargo2020a and zhang2024b, whose cases are now LOWER BOUND. (layer_map_v1's
+perovskite row had unquoted commas and read as 8 columns; v2 is written with proper quoting.)
+
+**Fix round with `layer_map_v2` (2026-12-12).** The student chose "补行，跑修错轮" and predicted all 5 papers would
+pass. `run_swap_agent.py --refix` ran `prompt_swap_fix_v3` once on each of the 5 papers (the 4 v3 papers from their
+`raw_fixv2`; zhang2024b, which already had a fix_v3 round, from `raw_fixv3`, written to the new file
+`*_raw_fixv3r2.json` so nothing is overwritten). Result: **5 of 5 pass gate `complete`** [C, logs of the runs]. New rows,
+not yet checked by the student (row numbers as on the check pages):
+
+| Paper | New rows | What the agent added |
+|---|---|---|
+| liang2020a | 9-11 | FAI, PbBr2, MABr (add_line) |
+| arora2019a | 7-8 | PbI2 replaced by a whole perovskite layer cost (CsFAMAPbBrI), MAI removed |
+| remec2025a | 8, 10, 11 | PbBr2 (add_line), MAI -> FAI (replace_item), CsI (add_line) |
+| penacamargo2020a | 11-14 | CsI, FAI, PbBr2, MABr (add_line) |
+| zhang2024b | 8-10 | CsI, PbBr2, FAI (add_line) |
+
+The student's earlier verdicts in `eval/swap_check_swap_v3_test.csv` (penacamargo2020a rows 11+ -> +4) and
+`eval/swap_check_swap_v4_test2.csv` (zhang2024b rows 8+ -> +3) were renumbered by matching case, action, step and
+item; verdicts unchanged, each note says the old number. Scores are unchanged until the student checks the new rows.
+The check pages (`out/swap_check_page_swap_v3_dev.html`, `_v3_test.html`, `_v4_test2.html`) were rebuilt.
+arora2019a's whole-layer cost is a different route from layer_map_v2 (one line per ion): the student decides.
+
+**Student's check of the 15 fix-round rows, and gates `place` and `lookup` (2026-12-12).** The student judged the 15
+rows (pages `out/swap_check_page_swap_v3_fix1212.html`, `_v4_fix1212.html`; verdicts typed by Claude from the chat
+into `eval/swap_check_swap_v3_fix1212.csv`, `_v4_fix1212.csv`, and merged into the dev and test files): 5 of 11
+judged rows correct (45 %), 4 PbBr2 rows unsure (open question: is principe2026a, tier 3 in `source_tiers.csv`,
+really tier 2? Its Table 9 p15 has Sigma/TCI retail prices, PbBr2 68 EUR per 5 g, 2024). Test set 1 is now 63/68 =
+92.6 %, test set 2 79/83 = 95.2 % [C, `tools/score_swap_check.py`]. Every error was one of two kinds: an A-site salt
+put in the PbI2 coat (layer_map_v2 says Dip coat MAI), or a price left empty although a tier-1 or tier-2 table row
+in the library has it (MABr in li2018a p5; CsI in chen2021a p8; the same chen2021a CsI price was used in
+penacamargo2020a #11 but not in remec2025a #11). Fault: gate `complete` only checked that a line exists, and fix_v3
+allowed null. Two code gates were added in `run_swap_agent.py`: **place** (a precursor salt in one of the two
+perovskite steps must be in its layer_map_v2 step) and **lookup** (a precursor salt with an empty price fails when
+a tier-1 page, else a tier-2 page, has it in a table row; only a warning when `why` names that page). On the 11 saved
+outputs (`--eval-only`): 9 of 9 known errors of these kinds caught, 0 of 216 rows judged correct flagged. This is a
+development result (the gates were written from these errors). Evidence tool for the student:
+`tools/price_lookup.py` (looser search, prints the text around each hit).
+
+**principe2026a to tier 2 (2026-12-12, student's decision).** Its Table 9 (p15) lists 2024 retail catalogue prices
+(Sigma-Aldrich, TCI, Greatcell; PbBr2 68.00 EUR per 5 g [V]), the same kind of price as chen2021a (tier 2), so
+`agent/source_tiers.csv` now has it as tier 2 (old tier and reason kept in the row). The 4 PbBr2 rows of the fix
+round stay "unsure" in the eval files until the student re-judges them; under the rule of 2026-11-30 they are a rule
+gap, not an agent error. Gate `lookup` now also reads a table row with a supplier name between the material and its
+numbers ("PbBr2 TCI Europe N.V. 68.00 EUR/5 g 4.0 mg"), and lists pages with a currency first. Re-checked on the 11
+saved outputs: 9 of 9 known errors still caught, 0 of 216 correct rows flagged; the 4 PbBr2 rows and CsI now also
+point to principe2026a p15. Fix rounds after the second are saved as `_raw_fixv3r3.json`, `r4`, ... (none overwritten).
+
+**Fix round 3 and gate `scale` (2026-12-12).** After gates place and lookup and principe2026a at tier 2, the fix round
+ran on 6 papers (student's prediction: 80 % of changed rows correct). 14 rows changed; check pages
+`out/swap_check_page_swap_v3_fixr3.html` (12 rows) and `_v4_fixr3.html` (2 rows). zhang2024b took principe2026a's
+per-cell amounts (4.0 mg PbBr2, 0.94 mg CsI per 1 cm2 lab cell) times 10,000 cm2/m2, so 40 and 9.4 g/m2, and its cost
+rose to about 700 USD2025/m2 (CLAUDE.md A19 mistake 2). Gate **scale** was added: a precursor salt whose usage is above
+the upper end of Chang's whole PbI2 line (6 g/m2) fails [A, the bound]. On all 11 saved outputs it fails only these 2
+rows. penacamargo2020a and remec2025a used a ratio instead (4.0/31 x Chang PbI2 1.4 g/m2 = 0.181 g/m2).
+
+**chen2021a first among tier 2 (2026-12-12, student's rule).** The fix round took CsI from chen2021a in three papers
+(2.08 USD/g and 0.18 g/m2, price year 2020) and from principe2026a in zhang2024b (96.90 EUR per 25 g, 0.94 mg per
+1 cm2 lab cell). The student chose chen2021a ("这个选成2021A"): it gives a usage per m2 as well as the price. Gate
+`lookup` now fails a row whose price OR usage comes from another tier-2 source ("那你就用纯的2021A") when chen2021a has the material in a table
+row. Price years are converted in `tea/model.py` (CPI-U, CLAUDE.md A5): 2.08 USD2020/g x 321.943 / 258.8112 =
+2.587 USD2025/g [C, `tea/cpi.py`]; the agent writes the price as printed with its year, never pre-converted. On the 11
+saved outputs the three new gate parts fail only zhang2024b #8 (lookup, scale) and #9 (scale).
+
+**Student's check of fix rounds 3 and 4 (2026-12-12).** Round 3: 12 of 14 changed rows correct (85.7 %, prediction
+80 %); the 2 wrong rows (zhang2024b #8 CsI, #9 PbBr2: lab per-cell usage times 10,000; #8 also not chen2021a) were
+caught by gate scale and redone in round 4: 2 of 2 correct, SWCNT_PEN 58.5 USD2025/m2 (prediction about 60). Verdict
+files: `eval/swap_check_swap_v3_fixr3.csv`, `_v4_fixr3.csv`, `_v4_fixr4.csv`; the new verdicts replace those on the
+earlier versions of the same rows in the set files (old verdicts kept in the fix1212 files and git history). Scores
+of the CURRENT outputs: test set 1 69/69 = 100 % (1 missed decision), test set 2 81/84 = 96.4 % (1 unsure, 3 missed),
+dev 9/9 [C, `tools/score_swap_check.py`]. These are after fix rounds whose gates were written from the student's
+errors on the same papers, so they are not first-pass test accuracies; the first-pass scores stay 95.4 % (test 1)
+and 96.3 % (test 2). A clean test needs new papers.
