@@ -7,12 +7,15 @@ Runs in about a minute, needs only the Python standard library and the files in 
 copyright, so on another computer those steps say what is missing). It does NOT call the language model:
 the agent's outputs shown here were made earlier and are logged in notes/agent_runs.csv.
 
-Steps:
+Steps (1 to 4: the extraction agent; 5: the cost agent):
   1. The pipeline in numbers: search -> title/abstract screening -> full texts -> full-text check.
   2. The gates on one real agent output (song2017a, prompt v2): what passes, what goes to a person.
   3. Planted mistakes: which ones the gates catch, and one they cannot (pilot/tools/demo_injected_errors.py).
   4. Accuracy from the student's hand checks, and how many real errors were sent to a person.
-  5. The figure (pilot/demo/accuracy_figure.svg) and the unit tests of the code.
+  5. The cost agent (layer swap, frozen prompt_swap_v4): the cost model rebuilds Chang 2017 Seq C; the swap table
+     of one unseen final-test paper (cao2022a) with its gates and sources; its cost range; the final-test accuracy
+     from the student's verdicts (added 2026-12-13).
+  6. The figure (pilot/demo/accuracy_figure.svg) and the unit tests of the code.
 Nothing in pilot/out or pilot/eval is changed.
 """
 import collections
@@ -116,8 +119,71 @@ def step4_accuracy():
         print("  (The current gates were tuned on these same rows, so the gate numbers are a development result.)")
 
 
-def step5_figure_and_tests():
-    heading(5, "Figure and unit tests")
+def step5_cost_agent(sid="cao2022a", final="swap_v4_final"):
+    heading(5, f"The cost agent (layer swap, frozen prompt_swap_v4) on an unseen paper ({sid})")
+    sys.path.insert(0, str(PILOT / "tea"))
+    from run_swap_agent import GATES, VERSION, unit_factor
+    val = PILOT / "tea" / "results" / "chang2017_seqC_validation.csv"
+    if val.exists():
+        for r in read(val):
+            if r["case"].startswith("fractional") and r["quantity"] in ("nominal", "median"):
+                print(f"  Cost model check, Chang 2017 Seq C rebuilt with no swap ({r['quantity']}): "
+                      f"{r['model_USD_per_m2']} vs paper {r['chang2017_USD_per_m2']} USD/m2 "
+                      f"({r['difference_pct']} %)")
+    swaps_path = PILOT / "out" / f"{sid}_{VERSION}.csv"
+    if not swaps_path.exists():
+        print(f"  Skipped: {swaps_path.relative_to(REPO)} not found.")
+        return
+    rows = [r for r in read(swaps_path) if r["action"] != "source_only"]   # source_only = extra quote of a row
+    acts = collections.Counter(r["action"] for r in rows)
+    print(f"  Swap table proposed by the agent: {len(rows)} rows (" +
+          ", ".join(f"{k} {v}" for k, v in acts.most_common()) + ")")
+    fails = collections.Counter(g for r in rows for g in GATES if str(r.get(g, "")).startswith(("fail", "warn")))
+    sent = sum(r["check_status"] == "needs_human_check" for r in rows)
+    print(f"  {len(GATES)} gates per row; sent to a person: {sent} (agent's own flag or a gate); "
+          f"gate failures: " + (", ".join(f"{g} {n}" for g, n in fails.most_common()) or "none"))
+    lines = []
+    for r in rows:
+        if r["action"] in ("add_line", "replace_item") and r["new_usage_nominal"] and r["new_price_nominal"]:
+            u, pr = unit_factor(r["new_usage_unit"], "usage"), unit_factor(r["new_price_unit"], "price")
+            if u and pr:
+                usd = float(r["new_usage_nominal"]) * u[1] * float(r["new_price_nominal"]) * pr[1]
+                lines.append((usd, r))
+    seen = set()
+    print("  Largest new material lines (usage x price, price-year dollars, before CPI):")
+    for usd, r in sorted(lines, key=lambda x: -x[0]):
+        if r["new_item"] in seen:
+            continue
+        seen.add(r["new_item"])
+        print(f"    {r['new_item']}: {r['new_usage_nominal']} {r['new_usage_unit']}/m2 x {r['new_price_nominal']} "
+              f"{r['new_price_unit']} ({r['new_price_year']}) = {usd:.2f} USD/m2; source {r['source_study']} "
+              f"p. {r['source_page']}: \"{r['source_quote'][:60]}...\"")
+        if len(seen) == 3:
+            break
+    cost_path = PILOT / "out" / f"{sid}_{VERSION}_cost.csv"
+    if cost_path.exists():
+        print("  Cost per case [2025 USD, Monte Carlo 5000 draws]:")
+        for r in read(cost_path):
+            missing = r["not_costed"].count("(number missing)")
+            print(f"    {r['case']:<11} nominal {r['nominal_USD2025_per_m2']} USD/m2, P10-P90 {r['p10']}-{r['p90']}, "
+                  f"{r['nominal_USD2025_per_W_at_12pct']} USD/W at 12 %"
+                  + (f"; LOWER BOUND ({missing} items have no number)" if r["lower_bound"] == "yes" else ""))
+    ver = PILOT / "eval" / f"swap_check_{final}.csv"
+    if ver.exists():
+        v = [r for r in read(ver) if r["row_no"] != "missed"]
+        c = collections.Counter(r["verdict"] for r in v)
+        missed = sum(1 for r in read(ver) if r["row_no"] == "missed" and r["verdict"] == "missed" and r["note"].strip())
+        judged = len(v) - c["unsure"]
+        papers = list(dict.fromkeys(r["study_id"] for r in v))
+        print(f"  Final test of the frozen agent ({len(papers)} unseen papers: {', '.join(papers)}), student's verdicts:")
+        print(f"    {c['correct']} of {judged} judged rows correct ({100 * c['correct'] / judged:.1f} %); "
+              f"unsure {c['unsure']}; wrong " + ", ".join(f"{k[6:]} {n}" for k, n in sorted(c.items())
+                                                           if k.startswith("wrong")) + f"; missed {missed}")
+    print(f"  Full report: {(PILOT / 'out' / f'{sid}_tea_summary.md').relative_to(REPO)}")
+
+
+def step6_figure_and_tests():
+    heading(6, "Figure and unit tests")
     subprocess.run([sys.executable, "-I", str(PILOT / "tools" / "make_accuracy_figure.py")], check=False)
     r = subprocess.run([sys.executable, "-I", "-m", "unittest", "discover", "-s", str(PILOT / "tests")],
                        capture_output=True, text=True, cwd=REPO)
@@ -130,7 +196,8 @@ def main():
     step2_gates()
     step3_injected()
     step4_accuracy()
-    step5_figure_and_tests()
+    step5_cost_agent()
+    step6_figure_and_tests()
 
 
 if __name__ == "__main__":

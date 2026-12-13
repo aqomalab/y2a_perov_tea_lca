@@ -76,6 +76,16 @@ and one planted mistake the code cannot catch: a category value that contradicts
 the student's hand checks, and the figure (`tools/make_accuracy_figure.py` -> `demo/accuracy_figure.svg`). The
 planted mistakes show what kind of error the code catches; they are not an accuracy measure.
 
+**Demo step 5, the cost agent** (agent code, Claude, 2026-12-13; the demo was written before the cost agent existed):
+the cost model rebuilds Chang 2017 Seq C (90.7 vs 90 USD/m2 nominal), then the frozen layer-swap agent's output for
+the unseen final-test paper cao2022a: 35 swap rows with 11 gates (24 sent to a person), the largest new material line
+(gold 5 g/m2 x 46 USD/g from chang2017a p. 12), the cost per case (about 398 USD/m2 nominal, P10-P90 300-822, LOWER
+BOUND), and the final-test accuracy recomputed from `eval/swap_check_swap_v4_final.csv` (97 of 99, 98.0 %). Bug fixed
+at the same time: `tea/run_paper_tea.py` read the old `swap_v2` file names, so the reports `out/<id>_tea_summary.md`
+of cao2022a, tong2019a and fan2024a had empty swap and cost tables; it now uses `run_swap_agent.VERSION` and the
+three reports were rewritten from the saved v4 outputs (no model call; agent outputs unchanged). Test:
+`tests/test_demo_cost_step.py`.
+
 ## Design choices (be ready to explain these to the judges)
 
 - **No packages added** (CLAUDE.md 1.4.7): only the Python standard library. PDF text comes from the PDF

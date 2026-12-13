@@ -293,7 +293,7 @@ def build():
     false_alarm = sum(r["gates_failed"] != "none" for r in controls)
     for k, (big, small, col) in enumerate([(f"{caught}/{len(planted)}", "planted errors caught\nby the code gates", TEAL),
                                            (f"{false_alarm}/{len(controls)}", "false alarms on\ncorrect rows", TEAL),
-                                           ("116", "unit tests pass\n(python3 -m unittest)", DARK)]):
+                                           ("118", "unit tests pass\n(python3 -m unittest)", DARK)]):
         x = 0.6 + k * 2.75
         s.box(x, 2.15, 2.5, 2.0, fill=PANEL)
         s.box(x + 0.1, 2.2, 2.3, 1.05, big, size=44, bold=True, color=col, font=HEAD, anchor="ctr", align="ctr")
@@ -306,7 +306,7 @@ def build():
               color=WHITE, align="ctr", anchor="ctr", inset=0.01)
     you_write(s, 0.6, 4.45, 8.1, 2.2, "【你写：这个测试怎么做的（把已知正确的行故意改错，看门能不能拦下）；"
                                       "漏掉的那一个是代码已知的局限，说清楚，下一步怎么补】")
-    source(s, "pilot/demo/injected_errors.csv (tools/demo_injected_errors.py); 116 tests in pilot/tests, run 2026-12-12. [C]")
+    source(s, "pilot/demo/injected_errors.csv (tools/demo_injected_errors.py); 118 tests in pilot/tests, run 2026-12-13. [C]")
     slides.append(s)
 
     # 9 result: cost of device papers
