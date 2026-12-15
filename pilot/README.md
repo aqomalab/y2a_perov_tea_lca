@@ -188,6 +188,8 @@ when both per W and per m2 appear (proposed: the unit of the total manufacturing
 
 What this changes (Claude's reading, to confirm with Havid): the agent should also (a) build a cost estimate for a normal device paper that reports no cost, from its device stack and sourced material prices (every assumed price with a source and the label [A], CLAUDE.md 3.1), and (b) compare a paper's own cost with other sources, set a cost range and run a Monte Carlo. This goes beyond extraction (prompts v1 to v3) and is close to the year-3 field map of CLAUDE.md A17; CLAUDE.md is not changed by this note.
 
+Student's reading of the top-down answer (chat, 2026-12-14; to confirm with Havid): Havid answered question 12 (may a rough top-down cost count as the paper's own cost?). Reading B: the paper's own cost is one source, not a reference answer; the agent compares it with other reliable sources (for now the agent's own estimate on the Chang 2017 factory), the sources together make the paper's cost range, and the Monte Carlo runs on that range. The earlier reading (A: test whether the paper's cost falls inside the agent's range) is dropped. Which sources count as reliable, and how to sample the combined range, are not yet decided.
+
 ### Answer from Havid (WeChat, 2026-12-10 23:21, screenshot sent by the student 2026-12-11)
 
 | Question | Answer |

@@ -1,0 +1,29 @@
+{
+ "study_id": "rolston2021a",
+ "record_id": "R0117",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "production, and the cost model estimates prices of $1.80/W or",
+ "page": 4,
+ "note": "The paper is labelled a Perspective, but the authors run their own bottom-up cost model for a p-i-n RSPP module. They extend it to a lab-scale pilot line making 0.1 m2 modules at 4 or 19 MW per year ($1.80/W or $1.65/W). The 100 MW factory result ($36.50/m2, $0.23/W) is described as previously reported, so it may be E5 against their earlier technoeconomic paper, which I was not given; the pilot-line numbers are new.",
+ "cost_evidence": [
+  {
+   "quote": "production, and the cost model estimates prices of $1.80/W or",
+   "page": 4,
+   "what": "module production cost, USD per W, lab-scale pilot line, 0.1 m2 modules, 4 MW per year"
+  },
+  {
+   "quote": "$1.65/W respectively, with the majority of the cost being driven",
+   "page": 4,
+   "what": "module production cost, USD per W, lab-scale pilot line, 0.1 m2 modules, 19 MW per year"
+  },
+  {
+   "quote": "$36.50/m2 or $0.23/W. Technoeconomic analysis was",
+   "page": 4,
+   "what": "module production cost, USD per m2 and USD per W, 100 MW per year factory, 2.46 m2 modules, 9-step RSPP process (said to be previously reported)"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "pilot",
+ "device": "single junction"
+}

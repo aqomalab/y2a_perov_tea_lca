@@ -1,0 +1,79 @@
+
+==============================================================================
+1. The pipeline in numbers
+==============================================================================
+OpenAlex search records screened on title and abstract (agent, screening v2): 511
+  include 42, unclear 141, exclude 328
+Seeded download order (seed 20261206): 183 records; worked through so far: 82
+  obtained 59, E6 8, skipped 5, abstract_only 4, skipped_dissertation 3, pending 1, read_online_only 1, not_a_paper 1
+Full-text check (agent, prompt_fulltext_v1) against the student's final decision: 56 of 68 papers (82 %)
+Papers in pilot/papers.csv: 84 (70 test, 14 development)
+
+==============================================================================
+2. The gates on one real agent output (song2017a, prompt v2)
+==============================================================================
+  gate_doi      pass 16
+  gate_quote    pass 14, skip 2
+  gate_unit     fail 1, pass 13, skip 2
+  gate_meaning  pass 1, skip 15
+  rows: 16; sent to a person: 5; passed (student still checks a sample): 11
+  e.g. module_cost = 31.7 USD/m2 [Reference p-i-n module, 200 MWp/yr US factory, base case], PDF p. 1: "We calculate the direct manufacturing cost ($31.7 per m2)"
+
+==============================================================================
+3. Planted mistakes: what the gates catch
+==============================================================================
+case                        gates failed    result
+control_back_contact        none            passed, correct
+control_tco                 none            passed, correct
+control_module_cost         none            passed, correct
+wrong_doi                   doi             CAUGHT
+invented_quote              quote           CAUGHT
+wrong_page                  quote           CAUGHT
+value_not_in_quote          quote           CAUGHT
+per_m2_read_as_per_W        unit            CAUGHT
+per_energy_unit             unit; meaning   CAUGHT
+price_as_cost               meaning         CAUGHT
+category_not_allowed        unit            CAUGHT
+category_contradicts_quote  none            MISSED
+
+Planted mistakes caught: 8 of 9; false alarms on the 3 unchanged rows: 0
+Missed (only a person can catch these): category_contradicts_quote
+-> pilot/demo/injected_errors.csv
+
+==============================================================================
+4. Accuracy from the student's hand checks
+==============================================================================
+  Test set 1 (prompt v2, 9 papers, sample): all rows 85 of 93 (91.4 %), module_cost 48 of 53 (90.6 %)
+  Test set 2 (prompt v2, 19 papers, sample): all rows 87 of 96 (90.6 %), module_cost 47 of 56 (83.9 %)
+  Test set 3 (prompt v3, 5 papers, every row): all rows 96 of 100 (96.0 %), module_cost 12 of 12 (100.0 %)
+  Real errors found in the checks (test sets 1 and 2): 17; sent to a person by the agent's own flag or the gates: 16; by the gate code alone: 13
+  Correct rows also sent to a person (extra work, not errors): 75 of 172
+  (The current gates were tuned on these same rows, so the gate numbers are a development result.)
+
+==============================================================================
+5. The cost agent (layer swap, frozen prompt_swap_v4) on an unseen paper (cao2022a)
+==============================================================================
+  Cost model check, Chang 2017 Seq C rebuilt with no swap (nominal): 90.7 vs paper 90 USD/m2 (0.8 %)
+  Cost model check, Chang 2017 Seq C rebuilt with no swap (median): 107.52 vs paper 107 USD/m2 (0.5 %)
+  Swap table proposed by the agent: 35 rows (add_line 13, note 10, replace_item 6, add_step 4, remove_item 1, remove_step 1)
+  11 gates per row; sent to a person: 24 (agent's own flag or a gate); gate failures: gate_numbers 13, gate_range 13
+  Largest new material lines (usage x price, price-year dollars, before CPI):
+    Gold: 5 g/m2 x 46 USD/g (2016) = 230.00 USD/m2; source chang2017a p. 12: "Gold Evap Gold g 5 (3.3-6.7) [19 ] 46 (36-100) [36 ]..."
+    Spiro-OMeTAD (layer cost): 1 m2/m2 x 0.817 USD/m2 (2024) = 0.82 USD/m2; source bhati2025a p. 4: "HTL Spiro-OMeTAD 64.7% 5.00E+05 8.17E−01..."
+    FAI: 0.14 g/m2 x 1.14 USD/g (2016) = 0.16 USD/m2; source chang2017b p. 15: "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7)..."
+  Cost per case [2025 USD, Monte Carlo 5000 draws]:
+    FAMA_x0.05  nominal 397.58 USD/m2, P10-P90 299.94-822.34, 3.313 USD/W at 12 %; LOWER BOUND (8 items have no number)
+    FAPbI3_x0   nominal 397.52 USD/m2, P10-P90 299.89-822.28, 3.313 USD/W at 12 %; LOWER BOUND (8 items have no number)
+    MAPbI3      nominal 395.52 USD/m2, P10-P90 297.99-820.48, 3.296 USD/W at 12 %; LOWER BOUND (3 items have no number)
+  Final test of the frozen agent (3 unseen papers: cao2022a, tong2019a, fan2024a), student's verdicts:
+    97 of 99 judged rows correct (98.0 %); unsure 2; wrong value 2; missed 0
+  Full report: pilot/out/cao2022a_tea_summary.md
+
+==============================================================================
+6. Figure and unit tests
+==============================================================================
+Test set 1 (prompt v2, 9 papers, sample): all rows 91.4 %, module_cost 90.6 %
+Test set 2 (prompt v2, 19 papers, sample): all rows 90.6 %, module_cost 83.9 %
+Test set 3 (prompt v3, 5 papers, every row): all rows 96.0 %, module_cost 100.0 %
+-> pilot/demo/accuracy_figure.svg
+unit tests: Ran 118 tests in 2.627s  OK

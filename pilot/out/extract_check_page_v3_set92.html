@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraction check v3_set92</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+.big { font-size:20px; font-weight:650; }
+.vgrid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; margin:8px 0; }
+.vgrid button { padding:10px 8px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; cursor:pointer; }
+.vgrid button.on { background:var(--n); color:#fff; border-color:var(--n); }
+.vgrid button.on[data-v="correct"] { background:var(--y); border-color:var(--y); }
+input[type=text], select { font:inherit; padding:6px 8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); width:100%; box-sizing:border-box; }
+#fix { display:none; margin:8px 0; }
+#fix.show { display:block; }
+#missed-form { display:none; margin:8px 0; gap:8px; }
+#missed-form.show { display:grid; }
+.missed-list { font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Extraction check &middot; prompt v3_set92</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <select id="filter" style="width:auto"><option value="sample">要检查的行（抽样）</option><option value="all">全部行</option><option value="module_cost">只看 module_cost</option><option value="hc">只看需人工检查</option><option value="todo">只看还没判的</option></select>
+  <select id="jump" style="width:auto"></select>
+  <button id="btn-criteria">怎么判</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>怎么判</h2>
+<ul>
+<li><b>Y · 对</b>（correct）：数值（或类别）、单位、情景、页码都对</li>
+<li><b>数值错</b>（wrong_value）：数字或类别错了</li>
+<li><b>单位错</b>（wrong_unit）：单位错了</li>
+<li><b>情景错</b>（wrong_case）：数是对的，但属于另一个情景或方案</li>
+<li><b>位置错</b>（wrong_location）：数对，但页码或表格写错了</li>
+<li><b>引用不支持</b>（not_supported）：引用的原话不能支持这个值（inferred 行：推断错了）</li>
+<li><b>应为未报告</b>（should_be_not_reported）：论文没给这个值，agent 应该写 not_reported</li>
+<li><b>其实有报告</b>（should_be_reported）：agent 写了 not_reported，但论文里有</li>
+</ul>
+<p>按<b>生成这一行的 prompt 版本</b>（这里是 v3_set92，见 <code>pilot/agent/prompt_extract_v3.md</code>）的规则判断。
+规则没写清楚、agent 的选择也说得通：照常给判断，在备注里写 <b>Rule gap:</b> 加上缺口。规则写了但 agent 没做到，仍然算错。</p>
+<p>判错时，在"正确的值"里写原文真正的值和位置（例如 <i>63.01 USD/m2, p. 6 Table 4</i>）。</p>
+<p>agent <b>完全漏掉</b>的项（比如漏了一个情景的成本）：点 <b>+ 漏掉的项</b>，填字段、情景和正确的值。</p>
+<p class="warn">module_cost 只算<b>出厂制造成本</b>；MSP、售价、系统成本、LCOE 都不算。只算论文<b>自己</b>的值。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <div class="box"><b>字段 · 情景</b><span id="fieldcase"></span></div>
+    <div class="box"><b>Agent 提取的值</b><span class="big" id="value"></span></div>
+    <div class="box"><b>位置和引用</b><span id="where"></span></div>
+    <div class="box"><b>Agent 备注</b><span id="note-agent"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>这一行对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="vgrid" id="verdicts"></div>
+    <div id="fix">正确的值（和位置）：<input type="text" id="correct" placeholder="例如 63.01 USD/m2, p. 6 Table 4"></div>
+    <textarea id="snote" placeholder="备注（可不填）；规则缺口写 Rule gap: ..."></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="add-missed">+ 漏掉的项</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+    <div id="missed-form">
+      <select id="m-field"></select>
+      <input type="text" id="m-case" placeholder="情景 case（例如 Seq E, median）">
+      <input type="text" id="m-value" placeholder="正确的值、单位和位置（例如 37 USD/m2, p. 6 Table 4）">
+      <button id="m-save">保存漏掉的项</button>
+    </div>
+    <div class="missed-list" id="missed-list"></div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move. Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"row_id": 1, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "study_type", "case": "all", "value": "TEA", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "1", "source_loc": "Title", "quote": "A technoeconomic analysis of perovskite solar module manufacturing with low-cost materials and techniques", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Bottom-up manufacturing cost model plus MSP and LCOE; no LCA results of its own."}, {"row_id": 2, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "device", "case": "all", "value": "single junction", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 2.1.1", "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.", "evidence": "inferred", "check_status": "needs_human_check", "gate_notes": "inferred value: a person must confirm it", "note": "The words 'single junction' are not printed; the reference cell has one perovskite absorber (PbI2 and MAI, Section 2.1.2) between NiO and ZnO, and no tandem is mentioned."}, {"row_id": 3, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "architecture", "case": "reference module", "value": "p-i-n", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 2.1.1", "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Fig. 5 caption (p. 5) also says 'MSP of the p–i–n structure'. The Conclusion (PDF p. 8) says the lower cost is 'due to the choice of the n–i–p architecture', which contradicts the methods; n–i–p structures appear only as alternatives in the sensitivity analysis (Fig. 6)."}, {"row_id": 4, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "deposition", "case": "reference module", "value": "screen printing", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.1.2", "quote": "We select a single-step screen printing of PbI2 and methylammonium iodide (MAI) mixture dissolved in a dimethyl- formamide (DMF) and dimethyl sulfoxide (DMSO) solution to deposit the perovskite layer.", "evidence": "quoted", "check_status": "needs_human_check", "gate_notes": "value ['screen printing'] is not on the allowed list for deposition; the agent flagged this row itself (see note)", "note": "The absorber is screen printed; screen printing is not on the allowed list for deposition, and the list has no 'other', so the paper's word is written and the gate will flag it. The paper says doctor blade, slot-die or spraying 'could also be used'; the sensitivity analysis (Section 3.2) also considers SSS, TSS, TVD and TSH methods as MSP variations."}, {"row_id": 5, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "back_contact", "case": "reference module", "value": "Al", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.1.2", "quote": "The front and back electrodes, ITO and Al, respectively, are prepared by industrial-scale magnetron sputtering.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Au, Ag and graphite paste back contacts appear only as alternatives in the MSP sensitivity analysis (Fig. 6, Section 3.2), not as module cost cases."}, {"row_id": 6, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "tco", "case": "reference module", "value": "ITO", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.1.2", "quote": "The front and back electrodes, ITO and Al, respectively, are prepared by industrial-scale magnetron sputtering.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "FTO appears only as an alternative in the MSP sensitivity analysis (Section 3.2)."}, {"row_id": 7, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "substrate", "case": "reference module", "value": "glass", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 2.1.1", "quote": "we selected a monolithic module geometry based on a rigid glass substrate as the reference module.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Glass–glass module design (back glass added as balance of module)."}, {"row_id": 8, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "scale", "case": "all", "value": "factory", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 2.1", "quote": "we consider the mass-scale manufacturing of perovskite PV modules with a production volume of 200 MWp per year.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Authors' word is 'mass-scale manufacturing' (rule 13: mass production = factory); hypothetical US manufacturer starting operation in 2020."}, {"row_id": 9, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "production_volume", "case": "all", "value": "200", "value_low": "", "value_high": "", "unit_printed": "MWp per year", "unit": "MW/yr", "pdf_page": "2", "source_loc": "Section 2.1", "quote": "we consider the mass-scale manufacturing of perovskite PV modules with a production volume of 200 MWp per year.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Printed as MWp per year (peak DC power); mapped to MW/yr, value not changed."}, {"row_id": 10, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "factory_location", "case": "all", "value": "United States", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "2", "source_loc": "Section 2.1", "quote": "The technoeconomic cost analysis was performed for a hypothetical PV manufacturer located in the United States, starting operation in 2020.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Hypothetical factory."}, {"row_id": 11, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "currency", "case": "all", "value": "USD", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "1", "source_loc": "Abstract", "quote": "We calculate the direct manufacturing cost ($31.7 per m2) and the minimum sustainable price (MSP, $0.41 per Wp) for a standard perovskite module manufactured in the United States.", "evidence": "inferred", "check_status": "needs_human_check", "gate_notes": "inferred value: a person must confirm it", "note": "Costs are printed with '$' only; USD inferred from the US factory location and US cost sources (Section 2.1)."}, {"row_id": 12, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "cost_year", "case": "all", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "No price year stated for the perovskite costs. Seen: factory 'starting operation in 2020' (p. 2, Section 2.1); 'in 2016 dollars' refers only to the cited CIGS and CdTe processing costs (p. 4, Section 3.1, refs 38, 46); LCOE uses 'expected PV system cost inputs for the year 2020' (p. 4, Section 2.2); publication 2017."}, {"row_id": 13, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "cost_items_included", "case": "all", "value": "materials; utilities; labour; maintenance; depreciation", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section 2.1.2, eqn (1)", "quote": "we consider the costs per unit area ($$ per m2) for raw materials (Mi), utilities (Ui, including electricity and water), engineering and production line labor (Li), equipment main- tenance (Ei), and depreciation of the equipment and building (Di)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Maintenance is 'a fixed percentage (20%) of the costs of equipment and buildings' (upkeep, not wages). Overhead (SG&A, R&D, taxes and interest) and WACC are added only in the MSP (eqn (2), p. 4), not in the manufacturing cost MC."}, {"row_id": 14, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "efficiency_type", "case": "all", "value": "not stated", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "The paper says $ per m2 is converted to $ per Wp with the 'module efficiency' (p. 4, Section 2.1.3, eqn (2)) but does not say whether it is on aperture or total area."}, {"row_id": 15, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "efficiency", "case": "MSP per Wp, reference module", "value": "16", "value_low": "", "value_high": "", "unit_printed": "%", "unit": "%", "pdf_page": "5", "source_loc": "Section 3.1", "quote": "a perovskite PV manufacturer located in the U.S. can achieve an MSP of $0.41 per Wp for perovskite PV modules with a 16% module eﬃciency (Fig. 5).", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Module efficiency (area basis not stated). Same 16% is used for the LCOE baseline (Section 3.3). Sensitivity: MSP and LCOE are also shown for module efficiencies of 10 to 30% (Fig. 5, Fig. 7; p. 6, Section 3.3)."}, {"row_id": 16, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "module_cost", "case": "reference module (p–i–n), mean with standard deviation", "value": "31.7", "value_low": "", "value_high": "", "unit_printed": "$ per m2", "unit": "USD/m2", "pdf_page": "4", "source_loc": "Section 3.1", "quote": "The estimated manufacturing cost of the reference module is $31.7 5.5 per m2, which consists of $6.8 1.2 per m2 for processing the perovskite cells and $24.9 4.3 per m2 for the associated BOM components", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Printed as $31.7 ± 5.5 per m2 (the ± sign is lost in the page text); ±5.5 is an uncertainty, not converted to a range. Direct manufacturing cost MC (materials, utilities, labour, maintenance, depreciation), without overhead and WACC. $6.8 (cells) and $24.9 (balance of module) are parts, not module_cost. The quote mentions BOM = balance of module components, not a bill of materials."}, {"row_id": 17, "in_sample": true, "study_id": "song2017a", "doi": "10.1039/c7ee00757d", "short_title": "Song et al. 2017: TEA of perovskite module manufacturing", "pdf": "../fulltext/R0002.pdf", "field": "module_cost", "case": "reference module, per Wp at 16% module efficiency", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "needs_human_check", "gate_notes": "the agent flagged this row itself (see note)", "note": "Rule 3 [v3, 2]: $0.41 per Wp is called the minimum sustainable price (MSP) in the Abstract (p. 1) and Section 3.1 (p. 5), but the Conclusion (p. 7) says 'obtained an average cost of $0.41 per Wp for a 16% eﬃcient module'. The MSP includes overhead and WACC, so it is not recorded as module_cost. No per-W manufacturing cost is printed. MSP range $0.66 to 0.22 per Wp over 10 to 30% efficiency (p. 7) is also an MSP."}]</script>
+<script id="verdict-data" type="application/json">[["correct", "Y · 对", "数值（或类别）、单位、情景、页码都对"], ["wrong_value", "数值错", "数字或类别错了"], ["wrong_unit", "单位错", "单位错了"], ["wrong_case", "情景错", "数是对的，但属于另一个情景或方案"], ["wrong_location", "位置错", "数对，但页码或表格写错了"], ["not_supported", "引用不支持", "引用的原话不能支持这个值（inferred 行：推断错了）"], ["should_be_not_reported", "应为未报告", "论文没给这个值，agent 应该写 not_reported"], ["should_be_reported", "其实有报告", "agent 写了 not_reported，但论文里有"]]</script>
+<script id="field-data" type="application/json">["study_type", "device", "architecture", "deposition", "back_contact", "tco", "substrate", "scale", "factory_location", "production_volume", "currency", "cost_year", "cost_items_included", "efficiency_type", "module_cost", "efficiency"]</script>
+<script>
+const ROWS = JSON.parse(document.getElementById("data").textContent);
+const VERDICTS = JSON.parse(document.getElementById("verdict-data").textContent);
+const FIELDS = JSON.parse(document.getElementById("field-data").textContent);
+const VERSION = "v3_set92", KEY = "extract-check-" + VERSION;
+let store = { rows: {}, missed: {} };
+try { store = Object.assign(store, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+let i = 0, view = ROWS.map((_, n) => n).filter(n => ROWS[n].in_sample);
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function key(r) { return r.study_id + "#" + r.row_id; }
+const TODO = ROWS.filter(r => r.in_sample);
+function done() { return TODO.filter(r => (store.rows[key(r)] || {}).verdict).length; }
+VERDICTS.forEach(([v, label, help]) => {
+  const b = document.createElement("button"); b.dataset.v = v; b.title = help; b.textContent = label;
+  b.onclick = () => { setField("verdict", v); show(); }; $("verdicts").appendChild(b); });
+FIELDS.forEach(f => { const o = document.createElement("option"); o.value = o.textContent = f; $("m-field").appendChild(o); });
+const studies = [...new Set(ROWS.map(r => r.study_id))];
+studies.forEach(s => { const o = document.createElement("option"); o.value = s; o.textContent = "跳到 " + s; $("jump").appendChild(o); });
+function applyFilter() {
+  const f = $("filter").value, cur = ROWS[view[i]];
+  view = ROWS.map((_, n) => n).filter(n => { const r = ROWS[n];
+    return (f === "sample" && r.in_sample) || f === "all" || (f === "module_cost" && r.field === "module_cost") || (f === "hc" && r.check_status === "needs_human_check")
+      || (f === "todo" && r.in_sample && !(store.rows[key(r)] || {}).verdict); });
+  if (!view.length) { alert("没有符合的行"); $("filter").value = "all"; return applyFilter(); }
+  const k = view.indexOf(ROWS.indexOf(cur)); i = k >= 0 ? k : 0; show(); }
+$("filter").onchange = applyFilter;
+$("jump").onchange = e => { const k = view.findIndex(n => ROWS[n].study_id === e.target.value); if (k >= 0) { i = k; show(); } else alert("这个筛选下没有这篇的行"); };
+function show() {
+  const r = ROWS[view[i]], a = store.rows[key(r)] || {};
+  const n = ROWS.filter(x => x.study_id === r.study_id), k = n.indexOf(r) + 1;
+  $("meta").textContent = `${r.in_sample ? "" : "（不在抽样里）"}Row ${i + 1} of ${view.length} (筛选) · ${r.study_id} row ${k} of ${n.length} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("jump").value = r.study_id;
+  $("fieldcase").innerHTML = `<b style="display:inline">${esc(r.field)}</b> · ${esc(r.case)}`;
+  let v = r.value === "" ? "(空)" : r.value;
+  if (r.value_low || r.value_high) v += `  [${r.value_low} – ${r.value_high}]`;
+  $("value").textContent = v + (r.unit ? "  " + r.unit : "") + (r.unit_printed && r.unit_printed !== r.unit ? `  (印的是 ${r.unit_printed})` : "");
+  const link = r.pdf_page ? `<a target="_blank" href="${esc(r.pdf)}#page=${esc(r.pdf_page)}">PDF 第 ${esc(r.pdf_page)} 页</a>` : "无页码";
+  $("where").innerHTML = `${link} · ${esc(r.source_loc)} · evidence: ${esc(r.evidence)}<br><span class="q">${esc(r.quote) || "(无引用)"}</span>`;
+  $("note-agent").textContent = r.note || "—";
+  $("gates").innerHTML = r.check_status === "needs_human_check"
+    ? `<span class="fail">需要人工检查：${esc(r.gate_notes) || "agent 自己标的（见备注）"}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll("#verdicts button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", !!a.verdict && a.verdict !== "correct");
+  $("correct").value = a.correct_value || "";
+  $("snote").value = a.note || "";
+  const m = store.missed[r.study_id] || [];
+  $("missed-list").innerHTML = m.length ? `${esc(r.study_id)} 漏掉的项：` + m.map((x, j) =>
+    `<br>${j + 1}. ${esc(x.field)} · ${esc(x.case)} · ${esc(x.correct_value)} <a href="#" data-j="${j}">删除</a>`).join("") : "";
+  $("missed-list").querySelectorAll("a").forEach(el => el.onclick = e => { e.preventDefault();
+    store.missed[r.study_id].splice(+el.dataset.j, 1); save(); show(); });
+  $("count").textContent = `${done()}/${TODO.length}`;
+  $("bar").style.width = (100 * done() / TODO.length) + "%";
+}
+function setField(k, v) { const id = key(ROWS[view[i]]); store.rows[id] = { ...(store.rows[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+$("correct").oninput = e => setField("correct_value", e.target.value);
+$("snote").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < view.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+$("add-missed").onclick = () => $("missed-form").classList.toggle("show");
+$("m-save").onclick = () => {
+  const s = ROWS[view[i]].study_id, x = { field: $("m-field").value, case: $("m-case").value.trim(), correct_value: $("m-value").value.trim() };
+  if (!x.correct_value) { alert("请填正确的值"); return; }
+  (store.missed[s] = store.missed[s] || []).push(x); save();
+  $("m-case").value = ""; $("m-value").value = ""; $("missed-form").classList.remove("show"); show(); };
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  if (e.key.toLowerCase() === "y") { setField("verdict", "correct"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = TODO.length - done();
+  if (missing && !confirm(`${missing} rows are not checked yet. Export anyway?`)) return;
+  const bad = ROWS.filter(r => { const a = store.rows[key(r)] || {}; return a.verdict && a.verdict !== "correct" && !a.correct_value; });
+  if (bad.length && !confirm(`${bad.length} rows are marked wrong without the right value. Export anyway?`)) return;
+  const cols = ["row_id", "study_id", "field", "case", "value", "value_low", "value_high", "unit", "pdf_page",
+                "source_loc", "quote", "evidence", "check_status", "gate_notes", "student_verdict", "correct_value",
+                "student_note", "checked_at"];
+  const lines = [cols.join(",")];
+  ROWS.forEach(r => { const a = store.rows[key(r)] || {};
+    if (!r.in_sample && !a.verdict) return;
+    lines.push(cols.map(c => c === "student_verdict" ? a.verdict || "" : c === "correct_value" ? a.correct_value || ""
+      : c === "student_note" ? a.note || "" : c === "checked_at" ? a.at || "" : r[c]).map(cell).join(",")); });
+  studies.forEach(s => (store.missed[s] || []).forEach((x, j) => {
+    const row = { row_id: "missed-" + (j + 1), study_id: s, field: x.field, case: x.case, student_verdict: "missed", correct_value: x.correct_value };
+    lines.push(cols.map(c => row[c] || "").map(cell).join(",")); }));
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `extract_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

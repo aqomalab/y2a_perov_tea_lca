@@ -6,3 +6,8 @@ pilot/fulltext/
 # compiled helper binary (rebuilt from pilot/tools/pdf_to_text.swift)
 pilot/tools/bin/
 __pycache__/
+
+# Copy of pilot/slides/ppt_pack with paper full texts (copyright); not committed
+/ppt_pack/
+# Competition handbook from the organiser; not committed
+pilot/slides/ppt_pack/Competition_Handbook.pdf

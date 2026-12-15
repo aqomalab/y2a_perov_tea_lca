@@ -1,0 +1,13 @@
+case,what_was_changed,expected_gate,field,value,unit,gates_failed,sent_to_person,result,gate_notes
+control_back_contact,unchanged row the student judged correct,none (should pass),back_contact,Al,,none,no,"passed, correct",
+control_tco,unchanged row the student judged correct,none (should pass),tco,ITO,,none,no,"passed, correct",
+control_module_cost,unchanged row the student judged correct,none (should pass),module_cost,31.7,USD/m2,none,no,"passed, correct",
+wrong_doi,DOI of another real paper (10.1002/pip.2871),Gate 1 DOI,module_cost,31.7,USD/m2,doi,yes,CAUGHT,DOI differs from pilot/papers.csv (10.1039/c7ee00757d)
+invented_quote,quote rewritten with a number the paper never prints,Gate 2 quote,module_cost,24.5,USD/m2,quote,yes,CAUGHT,quote not found in the paper text (longest matching piece: 80% of the quote)
+wrong_page,page 1 changed to 4,Gate 2 quote,module_cost,31.7,USD/m2,quote,yes,CAUGHT,"quote is on PDF page 1, not on page 4"
+value_not_in_quote,value 31.7 changed to 37.1 (digits swapped),Gate 2 quote,module_cost,37.1,USD/m2,quote,yes,CAUGHT,value 37.1 is not written in the quote
+per_m2_read_as_per_W,unit USD/m2 changed to USD/W (31.7 USD per W),Gate 3 unit (plausible range),module_cost,31.7,USD/W,unit,yes,CAUGHT,value 31.7 USD/W is outside the plausible range 0.01 to 10 [A]
+per_energy_unit,unit changed to USD/kWh (an LCOE-type unit),Gate 3 unit + Gate 4 meaning,module_cost,31.7,USD/kWh,unit; meaning,yes,CAUGHT,"unit 'USD/kWh' is not on the allowed list in units.csv; module_cost unit 'USD/kWh' is per unit of energy (an LCOE), not a manufacturing cost"
+price_as_cost,"the selling price (MSP 0.41 USD/Wp, p. 5) entered as module_cost",Gate 4 meaning,module_cost,0.41,USD/Wp,meaning,yes,CAUGHT,"module_cost quote or case labels the number as a price (MSP, selling or market price), not a manufacturing cost"
+category_not_allowed,back_contact 'Al' changed to 'aluminium foil',Gate 3 allowed values,back_contact,aluminium foil,,unit,yes,CAUGHT,value ['aluminium foil'] is not on the allowed list for back_contact
+category_contradicts_quote,back_contact 'Al' changed to 'Ag' (quote still says Al),none expected: a known limit of the code,back_contact,Ag,,none,no,MISSED,

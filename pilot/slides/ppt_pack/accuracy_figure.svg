@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="-apple-system, Helvetica, Arial, sans-serif" role="img" aria-label="Share of hand-checked extraction rows judged correct, per test set">
+<rect width="400" height="300" fill="#ffffff"/>
+<text x="12" y="20" font-size="13" font-weight="600" fill="#191919">Extraction rows judged correct by the student</text>
+<text x="12" y="36" font-size="10.5" fill="#666666">Share of the hand-checked sample, per test set (%)</text>
+<rect x="12" y="43" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="26" y="52" font-size="10.5" fill="#191919">All checked rows</text>
+<rect x="129.6" y="43" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="143.6" y="52" font-size="10.5" fill="#191919">module_cost rows</text>
+<line x1="40" x2="388" y1="238.0" y2="238.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="34" y="241.5" font-size="10" fill="#666666" text-anchor="end">0</text>
+<line x1="40" x2="388" y1="196.0" y2="196.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="34" y="199.5" font-size="10" fill="#666666" text-anchor="end">25</text>
+<line x1="40" x2="388" y1="154.0" y2="154.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="34" y="157.5" font-size="10" fill="#666666" text-anchor="end">50</text>
+<line x1="40" x2="388" y1="112.0" y2="112.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="34" y="115.5" font-size="10" fill="#666666" text-anchor="end">75</text>
+<line x1="40" x2="388" y1="70.0" y2="70.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="34" y="73.5" font-size="10" fill="#666666" text-anchor="end">100</text>
+<line x1="40" x2="388" y1="78.4" y2="78.4" stroke="#191919" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="388" y="74.4" font-size="10" fill="#191919" text-anchor="end">pass level 95 %</text>
+<path d="M71.0,238.0 V88.4 Q71.0,84.4 75.0,84.4 H93.0 Q97.0,84.4 97.0,88.4 V238.0 Z" fill="#257de0"><title>Test set 1 (prompt v2, 9 papers, sample), All checked rows: 85 of 93 correct = 91.4 %</title></path>
+<text x="84.0" y="97.4" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">91</text>
+<path d="M99.0,238.0 V89.8 Q99.0,85.8 103.0,85.8 H121.0 Q125.0,85.8 125.0,89.8 V238.0 Z" fill="#f47230"><title>Test set 1 (prompt v2, 9 papers, sample), module_cost rows: 48 of 53 correct = 90.6 %</title></path>
+<text x="112.0" y="98.8" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">91</text>
+<text x="98.0" y="252" font-size="10.5" fill="#191919" text-anchor="middle">Test set 1</text>
+<text x="98.0" y="264" font-size="9.5" fill="#666666" text-anchor="middle">prompt v2, 9 papers, sample</text>
+<path d="M187.0,238.0 V89.8 Q187.0,85.8 191.0,85.8 H209.0 Q213.0,85.8 213.0,89.8 V238.0 Z" fill="#257de0"><title>Test set 2 (prompt v2, 19 papers, sample), All checked rows: 87 of 96 correct = 90.6 %</title></path>
+<text x="200.0" y="98.8" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">91</text>
+<path d="M215.0,238.0 V101.0 Q215.0,97.0 219.0,97.0 H237.0 Q241.0,97.0 241.0,101.0 V238.0 Z" fill="#f47230"><title>Test set 2 (prompt v2, 19 papers, sample), module_cost rows: 47 of 56 correct = 83.9 %</title></path>
+<text x="228.0" y="110.0" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">84</text>
+<text x="214.0" y="252" font-size="10.5" fill="#191919" text-anchor="middle">Test set 2</text>
+<text x="214.0" y="264" font-size="9.5" fill="#666666" text-anchor="middle">prompt v2, 19 papers, sample</text>
+<path d="M303.0,238.0 V80.7 Q303.0,76.7 307.0,76.7 H325.0 Q329.0,76.7 329.0,80.7 V238.0 Z" fill="#257de0"><title>Test set 3 (prompt v3, 5 papers, every row), All checked rows: 96 of 100 correct = 96.0 %</title></path>
+<text x="316.0" y="89.7" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">96</text>
+<path d="M331.0,238.0 V74.0 Q331.0,70.0 335.0,70.0 H353.0 Q357.0,70.0 357.0,74.0 V238.0 Z" fill="#f47230"><title>Test set 3 (prompt v3, 5 papers, every row), module_cost rows: 12 of 12 correct = 100.0 %</title></path>
+<text x="344.0" y="83.0" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">100</text>
+<text x="330.0" y="252" font-size="10.5" fill="#191919" text-anchor="middle">Test set 3</text>
+<text x="330.0" y="264" font-size="9.5" fill="#666666" text-anchor="middle">prompt v3, 5 papers, every row</text>
+<line x1="40" x2="388" y1="238" y2="238" stroke="#666666" stroke-width="1"/>
+<text x="12" y="290" font-size="9.5" fill="#666666">Seeded random samples of rows, checked by hand.</text>
+</svg>

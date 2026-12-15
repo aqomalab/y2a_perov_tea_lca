@@ -1,0 +1,2100 @@
+{
+ "first pass": {
+  "seconds": 260,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/stack.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/chang_seqC_lines.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/chang_seqC_steps.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/layer_map.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/source_tiers.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/inputs/chang_tools.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chen2021a/p008.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "\\b(ITO|PTAA|FAI|CsI|C60|BCP|Cr|Cu|copper|chromium|bathocuproine|formamidinium iodide|cesium iodide|caesium iodide)\\b",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library",
+     "glob": "{bhati2025a,liu2025a,chang2017a,chang2017b,li2018a,song2017a,song2018a,bhati2025b,dauskardt2026a,zafoschnig2020a,kajal2021a,cai2016a,rolston2020a,mathews2019a,chang2020a,dauskardt2022a,martin2021a,weerasinghe2024a}/*.txt",
+     "output_mode": "count"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/bhati2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/liu2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/li2018a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chang2017b/p015.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(C60|BCP|bathocuproine|PTAA|CsI|Cr\\b|chromium|ITO glass|ITO-glass|ITO/glass|Toluene|toluene)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library",
+     "glob": "{bhati2025a,liu2025a,chang2017a,chang2017b,li2018a,song2017a,song2018a,bhati2025b,zafoschnig2020a,kajal2021a,cai2016a,rolston2020a,mathews2019a,chang2020a,martin2021a,weerasinghe2024a}/*.txt",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chang2020a/p007.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/rolston2020a/p017.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(C60|BCP|PTAA|CsI|Cr\\b|ITO glass|ITO-glass|chromium|FAI|Cu\\b)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library",
+     "glob": "{dauskardt2022a,dauskardt2026a,song2017a,song2018a,cai2016a,kajal2021a,zafoschnig2020a,mathews2019a}/*.txt",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/dauskardt2026a/p082.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/dauskardt2026a/p083.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/dauskardt2026a/p088.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(PTAA|BCP|[Bb]athocuproine|CsI|[Cc]esium iodide|[Cc]aesium iodide|[Tt]oluene)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library",
+     "glob": "{debastiani2023a,zhang2024a,gao2026a,rolston2021a,pourjafari2022a,londono2025a,liu2026a,sofia2020a,messmer2020a,warren2026a,martin2023a,ahangharnejhad2022a,principe2026a,raju2025a,mcgovern2023a,nietodiaz2021a,nietodiaz2022a}/*.txt",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/principe2026a/p015.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(laser|Cr/Cu|Glass/ITO|scrib|subcell|EVA|epoxy)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chen2021a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/liu2025a/p003.txt",
+     "offset": 55,
+     "limit": 30
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(PTAA|Cr \\(|30 nm|Prepatterned|cover glass)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chen2021a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chen2021a/p004.txt",
+     "limit": 36
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_line_id": "ito_glass",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "ITO glass (substrate+TCO, layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 12.8,
+       "new_price_low": 12.8,
+       "new_price_high": 12.8,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Device is on prepatterned ITO glass, not FTO glass. Price is bhati2025a Table 2 'Substrate+TCO ITO glass' 1.28E+01 $/m2 at a reference capacity of 1.00E+06 m2/yr, with a 43.6% price decrease per 10x volume [V]. Usage is 1 m2/m2. No year stated, so 2025-1=2024 is used [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No range in the source; price year assumed. Patterning of the ITO is not in this price (the lab substrate was bought prepatterned; Chang's P1 laser step is kept).",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+         "supports": "layer cost 12.8 USD/m2, reference capacity 1e6 m2/yr, 43.6% per 10x"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Fabrication of perovskite solar cells and modules. Prepatterned ITO glass",
+         "supports": "substrate is ITO glass"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's Glass Cleaning step and lines. The paper cleans the ITO glass with a wet solvent clean before use [V]. Chang's DI water, ethanol and acetone lines stand in for the paper's soap, DI water, IPA and acetone [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were first cleaned by ultrasonication with soap, deionized water, isopropyl alcohol,",
+         "supports": "substrate is cleaned, so keep the step"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "TAA",
+       "new_line_id": "ptaa",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "PTAA",
+       "new_usage_nominal": 0.015,
+       "new_usage_low": 0.015,
+       "new_usage_high": 0.015,
+       "new_usage_unit": "g",
+       "new_price_nominal": 352.5,
+       "new_price_low": 352.5,
+       "new_price_high": 352.5,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; lab_process_replaced; no_range; cost_year_assumed",
+       "why": "The p-i-n substrate-side HTL is PTAA (8 nm). Per layer_map it goes in the TiO2 Spray Pyrolysis step. I searched tier-1 tables for PTAA (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a, dauskardt2026a): none gives a number. So the tier-2 chen2021a Table 1 is used: 352500 $/kg = 352.5 USD/g [C], a Solaris Chem sale (catalogue) price; usage 0.015 g/m2 [V]. Year 2021-1=2020 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale), no tier-1 source. Usage is the deposited film mass only (no wastage). Lab blade coating is mapped to Chang's spray-pyrolysis tool per layer_map; check the tool. No range.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PTAA (8 nm) 352500 0.015 5.29 (a)",
+         "supports": "price 352500 USD/kg, usage 0.015 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue (sale) price, lab_scale"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Acetylacetone",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Acetylacetone is a TiO2 precursor additive. The PTAA HTL (a solution in toluene) does not use it [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "solution with a concentration of 2.2 mg/mL in toluene was blade-coated on ITO/",
+         "supports": "HTL is PTAA in toluene, no TiO2 precursor"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Ethanol",
+       "new_line_id": "toluene",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "Toluene",
+       "new_usage_nominal": 6.82,
+       "new_usage_low": 6.82,
+       "new_usage_high": 6.82,
+       "new_usage_unit": "mL",
+       "new_price_nominal": 0.534,
+       "new_price_low": 0.534,
+       "new_price_high": 0.534,
+       "new_price_unit": "EUR/mL",
+       "new_price_year": 2024,
+       "new_flags": "lab_scale; lab_process_replaced; no_range",
+       "why": "The PTAA solvent is toluene at 2.2 mg/mL. Usage = 0.015 g/m2 PTAA / 2.2 mg/mL = 6.82 mL/m2 [C] (chen2021a). No tier-1 paper has toluene (I searched the same tier-1 tables). Tier-2 principe2026a Table 9 gives 53.40 EUR/100 mL = 0.534 EUR/mL [C], a 2024 retail price (stated).",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 retail catalogue price (lab_scale), far above a bulk solvent price. Usage counts only the solution for the dry film mass, with no coating wastage. No range.",
+       "price_source_study": "principe2026a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "solution with a concentration of 2.2 mg/mL in toluene was blade-coated on ITO/",
+         "supports": "concentration 2.2 mg/mL"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PTAA (8 nm) 352500 0.015 5.29 (a)",
+         "supports": "PTAA 0.015 g/m2 for the usage formula"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "Toluene, anhydrous Sigma-Aldrich 53.40 €/100 mL",
+         "supports": "price 53.40 EUR per 100 mL"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "– Retail prices in 2024 and quantity of materials required to produce an inverted",
+         "supports": "price year 2024, retail (catalogue) price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep the P1 laser step. The module is series-interconnected by laser ablation [V]. In the lab the ITO was bought prepatterned, but the factory ITO glass price (bhati2025a) does not include patterning, so the factory does its own P1 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The lab substrate was prepatterned (P1 done by the supplier). Decide whether the factory P1 is kept or is in the substrate price.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Fabrication of perovskite solar cells and modules. Prepatterned ITO glass",
+         "supports": "substrate was prepatterned"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "series interconnection between subcells in the module.",
+         "supports": "monolithic series interconnection"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is planar p-i-n: glass/ITO/PTAA/perovskite/C60/BCP/Cr/Cu with no mesoporous scaffold [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm) to complete the perovskite solar cell",
+         "supports": "no scaffold layer in the stack"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep Chang's PbI2 and DMF lines. Lab one-step blade coating from 2-ME/DMSO (1 um film) is replaced by Chang's scalable two-step route [A]. The B-site is Pb only and the halide is I only, so no extra B-site line is needed [V].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "stack detail not in the library: perovskite coating 'similar to previous studies9' (ref 9 not in library/). Also, Chang's PbI2 usage (1.4 g/m2) is for Chang's film; this paper costs 3.12 g/m2 for a 1 um film.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "knife blowing by using a precursor solution containing 1.0 M FAPbI3 and 0.11 M",
+         "supports": "Pb iodide perovskite; lab one-step process"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "was similar to previous studies9. The Cs0.1FA0.9PbI3 perovskite films were blade-",
+         "supports": "process partly given in ref 9 (not in library)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: the module is interconnected by laser ablation before and after the metal electrode (P2, P3) [V]. Chang's laser steps stay per layer_map v2. This step stands in for one of the paper's two laser ablations [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "fabrication. For fabricating modules, laser ablation was applied before and after the",
+         "supports": "laser scribing used for the module"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "fai",
+       "new_step": "Dip coat MAI",
+       "new_item": "FAI",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "lab_process_replaced; cost_year_assumed",
+       "why": "The A site is FA (Cs0.1FA0.9PbI3), so MAI is replaced by FAI. Tier-1 chang2017b Table S8 gives FAI usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g [V]. The year is not stated, so 2017-1=2016 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "chang2017b's FAI usage is for its CSIRO mixed MAI/FAI process, so it may understate FAI for an FA0.9 film (chen2021a costs 1.05 g/m2 for 1 um). Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage and price with ranges"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "coated at 20 mm/s with 250-µm coating gap at room temperature under nitrogen",
+         "supports": "context of lab blade coating (process replaced)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "csi",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": 0.18,
+       "new_usage_low": 0.18,
+       "new_usage_high": 0.18,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.08,
+       "new_price_low": 2.08,
+       "new_price_high": 2.08,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "The Cs A-site (Cs0.1) gets a CsI line in Dip coat MAI per layer_map. I searched tier-1 tables for CsI (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a; dauskardt2026a Fig. 86 has a chart only) and found none. Tier-2 chen2021a Table 1: 2080 $/kg = 2.08 USD/g [C], Sigma-Aldrich sale price; usage 0.18 g/m2 [V]. Year 2021-1=2020 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale); usage is film mass for a 1 um film; no range. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+         "supports": "price 2080 USD/kg, usage 0.18 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue sale price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "facl",
+       "new_step": "Dip coat MAI",
+       "new_item": "formamidinium chloride (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has an FACl additive at ~1.5 mol% of Pb [V]. No library source gives a usage per m2 or a price, so both are null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage for FACl. Case is a lower bound. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were added into the solution as additives at molar percentages of ~1.0%, ~1.5%,",
+         "supports": "additive amounts (molar % to Pb)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "peacl",
+       "new_step": "Dip coat MAI",
+       "new_item": "phenylethyl ammonium chloride (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has a PEACl additive at ~0.15 mol% of Pb [V]. No library source gives a usage or a price, so both are null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage for PEACl (likely negligible). Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "hypophosphite, formamidinium chloride, and phenylethyl ammonium chloride",
+         "supports": "additives present"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fahp",
+       "new_step": "Dip coat MAI",
+       "new_item": "formamidinium hypophosphite (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has a formamidinium hypophosphite additive at ~1.0 mol% of Pb [V]. No library source gives a usage or a price, so both are null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were added into the solution as additives at molar percentages of ~1.0%, ~1.5%,",
+         "supports": "additive amount ~1.0%"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_line_id": "c60",
+       "new_step": "Coat HTM",
+       "new_item": "C60",
+       "new_usage_nominal": 0.1008,
+       "new_usage_low": 0.1008,
+       "new_usage_high": 0.1008,
+       "new_usage_unit": "g",
+       "new_price_nominal": 21.4,
+       "new_price_low": 21.4,
+       "new_price_high": 21.4,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2024,
+       "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+       "why": "The top-side ETL in p-i-n is C60 (30 nm); per layer_map it goes in Coat HTM. Tier-1 liu2025a Table 1 (100 MW model, C60 30 nm) gives 0.0504 g/m2 at 21.4 $/g with a utilisation of 0.50. Usage = 0.0504/0.50 = 0.1008 g/m2 [C]; price 21.4 USD/g [V]. Year 2025-1=2024 [A]. li2018a (160,000 $/kg, 0.026 g) was not used because its film thickness is not stated.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range. liu2025a's usage is for evaporation (utilisation 0.50), but the step uses Chang's blade coater per layer_map. The '$ g−2' unit in liu2025a is read as $/g (its cost 2.16 = 0.0504*21.4/0.5 confirms this).",
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "2 0.0504 g 21.4 $ ­g−2 0.50 2.16",
+         "supports": "C60 usage 0.0504 g, price 21.4, utilisation 0.50, cost 2.16"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Consumption and price of perovskite solar module materials",
+         "supports": "table is material consumption and price per m2"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "­C60, ­SnOx, ITO and Cu are 15, 600, 30, 10, 300 and 150 nm, respec-",
+         "supports": "C60 thickness 30 nm, same as the device"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "C60 (30 nm) 59950 0.05 3.00 (a)",
+         "supports": "device C60 is 30 nm"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Li-TFSI is a P3HT dopant. The C60 ETL is undoped (the paper lists no dopant) [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "neat C60 ETL"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "tBP is a P3HT HTM additive. The C60 ETL uses none [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "neat C60 ETL"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Chang's Chlorobenzene line is kept as the solvent for blade-coating C60 in the factory; the lab evaporates C60 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assumed solvent and Chang's usage. If C60 is evaporated in the factory (as in the lab and in liu2025a), remove the chlorobenzene line and move C60 to an evaporator step.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "lab process is evaporation"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: this is the P2 scribe before the metal electrode, which the paper applies [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "fabrication. For fabricating modules, laser ablation was applied before and after the",
+         "supports": "laser ablation before the metal deposition"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat BCP",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "BCP (6 nm) is an extra interlayer with no Chang step. Per layer_map (interlayer: blade-coat like Coat HTM), it gets its own Blade Coater and Drier step [A]. The lab evaporates it.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool assumed per layer_map; the lab evaporates BCP. dauskardt2026a sprays BCP from solution, so a solution route is plausible.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Blade Coater and Drier",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "BCP layer present"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "bcp",
+       "new_step": "Coat BCP",
+       "new_item": "BCP (bathocuproine)",
+       "new_usage_nominal": 0.007,
+       "new_usage_low": 0.007,
+       "new_usage_high": 0.007,
+       "new_usage_unit": "g",
+       "new_price_nominal": 72.2,
+       "new_price_low": 72.2,
+       "new_price_high": 72.2,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "I searched tier-1 tables for BCP (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a, dauskardt2026a) and found none. Tier-2 chen2021a Table 1: 72200 $/kg = 72.2 USD/g [C], TCI America sale price; usage 0.007 g/m2 [V]. Year 2021-1=2020 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale); usage is the film mass only; no range. No solvent line (no library source for a BCP solvent usage).",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "BCP (6 nm) 72200 0.007 0.51 (d)",
+         "supports": "price 72200 USD/kg, usage 0.007 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue sale price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "cucr",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Cu+Cr electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 0.11,
+       "new_price_low": 0.11,
+       "new_price_high": 0.11,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "The module electrode is Cr (30 nm)/Cu (150 nm), not Ag. Tier-1 bhati2025a Table 2 'Electrode Cu+Cr' gives 1.10E-01 $/m2 at a reference capacity of 5.00E+05 m2/yr, with a 52.2% decrease per 10x volume [V]. Usage 1 m2/m2. Year 2025-1=2024 [A]. This one line covers both metals; the Cr evaporation step (below) has no material line. Chang's Mask line is kept.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "No range; year assumed. It is not stated whether the layer cost includes evaporation losses; Chang's Mask line is kept (possible double count of patterning consumables).",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Cu+Cr 52.2% 5.00E+05 1.10E−01",
+         "supports": "layer cost 0.11 USD/m2, capacity 5e5 m2/yr, 52.2% per 10x"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "deposition of the metal electrode (30 nm of Cr and 150 nm of Cu) to complete the",
+         "supports": "electrode is Cr/Cu"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Evaporation of Cr contact",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Cr (30 nm) is a separate evaporated layer under Cu, so it gets its own Evaporator pass [V]. Its material is in the bhati2025a Cu+Cr layer cost on the silver-step line, so no add_line.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Evaporator",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "(Cr) for thermal evaporation were purchased from Kurt J. Lesker company.",
+         "supports": "Cr is thermally evaporated"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's Glass/EVA/Edge Seal, ribbon and solder lines. The module is rigid glass-glass, with a back cover glass on a ~300 um epoxy encapsulant [V]. Chang's EVA stands in for the epoxy [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Encapsulant is epoxy, not EVA; edge seal and ribbon are not described in the paper.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "sulated by a back cover glass using a Gorilla epoxy coated at the top sides of the",
+         "supports": "glass-glass encapsulation with epoxy"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: every factory module needs a J-box, test and packaging (layer_map). The paper's module is J-V tested [V].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Device characterizations. The power conversion efficiency of perovskite solar cell",
+         "supports": "module is tested"
+        }
+       ]
+      }
+     ],
+     "new_tools": [],
+     "stack_notes": "Main device is the encapsulated module from Fig. 2a: glass/ITO/PTAA/Cs0.1FA0.9PbI3/C60/BCP/Cr/Cu/epoxy/back glass. The cells (no Cr) and the PbI2-purity variants (99.99%, recycled, 99%) are not separate stacks in stack.csv, so all rows are in one case, 'both'. Interlayer BCP has no Chang step; it was added as 'Coat BCP' (blade coater, per layer_map). Cr was added as its own evaporator step. Perovskite additives (formamidinium hypophosphite, FACl, PEACl) have no source, so they are null lines (lower bound). Things the student should look up: (1) the perovskite coating is 'similar to previous studies9', and ref 9 is not in library/; (2) whether the prepatterned ITO means the factory P1 step should go; (3) the factory route for C60 and BCP (lab: evaporation; here, per layer_map: blade coater). PTAA, CsI and BCP use tier-2 catalogue prices from chen2021a's own Table 1, because no tier-1 table has them.",
+     "summary": "Changes from Chang Sequence C: FTO glass becomes ITO glass (bhati2025a, 12.8 USD/m2 layer cost). The TiO2 spray step becomes the PTAA HTL: TAA→PTAA, ethanol→toluene, acetylacetone removed, with tier-2 catalogue prices. The mesoporous scaffold print is removed. The perovskite keeps Chang's two-step PbI2/dip route, with MAI→FAI (chang2017b, with range), a CsI line added (tier 2) and three null additive lines. The Coat HTM step becomes the C60 ETL: P3HT→C60 (liu2025a), Li-TFSI and tBP removed, chlorobenzene kept as an assumption. A new blade-coat step adds BCP (tier 2). The silver contact becomes a Cu+Cr electrode (bhati2025a layer cost), with a new evaporator step for Cr. Glass cleaning, all three laser steps (the module is laser-interconnected), glass-glass encapsulation (epoxy instead of EVA) and the J-box are kept with notes. No new tool types were needed."
+    }
+   }
+  ]
+ },
+ "fix round": {
+  "seconds": 108,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)formamidinium chlor|FACl|formamidinium",
+     "path": "library/chang2017b",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)formamidinium chlor|FACl\\b",
+     "path": "library",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_chen2021a_8fydaxlh/library/chang2017b/p019.txt",
+     "limit": 4
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "FTO Glass Receipt",
+       "item": "FTO Glass",
+       "new_line_id": "ito_glass",
+       "new_step": "FTO Glass Receipt",
+       "new_item": "ITO glass (substrate+TCO, layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 12.8,
+       "new_price_low": 12.8,
+       "new_price_high": 12.8,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "Device is on prepatterned ITO glass, not FTO glass. Price [C]: bhati2025a Table 2 'Substrate+TCO ITO glass' 1.28E+01 $/m2 = 1.28 x 10 = 12.8 USD/m2, at a reference capacity of 1.00E+06 m2/yr, with a 43.6% price decrease per 10x volume. Usage is 1 m2/m2 (layer cost). No year stated, so 2025-1=2024 is used [A]. (v3 fix: label set to [C] and the formula given, because the quote writes the price in E notation.)",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range in the source; price year assumed. Patterning of the ITO is not in this price (the lab substrate was bought prepatterned; Chang's P1 laser step is kept).",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+         "supports": "layer cost 1.28E+01 = 12.8 USD/m2, reference capacity 1e6 m2/yr, 43.6% per 10x"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Fabrication of perovskite solar cells and modules. Prepatterned ITO glass",
+         "supports": "substrate is ITO glass"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's Glass Cleaning step and lines. The paper cleans the ITO glass with a wet solvent clean before use [V]. Chang's DI water, ethanol and acetone lines stand in for the paper's soap, DI water, IPA and acetone [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were first cleaned by ultrasonication with soap, deionized water, isopropyl alcohol,",
+         "supports": "substrate is cleaned, so keep the step"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "TAA",
+       "new_line_id": "ptaa",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "PTAA",
+       "new_usage_nominal": 0.015,
+       "new_usage_low": 0.015,
+       "new_usage_high": 0.015,
+       "new_usage_unit": "g",
+       "new_price_nominal": 352.5,
+       "new_price_low": 352.5,
+       "new_price_high": 352.5,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; lab_process_replaced; no_range; cost_year_assumed",
+       "why": "The p-i-n substrate-side HTL is PTAA (8 nm); per layer_map it goes in the TiO2 Spray Pyrolysis step. Tier-1 tables searched for PTAA (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a, dauskardt2026a): none gives a number, so tier-2 chen2021a Table 1 is used. Price [C] = 352500 $/kg / 1000 g/kg = 352.5 USD/g (Solaris Chem catalogue price); usage 0.015 g/m2 [V]. Year 2021-1=2020 [A]. (v3 fix: label [C] with the formula.)",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale), no tier-1 source. Usage is the deposited film mass only (no wastage). Lab blade coating is mapped to Chang's spray-pyrolysis tool per layer_map; check the tool. No range; year assumed.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PTAA (8 nm) 352500 0.015 5.29 (a)",
+         "supports": "price 352500 USD/kg (/1000 = 352.5 USD/g), usage 0.015 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue (sale) price, lab_scale"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Acetylacetone",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Acetylacetone is a TiO2 precursor additive. The PTAA HTL (a solution in toluene) does not use it [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "solution with a concentration of 2.2 mg/mL in toluene was blade-coated on ITO/",
+         "supports": "HTL is PTAA in toluene, no TiO2 precursor"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "Ethanol",
+       "new_line_id": "toluene",
+       "new_step": "TiO2 Spray Pyrolysis",
+       "new_item": "Toluene",
+       "new_usage_nominal": 6.82,
+       "new_usage_low": 6.82,
+       "new_usage_high": 6.82,
+       "new_usage_unit": "mL",
+       "new_price_nominal": 0.534,
+       "new_price_low": 0.534,
+       "new_price_high": 0.534,
+       "new_price_unit": "EUR/mL",
+       "new_price_year": 2024,
+       "new_flags": "lab_scale; lab_process_replaced; no_range",
+       "why": "The PTAA solvent is toluene at 2.2 mg/mL. Usage = 0.015 g/m2 PTAA / 2.2 mg/mL = 6.82 mL/m2 [C] (chen2021a). No tier-1 paper has toluene (I searched the same tier-1 tables). Tier-2 principe2026a Table 9 gives 53.40 EUR/100 mL = 0.534 EUR/mL [C], a 2024 retail price (stated).",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 retail catalogue price (lab_scale), far above a bulk solvent price. Usage counts only the solution for the dry film mass, with no coating wastage. No range.",
+       "price_source_study": "principe2026a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "solution with a concentration of 2.2 mg/mL in toluene was blade-coated on ITO/",
+         "supports": "concentration 2.2 mg/mL"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "PTAA (8 nm) 352500 0.015 5.29 (a)",
+         "supports": "PTAA 0.015 g/m2 for the usage formula"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "Toluene, anhydrous Sigma-Aldrich 53.40 €/100 mL",
+         "supports": "price 53.40 EUR per 100 mL"
+        },
+        {
+         "study_id": "principe2026a",
+         "page": 15,
+         "quote": "– Retail prices in 2024 and quantity of materials required to produce an inverted",
+         "supports": "price year 2024, retail (catalogue) price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep the P1 laser step. The module is series-interconnected by laser ablation [V]. In the lab the ITO was bought prepatterned, but the factory ITO glass price (bhati2025a) does not include patterning, so the factory does its own P1 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The lab substrate was prepatterned (P1 done by the supplier). Decide whether the factory P1 is kept or is in the substrate price.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Fabrication of perovskite solar cells and modules. Prepatterned ITO glass",
+         "supports": "substrate was prepatterned"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "series interconnection between subcells in the module.",
+         "supports": "monolithic series interconnection"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device is planar p-i-n: glass/ITO/PTAA/perovskite/C60/BCP/Cr/Cu with no mesoporous scaffold [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm) to complete the perovskite solar cell",
+         "supports": "no scaffold layer in the stack"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Keep Chang's PbI2 and DMF lines. Lab one-step blade coating from 2-ME/DMSO (1 um film) is replaced by Chang's scalable two-step route [A]. The B-site is Pb only and the halide is I only, so no extra B-site line is needed [V].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "stack detail not in the library: perovskite coating 'similar to previous studies9' (ref 9 not in library/). Also, Chang's PbI2 usage (1.4 g/m2) is for Chang's film; this paper costs 3.12 g/m2 for a 1 um film.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "knife blowing by using a precursor solution containing 1.0 M FAPbI3 and 0.11 M",
+         "supports": "Pb iodide perovskite; lab one-step process"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "was similar to previous studies9. The Cs0.1FA0.9PbI3 perovskite films were blade-",
+         "supports": "process partly given in ref 9 (not in library)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: the module is interconnected by laser ablation before and after the metal electrode (P2, P3) [V]. Chang's laser steps stay per layer_map v2. This step stands in for one of the paper's two laser ablations [A].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "fabrication. For fabricating modules, laser ablation was applied before and after the",
+         "supports": "laser scribing used for the module"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Dip coat MAI",
+       "item": "MAI",
+       "new_line_id": "fai",
+       "new_step": "Dip coat MAI",
+       "new_item": "FAI",
+       "new_usage_nominal": 0.14,
+       "new_usage_low": 0.13,
+       "new_usage_high": 0.15,
+       "new_usage_unit": "g",
+       "new_price_nominal": 1.14,
+       "new_price_low": 0.73,
+       "new_price_high": 1.7,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2016,
+       "new_flags": "lab_process_replaced; cost_year_assumed",
+       "why": "The A site is FA (Cs0.1FA0.9PbI3), so MAI is replaced by FAI. Tier-1 chang2017b Table S8 gives FAI usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g [V]. The year is not stated, so 2017-1=2016 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "chang2017b's FAI usage is for its CSIRO mixed MAI/FAI process, so it may understate FAI for an FA0.9 film (chen2021a costs 1.05 g/m2 for 1 um). Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": "chang2017b",
+       "usage_source_study": "chang2017b",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chang2017b",
+         "page": 15,
+         "quote": "R2R Coat - CSIRO FAI g 0.14 (0.13-0.15) [1 ] 1.14 (0.73-1.7) [16 ]",
+         "supports": "FAI usage and price with ranges"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "coated at 20 mm/s with 250-µm coating gap at room temperature under nitrogen",
+         "supports": "context of lab blade coating (process replaced)"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "csi",
+       "new_step": "Dip coat MAI",
+       "new_item": "CsI",
+       "new_usage_nominal": 0.18,
+       "new_usage_low": 0.18,
+       "new_usage_high": 0.18,
+       "new_usage_unit": "g",
+       "new_price_nominal": 2.08,
+       "new_price_low": 2.08,
+       "new_price_high": 2.08,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "The Cs A-site (Cs0.1) gets a CsI line in Dip coat MAI per layer_map. Tier-1 tables searched for CsI (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a; dauskardt2026a Fig. 86 has a chart only): none. Tier-2 chen2021a Table 1: price [C] = 2080 $/kg / 1000 g/kg = 2.08 USD/g (Sigma-Aldrich sale price); usage 0.18 g/m2 [V]. Year 2021-1=2020 [A]. (v3 fix: label [C] with the formula.)",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale); usage is film mass for a 1 um film; no range; year assumed. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "CsI (Perovskite 1 µm) 2080 0.18 0.37 (b)",
+         "supports": "price 2080 USD/kg (/1000 = 2.08 USD/g), usage 0.18 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue sale price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "facl",
+       "new_step": "Dip coat MAI",
+       "new_item": "formamidinium chloride (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has an FACl additive at ~1.5 mol% of Pb [V]. Re-checked for the v3 lookup gate: the tier-1 hit in chang2017b p19 is reference [16], a Dyesol web page for formamidinium IODIDE (the FAI price already used on the FAI line), not formamidinium chloride; a grep of all of library/ finds FACl only in chen2021a (no price, no usage per m2) and in a reference title in kawashimahirano2026a. So usage and price stay null (lower bound); not estimated.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage for FACl in library/ (the gate's tier-1 match is the FAI reference, not FACl; please confirm). Case is a lower bound. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were added into the solution as additives at molar percentages of ~1.0%, ~1.5%,",
+         "supports": "additive amounts (molar % to Pb)"
+        },
+        {
+         "study_id": "chang2017b",
+         "page": 19,
+         "quote": "[16] Dyesol web site, http://www.dyesol.com/products/dsc-materials/perovskite-precursors/ formamidinium-iodide.html, accessed: 2016-08-29.",
+         "supports": "the tier-1 match is a reference for formamidinium iodide, not FACl"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "peacl",
+       "new_step": "Dip coat MAI",
+       "new_item": "phenylethyl ammonium chloride (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has a PEACl additive at ~0.15 mol% of Pb [V]. No library source gives a usage or a price, so both are null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage for PEACl (likely negligible). Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "hypophosphite, formamidinium chloride, and phenylethyl ammonium chloride",
+         "supports": "additives present"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "fahp",
+       "new_step": "Dip coat MAI",
+       "new_item": "formamidinium hypophosphite (additive)",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "g",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "USD/g",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The precursor has a formamidinium hypophosphite additive at ~1.0 mol% of Pb [V]. No library source gives a usage or a price, so both are null.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Missing price and usage. Stack detail not in the library: perovskite coating 'similar to previous studies9'.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "were added into the solution as additives at molar percentages of ~1.0%, ~1.5%,",
+         "supports": "additive amount ~1.0%"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Coat HTM",
+       "item": "P3HT",
+       "new_line_id": "c60",
+       "new_step": "Coat HTM",
+       "new_item": "C60",
+       "new_usage_nominal": 0.1008,
+       "new_usage_low": 0.1008,
+       "new_usage_high": 0.1008,
+       "new_usage_unit": "g",
+       "new_price_nominal": 21.4,
+       "new_price_low": 21.4,
+       "new_price_high": 21.4,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2024,
+       "new_flags": "lab_process_replaced; no_range; cost_year_assumed",
+       "why": "The top-side ETL in p-i-n is C60 (30 nm); per layer_map it goes in Coat HTM. Tier-1 liu2025a Table 1 (100 MW model, C60 30 nm) gives 0.0504 g/m2 at 21.4 $/g with a utilisation of 0.50. Usage = 0.0504/0.50 = 0.1008 g/m2 [C]; price 21.4 USD/g [V]. Year 2025-1=2024 [A]. li2018a (160,000 $/kg, 0.026 g) was not used because its film thickness is not stated.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range. liu2025a's usage is for evaporation (utilisation 0.50), but the step uses Chang's blade coater per layer_map. The '$ g−2' unit in liu2025a is read as $/g (its cost 2.16 = 0.0504*21.4/0.5 confirms this).",
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "2 0.0504 g 21.4 $ ­g−2 0.50 2.16",
+         "supports": "C60 usage 0.0504 g, price 21.4, utilisation 0.50, cost 2.16"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Consumption and price of perovskite solar module materials",
+         "supports": "table is material consumption and price per m2"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "­C60, ­SnOx, ITO and Cu are 15, 600, 30, 10, 300 and 150 nm, respec-",
+         "supports": "C60 thickness 30 nm, same as the device"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "C60 (30 nm) 59950 0.05 3.00 (a)",
+         "supports": "device C60 is 30 nm"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "Li-TFSI",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Li-TFSI is a P3HT dopant. The C60 ETL is undoped (the paper lists no dopant) [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "neat C60 ETL"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Coat HTM",
+       "item": "tert-butylpyridine",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "tBP is a P3HT HTM additive. The C60 ETL uses none [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "neat C60 ETL"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "Chang's Chlorobenzene line is kept as the solvent for blade-coating C60 in the factory; the lab evaporates C60 [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assumed solvent and Chang's usage. If C60 is evaporated in the factory (as in the lab and in liu2025a), remove the chlorobenzene line and move C60 to an evaporator step.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "lab process is evaporation"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: this is the P2 scribe before the metal electrode, which the paper applies [V].",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "fabrication. For fabricating modules, laser ablation was applied before and after the",
+         "supports": "laser ablation before the metal deposition"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Coat BCP",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "lab_process_replaced",
+       "why": "BCP (6 nm) is an extra interlayer with no Chang step. Per layer_map (interlayer: blade-coat like Coat HTM), it gets its own Blade Coater and Drier step [A]. The lab evaporates it.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Tool assumed per layer_map; the lab evaporates BCP. dauskardt2026a sprays BCP from solution, so a solution route is plausible.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Blade Coater and Drier",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Then the perovskite films were thermally evaporated with C60 (30 nm), BCP (6 nm), and Cu (150 nm)",
+         "supports": "BCP layer present"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "bcp",
+       "new_step": "Coat BCP",
+       "new_item": "BCP (bathocuproine)",
+       "new_usage_nominal": 0.007,
+       "new_usage_low": 0.007,
+       "new_usage_high": 0.007,
+       "new_usage_unit": "g",
+       "new_price_nominal": 72.2,
+       "new_price_low": 72.2,
+       "new_price_high": 72.2,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2020,
+       "new_flags": "lab_scale; no_range; cost_year_assumed",
+       "why": "Tier-1 tables searched for BCP (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a, dauskardt2026a): none. Tier-2 chen2021a Table 1: price [C] = 72200 $/kg / 1000 g/kg = 72.2 USD/g (TCI America sale price); usage 0.007 g/m2 [V]. Year 2021-1=2020 [A]. (v3 fix: label [C] with the formula.)",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "Tier-2 catalogue price (lab_scale); usage is the film mass only; no range; year assumed. No solvent line (no library source for a BCP solvent usage).",
+       "price_source_study": "chen2021a",
+       "usage_source_study": "chen2021a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "BCP (6 nm) 72200 0.007 0.51 (d)",
+         "supports": "price 72200 USD/kg (/1000 = 72.2 USD/g), usage 0.007 g/m2"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Note: Sale price from (a) Solaris Chem, (b) Sigma-Aldrich, (c) Greatcell Solar, (d) TCI America, (e) Kurt J. Lesker Company, and (f) ResinTech Inc.",
+         "supports": "catalogue sale price"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "cucr",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Cu+Cr electrode (layer cost)",
+       "new_usage_nominal": 1,
+       "new_usage_low": 1,
+       "new_usage_high": 1,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 0.11,
+       "new_price_low": 0.11,
+       "new_price_high": 0.11,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+       "why": "The module electrode is Cr (30 nm)/Cu (150 nm), not Ag. Price [C]: tier-1 bhati2025a Table 2 'Electrode Cu+Cr' 1.10E-01 $/m2 = 1.10 x 0.1 = 0.11 USD/m2, at a reference capacity of 5.00E+05 m2/yr, with a 52.2% decrease per 10x volume. Usage 1 m2/m2 (layer cost). Year 2025-1=2024 [A]. This one line covers both metals; the Cr evaporation step has no material line. Chang's Mask line is kept. (v3 fix: label [C] with the formula, because the quote writes the price in E notation.)",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range; year assumed. It is not stated whether the layer cost includes evaporation losses; Chang's Mask line is kept (possible double count of patterning consumables).",
+       "price_source_study": "bhati2025a",
+       "usage_source_study": "bhati2025a",
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 4,
+         "quote": "Electrode Cu+Cr 52.2% 5.00E+05 1.10E−01",
+         "supports": "layer cost 1.10E-01 = 0.11 USD/m2, capacity 5e5 m2/yr, 52.2% per 10x"
+        },
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "deposition of the metal electrode (30 nm of Cr and 150 nm of Cu) to complete the",
+         "supports": "electrode is Cr/Cu"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Evaporation of Cr contact",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Cr (30 nm) is a separate evaporated layer under Cu, so it gets its own Evaporator pass [V]. Its material is in the bhati2025a Cu+Cr layer cost on the silver-step line, so no add_line.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Evaporator",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "(Cr) for thermal evaporation were purchased from Kurt J. Lesker company.",
+         "supports": "Cr is thermally evaporated"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's Glass/EVA/Edge Seal, ribbon and solder lines. The module is rigid glass-glass, with a back cover glass on a ~300 um epoxy encapsulant [V]. Chang's EVA stands in for the epoxy [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Encapsulant is epoxy, not EVA; edge seal and ribbon are not described in the paper.",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "sulated by a back cover glass using a Gorilla epoxy coated at the top sides of the",
+         "supports": "glass-glass encapsulation with epoxy"
+        }
+       ]
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "J-box, test and package",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep: every factory module needs a J-box, test and packaging (layer_map). The paper's module is J-V tested [V].",
+       "label": "[A]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "",
+       "sources": [
+        {
+         "study_id": "chen2021a",
+         "page": 8,
+         "quote": "Device characterizations. The power conversion efficiency of perovskite solar cell",
+         "supports": "module is tested"
+        }
+       ]
+      }
+     ],
+     "new_tools": [],
+     "stack_notes": "Main device is the encapsulated module from Fig. 2a: glass/ITO/PTAA/Cs0.1FA0.9PbI3/C60/BCP/Cr/Cu/epoxy/back glass. The cells (no Cr) and the PbI2-purity variants (99.99%, recycled, 99%) are not separate stacks in stack.csv, so all rows are in one case, 'both'. Interlayer BCP has no Chang step; it was added as 'Coat BCP' (blade coater, per layer_map). Cr was added as its own evaporator step. Perovskite additives (formamidinium hypophosphite, FACl, PEACl) have no source in library/, so they are null lines (lower bound). The fix-round lookup gate matched FACl to chang2017b p19, but that text is reference [16], a Dyesol page for formamidinium iodide (already used for FAI), so FACl stays null. Things the student should look up: (1) the perovskite coating is 'similar to previous studies9', and ref 9 is not in library/; (2) whether the prepatterned ITO means the factory P1 step should go; (3) the factory route for C60 and BCP (lab: evaporation; here, per layer_map: blade coater); (4) whether the FACl gate match is a false positive. PTAA, CsI and BCP use tier-2 catalogue prices from chen2021a's own Table 1, because no tier-1 table has them.",
+     "summary": "Changes from Chang Sequence C: FTO glass becomes ITO glass (bhati2025a, 1.28E+01 = 12.8 USD/m2 layer cost). The TiO2 spray step becomes the PTAA HTL: TAA→PTAA, ethanol→toluene, acetylacetone removed, with tier-2 catalogue prices. The mesoporous scaffold print is removed. The perovskite keeps Chang's two-step PbI2/dip route, with MAI→FAI (chang2017b, with range), a CsI line added (tier 2) and three null additive lines. The Coat HTM step becomes the C60 ETL: P3HT→C60 (liu2025a), Li-TFSI and tBP removed, chlorobenzene kept as an assumption. A new blade-coat step adds BCP (tier 2). The silver contact becomes a Cu+Cr electrode (bhati2025a layer cost, 1.10E-01 = 0.11 USD/m2), with a new evaporator step for Cr. Glass cleaning, all three laser steps (the module is laser-interconnected), glass-glass encapsulation (epoxy instead of EVA) and the J-box are kept with notes. Fix round v3: the five rows whose prices were unit conversions ($/kg→$/g) or E-notation values are now labelled [C] with the formula in why; the FACl row keeps null usage and price because the tier-1 match was a reference for formamidinium iodide, not FACl. No new tool types were needed."
+    }
+   }
+  ]
+ }
+}

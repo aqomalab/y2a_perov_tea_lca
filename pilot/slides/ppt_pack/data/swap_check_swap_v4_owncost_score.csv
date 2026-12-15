@@ -1,0 +1,6 @@
+study_id,rows,correct,unsure,wrong_decision,wrong_value,wrong_source,wrong_unit,missed,accuracy_pct
+weerasinghe2024a,43,40,0,0,2,1,0,1,93.0
+chen2021a,25,24,1,0,0,0,0,0,100.0
+liu2025a,33,27,0,6,0,0,0,0,81.8
+martin2021a,26,26,0,0,0,0,0,0,100.0
+ALL,127,117,1,6,2,1,0,1,92.9

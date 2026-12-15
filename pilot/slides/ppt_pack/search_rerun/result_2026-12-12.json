@@ -1,0 +1,19 @@
+{
+  "run_date": "2026-12-12",
+  "queries": {
+    "TEA": "perovskite AND (photovoltaic OR photovoltaics OR \"solar cell\" OR \"solar cells\" OR \"solar module\" OR \"solar modules\") AND (\"techno-economic\" OR technoeconomic OR \"cost analysis\" OR \"manufacturing cost\" OR \"cost model\" OR \"levelized cost\" OR \"levelised cost\" OR \"cost assessment\" OR \"cost of electricity\")",
+    "LCA": "perovskite AND (photovoltaic OR photovoltaics OR \"solar cell\" OR \"solar cells\" OR \"solar module\" OR \"solar modules\") AND (\"life cycle assessment\" OR \"life-cycle assessment\" OR \"life cycle analysis\" OR \"carbon footprint\" OR \"energy payback\" OR \"environmental impact assessment\")"
+  },
+  "TEA": {
+    "records": 514,
+    "after_2019": 428,
+    "pct_after_2019": 83.3
+  },
+  "LCA": {
+    "records": 354,
+    "after_2019": 307,
+    "pct_after_2019": 86.7
+  },
+  "sum_before_dedup": 868,
+  "unique_after_dedup": 815
+}

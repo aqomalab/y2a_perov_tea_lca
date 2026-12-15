@@ -1,0 +1,29 @@
+{
+ "study_id": "liu2025a",
+ "record_id": "R0079",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "Here, we estimated the cost of PSMs as well as LCOE based on 100 MW",
+ "page": 3,
+ "note": "The authors build their own bottom-up manufacturing cost for an inverted single-junction perovskite module on a 100 MW/year line. It covers materials (Table 1), capital and other costs, giving 0.57 USD/W. They also compute an LCOE, but it rests on this own module cost, so E4 does not apply.",
+ "cost_evidence": [
+  {
+   "quote": "The total manufacturing cost of the module was estimated to be 0.57",
+   "page": 4,
+   "what": "total module manufacturing cost, USD per W, current case (15% efficiency, 50% yield)"
+  },
+  {
+   "quote": "And the corresponding materials cost was calculated to be about 0.39",
+   "page": 4,
+   "what": "materials cost, USD per W, current case (15% efficiency, 50% yield); Table 1 gives 29.3 USD per m2"
+  },
+  {
+   "quote": "efficiency of 20% and a yield of 90%, the corresponding manufacturing cost is 0.238",
+   "page": 6,
+   "what": "module manufacturing cost, USD per W, scenario 1 (20% efficiency, 90% yield)"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}

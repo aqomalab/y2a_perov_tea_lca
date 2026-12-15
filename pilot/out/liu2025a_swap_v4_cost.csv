@@ -1,0 +1,2 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+both,100.79,94.51,115.69,148.93,0.84,yes,equipment of step Sputtering of NiOx (tool 'Magnetron Sputter' not usable); equipment of step RPD of SnOx (tool 'Reactive Plasma Deposition' not usable); equipment of step Sputtering of ITO (tool 'Magnetron Sputter' not usable)

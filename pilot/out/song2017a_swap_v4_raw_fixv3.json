@@ -1,0 +1,611 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_line_id": "L_ITOglass",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "ITO glass (substrate + TCO)",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 12.8,
+   "new_price_low": 12.8,
+   "new_price_high": 12.8,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed",
+   "why": "Reference module is ITO on a rigid glass substrate, so Chang's bought FTO glass is replaced by bought ITO glass. Price [C]: 1.28E+01 USD/m2 from bhati2025a Table 2 'Substrate+TCO ITO glass' written in decimal: 1.28 x 10^1 = 12.8 USD/m2 (reference capacity 1.00E+06 m2/yr, 43.6 % price decrease per 10x volume); no range given; year = OpenAlex 2025 - 1. Fix round: label changed from [A] to [C] because the price is a notation conversion of the quoted 1.28E+01; the value is unchanged. Song states ITO is made by industrial magnetron sputtering in its own line; here it is bought as coated glass, as in Chang's FTO step (assumption, see check_reason).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "no_range; cost year assumed; assumption: song2017a sputters ITO itself (tool/energy not in bought price) and its own ITO and glass prices are in ESI Tables S1-S2, not in the library; stack detail not in the library: ITO thickness and glass type (ESI).",
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we selected a monolithic module geometry based on a rigid glass substrate as the reference module",
+     "supports": "glass substrate"
+    },
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "The front and back electrodes, ITO and Al, respectively, are prepared by industrial-scale magnetron sputtering.",
+     "supports": "ITO front electrode"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Substrate+TCO ITO glass 43.6% 1.00E+06 1.28E+01",
+     "supports": "1.28E+01 = 12.8 USD/m2 layer cost, reference capacity 1.00E+06 m2/yr, 43.6 % decrease per 10x"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Cost data and scaling assumptions for different materials based on literature.",
+     "supports": "table is a layer cost table ($/m2 at reference manufacturing capacity)"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass cleaning: the reference module is built on a rigid glass substrate in a thin-film-plant style flow, and the text does not say the substrate is used as received [A].",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "The step list is in the Fig. 2 flow diagram, which is an image (not in the page text); whether a cleaning step is included cannot be read from the library.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "we constructed a representative step-by-step manufacturing process flow diagram (Fig. 2).",
+     "supports": "process steps are in Fig. 2 (image)"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_line_id": "L_NiO",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "NiO",
+   "new_usage_nominal": 0.667,
+   "new_usage_low": 0.667,
+   "new_usage_high": 0.667,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.2,
+   "new_price_low": 0.15,
+   "new_price_high": 0.4,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "no_range; cost_year_assumed; lab_process_replaced",
+   "why": "p-i-n device: NiO HTM sits on the substrate side, mapped to Chang's spray step (layer_map), replacing the TiO2 precursor TAA. Price [C]: li2018a Table 1 NiO 200 (150-400) USD/kg; USD/g = USD/kg / 1000 -> 200/1000 = 0.2, 150/1000 = 0.15, 400/1000 = 0.4 USD/g. Usage 0.667 g/m2 quoted, no range. Year = OpenAlex 2018 - 1. Fix round: label changed from [A] to [C] for the computed price; values unchanged. Song prints NiO by screen printing + heat treatment; the factory keeps Chang's spray tool, and Chang's Ethanol line of this step is kept as the carrier solvent (assumptions, see check_reason).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "usage no_range; cost year assumed; assumption: Song uses screen printing, not spray pyrolysis (tool kept per layer_map); kept Ethanol solvent is an assumption; stack detail not in the library: NiO thickness and paste usage (ESI Table S1).",
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a",
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.",
+     "supports": "NiO HTL, p-i-n"
+    },
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "The charge transport layers, namely NiO and ZnO, are prepared by screen printing followed by a post-deposition heat treatment.",
+     "supports": "paper's process (screen printing), replaced by Chang's step"
+    },
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "HTM NiO 200 (150–400) 0.667 0.143",
+     "supports": "price 200 (150-400) USD/kg -> 0.2 (0.15-0.4) USD/g; usage 0.667 g/m2"
+    },
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2)",
+     "supports": "units of the NiO row"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Acetylacetone belongs to Chang's TiO2 (TAA) precursor; the device has no TiO2 layer, its substrate-side layer is NiO [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.",
+     "supports": "no TiO2 layer in the reference device"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the monolithic module uses P1 laser scribing of the transparent electrode (here ITO + NiO) [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "P1, P2, P3 represent laser scribing processes to separate the transparent electrode, perovskite absorber, and metal contact, respectively",
+     "supports": "P1 kept"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Planar p-i-n device NiO/perovskite/ZnO with no mesoporous TiO2 scaffold; Song contrasts it with the TiO2-based n-i-p structure of Chang [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.",
+     "supports": "no scaffold layer"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Perovskite is MAPbI3 from PbI2 + MAI; all ions (MA, Pb, I) are already in Chang's PbI2 and MAI lines, so Chang's two-step route (Perovskite PbI2 coat, Laser pattern PbI2, Dip coat MAI) is kept unchanged [V]. Song's single-step screen print from DMF/DMSO is replaced by Chang's route; DMSO is not costed [A]. Fix round: the second quote is now copied with the page's own line-break hyphen ('approxi- mately') and starts after the page's run-together 'Notethat'.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Song's one-step screen-printing route (PbI2+MAI in DMF/DMSO) differs from Chang's two-step blade + dip route; DMSO not costed; perovskite usage per m2 is in the ESI, not in the library.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "We select a single-step screen printing of PbI2 and methylammonium iodide (MAI) mixture dissolved in a dimethyl-",
+     "supports": "precursors PbI2 + MAI; paper's process"
+    },
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "because the equipment price and energy consumption are approxi- mately the same,49,50 variation of the deposition method does not significantly change the manufacturing cost",
+     "supports": "keeping Chang's deposition route"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: P2 laser scribe through the perovskite absorber is part of the monolithic module [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "P1, P2, P3 represent laser scribing processes to separate the transparent electrode, perovskite absorber, and metal contact, respectively",
+     "supports": "P2 kept"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_line_id": "L_ZnO",
+   "new_step": "Coat HTM",
+   "new_item": "ZnO nanoparticles",
+   "new_usage_nominal": 0.055,
+   "new_usage_low": 0.053,
+   "new_usage_high": 0.058,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.13,
+   "new_price_low": 0.11,
+   "new_price_high": 0.14,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed; lab_process_replaced",
+   "why": "p-i-n: ZnO ETM sits on top of the perovskite, mapped to Chang's Coat HTM blade-coat step (layer_map), replacing P3HT [V]. chang2017b Table S8 (R2R Coat - CSIRO): ZnO nanoparticles usage 0.055 (0.053-0.058) g/m2, price 0.13 (0.11-0.14) USD/g [V]; year = OpenAlex 2017 - 1. Song screen-prints ZnO + heat treatment; factory keeps Chang's blade coater.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "cost year assumed; usage from chang2017b's ZnO ink (Sequence A), not Song's screen-printed ZnO; stack detail not in the library: ZnO thickness and usage (ESI Table S1). The DUT sequence in chang2017b gives 0.146 g/m2 at 0.11 USD/g as an alternative.",
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b",
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "The charge transport layers, namely NiO and ZnO, are prepared by screen printing followed by a post-deposition heat treatment.",
+     "supports": "ZnO ETL and paper's process"
+    },
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "R2R Coat - CSIRO ZnO Nanoparticles g 0.055 (0.053-0.058) [1 ] 0.13 (0.11-0.14) [15 ]",
+     "supports": "usage 0.055 (0.053-0.058) g/m2; price 0.13 (0.11-0.14) USD/g"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "Chlorobenzene",
+   "new_line_id": "L_EtOH_ZnO",
+   "new_step": "Coat HTM",
+   "new_item": "Ethanol (ZnO ink solvent)",
+   "new_usage_nominal": 2.8,
+   "new_usage_low": 2.6,
+   "new_usage_high": 2.9,
+   "new_usage_unit": "mL",
+   "new_price_nominal": 0.045,
+   "new_price_low": 0.024,
+   "new_price_high": 0.084,
+   "new_price_unit": "USD/mL",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Chlorobenzene is the P3HT solvent; the ZnO nanoparticle ink in chang2017b uses ethanol (Table 3, Sequence A) [V]. Table S8 (R2R Coat - CSIRO): Ethanol 2.8 (2.6-2.9) mL/m2 at 0.045 (0.024-0.084) USD/mL [V]; year = OpenAlex 2017 - 1.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "cost year assumed; Song's ZnO paste solvent is not stated in the main text (ESI not in the library).",
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 6,
+     "quote": "ZnO 20 mg ZnO Ethanol 10 0 0.2 2.6 0",
+     "supports": "ethanol is the ZnO ink solvent in Sequence A"
+    },
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "R2R Coat - CSIRO Ethanol mL 2.8 (2.6-2.9) [1 ] 0.045 (0.024-0.084) [11 ]",
+     "supports": "usage 2.8 (2.6-2.9) mL/m2; price 0.045 (0.024-0.084) USD/mL"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Li-TFSI is a P3HT (HTM) dopant; this step now makes the inorganic ZnO ETM, which has no such dopant in the paper [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.",
+     "supports": "top transport layer is inorganic ZnO, not doped P3HT"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "tBP is a P3HT (HTM) additive; the step now makes the inorganic ZnO ETM [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "we consider the ‘‘p–i–n’’ configuration consisting of inorganic metal oxide HTM and ETM (NiO and ZnO, respectively) as the benchmark reference module.",
+     "supports": "top transport layer is inorganic ZnO"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: P3 laser scribe separating the metal contact is part of the monolithic module [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "P1, P2, P3 represent laser scribing processes to separate the transparent electrode, perovskite absorber, and metal contact, respectively",
+     "supports": "P3 kept"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_line_id": "L_Al",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Al back electrode",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 0.00148,
+   "new_price_low": 0.00148,
+   "new_price_high": 0.00148,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2024,
+   "new_flags": "layer_cost; at_reference_capacity; no_range; cost_year_assumed; lab_process_replaced",
+   "why": "Back electrode is Al, not Ag. Price [C]: bhati2025a Table 2 'Electrode Al' 1.48E−03 USD/m2 written in decimal: 1.48 x 10^-3 = 0.00148 USD/m2 (reference capacity 1.25E+06 m2/yr, 71.6 % price decrease per 10x volume); no range; year = OpenAlex 2025 - 1. Fix round: label changed from [A] to [C] for the notation conversion; value unchanged. Song sputters Al; the factory keeps Chang's evaporator step and its Mask line (assumption, see check_reason).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "no_range; cost year assumed; assumption: Song uses magnetron sputtering, Chang's evaporator tool kept (tool cost/throughput differ); Chang's Mask line kept (possible double count if the layer cost includes masking); stack detail not in the library: Al thickness (ESI).",
+   "price_source_study": "bhati2025a",
+   "usage_source_study": "bhati2025a",
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 3,
+     "quote": "The front and back electrodes, ITO and Al, respectively, are prepared by industrial-scale magnetron sputtering.",
+     "supports": "Al back electrode, sputtered"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 4,
+     "quote": "Electrode Ag 40.2% 8.30E+05 3.19E+00 Electrode Al 71.6% 1.25E+06 1.48E−03",
+     "supports": "Al 1.48E-03 = 0.00148 USD/m2, reference capacity 1.25E+06 m2/yr, 71.6 % decrease per 10x"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep Chang's glass/EVA/edge-seal, ribbon and solder lines: Song's module is a rigid glass-glass design with busbars, sealant, lamination film and an edge-sealing frame [V].",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "Song's BOM includes an edge-sealing frame; whether Chang's 'Glass/Eva/Edge Seal' line covers a frame is not clear; Song's BOM prices are in the ESI, not in the library.",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 2,
+     "quote": "include glass plates, interconnection busbars, sealant, lamination film, edge-sealing frame, a junction-box, and wiring. This glass–glass design should provide excellent",
+     "supports": "glass-glass encapsulation kept"
+    }
+   ],
+   "new_tool": ""
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: Song's BOM includes a junction box, wiring and testing [V].",
+   "label": "[V]",
+   "needs_human_check": false,
+   "check_reason": "",
+   "price_source_study": null,
+   "usage_source_study": null,
+   "sources": [
+    {
+     "study_id": "song2017a",
+     "page": 4,
+     "quote": "$24.9 4.3 per m2 for the associated BOM components (glass, frame, laminating film, junction-box, and testing)",
+     "supports": "junction box and testing kept"
+    }
+   ],
+   "new_tool": ""
+  }
+ ],
+ "stack_notes": "song2017a is itself a factory TEA (tier 1), but its material usages and prices (ESI Tables S1-S2), layer thicknesses and the Fig. 2 process flow (image) are not in library/; all numbers therefore come from other tier-1 tables (li2018a NiO, chang2017b ZnO + ethanol, bhati2025a ITO glass and Al layer costs). The student should look up ESI Tables S1-S2 for NiO/ZnO paste usage, Al and ITO thickness, glass and frame prices. Only the reference p-i-n module (glass/ITO/NiO/MAPbI3/ZnO/Al, glass-glass) is built, as case 'both'. The Fig. 6 sensitivity variants (Au, Ag and graphite-paste back contacts in an n-i-p stack, P3HT/PCBM/spiro-OMeTAD/PEDOT:PSS/TiO2 transport layers, FTO) are not built as cases: they are modelled variants, the paper does not say which layer each organic material replaces, the Ag/graphite variants change the whole stack order to n-i-p, and their stack details are in the ESI. Tier-1 layer costs exist for most of them in bhati2025a Table 2 p4 (e.g. Au 2.25E+02, Ag 3.19E+00, Carbon 3.27E+00, P3HT 2.73E+01, PCBM 2.65E+01, Spiro-OMeTAD 8.17E-01, PEDOT:PSS 5.59E-01, TiO2-c 2.17E+00 USD/m2, FTO glass 1.38E+01) if the student wants these cases. Process differences not costed: Song screen-prints NiO, perovskite and ZnO and sputters ITO and Al; the factory keeps Chang's spray, blade/dip and evaporator tools; DMSO in the perovskite ink is not costed; the edge-sealing frame may not be in Chang's encapsulation line. Fix round (prompt_swap_fix_v3): the ITO glass, NiO and Al rows are relabelled [C] with the conversion formula in why (E-notation to decimal; USD/kg / 1000); their values are unchanged and the assumptions stay in check_reason. The perovskite note's second quote is recopied to match the page text exactly.",
+ "summary": "Starting from Chang Sequence C, the swap turns the n-i-p mesoporous device into Song's p-i-n reference module. The bought FTO glass becomes ITO glass (bhati2025a layer cost, 1.28E+01 = 12.8 USD/m2). The TiO2 spray-pyrolysis step now makes the NiO HTL: TAA is replaced by NiO (li2018a: 0.667 g/m2 at 200 (150-400) USD/kg = 0.2 (0.15-0.4) USD/g), and acetylacetone is removed. The mesoporous scaffold print step is removed. Chang's two-step PbI2/MAI perovskite route is kept, because MAPbI3 is the same composition, and it stands in for Song's one-step screen print. The Coat HTM step now makes the ZnO ETL: P3HT is replaced by ZnO nanoparticles and chlorobenzene by ethanol (chang2017b Table S8 with ranges), and the dopants Li-TFSI and tBP are removed. The silver back contact becomes Al (bhati2025a layer cost, 1.48E-03 USD/m2), with Chang's evaporator kept in place of Song's sputtering. Glass cleaning, the P1-P3 laser steps, the glass-glass encapsulation and the J-box/test/pack steps stay. Most rows are flagged because Song's own material tables (ESI) are not in the library, two prices have no range, and the factory tools differ from Song's screen-printing and sputtering processes. In this fix round, three priced rows are relabelled [C] with their formulas and one quote is corrected; no values changed.",
+ "new_tools": []
+}

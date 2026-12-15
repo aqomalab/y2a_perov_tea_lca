@@ -1,0 +1,5 @@
+study_id,rows,correct,unsure,wrong_decision,wrong_value,wrong_source,wrong_unit,missed,accuracy_pct
+bouich2022a,13,13,0,0,0,0,0,1,100.0
+zhang2024b,44,41,0,1,2,0,0,1,93.2
+zou2022a,28,27,1,0,0,0,0,1,100.0
+ALL,85,81,1,1,2,0,0,3,96.4

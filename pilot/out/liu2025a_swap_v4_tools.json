@@ -1,0 +1,1417 @@
+{
+ "first pass": {
+  "seconds": 285,
+  "outside_workspace": [],
+  "calls": [
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/stack.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/chang_seqC_lines.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/chang_seqC_steps.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/layer_map.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/source_tiers.csv"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/inputs/chang_tools.csv"
+    }
+   },
+   {
+    "tool": "Glob",
+    "input": {
+     "pattern": "library/liu2025a/*"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p003.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p005.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p002.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p006.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p007.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/liu2025a/p009.txt"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/bhati2025a/p004.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)sputter",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library",
+     "output_mode": "count"
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/chang2017a/p012.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)sputter|RPD|reactive plasma",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library",
+     "glob": "{chang2020a,song2017a,song2018a,dauskardt2026a,dauskardt2022a,zafoschnig2020a,bhati2025b,rolston2020a,chang2017b,cai2016a,li2018a,mathews2019a}/*.txt",
+     "output_mode": "content",
+     "-C": 2
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)sputter(ing)? (tool|system|machine|equipment)|sputter.*\\$|PVD.*(tool|M\\$|million)",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library",
+     "output_mode": "content",
+     "-C": 2
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)sputter",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/dauskardt2026a",
+     "output_mode": "content",
+     "-C": 3
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)sputter",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library",
+     "glob": "{zafoschnig2020a,song2017a,chang2020a,rolston2020a,bhati2025a}/*.txt",
+     "output_mode": "content",
+     "-C": 3
+    }
+   },
+   {
+    "tool": "Read",
+    "input": {
+     "file_path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/bhati2025a/p006.txt"
+    }
+   },
+   {
+    "tool": "Grep",
+    "input": {
+     "pattern": "(?i)(2016|2017) (US|USD|dollars|\\$)|in 2016|US\\$ ?\\(?2016",
+     "path": "/private/var/folders/qr/y2lz02d934d6jj4ysy7qrzwc0000gn/T/swap_ws_liu2025a_5fsh1141/library/chang2017a",
+     "output_mode": "content"
+    }
+   },
+   {
+    "tool": "StructuredOutput",
+    "input": {
+     "rows": [
+      {
+       "case": "both",
+       "action": "note",
+       "step": "FTO Glass Receipt",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's FTO Glass line: the substrate and TCO are bought FTO glass, the same material as Chang (layer_map: keep if FTO glass). For comparison, liu2025a Table 1 gives 1 m2 at 10.0 $/m2 with utilization 0.98 (10.2 $/m2) for 2024, against Chang's 11.7 (11.1-17) USD2016/m2 [V].",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "Same material, so Chang's line is kept. The paper's own 2024 price (10.0 $/m2, Shandong Jinjing) differs; the student may prefer to swap it in.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "The main process includes the cleaning of fluorine-doped tin oxide (FTO) glass",
+         "supports": "substrate is FTO glass"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "FTO ­Glass1 1 ­m2 10.0 $ ­m−2 0.98 10.2",
+         "supports": "paper's FTO glass price for comparison"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Glass Cleaning",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep Chang's Glass Cleaning step: it matches liu2025a process step 1 (FTO glass clean before P1). The paper cleans a second time after P1, which is added as its own step below.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "modules. (1. FTO glass clean before P1 laser scribing; 2. P1 laser scribing; 3. FTO glass clean after P1 laser scribing;",
+         "supports": "two cleaning steps, one before and one after P1"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Glass Cleaning after P1",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "liu2025a process step 3 is a second FTO glass clean after P1 laser scribing. Chang has only one cleaning pass, so a second Glass Washer step is added (it needs its own tool time).",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "scribing; 3. FTO glass clean after P1 laser scribing; 4. Deposition of",
+         "supports": "second cleaning step after P1"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Glass Washer"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "CLN2_DI",
+       "new_step": "Glass Cleaning after P1",
+       "new_item": "DI Water",
+       "new_usage_nominal": 10,
+       "new_usage_low": 5,
+       "new_usage_high": 20,
+       "new_usage_unit": "L",
+       "new_price_nominal": 0.012,
+       "new_price_low": 0.005,
+       "new_price_high": 0.03,
+       "new_price_unit": "USD/L",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "liu2025a gives no cleaning chemicals, so the second clean uses the same consumables as Chang's cleaning step (chang2017a Table 8, tier 1, with ranges) [V]. Price year = chang2017a OpenAlex year 2017 - 1 = 2016.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assumes the second clean uses the same chemicals as the first. liu2025a does not list cleaning consumables.",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Glass Cleaning DI Water L 10 (5-20) [26 ] 0.012 (0.005-0.03) [26 ]",
+         "supports": "usage and price with ranges"
+        }
+       ],
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "CLN2_ETOH",
+       "new_step": "Glass Cleaning after P1",
+       "new_item": "Ethanol",
+       "new_usage_nominal": 33,
+       "new_usage_low": 15,
+       "new_usage_high": 66,
+       "new_usage_unit": "mL",
+       "new_price_nominal": 0.02,
+       "new_price_low": 0.015,
+       "new_price_high": 0.025,
+       "new_price_unit": "USD/mL",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Same consumables as Chang's Glass Cleaning (chang2017a Table 8) [V]. Price year 2016 assumed (OpenAlex 2017 - 1).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assumes the second clean uses the same chemicals as the first.",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Glass Cleaning Ethanol mL 33 (15-66) [9 ] 0.02 (0.015-0.025) [26 ]",
+         "supports": "usage and price with ranges"
+        }
+       ],
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "CLN2_ACE",
+       "new_step": "Glass Cleaning after P1",
+       "new_item": "Acetone",
+       "new_usage_nominal": 33,
+       "new_usage_low": 15,
+       "new_usage_high": 66,
+       "new_usage_unit": "mL",
+       "new_price_nominal": 0.023,
+       "new_price_low": 0.01,
+       "new_price_high": 0.04,
+       "new_price_unit": "USD/mL",
+       "new_price_year": 2016,
+       "new_flags": "cost_year_assumed",
+       "why": "Same consumables as Chang's Glass Cleaning (chang2017a Table 8) [V]. Price year 2016 assumed (OpenAlex 2017 - 1).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Assumes the second clean uses the same chemicals as the first. Chang's acetone usage is itself an 'Estimate'.",
+       "sources": [
+        {
+         "study_id": "chang2017a",
+         "page": 12,
+         "quote": "Glass Cleaning Acetone mL 33 (15-66) Estimate 0.023 (0.01-0.04) [32 ]",
+         "supports": "usage and price with ranges"
+        }
+       ],
+       "price_source_study": "chang2017a",
+       "usage_source_study": "chang2017a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "TiO2 Spray Pyrolysis",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device has no TiO2. The substrate-side transport layer is NiOx, which the paper's own 100 MW factory deposits by magnetron sputtering (a vacuum PVD process, priced as a sputter target in cm3). It is therefore made in a new sputter step below rather than by spray pyrolysis. This departs from the layer_map default (replace the material in the spray step).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Deviates from layer_map (HTL p-i-n → TiO2 Spray Pyrolysis). The reason: liu2025a is itself a factory model that uses sputtering, and its NiOx price is per cm3 of sputter target, which does not fit a spray precursor line.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "scribing; 3. FTO glass clean after P1 laser scribing; 4. Deposition of ­NiOx by magnetron sputtering; 5. Activation of ­NiOx by UV/ plasma;",
+         "supports": "NiOx made by magnetron sputtering"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "the other films are deposited through physical vapor deposition (PVD) using the vacuum equipment.",
+         "supports": "all films except the perovskite are PVD"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Sputtering of NiOx",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "NiOx HTL (15 nm) by magnetron sputtering (liu2025a process step 4). No Chang tool sputters, so this step uses the new tool type 'Magnetron Sputter' (see new_tools; bhati2025a Table 3).",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The new tool type has null floor, downtime and staff inputs (see new_tools).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "scribing; 3. FTO glass clean after P1 laser scribing; 4. Deposition of ­NiOx by magnetron sputtering; 5. Activation of ­NiOx by UV/ plasma;",
+         "supports": "process of the NiOx layer"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Magnetron Sputter"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "NIOX",
+       "new_step": "Sputtering of NiOx",
+       "new_item": "NiOx sputter target",
+       "new_usage_nominal": 0.01875,
+       "new_usage_low": 0.01875,
+       "new_usage_high": 0.01875,
+       "new_usage_unit": "cm3",
+       "new_price_nominal": 19,
+       "new_price_low": 19,
+       "new_price_high": 19,
+       "new_price_unit": "USD/cm3",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1 (tier 1): NiOx 0.015 cm3 per m2, 19.0 $/cm3, utilization 0.80 [V]. Usage consumed = 0.015 / 0.80 = 0.01875 cm3/m2 [C], which reproduces the table's cost of 0.356 $/m2. Price year 2024, as the paper states for its estimate [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "The source gives no range (no_range). Possible range rule [A], not applied: use the spread of other tier-1 NiO costs, e.g. bhati2025a Table 2 NiO 0.158 $/m2.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "NiOx 2 0.015 ­cm3 19.0 $ 0.80 0.356 ­cm−3",
+         "supports": "consumption 0.015 cm3, price 19.0 $/cm3, utilization 0.80"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "material consumption, unit price, and utilization rate",
+         "supports": "meaning of the Table 1 columns"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Sputtering of NiOx",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "not_costed",
+       "why": "liu2025a has an extra step 5, activation of NiOx by UV/plasma. No tool in chang_tools.csv does this, and the library holds no factory-scale cost inputs for a UV/plasma activation tool, so it is not costed. The result is a lower bound for this step.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "UV/plasma activation tool: no cost inputs in the library, so the step is not costed.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "scribing; 3. FTO glass clean after P1 laser scribing; 4. Deposition of ­NiOx by magnetron sputtering; 5. Activation of ­NiOx by UV/ plasma;",
+         "supports": "NiOx activation step exists"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Pattern FTO and TiO2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep this step as P1. The paper scribes P1 into the FTO before any film is deposited (there is no TiO2), so the step patterns FTO only.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "modules. (1. FTO glass clean before P1 laser scribing; 2. P1 laser scribing; 3. FTO glass clean after P1 laser scribing;",
+         "supports": "P1 laser scribing on FTO glass"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Scaffold Print",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The inverted planar stack (NiOx/perovskite/C60/SnOx/ITO/Cu) has no mesoporous TiO2 scaffold.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 3,
+         "quote": "the thickness of the film including ­NiOx, perovskite, ­C60, ­SnOx, ITO and Cu are 15, 600, 30, 10, 300 and 150 nm",
+         "supports": "complete film list, with no scaffold"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Perovskite PbI2 coat",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "process_kept_chang",
+       "why": "Keep Chang's two-step perovskite route (PbI2 coat, P2 laser, MAI dip) per layer_map. The paper's perovskite is slot-die coated and vacuum dried, but its composition is not stated, so no extra ion lines can be built. For comparison, liu2025a Table 1 gives perovskite 2.83 g at 0.63 $/g with utilization 0.95 = 1.88 $/m2 [C], against Chang's PbI2+MAI ≈ 1.05 USD2016/m2 [C].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Composition is not stated in liu2025a. Slot-die one-step coating is replaced by Chang's two-step route. The student may prefer to replace PbI2/MAI with the paper's single 'Perovskite' line (2.83 g / 0.95 at 0.63 $/g, 2024).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "6. Deposition of perovskite by slot-die coating; 7. Vacuum dry; 8.",
+         "supports": "paper's perovskite process"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Perovskite2 2.83 g 0.63 $ ­g−1 0.95 1.89",
+         "supports": "paper's perovskite material cost for comparison"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern PbI2",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep this step as P2. The paper has a P2 laser scribe (its step 10, after C60 and SnOx, before the electrode), so the number of laser passes matches. Only the position in the sequence differs.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "reactive plasma deposition (RPD); 10. P2 laser scribing; 11. Deposi-",
+         "supports": "P2 laser scribing present"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "remove_step",
+       "step": "Coat HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The device has no top HTM (P3HT, Li-TFSI, tBP, chlorobenzene). The top transport layer is C60, which the paper's factory deposits by thermal evaporation without solvent. It goes to a new Evaporation step, not into the blade coater (layer_map default: replace in Coat HTM).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Deviates from layer_map (ETL p-i-n → Coat HTM). The paper's factory evaporates C60, and its usage (50 % utilization) is an evaporation figure.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by",
+         "supports": "C60 by thermal evaporation"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Evaporation of C60",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "C60 ETL (30 nm) by thermal evaporation (liu2025a step 8), in Chang's Evaporator tool type (the same kind of machine).",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by",
+         "supports": "C60 by thermal evaporation"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Evaporator"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "C60",
+       "new_step": "Evaporation of C60",
+       "new_item": "C60",
+       "new_usage_nominal": 0.1008,
+       "new_usage_low": 0.1008,
+       "new_usage_high": 0.1008,
+       "new_usage_unit": "g",
+       "new_price_nominal": 21.4,
+       "new_price_low": 21.4,
+       "new_price_high": 21.4,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: C60 0.0504 g, 21.4 $ (unit printed 'g−2'), utilization 0.50 [V]. Usage = 0.0504 / 0.50 = 0.1008 g/m2 [C]. Taking the unit as $/g reproduces the table cost: 0.1008 × 21.4 = 2.16 $/m2 [C]. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range). The price unit is printed as '$ g−2' and is read as $/g because that reproduces the 2.16 $/m2 cost.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "C60 2 0.0504 g 21.4 $ ­g−2 0.50 2.16",
+         "supports": "consumption, price, utilization, cost"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "RPD of SnOx",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "SnOx (10 nm) between C60 and the electrode, by reactive plasma deposition (liu2025a step 9). Chang has no such step, and no Chang tool does RPD, so the step uses the new tool type 'Reactive Plasma Deposition' (most inputs null, so it is a lower bound). The layer_map interlayer default (a blade coat) does not fit a vacuum RPD layer.",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "The RPD tool has only power sourced. The step is not fully costed (lower bound). The layer role (interlayer or second ETL) is not named in the paper.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by reactive plasma deposition (RPD); 10. P2 laser scribing;",
+         "supports": "SnOx made by RPD"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Reactive Plasma Deposition"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "SNOX",
+       "new_step": "RPD of SnOx",
+       "new_item": "SnOx target",
+       "new_usage_nominal": 0.0125,
+       "new_usage_low": 0.0125,
+       "new_usage_high": 0.0125,
+       "new_usage_unit": "cm3",
+       "new_price_nominal": 24.3,
+       "new_price_low": 24.3,
+       "new_price_high": 24.3,
+       "new_price_unit": "USD/cm3",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: SnOx 0.01 cm3, 24.3 $/cm3, utilization 0.80 [V]. Usage = 0.01 / 0.80 = 0.0125 cm3/m2 [C], which reproduces 0.304 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "SnOx 2 0.01 ­cm3 24.3 $ 0.80 0.304 ­cm−3",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "Evaporation of Silver contact",
+       "item": "Silver",
+       "new_line_id": "CU",
+       "new_step": "Evaporation of Silver contact",
+       "new_item": "Cu",
+       "new_usage_nominal": 32,
+       "new_usage_low": 32,
+       "new_usage_high": 32,
+       "new_usage_unit": "g",
+       "new_price_nominal": 0.01,
+       "new_price_low": 0.01,
+       "new_price_high": 0.01,
+       "new_price_unit": "USD/g",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "The rear metal is thermally evaporated Cu instead of Ag, in the same Evaporator step. liu2025a Table 1: Cu 8 g, 0.01 $/g, utilization 0.25 [V]. Usage = 8 / 0.25 = 32 g/m2 [C], which reproduces 0.320 $/m2. Year 2024 [V]. Chang's mask line is kept.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range. 8 g/m2 of deposited Cu is far more than a 150 nm film (≈1.3 g/m2 at 8.96 g/cm3); the value is quoted as printed. It is unclear whether Chang's evaporation mask is still needed with P3 laser scribing.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Cu4 8 g 0.01 $ ­g−1 0.25 0.320",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "tion of Cu by thermal evaporating and ITO by magnetron sputtering;",
+         "supports": "Cu by thermal evaporation"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "Sputtering of ITO",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "ITO (300 nm), part of the Cu/ITO composite rear electrode, by magnetron sputtering (liu2025a step 11). It is a separate pass from the Cu evaporation, so it gets its own step with the new 'Magnetron Sputter' tool.",
+       "label": "[V]",
+       "needs_human_check": true,
+       "check_reason": "The new tool type has null floor, downtime and staff inputs. The order of Cu and ITO in the stack is not stated.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "tion of Cu by thermal evaporating and ITO by magnetron sputtering;",
+         "supports": "ITO by magnetron sputtering"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Magnetron Sputter"
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "ITO",
+       "new_step": "Sputtering of ITO",
+       "new_item": "ITO sputter target",
+       "new_usage_nominal": 0.375,
+       "new_usage_low": 0.375,
+       "new_usage_high": 0.375,
+       "new_usage_unit": "cm3",
+       "new_price_nominal": 9,
+       "new_price_low": 9,
+       "new_price_high": 9,
+       "new_price_unit": "USD/cm3",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: ITO 0.3 cm3, 9.00 $/cm3, utilization 0.80 [V]. Usage = 0.3 / 0.80 = 0.375 cm3/m2 [C], which reproduces 3.38 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "ITO2 0.3 ­cm3 9.00 $ 0.80 3.38 ­cm−3",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Laser pattern HTM",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep this step as P3. The paper scribes P3 after the Cu/ITO electrode (its step 12).",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "12. P3 laser scribing; 13. P4 laser edge cleaning; 14. Encapsulation;",
+         "supports": "P3 laser scribing present"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_step",
+       "step": "",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "P4 laser edge cleaning",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The paper has a fourth laser pass, P4 edge cleaning (step 13), which Chang Seq C lacks. Added with Chang's Laser System tool type; no materials.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "12. P3 laser scribing; 13. P4 laser edge cleaning; 14. Encapsulation;",
+         "supports": "P4 laser edge cleaning step"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": "Laser System"
+      },
+      {
+       "case": "both",
+       "action": "remove_item",
+       "step": "Ribbon and encapsulate",
+       "item": "Glass/Eva/Edge Seal",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "The paper encapsulates with POE (not EVA), back glass and butyl rubber, each priced separately in Table 1. Chang's bundled Glass/EVA/Edge Seal line is replaced by those lines below.",
+       "label": "[V]",
+       "needs_human_check": false,
+       "check_reason": "",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 5,
+         "quote": "“Other materials” include POE, back glass, aluminum frame, butyl rubber, and junction box",
+         "supports": "encapsulation materials of the module"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "POE",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "POE encapsulant",
+       "new_usage_nominal": 1.020408,
+       "new_usage_low": 1.020408,
+       "new_usage_high": 1.020408,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 1.93,
+       "new_price_low": 1.93,
+       "new_price_high": 1.93,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: POE 1 m2, 1.93 $/m2, utilization 0.98 [V]. Usage = 1 / 0.98 = 1.0204 m2/m2 [C], which reproduces 1.97 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "1 ­m2 1.93 $ ­m−2 0.98 1.97 polyolefin elastomer (POE)3",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "BGLASS",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Back glass",
+       "new_usage_nominal": 1.020408,
+       "new_usage_low": 1.020408,
+       "new_usage_high": 1.020408,
+       "new_usage_unit": "m2",
+       "new_price_nominal": 1.43,
+       "new_price_low": 1.43,
+       "new_price_high": 1.43,
+       "new_price_unit": "USD/m2",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: back glass 1 m2, 1.43 $/m2, utilization 0.98 [V]. Usage = 1 / 0.98 = 1.0204 m2/m2 [C], which reproduces 1.46 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Back ­Glass1 1 ­m2 1.43 $ ­m−2 0.98 1.46",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "BUTYL",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Butyl rubber edge seal",
+       "new_usage_nominal": 0.0107143,
+       "new_usage_low": 0.0107143,
+       "new_usage_high": 0.0107143,
+       "new_usage_unit": "kg",
+       "new_price_nominal": 2.86,
+       "new_price_low": 2.86,
+       "new_price_high": 2.86,
+       "new_price_unit": "USD/kg",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "liu2025a Table 1: butyl rubber 10.5 g per 1 m2 module, 2.86 $/kg, utilization 0.98 [V]. Usage = 10.5 / 0.98 / 1000 = 0.010714 kg/m2 [C], which reproduces 0.0306 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Butyl 10.5 g 2.86 $ ­kg−1 0.98 0.0306 ­rubber3",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "add_line",
+       "step": "",
+       "item": "",
+       "new_line_id": "FRAME",
+       "new_step": "Ribbon and encapsulate",
+       "new_item": "Al frame",
+       "new_usage_nominal": 1.586735,
+       "new_usage_low": 1.586735,
+       "new_usage_high": 1.586735,
+       "new_usage_unit": "kg",
+       "new_price_nominal": 2.71,
+       "new_price_low": 2.71,
+       "new_price_high": 2.71,
+       "new_price_unit": "USD/kg",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "The paper's module has an aluminium frame, which Chang's module lacks. liu2025a Table 1: 1555 g per 1 m2 module, 2.71 $/kg, utilization 0.98 [V]. Usage = 1555 / 0.98 / 1000 = 1.5867 kg/m2 [C], which reproduces 4.30 $/m2. Year 2024 [V].",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range. Placed in Ribbon and encapsulate because Chang has no framing step or tool, so framing tool time is not costed.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Al ­Frame4 1555 g 2.71 $ ­kg−1 0.98 4.30",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "note",
+       "step": "Ribbon and encapsulate",
+       "item": "",
+       "new_line_id": "",
+       "new_step": "",
+       "new_item": "",
+       "new_usage_nominal": null,
+       "new_usage_low": null,
+       "new_usage_high": null,
+       "new_usage_unit": "",
+       "new_price_nominal": null,
+       "new_price_low": null,
+       "new_price_high": null,
+       "new_price_unit": "",
+       "new_price_year": null,
+       "new_flags": "",
+       "why": "Keep the step (paper step 14, Encapsulation) and Chang's Tabbing Ribbon and Solder lines. Table 1 does not list ribbon or solder, so Chang's lines stay [A].",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "liu2025a Table 1 has no ribbon or solder line; it is unclear whether the paper omitted them or folded them in elsewhere.",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "12. P3 laser scribing; 13. P4 laser edge cleaning; 14. Encapsulation;",
+         "supports": "encapsulation step present"
+        }
+       ],
+       "price_source_study": null,
+       "usage_source_study": null,
+       "new_tool": ""
+      },
+      {
+       "case": "both",
+       "action": "replace_item",
+       "step": "J-box, test and package",
+       "item": "J-box",
+       "new_line_id": "JBOX",
+       "new_step": "J-box, test and package",
+       "new_item": "Junction box",
+       "new_usage_nominal": 1.020408,
+       "new_usage_low": 1.020408,
+       "new_usage_high": 1.020408,
+       "new_usage_unit": "Each",
+       "new_price_nominal": 2.86,
+       "new_price_low": 2.86,
+       "new_price_high": 2.86,
+       "new_price_unit": "USD/Each",
+       "new_price_year": 2024,
+       "new_flags": "no_range",
+       "why": "The paper's 1 m2 module uses one junction box (Chang: 1.4 per m2 for smaller modules). liu2025a Table 1: 1 box, 2.86 $, utilization 0.98 [V]. Usage = 1 / 0.98 = 1.0204 per m2 [C], which reproduces 2.92 $/m2. Year 2024 [V]. Packaging is kept; the test step matches paper step 15.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "No range (no_range).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Junction 1 2.86 $ 0.98 2.92 ­Box3",
+         "supports": "consumption, price, utilization"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "the module with a size of 1 ­m2 to be approximately 29.3 $",
+         "supports": "module size 1 m2"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 9,
+         "quote": "The manufacturing cost and LCOE of PSMs in 2024 were estimated as 0.57",
+         "supports": "cost year 2024"
+        }
+       ],
+       "price_source_study": "liu2025a",
+       "usage_source_study": "liu2025a",
+       "new_tool": ""
+      }
+     ],
+     "new_tools": [
+      {
+       "tool": "Magnetron Sputter",
+       "tool_cost_MUSD": {
+        "nominal": 3.5,
+        "low": 3.5,
+        "high": 3.5
+       },
+       "facility_pct_of_tool": {
+        "nominal": 10,
+        "low": 10,
+        "high": 10
+       },
+       "floor_m2": null,
+       "spares_pct_capex_per_yr": {
+        "nominal": 10,
+        "low": 10,
+        "high": 10
+       },
+       "power_kW": {
+        "nominal": 500,
+        "low": 500,
+        "high": 500
+       },
+       "throughput_m2_per_h": {
+        "nominal": 76,
+        "low": 76,
+        "high": 76
+       },
+       "downtime_pct": null,
+       "staff_operation": null,
+       "staff_maintenance": null,
+       "price_year": 2024,
+       "why": "bhati2025a Table 3 (tier 1) 'Sputtering' row: facility 1.0E−01 and spares 1.0E−01, read as fractions (10 %, 10 %/yr) because the other rows give 4.0E−02 where Chang uses 4 % [C]. Power 500 kW, base cost 3.5 M$, throughput 76 m2/h [V]. Price year = bhati2025a OpenAlex 2025 - 1 = 2024 (cost_year_assumed). Floor area, downtime and staff have no source, so they are null. liu2025a separately gives 450 kW per vacuum machine.",
+       "label": "[C]",
+       "needs_human_check": true,
+       "check_reason": "floor_m2, downtime_pct, staff_operation and staff_maintenance have no source (null, so the step is a lower bound). No ranges in the source. The fraction-vs-percent reading of the facility and spares columns should be checked. Price year is assumed.",
+       "sources": [
+        {
+         "study_id": "bhati2025a",
+         "page": 6,
+         "quote": "Sputtering Vapor deposition 1.0E−01 1.0E−01 5.0E+02 3.5E+00 7.6E+01",
+         "supports": "facility, spares, power, tool cost, throughput"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 6,
+         "quote": "Equipment Processing step Facility cost (% of tool cost) Spare parts (% capex/year) Electricity usage (kW) Base cost ($M) Throughput (m2/h)",
+         "supports": "column meanings"
+        },
+        {
+         "study_id": "bhati2025a",
+         "page": 6,
+         "quote": "Evaporator Vapor deposition 1.0E−01 4.0E−02 6.5E+02 2.3E+01 1.1E+02",
+         "supports": "values are fractions (4.0E−02 spares ≈ Chang's 4 %)"
+        }
+       ]
+      },
+      {
+       "tool": "Reactive Plasma Deposition",
+       "tool_cost_MUSD": null,
+       "facility_pct_of_tool": null,
+       "floor_m2": null,
+       "spares_pct_capex_per_yr": null,
+       "power_kW": {
+        "nominal": 450,
+        "low": 450,
+        "high": 450
+       },
+       "throughput_m2_per_h": null,
+       "downtime_pct": null,
+       "staff_operation": null,
+       "staff_maintenance": null,
+       "price_year": 2024,
+       "why": "No tool in chang_tools.csv, and no tier-1 table in the library, gives RPD tool inputs. liu2025a states 450 kW for each vacuum machine on its line, which includes the RPD tool [A: the statement is applied to the RPD machine]. All other inputs are null. Price year 2024 (paper's cost year).",
+       "label": "[A]",
+       "needs_human_check": true,
+       "check_reason": "Only power is sourced; tool cost, facility, floor, spares, throughput, downtime and staff are missing, so the SnOx step is not costed (lower bound).",
+       "sources": [
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "a large amount of electricity (450 KW for each vacuum machine) when the manufacturing line is in full operation.",
+         "supports": "power per vacuum machine"
+        },
+        {
+         "study_id": "liu2025a",
+         "page": 4,
+         "quote": "Deposition of ­C60 by thermal evaporating; 9. Deposition of ­SnOx by reactive plasma deposition (RPD); 10. P2 laser scribing;",
+         "supports": "RPD is a step of the line"
+        }
+       ]
+      }
+     ],
+     "stack_notes": "liu2025a is itself a tier-1 factory model (100 MW/yr) of one inverted module: FTO glass / NiOx (sputtered) / perovskite (slot-die) / C60 (evaporated) / SnOx (RPD) / Cu (evaporated) + ITO (sputtered) / POE / back glass, with an Al frame, butyl edge seal and junction box. There is one device only; scenarios 1 and 2 change efficiency, yield and cost factors, not the stack, so all rows are case 'both'. All Table 1 usages are divided by the stated utilization rate to give the material consumed per m2. Points the student must check:\n(1) Perovskite composition is not stated, so Chang's PbI2/MAI route is kept; the paper's own perovskite line is 1.88 $/m2.\n(2) The role of SnOx (interlayer or second ETL) is not named. It is modelled as its own RPD step, and the RPD tool has only power sourced.\n(3) The order of Cu and ITO in the rear electrode is not stated.\n(4) Cu consumption of 8 g/m2 is far above a 150 nm film (≈1.3 g/m2), quoted as printed.\n(5) The C60 price unit is printed '$ g−2' and read as $/g.\n(6) Not costed: NiOx UV/plasma activation (step 5) and the separate vacuum dry after the perovskite (step 7; Chang's blade coater includes a drier). There are no tool inputs for them in the library.\n(7) Chang's silver-evaporation mask line is kept, though P3 laser scribing may make it unnecessary.\n(8) The FTO glass is kept at Chang's price (same material); the paper's 2024 price is 10.0 $/m2.\n(9) The NiOx and C60 steps depart from layer_map defaults: sputter instead of spray, and evaporation instead of blade coating, because the paper's factory uses PVD.\n(10) None of the liu2025a lines has a range; all are flagged no_range.",
+     "summary": "Starting from Chang Sequence C (n-i-p, mesoporous TiO2, P3HT, Ag), the swap gives liu2025a's inverted 100 MW module.\n\nRemoved steps: TiO2 Spray Pyrolysis, Scaffold Print and Coat HTM.\n\nAdded steps:\n- a second Glass Washer clean after P1, using Chang's cleaning chemicals;\n- NiOx magnetron sputtering (new tool 'Magnetron Sputter', from bhati2025a Table 3);\n- C60 thermal evaporation (Chang Evaporator);\n- SnOx reactive plasma deposition (new 'RPD' tool, only power sourced, so a lower bound);\n- ITO sputtering;\n- a P4 laser edge-cleaning pass.\n\nChanged lines:\n- In the evaporation step, Ag is replaced by Cu.\n- In encapsulation, Chang's Glass/EVA/edge-seal bundle is replaced by POE, back glass and butyl rubber, and an Al frame is added.\n- The J-box becomes one per 1 m2 module.\n\nAll new material lines use liu2025a Table 1: tier 1, 2024 USD, usage = consumption ÷ utilization, no ranges.\n\nKept from Chang: FTO glass, the first clean, the P1–P3 laser steps, the perovskite route (composition not stated), ribbon/solder and packaging."
+    }
+   }
+  ]
+ }
+}

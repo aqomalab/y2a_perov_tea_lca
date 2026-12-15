@@ -1,0 +1,29 @@
+{
+ "study_id": "dauskardt2026a",
+ "record_id": "R0261",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The bottom-up cost model framework captures both a broad range of production scales",
+ "page": 85,
+ "note": "The authors built their own bottom-up cost model, using vendor quotes, for open-air and conventional single-junction perovskite modules at 100 MW. It gives module costs in USD per m2 and USD per W_DC; the LCOE work is extra. The source is a DOE final technical report, not a journal paper, so the student may want to check whether E8 applies.",
+ "cost_evidence": [
+  {
+   "quote": "open-air and conventional models are $41.91 and $76.12 per square meter, respectively",
+   "page": 83,
+   "what": "total module production cost, USD per m2, open-air model and conventional model, 100 MW production facility"
+  },
+  {
+   "quote": "The conventional perovskite manufacturing model is centered at $0.33/WDC.",
+   "page": 86,
+   "what": "module manufacturing cost, USD per W_DC, conventional model (baseline of the sensitivity analysis; the open-air model is 0.26 USD per W_DC on the same page)"
+  },
+  {
+   "quote": "36% from $36.59/m2 to $23.28/m2 when the ETL and front and rear electrodes have",
+   "page": 81,
+   "what": "module cost, USD per m2, earlier baseline cost model before and after raising the throughput of the ETL and electrode steps"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

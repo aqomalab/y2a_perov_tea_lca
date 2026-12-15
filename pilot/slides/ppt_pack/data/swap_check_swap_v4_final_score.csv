@@ -1,0 +1,5 @@
+study_id,rows,correct,unsure,wrong_decision,wrong_value,wrong_source,wrong_unit,missed,accuracy_pct
+cao2022a,35,35,0,0,0,0,0,0,100.0
+tong2019a,20,18,2,0,0,0,0,0,100.0
+fan2024a,46,44,0,0,2,0,0,0,95.7
+ALL,101,97,2,0,2,0,0,0,98.0

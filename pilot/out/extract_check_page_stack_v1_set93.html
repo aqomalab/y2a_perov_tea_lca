@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraction check stack_v1_set93</title>
+<style>
+:root { --bg:#f7f7f5; --card:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8; --accent:#2f5bd3;
+  --y:#1f8a4c; --n:#b3261e; --u:#9a6b00; --chip:#eef0f4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161618; --card:#1f1f22;
+  --text:#ececef; --muted:#a0a0a8; --line:#36363b; --accent:#7aa2ff; --y:#4cc27e; --n:#ff7b72; --u:#e0b545;
+  --chip:#2a2a30; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px;
+  display:flex; gap:12px; align-items:center; flex-wrap:wrap; z-index:2; }
+header h1 { font-size:17px; margin:0; flex:1 1 auto; }
+.bar { flex:1 1 160px; height:6px; background:var(--chip); border-radius:3px; overflow:hidden; }
+.bar > div { height:100%; background:var(--accent); width:0; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:8px;
+  padding:6px 12px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+main { max-width:860px; margin:0 auto; padding:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+.meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+.title { font-size:19px; font-weight:650; margin:0 0 10px; }
+.abstract { white-space:pre-wrap; border-left:3px solid var(--line); padding-left:12px; }
+.none { color:var(--muted); font-style:italic; }
+.choices { display:flex; gap:10px; margin:18px 0 10px; flex-wrap:wrap; }
+.choices button { flex:1 1 150px; padding:12px; font-weight:650; }
+.choices button.on.y { background:var(--y); color:#fff; border-color:var(--y); }
+.choices button.on.n { background:var(--n); color:#fff; border-color:var(--n); }
+.choices button.on.u { background:var(--u); color:#fff; border-color:var(--u); }
+textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px;
+  background:var(--bg); color:var(--text); min-height:44px; }
+.nav { display:flex; justify-content:space-between; margin-top:12px; gap:8px; flex-wrap:wrap; }
+.criteria { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px;
+  margin-bottom:14px; display:none; }
+.criteria.show { display:block; }
+.criteria h2 { font-size:16px; }
+.warn { background:var(--chip); padding:8px 10px; border-radius:8px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:12px 16px 24px; }
+kbd { background:var(--chip); border:1px solid var(--line); border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+<style>
+.box { background:var(--chip); border-radius:8px; padding:10px 12px; margin:10px 0; font-size:15px; }
+.box b { display:block; }
+.q { font-style:italic; }
+.fail { color:var(--n); font-weight:650; }
+.ok { color:var(--y); }
+.big { font-size:20px; font-weight:650; }
+.vgrid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; margin:8px 0; }
+.vgrid button { padding:10px 8px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; cursor:pointer; }
+.vgrid button.on { background:var(--n); color:#fff; border-color:var(--n); }
+.vgrid button.on[data-v="correct"] { background:var(--y); border-color:var(--y); }
+input[type=text], select { font:inherit; padding:6px 8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); width:100%; box-sizing:border-box; }
+#fix { display:none; margin:8px 0; }
+#fix.show { display:block; }
+#missed-form { display:none; margin:8px 0; gap:8px; }
+#missed-form.show { display:grid; }
+.missed-list { font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Extraction check &middot; prompt stack_v1_set93</h1>
+  <div class="bar"><div id="bar"></div></div>
+  <span id="count">0/0</span>
+  <select id="filter" style="width:auto"><option value="sample">要检查的行（抽样）</option><option value="all">全部行</option><option value="module_cost">只看 module_cost</option><option value="hc">只看需人工检查</option><option value="todo">只看还没判的</option></select>
+  <select id="jump" style="width:auto"></select>
+  <button id="btn-criteria">怎么判</button>
+  <button id="btn-export">Export CSV</button>
+</header>
+<main>
+  <section class="criteria" id="criteria">
+<h2>怎么判</h2>
+<ul>
+<li><b>Y · 对</b>（correct）：数值（或类别）、单位、情景、页码都对</li>
+<li><b>数值错</b>（wrong_value）：数字或类别错了</li>
+<li><b>单位错</b>（wrong_unit）：单位错了</li>
+<li><b>情景错</b>（wrong_case）：数是对的，但属于另一个情景或方案</li>
+<li><b>位置错</b>（wrong_location）：数对，但页码或表格写错了</li>
+<li><b>引用不支持</b>（not_supported）：引用的原话不能支持这个值（inferred 行：推断错了）</li>
+<li><b>应为未报告</b>（should_be_not_reported）：论文没给这个值，agent 应该写 not_reported</li>
+<li><b>其实有报告</b>（should_be_reported）：agent 写了 not_reported，但论文里有</li>
+</ul>
+<p>按<b>生成这一行的 prompt 版本</b>（这里是 stack_v1_set93，见 <code>pilot/agent/prompt_stack_v1.md</code>）的规则判断。
+规则没写清楚、agent 的选择也说得通：照常给判断，在备注里写 <b>Rule gap:</b> 加上缺口。规则写了但 agent 没做到，仍然算错。</p>
+<p>判错时，在"正确的值"里写原文真正的值和位置（例如 <i>63.01 USD/m2, p. 6 Table 4</i>）。</p>
+<p>agent <b>完全漏掉</b>的项（比如漏了一个情景的成本）：点 <b>+ 漏掉的项</b>，填字段、情景和正确的值。</p>
+<p class="warn">module_cost 只算<b>出厂制造成本</b>；MSP、售价、系统成本、LCOE 都不算。只算论文<b>自己</b>的值。</p>
+</section>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <p class="title" id="title"></p>
+    <div class="box"><b>字段 · 情景</b><span id="fieldcase"></span></div>
+    <div class="box"><b>Agent 提取的值</b><span class="big" id="value"></span></div>
+    <div class="box"><b>位置和引用</b><span id="where"></span></div>
+    <div class="box"><b>Agent 备注</b><span id="note-agent"></span></div>
+    <div class="box"><b>关卡（代码检查）</b><span id="gates"></span></div>
+    <p><b>这一行对吗？</b>（打开 PDF 核对后再选）</p>
+    <div class="vgrid" id="verdicts"></div>
+    <div id="fix">正确的值（和位置）：<input type="text" id="correct" placeholder="例如 63.01 USD/m2, p. 6 Table 4"></div>
+    <textarea id="snote" placeholder="备注（可不填）；规则缺口写 Rule gap: ..."></textarea>
+    <div class="nav">
+      <button id="prev">&larr; Previous</button>
+      <button id="add-missed">+ 漏掉的项</button>
+      <button id="next">Next &rarr;</button>
+    </div>
+    <div id="missed-form">
+      <select id="m-field"></select>
+      <input type="text" id="m-case" placeholder="情景 case（例如 Seq E, median）">
+      <input type="text" id="m-value" placeholder="正确的值、单位和位置（例如 37 USD/m2, p. 6 Table 4）">
+      <button id="m-save">保存漏掉的项</button>
+    </div>
+    <div class="missed-list" id="missed-list"></div>
+  </div>
+</main>
+<footer><kbd>Y</kbd> correct &nbsp; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> move. Answers stay in this browser until you export.</footer>
+<script id="data" type="application/json">[{"row_id": 1, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "device_architecture", "case": "all", "value": "p-i-n", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Perspective paper; the stack is the one used in the authors' cost model."}, {"row_id": 2, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "device_area", "case": "the device", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "cm2", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "needs_human_check", "gate_notes": "the agent flagged this row itself (see note)", "note": "No cell area is given. The cost model uses modules of 0.1 m2 (pilot line) and 2.46 m2 (100 MW factory), p. 3 Figure 2 caption and p. 4; Figure 1E caption shows a panel-scale perovskite deposited on a 940 cm2 area (deposition demo, not a device area). Student to decide whether a module area should be used."}, {"row_id": 3, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "device_efficiency", "case": "the device", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "%", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "No efficiency number for the authors' device. The 25.5% on p. 1 is the NREL lab record (cited), not this study's value; Figure 1C caption says 'highest perovskite efficiency for a scalable process in open-air' without a number."}, {"row_id": 4, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "efficiency_type", "case": "all", "value": "not stated", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": "No efficiency reported."}, {"row_id": 5, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "2. TCO", "value": "ITO", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "The substrate is not named in the paper, so no position 1 row is written; numbering still starts at 2 for ITO."}, {"row_id": 6, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "2. TCO", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 7, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "2. TCO", "value": "sputter", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "with the majority of the cost being driven by the ITO sputtering as well as the ETL and top electrode evaporation steps", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Same page also says 'sputtered ITO'. Pages 5-6 discuss open-air spray pyrolysis TCOs as future work, not the costed device."}, {"row_id": 8, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "3. HTL", "value": "NiO", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 9, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "3. HTL", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 10, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "3. HTL", "value": "spray", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "developing a robust and stable spray coated NiO HTL (Scheideler et al., 2019)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Aqueous spray (cited own earlier work)."}, {"row_id": 11, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "4. perovskite", "value": "Cs0.17FA0.83PbI3", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "No precursors listed."}, {"row_id": 12, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "4. perovskite", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 13, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "4. perovskite", "value": "spray", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section introduction (p. 3)", "quote": "by spray coating the perovskite precursor followed by an open-air plasma treatment that enabled continuous, in-line processing at 12 m/min without any post-anneal", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Rapid Spray Plasma Processing (RSPP): spray coating plus open-air plasma curing. Cost model assumes ~1 m/min line speed (Figure 2 caption)."}, {"row_id": 14, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "5. ETL", "value": "C60", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Open-air TiOx and SnO2 ETLs on p. 4 are future-work alternatives, not a compared device with results; not recorded as alternatives."}, {"row_id": 15, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "5. ETL", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 16, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "5. ETL", "value": "evaporation", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "The top ETL and electrode were thermally evaporated in vacuum.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Thermal evaporation in vacuum."}, {"row_id": 17, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "6. interlayer", "value": "BCP", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "BCP between C60 and Ag; the paper does not name its role, mapped to interlayer."}, {"row_id": 18, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "6. interlayer", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 19, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "6. interlayer", "value": "not stated", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "needs_human_check", "gate_notes": "the agent flagged this row itself (see note)", "note": "Two readings: BCP is not mentioned in the deposition text (not stated), or it is part of 'the top ETL' that 'were thermally evaporated in vacuum' (p. 4), which would make it evaporation."}, {"row_id": 20, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "7. back contact", "value": "Ag", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "3", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "Our scaling work initially focused on an inverted p–i–n structure with an ITO/NiO/Cs0.17FA0.83PbI3/C60/BCP/Ag layer stack", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Open-air TCO top electrodes on pp. 5-6 are future work, not recorded as an alternative."}, {"row_id": 21, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "7. back contact", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 22, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "7. back contact", "value": "evaporation", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "The top ETL and electrode were thermally evaporated in vacuum.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "'electrode' = top electrode (Ag)."}, {"row_id": 23, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_material", "case": "8. encapsulation", "value": "polymeric encapsulation, butyl edge seal, and top glass", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "6", "source_loc": "Section Open-Air Barriers", "quote": "the materials are expensive due to the combination of polymeric encapsulation, butyl edge seal, and top glass for lamination", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Polymer encapsulant not named further. RSPP organosilicate/SiO2 barrier films (pp. 6-7) are the authors' development work, not the costed module encapsulation."}, {"row_id": 24, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_thickness", "case": "8. encapsulation", "value": "", "value_low": "", "value_high": "", "unit_printed": "", "unit": "nm", "pdf_page": "", "source_loc": "", "quote": "", "evidence": "not_reported", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 25, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_deposition", "case": "8. encapsulation", "value": "other", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "6", "source_loc": "Section Open-Air Barriers", "quote": "despite being a vacuum-based process, the materials are expensive due to the combination of polymeric encapsulation, butyl edge seal, and top glass for lamination", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Paper's word: lamination (vacuum-based); not on the allowed list, so 'other'."}, {"row_id": 26, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "$36.50/m2 or $0.23/W", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "A complete cost model for the full manufacturing process was developed to determine the annual costs for module production in a 9-step process were each calculated based for the entire process (Figure 2A) and amounted to $36.50/m2 or $0.23/W.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "100 MW per year factory, 2.46 m2 modules (Figure 2 caption and p. 4)."}, {"row_id": 27, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "$1.80/W or $1.65/W", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "This line consists of 0.1 m2 modules, with total annual production of either 4 or 19 MW of annual production, and the cost model estimates prices of $1.80/W or $1.65/W respectively", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Lab-scale pilot line; the authors call these 'prices' from the cost model (4 MW: 1.80; 19 MW: 1.65)."}, {"row_id": 28, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "58% of the total production cost per module (ITO sputtering, ETL and top electrode evaporation); 44% in the 100 MW factory", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "These steps represent 58% of the total production cost per module, with their costs being elevated primarily due to low throughputs because of their reliance on vacuum conditions.", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Pilot line case. Same page: 'they only represent 44% of production costs in the 100 MW factory'. Covers layers 2, 5 and 7 together."}, {"row_id": 29, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "materials 4% of manufacturing costs (pilot line) vs 44% (100 MW factory)", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "the materials cost drops precipitously for the smaller pilot line, comprising just 4% of manufacturing costs compared to 44% for the 100 MW factory (Figure 2B)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": ""}, {"row_id": 30, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "vacuum-based processes dominate the cost of production", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "4", "source_loc": "Section Cost Modeling for Utility Scale and Lab Scale Pilot Lines", "quote": "the vacuum-based processes dominate the cost of production, with sputtered ITO, thermally evaporated electron transport layer (ETL) and the top electrode, and the vacuum processed encapsulation as the largest contributions", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Relative statement covering layers 2, 5, 7 and 8."}, {"row_id": 31, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "8. encapsulation", "value": "Encapsulation is the largest individual contribution to the module cost", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "6", "source_loc": "Section Open-Air Barriers", "quote": "Encapsulation is the largest individual contribution to the module cost (Figure 2A)", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Relative statement; no number."}, {"row_id": 32, "in_sample": true, "study_id": "rolston2021a", "doi": "10.3389/fenrg.2021.684082", "short_title": "Rolston et al. 2021: Perspectives of Open-Air Processing to Enable Perovskite Solar Cell Manufacturing", "pdf": "../fulltext/R0117.pdf", "field": "layer_cost_statement", "case": "all", "value": "3M ultrabarrier films ∼$50/m2", "value_low": "", "value_high": "", "unit_printed": "", "unit": "", "pdf_page": "6", "source_loc": "Section Open-Air Barriers", "quote": "commercial barriers on adhesive substrates—such as 3M’ s ultrabarrier films—which are extremely expensive at∼$50/m2", "evidence": "quoted", "check_status": "agent_only", "gate_notes": "", "note": "Price of a commercial barrier film the authors compare against; not a layer of the costed device. The page text breaks 'Ultrabarrier' across lines as \"3M’\\ns\\nultrabarrier\"."}]</script>
+<script id="verdict-data" type="application/json">[["correct", "Y · 对", "数值（或类别）、单位、情景、页码都对"], ["wrong_value", "数值错", "数字或类别错了"], ["wrong_unit", "单位错", "单位错了"], ["wrong_case", "情景错", "数是对的，但属于另一个情景或方案"], ["wrong_location", "位置错", "数对，但页码或表格写错了"], ["not_supported", "引用不支持", "引用的原话不能支持这个值（inferred 行：推断错了）"], ["should_be_not_reported", "应为未报告", "论文没给这个值，agent 应该写 not_reported"], ["should_be_reported", "其实有报告", "agent 写了 not_reported，但论文里有"]]</script>
+<script id="field-data" type="application/json">["device_architecture", "device_area", "device_efficiency", "efficiency_type", "layer_material", "layer_thickness", "layer_deposition", "layer_cost_statement"]</script>
+<script>
+const ROWS = JSON.parse(document.getElementById("data").textContent);
+const VERDICTS = JSON.parse(document.getElementById("verdict-data").textContent);
+const FIELDS = JSON.parse(document.getElementById("field-data").textContent);
+const VERSION = "stack_v1_set93", KEY = "extract-check-" + VERSION;
+let store = { rows: {}, missed: {} };
+try { store = Object.assign(store, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+let i = 0, view = ROWS.map((_, n) => n).filter(n => ROWS[n].in_sample);
+const $ = id => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function key(r) { return r.study_id + "#" + r.row_id; }
+const TODO = ROWS.filter(r => r.in_sample);
+function done() { return TODO.filter(r => (store.rows[key(r)] || {}).verdict).length; }
+VERDICTS.forEach(([v, label, help]) => {
+  const b = document.createElement("button"); b.dataset.v = v; b.title = help; b.textContent = label;
+  b.onclick = () => { setField("verdict", v); show(); }; $("verdicts").appendChild(b); });
+FIELDS.forEach(f => { const o = document.createElement("option"); o.value = o.textContent = f; $("m-field").appendChild(o); });
+const studies = [...new Set(ROWS.map(r => r.study_id))];
+studies.forEach(s => { const o = document.createElement("option"); o.value = s; o.textContent = "跳到 " + s; $("jump").appendChild(o); });
+function applyFilter() {
+  const f = $("filter").value, cur = ROWS[view[i]];
+  view = ROWS.map((_, n) => n).filter(n => { const r = ROWS[n];
+    return (f === "sample" && r.in_sample) || f === "all" || (f === "module_cost" && r.field === "module_cost") || (f === "hc" && r.check_status === "needs_human_check")
+      || (f === "todo" && r.in_sample && !(store.rows[key(r)] || {}).verdict); });
+  if (!view.length) { alert("没有符合的行"); $("filter").value = "all"; return applyFilter(); }
+  const k = view.indexOf(ROWS.indexOf(cur)); i = k >= 0 ? k : 0; show(); }
+$("filter").onchange = applyFilter;
+$("jump").onchange = e => { const k = view.findIndex(n => ROWS[n].study_id === e.target.value); if (k >= 0) { i = k; show(); } else alert("这个筛选下没有这篇的行"); };
+function show() {
+  const r = ROWS[view[i]], a = store.rows[key(r)] || {};
+  const n = ROWS.filter(x => x.study_id === r.study_id), k = n.indexOf(r) + 1;
+  $("meta").textContent = `${r.in_sample ? "" : "（不在抽样里）"}Row ${i + 1} of ${view.length} (筛选) · ${r.study_id} row ${k} of ${n.length} · ${r.doi}`;
+  $("title").textContent = r.short_title;
+  $("jump").value = r.study_id;
+  $("fieldcase").innerHTML = `<b style="display:inline">${esc(r.field)}</b> · ${esc(r.case)}`;
+  let v = r.value === "" ? "(空)" : r.value;
+  if (r.value_low || r.value_high) v += `  [${r.value_low} – ${r.value_high}]`;
+  $("value").textContent = v + (r.unit ? "  " + r.unit : "") + (r.unit_printed && r.unit_printed !== r.unit ? `  (印的是 ${r.unit_printed})` : "");
+  const link = r.pdf_page ? `<a target="_blank" href="${esc(r.pdf)}#page=${esc(r.pdf_page)}">PDF 第 ${esc(r.pdf_page)} 页</a>` : "无页码";
+  $("where").innerHTML = `${link} · ${esc(r.source_loc)} · evidence: ${esc(r.evidence)}<br><span class="q">${esc(r.quote) || "(无引用)"}</span>`;
+  $("note-agent").textContent = r.note || "—";
+  $("gates").innerHTML = r.check_status === "needs_human_check"
+    ? `<span class="fail">需要人工检查：${esc(r.gate_notes) || "agent 自己标的（见备注）"}</span>` : '<span class="ok">全部通过</span>';
+  document.querySelectorAll("#verdicts button").forEach(b => b.classList.toggle("on", b.dataset.v === a.verdict));
+  $("fix").classList.toggle("show", !!a.verdict && a.verdict !== "correct");
+  $("correct").value = a.correct_value || "";
+  $("snote").value = a.note || "";
+  const m = store.missed[r.study_id] || [];
+  $("missed-list").innerHTML = m.length ? `${esc(r.study_id)} 漏掉的项：` + m.map((x, j) =>
+    `<br>${j + 1}. ${esc(x.field)} · ${esc(x.case)} · ${esc(x.correct_value)} <a href="#" data-j="${j}">删除</a>`).join("") : "";
+  $("missed-list").querySelectorAll("a").forEach(el => el.onclick = e => { e.preventDefault();
+    store.missed[r.study_id].splice(+el.dataset.j, 1); save(); show(); });
+  $("count").textContent = `${done()}/${TODO.length}`;
+  $("bar").style.width = (100 * done() / TODO.length) + "%";
+}
+function setField(k, v) { const id = key(ROWS[view[i]]); store.rows[id] = { ...(store.rows[id] || {}), [k]: v, at: new Date().toISOString() }; save(); }
+$("correct").oninput = e => setField("correct_value", e.target.value);
+$("snote").oninput = e => setField("note", e.target.value);
+$("prev").onclick = () => { if (i > 0) { i--; show(); } };
+$("next").onclick = () => { if (i < view.length - 1) { i++; show(); } };
+$("btn-criteria").onclick = () => $("criteria").classList.toggle("show");
+$("add-missed").onclick = () => $("missed-form").classList.toggle("show");
+$("m-save").onclick = () => {
+  const s = ROWS[view[i]].study_id, x = { field: $("m-field").value, case: $("m-case").value.trim(), correct_value: $("m-value").value.trim() };
+  if (!x.correct_value) { alert("请填正确的值"); return; }
+  (store.missed[s] = store.missed[s] || []).push(x); save();
+  $("m-case").value = ""; $("m-value").value = ""; $("missed-form").classList.remove("show"); show(); };
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName)) return;
+  if (e.key.toLowerCase() === "y") { setField("verdict", "correct"); show(); }
+  else if (e.key === "ArrowRight") $("next").click(); else if (e.key === "ArrowLeft") $("prev").click();
+});
+function cell(s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+$("btn-export").onclick = () => {
+  const missing = TODO.length - done();
+  if (missing && !confirm(`${missing} rows are not checked yet. Export anyway?`)) return;
+  const bad = ROWS.filter(r => { const a = store.rows[key(r)] || {}; return a.verdict && a.verdict !== "correct" && !a.correct_value; });
+  if (bad.length && !confirm(`${bad.length} rows are marked wrong without the right value. Export anyway?`)) return;
+  const cols = ["row_id", "study_id", "field", "case", "value", "value_low", "value_high", "unit", "pdf_page",
+                "source_loc", "quote", "evidence", "check_status", "gate_notes", "student_verdict", "correct_value",
+                "student_note", "checked_at"];
+  const lines = [cols.join(",")];
+  ROWS.forEach(r => { const a = store.rows[key(r)] || {};
+    if (!r.in_sample && !a.verdict) return;
+    lines.push(cols.map(c => c === "student_verdict" ? a.verdict || "" : c === "correct_value" ? a.correct_value || ""
+      : c === "student_note" ? a.note || "" : c === "checked_at" ? a.at || "" : r[c]).map(cell).join(",")); });
+  studies.forEach(s => (store.missed[s] || []).forEach((x, j) => {
+    const row = { row_id: "missed-" + (j + 1), study_id: s, field: x.field, case: x.case, student_verdict: "missed", correct_value: x.correct_value };
+    lines.push(cols.map(c => row[c] || "").map(cell).join(",")); }));
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  link.download = `extract_check_${VERSION}.csv`; document.body.appendChild(link); link.click(); link.remove();
+};
+show();
+</script>
+</body>
+</html>

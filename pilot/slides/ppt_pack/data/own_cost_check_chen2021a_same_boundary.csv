@@ -1,0 +1,3 @@
+study_id,variant,agent_lines,own_USD2025_nominal,own_USD2025_high,agent_nominal,agent_p10,agent_median,agent_p90,ratio_agent_median_to_own,paper_nominal_in_P10_P90,paper_high_in_P10_P90,self_sourced_lines
+chen2021a,same items as Table 1,9,30.85,41.51,38.61,37.65,41.05,48.87,1.33,False,True,3
+chen2021a,"same items, without the 3 self-sourced lines",6,23.17,33.83,30.94,29.94,33.39,41.07,1.44,False,True,0

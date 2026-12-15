@@ -109,3 +109,89 @@ Typed by Claude Code at my request from today's chat; to be checked by me before
     first before computing its size (about 3 %); it labelled the PCBM rows [V]/[A] by a text match (fixed to [V]);
     its first Morris run used the extreme tails.
   - It wrote no report, slide or poster text.
+
+## 2026-12-12 (W6, competition pilot)
+
+*Drafted by Claude Code from this session's chat and commits, at my request; I check and change it before I commit.*
+
+- Since the 2026-12-11 entry (commits 19a36f0, 5b740d8): layer-swap agent v2 and v3 (source tiers, source and
+  year gates), test set 1 (rabhi2024a, xiang2019a, penacamargo2020a): first pass 95.4 %; v4 (rule 7: catalogue
+  price vs lab cost ratio) on test set 2 (bouich2022a, zou2022a, zhang2024b): first pass 96.3 %
+  [C, `pilot/tools/score_swap_check.py`].
+- Fix round with layer_map_v2 (one material line per perovskite ion except iodide). Prediction "5 篇全过": 5 of 5
+  passed gate complete. My check of the 15 new rows: 5 of 11 judged correct, 4 PbBr2 unsure. Every error was an
+  A-site salt in the wrong step or a price left empty although the library had it.
+- Decisions:
+  - principe2026a moved from tier 3 to tier 2 (its Table 9 has catalogue prices like chen2021a).
+  - Among tier-2 sources, chen2021a first, price and usage both from it ("那你就用纯的2021A").
+  - Three new code gates, written from my errors (development result, not a test score): place, lookup, scale.
+  - Fix rounds 3 and 4: 12 of 14 changed rows correct (predicted 80 %); zhang2024b 2 of 2 after the scale gate,
+    SWCNT_PEN 58.5 USD2025/m2 (predicted about 60).
+  - Agent frozen at commit 156520b; one final test, no change after it, whatever the score.
+  - Final test papers drawn with seed 20261212 and committed before opening. The third draw was a SCAPS
+    simulation; I chose experimental papers only, redrawn with seed 20261213 (deviation, committed first).
+  - Laser scribing steps are kept, not deleted.
+  - fan2024a #33, #43, #45 changed from unsure to correct after the rule check (londono2025a is tier 2; prompt v4
+    bars tier-3 usages, so Celik 2020's Mo usage is a rule gap).
+- Result (final test, cao2022a, tong2019a, fan2024a): 97 of 99 judged rows correct (98.0 %), 2 unsure, 0 missed;
+  predicted 90 %. With laser steps judged "delete": 88.9 %. All costs are lower bounds
+  [C, `pilot/tools/score_swap_check.py swap_v4_final`].
+- AI use: Claude Code (Opus 5.5).
+  - Ran the agent (claude -p) for the fix rounds and the final test; logged in `notes/agent_runs.csv`.
+  - Agent code, which I review: gates place, lookup, scale; numbered fix rounds; `pilot/tools/price_lookup.py`;
+    check-page row filter; `pilot/tools/draw_final_test.py` (draw, redraw, E6 rule; the E6 rule was not used).
+  - Built the check pages; typed my chat verdicts, decisions and predictions into the files, with my words quoted.
+  - Downloads: tong2019a by script (OIST repository copy); cao2022a in my Chrome (Claude in Chrome, SSRN);
+    fan2024a in my Chrome through XMU WebVPN after I logged in myself.
+  - Slide skeleton `pilot/slides/` (layout, charts from the eval files, 【】 boxes; no slide text) and a tips
+    README from a subagent's search of GitHub.
+  - Drafted an English WeChat message to Havid about the agent's status (AI draft; I decide what to send).
+  - Explained the checking standard and the source-tier rules.
+  - Claude's own mistakes found today: it said the paper-to-cost flow needs two commands (it is one); it said
+    principe2026a was not in `source_tiers.csv` (it was, tier 3); gate complete let empty numbers pass although
+    the library had a price (I had suggested this check before); the lookup gate listed Príncipe first, so the
+    agent took per-cell amounts and zhang2024b rose to about 700 USD2025/m2; its checking standard said "only
+    Príncipe after chen2021a", which is not the rule; it estimated 30 to 40 min for a fix round (about 15).
+  - It wrote no report, slide or poster text.
+
+## 2026-12-14 (W6, competition: supervisor's point 2, own cost vs the agent's range)
+
+*Drafted by Claude Code from this day's sessions and files, at my request; I check and change it before I commit.*
+
+- Supervisor's point 2 (`pilot/README.md`): compare a paper's own cost with other sources as a range, with Monte
+  Carlo. Supervisor (WeChat): slides and demo first, point 4 if there is time; submission deadline 15 or 16 Dec,
+  to be confirmed.
+- Selection rule written before any run (`pilot/eval/own_cost_check_2026-12-14.md`): TEA, single junction only,
+  own module cost in USD/m2 or USD/W, back contact and TCO named, not Chang 2017. 10 papers pass; seed 20261214
+  drew chen2021a, liu2025a, martin2021a; weerasinghe2024a run as well (it was on slide 17). No prediction written.
+  Deviation found afterwards: the rule read unchecked agent rows; my check of 2026-12-09 had already marked the
+  own-cost rows of chen2021a (materials only), kajal2021a (MSP) and sharifi2016a (materials only) as not a module
+  cost. chen2021a is therefore kept only as a materials-only side comparison; not redrawn.
+- The frozen agent (prompt_swap_v4, commit 156520b, unchanged) ran on all four; new papers' stacks as set 91.
+- Result [C, `pilot/slides/ppt_pack/data/own_cost_check_v4.csv`; cost year = publication year minus 1, assumed]:
+  weerasinghe2024a inside the agent's P10-P90 (0.74 vs 0.42-0.81 USD2025/W at 15.5 %); chen2021a, liu2025a,
+  martin2021a: agent median 2.1, 1.3 and 2.1 times the paper's value. Likely cause: the agent always costs the
+  Chang 2017 factory, not the paper's scale, yield or cost items [A].
+- chen2021a on its own items only (Table 1, p. 8): agent median 41.1 vs 30.85 USD2025/m2 (1.33 times); the paper's
+  own high end 41.5 is inside the range [C, `own_cost_check_chen2021a_same_boundary.csv`].
+- Extension (same evening, before my check of them): every remaining eligible paper by my checked rows, no draw:
+  song2017a, rolston2020a, rolston2021a, dauskardt2026a (bhati2025a excluded before its run: no named stack).
+  Comparison values fixed before the runs; my prediction "4 of 8". Result: 1 of 7 papers inside; the agent is
+  1.3 to 3.4 times higher for the other 6 [C, `pilot/slides/ppt_pack/data/own_cost_check_v4_all.csv`].
+  rolston2021a adds evaporators for C60 and BCP against layer_map (likely wrong, to check).
+- Reading of point 2 (my decision, later the same day): Havid's sentence answered my question 12 (may a rough
+  top-down cost count as the paper's own cost?). I read it as B: the paper's cost is one source; with other reliable
+  sources (for now the agent's Chang-factory estimate) it makes the paper's cost range, and the Monte Carlo runs on
+  that range. So "1 of 7 inside" is not a pass or fail: paper and agent differ 1.3 to 3.4 times, and slide 17 now
+  shows each paper's combined range. To confirm with Havid; sources and sampling of the range not yet decided.
+- Circularity: these papers are in the price library; liu2025a takes 10 of 13 and chen2021a 4 of 11 new rows
+  from the paper itself.
+- My check of every row (`pilot/eval/swap_check_swap_v4_owncost_score.csv`): 117 of 126 correct (92.9 %),
+  1 unsure (chen2021a #24, epoxy encapsulant has no tier-1 price), 1 missed decision. Six wrong decisions are in
+  liu2025a (NiOx and C60 placed against layer_map). Slide 17's ranges are from the rows before my corrections.
+  This was not a pre-registered test.
+- AI use: Claude Code (Opus 5.5) ran the agent (claude -p; logged in `notes/agent_runs.csv`), wrote the
+  comparison scripts, built the check page, typed my chat verdicts into the check file, and drafted slide 17,
+  the slide 12 limits line, STORYLINE section 11 and this entry. I told Claude in chat that the supervisor
+  agreed AI may draft all slide content (his written message still to be added here, because section 3.8 says
+  no AI drafting for report, poster and paper text); slide 13 discloses the AI use.

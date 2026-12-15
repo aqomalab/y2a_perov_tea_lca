@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Arial, Helvetica, sans-serif">
+  <!-- Pipeline of the two agents. Labels are component names only (the student writes all slide text).
+       Numbers: extraction 96.0 % = pilot/eval/accuracy_v3_set3_all.csv; cost 98.0 % = pilot/eval/swap_check_swap_v4_final_score.csv. -->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#37474F"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="560" fill="#FFFFFF"/>
+
+  <!-- column 1 -->
+  <rect x="30" y="230" width="150" height="70" rx="10" fill="#ECEFF1" stroke="#37474F"/>
+  <text x="105" y="260" text-anchor="middle" font-size="17" font-weight="bold" fill="#263238">OpenAlex</text>
+  <text x="105" y="282" text-anchor="middle" font-size="14" fill="#263238">search</text>
+
+  <rect x="220" y="230" width="170" height="70" rx="10" fill="#00796B"/>
+  <text x="305" y="260" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Screening</text>
+  <text x="305" y="282" text-anchor="middle" font-size="14" fill="#FFFFFF">agent</text>
+  <line x1="180" y1="265" x2="218" y2="265" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- branch -->
+  <path d="M390,265 L430,265 L430,120 L468,120" fill="none" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M430,265 L430,410 L468,410" fill="none" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- TEA branch -->
+  <rect x="470" y="85" width="150" height="70" rx="10" fill="#ECEFF1" stroke="#37474F"/>
+  <text x="545" y="115" text-anchor="middle" font-size="16" font-weight="bold" fill="#263238">TEA papers</text>
+  <text x="545" y="137" text-anchor="middle" font-size="13" fill="#263238">(own cost result)</text>
+  <line x1="620" y1="120" x2="668" y2="120" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="670" y="85" width="230" height="70" rx="10" fill="#00796B"/>
+  <text x="785" y="115" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">(1) Extraction agent</text>
+  <text x="785" y="137" text-anchor="middle" font-size="13" fill="#FFFFFF">value + unit + page + quote</text>
+  <rect x="930" y="95" width="120" height="50" rx="25" fill="#FFF3E0" stroke="#E65100"/>
+  <text x="990" y="126" text-anchor="middle" font-size="18" font-weight="bold" fill="#E65100">96.0 %</text>
+  <line x1="900" y1="120" x2="928" y2="120" stroke="#37474F" stroke-width="2"/>
+
+  <!-- device branch -->
+  <rect x="470" y="375" width="150" height="70" rx="10" fill="#ECEFF1" stroke="#37474F"/>
+  <text x="545" y="405" text-anchor="middle" font-size="16" font-weight="bold" fill="#263238">Device papers</text>
+  <text x="545" y="427" text-anchor="middle" font-size="13" fill="#263238">(no cost)</text>
+  <line x1="620" y1="410" x2="653" y2="410" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="655" y="375" width="150" height="70" rx="10" fill="#00796B"/>
+  <text x="730" y="405" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Stack agent</text>
+  <text x="730" y="427" text-anchor="middle" font-size="13" fill="#FFFFFF">layer materials</text>
+  <line x1="805" y1="410" x2="838" y2="410" stroke="#37474F" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="840" y="365" width="230" height="90" rx="10" fill="#004D40"/>
+  <text x="955" y="398" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">(2) Cost agent</text>
+  <text x="955" y="420" text-anchor="middle" font-size="13" fill="#FFFFFF">layer swap in Chang 2017 factory</text>
+  <text x="955" y="440" text-anchor="middle" font-size="13" fill="#FFFFFF">USD2025/m2, P10-P90</text>
+  <rect x="1090" y="385" width="100" height="50" rx="25" fill="#FFF3E0" stroke="#E65100"/>
+  <text x="1140" y="416" text-anchor="middle" font-size="18" font-weight="bold" fill="#E65100">98.0 %</text>
+  <line x1="1070" y1="410" x2="1088" y2="410" stroke="#37474F" stroke-width="2"/>
+
+  <!-- library link -->
+  <path d="M545,155 L545,230 L955,230 L955,363" fill="none" stroke="#E65100" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#a)"/>
+  <text x="750" y="222" text-anchor="middle" font-size="13" fill="#E65100">library: prices and usages (source tiers)</text>
+
+  <!-- gates + human band -->
+  <rect x="220" y="495" width="850" height="44" rx="8" fill="#E0F2F1" stroke="#00796B"/>
+  <text x="645" y="523" text-anchor="middle" font-size="15" fill="#004D40"><tspan font-weight="bold">Code gates</tspan> on every row  →  <tspan font-weight="bold">needs_human_check</tspan>  →  <tspan font-weight="bold">Student</tspan> checks flagged rows + seeded sample</text>
+</svg>

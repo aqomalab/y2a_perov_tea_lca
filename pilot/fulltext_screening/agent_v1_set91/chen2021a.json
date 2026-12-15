@@ -1,0 +1,29 @@
+{
+ "study_id": "chen2021a",
+ "record_id": "R0018",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "material cost. As shown in Table 1, the calculated total material",
+ "page": 6,
+ "note": "The paper is mainly about recycling, but Table 1 has the authors' own bottom-up materials cost for a perovskite module: vendor price times mass per m2, about $24.8/m2 in total. It covers materials only, with no process, equipment or labour cost, so E2 could be argued if a materials-only cost is not enough.",
+ "cost_evidence": [
+  {
+   "quote": "~$24.8 /m2, similar as the cost modeling by Li et al. and Cai",
+   "page": 6,
+   "what": "total material cost of the perovskite solar module, USD per m2"
+  },
+  {
+   "quote": "Total materials 24.8",
+   "page": 8,
+   "what": "Table 1 total module materials cost, USD per m2"
+  },
+  {
+   "quote": "PbI2 (Perovskite 1 µm) 1028 3.12 3.21 (b)",
+   "page": 8,
+   "what": "PbI2 material cost for a 1 µm perovskite layer, 3.21 USD per m2 (one row of the module materials cost table)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "not stated",
+ "device": "single junction"
+}

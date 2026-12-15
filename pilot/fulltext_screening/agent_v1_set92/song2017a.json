@@ -1,0 +1,29 @@
+{
+ "study_id": "song2017a",
+ "record_id": "R0002",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "bottom-up cost model for perovskite PV modules fabricated using feasible low-cost materials and",
+ "page": 1,
+ "note": "The authors build their own bottom-up manufacturing cost model for a p-i-n perovskite module, made in a 200 MWp per year US factory. They report a direct manufacturing cost per m2 and a minimum sustainable price per Wp. They also compute an LCOE, but from their own module cost, so E4 does not apply.",
+ "cost_evidence": [
+  {
+   "quote": "We calculate the direct manufacturing cost ($31.7 per m2) and the minimum sustainable price",
+   "page": 1,
+   "what": "direct manufacturing cost of the reference module, USD per m2"
+  },
+  {
+   "quote": "(c) materials cost breakdown of the reference module with a total manufacturing cost of $31.7 per m2",
+   "page": 5,
+   "what": "total direct manufacturing cost of the reference module (Fig. 3), USD per m2"
+  },
+  {
+   "quote": "U.S. can achieve an MSP of $0.41 per Wp for perovskite PV",
+   "page": 5,
+   "what": "minimum sustainable price of the module at 16 % module efficiency, USD per Wp"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

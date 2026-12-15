@@ -1,0 +1,975 @@
+{
+ "rows": [
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "FTO Glass Receipt",
+   "item": "FTO Glass",
+   "new_tool": "",
+   "new_line_id": "ITOPET",
+   "new_step": "FTO Glass Receipt",
+   "new_item": "ITO coated PET",
+   "new_usage_nominal": 1,
+   "new_usage_low": 1,
+   "new_usage_high": 1,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 10.8,
+   "new_price_low": 6.2,
+   "new_price_high": 18.2,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "martin2021a uses a bought ITO-coated PET roll as substrate+TCO, so FTO glass is replaced. Usage 1 m2/m2 and price 10.8 (6.2-18.2) USD/m2 from chang2017b Table S8 (tier 1, with range) [V]; year = OpenAlex 2017 - 1. bhati2025a Table 2 gives 17.3 USD/m2 (no range) as an alternative.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: martin2021a's own ITO/PET price and learning rates are in the SI COGS spreadsheet; price year assumed.",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "ITO/PET Receipt ITO coated PET m2 1 (1-1) 10.8 (6.2-18.2) [8 ]",
+     "supports": "usage 1 m2 and price 10.8 (6.2-18.2) USD/m2"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 5,
+     "quote": "ITO coated PET is used in this analysis to set the baseline of the COGS",
+     "supports": "substrate is ITO-coated PET"
+    }
+   ],
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b"
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "No glass is used; the R2R line in martin2021a Table 5 has no washer, only a corona discharge station for surface treatment of the PET web (added as its own step below).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: the SI COGS spreadsheet may list a web-cleaning consumable; none is stated in the main text.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Corona discharge 1 0.25 0.25 0.5 0.5 Slot die 4 0.35 1.40 1.0 4.0",
+     "supports": "line has a corona discharge station, no glass washer"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 7,
+     "quote": "it is assumed that two operators will be used to load/unload PET rolls, one operator for each coating station",
+     "supports": "substrate is a PET roll"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_tool": "Corona discharge",
+   "new_line_id": "",
+   "new_step": "Corona discharge treatment",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "martin2021a's line surface-treats the PET web with one corona discharge station (Table 5) in place of glass cleaning; no Chang tool does this, so a new tool type is used (see new_tools). No consumables.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "new tool has null floor, downtime and staff inputs, so this step is a lower bound.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Corona discharge 1 0.25 0.25 0.5 0.5 Slot die 4 0.35 1.40 1.0 4.0",
+     "supports": "corona discharge station in the R2R line"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The ETL is SnO2, not TiO2; the TiO2 precursor TAA is not used.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SnO2 ink formulation is in the SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 7,
+     "quote": "the majority of the IPL energies lie below the band gap of SnO2, the material chosen for the ETL.",
+     "supports": "ETL is SnO2"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Acetylacetone is a TiO2 precursor stabiliser; the ETL is SnO2.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SnO2 ink formulation is in the SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 7,
+     "quote": "the majority of the IPL energies lie below the band gap of SnO2, the material chosen for the ETL.",
+     "supports": "ETL is SnO2"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Ethanol",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The SnO2 layer is water-based, so Chang's ethanol carrier for TiO2 is removed (water line added below).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: SnO2 ink formulation is in the SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 9,
+     "quote": "The layer that does not show a difference in utilities is SnO2 layer. Water, the solvent used in this layer, will require a lower air flow rate",
+     "supports": "SnO2 ink solvent is water"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "SnO2",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "SnO2",
+   "new_usage_nominal": 0.22,
+   "new_usage_low": 0.22,
+   "new_usage_high": 0.22,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.1,
+   "new_price_low": 0.1,
+   "new_price_high": 0.1,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+   "why": "SnO2 ETL on the substrate side goes to Chang's spray step (layer_map). li2018a Table 1 (tier 1, own usage and price): 0.22 g/m2 [V], 100 USD/kg = 100/1000 = 0.1 USD/g [C]; no range; year = 2018 - 1. Searched bhati2025a (SnO2 layer cost 0.0551 USD/m2, no range), liu2025a (SnOx by RPD, not a solution layer), chang2017a/b (no SnO2). [A] proposal not applied: ±50%.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "no range; price year assumed; martin2021a's own SnO2 ink usage is in the SI COGS spreadsheet (not in library); martin deposits SnO2 by slot die + air knife + IPL, not spray pyrolysis.",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Component Raw Material Price ($/kg) Weight (g/m2) Material Cost ($/m2) ETM SnO2 100 0.22 0.024",
+     "supports": "SnO2 price 100 USD/kg and usage 0.22 g/m2"
+    }
+   ],
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a"
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "SnO2_H2O",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_item": "DI Water",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "L",
+   "new_price_nominal": 0.012,
+   "new_price_low": 0.005,
+   "new_price_high": 0.03,
+   "new_price_unit": "USD/L",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Water is the SnO2 ink solvent (martin2021a p9). Price 0.012 (0.005-0.03) USD/L from chang2017a Table 8 DI water [V]; no source in library gives the water usage per m2 of this ink, so usage is null.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "usage missing: SnO2 ink water volume per m2 is in martin2021a's SI COGS spreadsheet, not in library; line is not costed.",
+   "sources": [
+    {
+     "study_id": "chang2017a",
+     "page": 12,
+     "quote": "Glass Cleaning DI Water L 10 (5-20) [26 ] 0.012 (0.005-0.03) [26 ]",
+     "supports": "DI water price 0.012 (0.005-0.03) USD/L"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 9,
+     "quote": "The layer that does not show a difference in utilities is SnO2 layer. Water, the solvent used in this layer, will require a lower air flow rate",
+     "supports": "water is the SnO2 solvent"
+    }
+   ],
+   "price_source_study": "chang2017a",
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "martin2021a deposits ETL, perovskite, HTL and Cu by slot die, air-knife drying and IPL annealing; per the rules Chang's steps and tools (spray pyrolysis, blade coater, dip coater, evaporator) are kept and the IPL/air-knife tools are not costed.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "Chang's spray pyrolysis is a hot process applied here to a PET web; student should decide whether a solution-coat tool is more realistic. IPL stations are 75% of martin's equipment cost and are not in this swap.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 2,
+     "quote": "This manuscript explores the roll-to-roll manufacturing of the electron transport (ETL), perovskite layer, hole transport layer (HTL), and metal interconnect using slot die deposition followed by air knife drying and IPL (Fig. 2).",
+     "supports": "martin's process for all four layers"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Most of the cost is associated with the IPL stations, making up 75% of the equipment costs.",
+     "supports": "IPL tool cost share not costed"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: martin2021a's line has 3 laser scribe stations and patterns layers by laser after deposition, so P1 is kept (scribing ITO/SnO2 instead of FTO/TiO2).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: which layers each of the 3 scribes cuts is not stated in the main text.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Laser scribe 3 0.10 0.30 0.5 1.5 Lamination 1 0.25 0.25 5.0 5.0",
+     "supports": "3 laser scribe stations"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 3,
+     "quote": "However, the use of a laser to pattern the layers post deposition makes all deposition techniques applicable.",
+     "supports": "laser patterning after deposition"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The planar stack ITO/SnO2/MAPbI3/NiO/Cu has no mesoporous scaffold; only four coated layers are made.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: full layer list in SI COGS spreadsheet; main text names only four coated layers.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 7,
+     "quote": "SnO2 200 40 5 MAPbI3 35 12 3 NiO 81 20 4 Cu 90 30 3",
+     "supports": "the four processed layers, no scaffold"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Perovskite is MAPbI3, the same composition as Chang's PbI2 + MAI two-step route, so Perovskite PbI2 coat, Laser pattern PbI2 and Dip coat MAI are kept unchanged (no other ions); martin's one-step slot-die ink is replaced by Chang's route.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: ink formulation and usages (PbI2, ethanol, DMF, chlorobenzene) are in the SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 9,
+     "quote": "Layer IPL (kW-hr/m2) Oven (kW-hr/m2) SnO2 0.056 0.056 MAPbI3 0.010 0.119",
+     "supports": "perovskite is MAPbI3"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 5,
+     "quote": "The simulation discretely calculated costs for each component in ink formulations (PbI2, ethanol, DMF, chlorobenzene, etc.), ITO/PET substrate, labor, utilities, maintenance, and depreciation.",
+     "supports": "ink components exist in the SI model"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the second of martin2021a's 3 laser scribe stations (P2).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: scribe sequence not stated in main text.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Laser scribe 3 0.10 0.30 0.5 1.5 Lamination 1 0.25 0.25 5.0 5.0",
+     "supports": "3 laser scribe stations"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "Li-TFSI",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The HTL is the metal oxide NiO; Li-TFSI is a P3HT dopant and has no role in a NiO layer.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: NiO ink formulation is in the SI COGS spreadsheet; the paper does not state the NiO is undoped.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 2,
+     "quote": "for this analysis metal oxide charge transport layers are chosen as these have the greatest potential for large scale production of durable modules.",
+     "supports": "metal oxide HTL, no polymer dopants"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Coat HTM",
+   "item": "tert-butylpyridine",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "The HTL is the metal oxide NiO; tBP is a P3HT additive and has no role in a NiO layer.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: NiO ink formulation is in the SI COGS spreadsheet; the paper does not state the NiO is undoped.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 2,
+     "quote": "for this analysis metal oxide charge transport layers are chosen as these have the greatest potential for large scale production of durable modules.",
+     "supports": "metal oxide HTL, no polymer additives"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_tool": "",
+   "new_line_id": "NiO",
+   "new_step": "Coat HTM",
+   "new_item": "NiO",
+   "new_usage_nominal": 0.667,
+   "new_usage_low": 0.667,
+   "new_usage_high": 0.667,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.2,
+   "new_price_low": 0.15,
+   "new_price_high": 0.4,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "cost_year_assumed; no_range",
+   "why": "NiO HTL on top (n-i-p) replaces P3HT in Coat HTM (layer_map). li2018a Table 1 (tier 1, own usage and price with range): usage 0.667 g/m2 [V]; price 200 (150-400) USD/kg = 0.2 (0.15-0.4) USD/g [C]; year = 2018 - 1. Searched bhati2025a (NiO layer cost 0.158 USD/m2, no range), liu2025a (NiOx sputtered, 0.015 cm3), chang2017a/b (none). Usage has no range (flag no_range).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "usage has no range; price year assumed; martin's NiO ink usage is in the SI COGS spreadsheet (not in library).",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "HTM NiO 200 (150–400) 0.667 0.143",
+     "supports": "NiO price 200 (150-400) USD/kg, usage 0.667 g/m2"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 4,
+     "quote": "It is also interesting to note that no groups have reported the use of the IPL on the NiO HTL",
+     "supports": "HTL is NiO"
+    }
+   ],
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a"
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Coat HTM",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Chang's Chlorobenzene line is kept as the HTL ink solvent: the NiO ink solvent is not stated in the main text, but chlorobenzene is among the ink components martin2021a costs.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: NiO ink solvent and volume are in the SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 5,
+     "quote": "The simulation discretely calculated costs for each component in ink formulations (PbI2, ethanol, DMF, chlorobenzene, etc.), ITO/PET substrate, labor, utilities, maintenance, and depreciation.",
+     "supports": "chlorobenzene is one of the modelled ink components"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Keep: the third of martin2021a's 3 laser scribe stations; the product is interconnected cells.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: scribe sequence not stated in main text.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 5,
+     "quote": "The completed product in this example is fully operational interconnected solar cells sandwiched in a plastic roll that is ready for integration into a module.",
+     "supports": "monolithically interconnected cells"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Laser scribe 3 0.10 0.30 0.5 1.5 Lamination 1 0.25 0.25 5.0 5.0",
+     "supports": "3 laser scribe stations"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_tool": "",
+   "new_line_id": "Cu",
+   "new_step": "Evaporation of Silver contact",
+   "new_item": "Cu",
+   "new_usage_nominal": 1.1,
+   "new_usage_low": 1.1,
+   "new_usage_high": 1.1,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.009,
+   "new_price_low": 0.009,
+   "new_price_high": 0.009,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2017,
+   "new_flags": "cost_year_assumed; no_range; lab_process_replaced",
+   "why": "The back contact is Cu instead of Ag; Chang's contact step is kept. li2018a Table 1 (tier 1): usage 1.10 g/m2 [V]; 9.0 USD/kg = 0.009 USD/g [C]; year = 2018 - 1. Searched bhati2025a (Cu layer cost 0.011 USD/m2, no range), liu2025a (Cu 8 g at 0.01 USD/g, evaporated, no range), chang2017a/b (no Cu).",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "no range; price year assumed; martin deposits Cu from a slot-die ink with IPL sintering (Cu ink price not in any tier-1 table), so bulk-Cu price may understate an ink; ink usage in SI COGS spreadsheet.",
+   "sources": [
+    {
+     "study_id": "li2018a",
+     "page": 5,
+     "quote": "Electrode Cu 9.0 1.10 0.010",
+     "supports": "Cu price 9.0 USD/kg and usage 1.10 g/m2"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 2,
+     "quote": "This manuscript explores the roll-to-roll manufacturing of the electron transport (ETL), perovskite layer, hole transport layer (HTL), and metal interconnect using slot die deposition followed by air knife drying and IPL (Fig. 2).",
+     "supports": "Cu metal interconnect deposited from solution"
+    }
+   ],
+   "price_source_study": "li2018a",
+   "usage_source_study": "li2018a"
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Evaporation of Silver contact",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "lab_process_replaced",
+   "why": "Chang's Mask line and evaporator are kept as the factory contact process; martin2021a instead slot-die coats Cu ink and patterns by laser scribe.",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "student to decide whether the evaporator (15 MUSD tool) is a fair stand-in for a slot-die + IPL Cu line.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 7,
+     "quote": "SnO2 200 40 5 MAPbI3 35 12 3 NiO 81 20 4 Cu 90 30 3",
+     "supports": "Cu is IPL-sintered (solution process)"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "Ribbon and encapsulate",
+   "item": "Glass/Eva/Edge Seal",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Flexible PET product laminated in plastic, not glass/EVA; replaced by chang2017b's R2R barrier film and adhesive lines (rule 12).",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: the lamination plastic is not named in the main text.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 5,
+     "quote": "The completed product in this example is fully operational interconnected solar cells sandwiched in a plastic roll that is ready for integration into a module.",
+     "supports": "plastic lamination, no glass"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Laser scribe 3 0.10 0.30 0.5 1.5 Lamination 1 0.25 0.25 5.0 5.0",
+     "supports": "R2R lamination station"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "BarrierFilm",
+   "new_step": "Ribbon and encapsulate",
+   "new_item": "Barrier Film",
+   "new_usage_nominal": 2,
+   "new_usage_low": 2,
+   "new_usage_high": 2,
+   "new_usage_unit": "m2",
+   "new_price_nominal": 1.36,
+   "new_price_low": 0.575,
+   "new_price_high": 3.06,
+   "new_price_unit": "USD/m2",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Flexible encapsulation from chang2017b Table S8 (tier 1, R2R): 2 (2-2) m2/m2 at 1.36 (0.575-3.06) USD/m2 [V]; year = 2017 - 1.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "price year assumed; martin's lamination film is not named (SI).",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "Encapsulate Barrier Film m2 2 (2-2) [5 ] 1.36 (0.575-3.06) [12 ]",
+     "supports": "usage 2 m2 and price 1.36 (0.575-3.06) USD/m2"
+    }
+   ],
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b"
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "Adhesive",
+   "new_step": "Ribbon and encapsulate",
+   "new_item": "Adhesive",
+   "new_usage_nominal": 3,
+   "new_usage_low": 2.5,
+   "new_usage_high": 3.5,
+   "new_usage_unit": "g",
+   "new_price_nominal": 0.164,
+   "new_price_low": 0.074,
+   "new_price_high": 0.351,
+   "new_price_unit": "USD/g",
+   "new_price_year": 2016,
+   "new_flags": "cost_year_assumed",
+   "why": "Lamination adhesive from chang2017b Table S8 (tier 1, R2R): 3 (2.5-3.5) g/m2 at 0.164 (0.074-0.351) USD/g [V]; year = 2017 - 1.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "price year assumed; martin's lamination materials not in library (SI).",
+   "sources": [
+    {
+     "study_id": "chang2017b",
+     "page": 15,
+     "quote": "Encapsulate Adhesive g 3 (2.5-3.5) [12 ] 0.164 (0.074-0.351) [12 ]",
+     "supports": "usage 3 (2.5-3.5) g and price 0.164 (0.074-0.351) USD/g"
+    }
+   ],
+   "price_source_study": "chang2017b",
+   "usage_source_study": "chang2017b"
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Tabbing Ribbon and Solder lines and the Tab/Laminator/Cure tool are kept: martin2021a states tabbing is done during roll-to-roll and has a lamination station.",
+   "label": "[V]",
+   "needs_human_check": true,
+   "check_reason": "tabbing materials for an R2R film are not specified in the library; chang2017b uses contact buttons instead for R2R.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 9,
+     "quote": "tabbing of perovskite solar cells is accomplished during roll-to-roll and costs ~$0.01 per watt for the production of a crystalline silicon module",
+     "supports": "tabbing is part of the R2R process"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_tool": "",
+   "new_line_id": "",
+   "new_step": "",
+   "new_item": "",
+   "new_usage_nominal": null,
+   "new_usage_low": null,
+   "new_usage_high": null,
+   "new_usage_unit": "",
+   "new_price_nominal": null,
+   "new_price_low": null,
+   "new_price_high": null,
+   "new_price_unit": "",
+   "new_price_year": null,
+   "new_flags": "",
+   "why": "Kept so the factory still makes a finished module; martin2021a's own COGS stops at the laminated film and excludes module encapsulation, framing and junction box (a scope choice, not a device difference).",
+   "label": "[A]",
+   "needs_human_check": true,
+   "check_reason": "scope: student to decide whether to keep module finishing for comparison with martin's film-only COGS.",
+   "sources": [
+    {
+     "study_id": "martin2021a",
+     "page": 9,
+     "quote": "does not include the final stages of manufacturing that would include the encapsulation of the module, framing and or addition of the junction box.",
+     "supports": "martin's COGS excludes module finishing"
+    }
+   ],
+   "price_source_study": null,
+   "usage_source_study": null
+  }
+ ],
+ "new_tools": [
+  {
+   "tool": "Corona discharge",
+   "tool_cost_MUSD": {
+    "nominal": 0.33,
+    "low": 0.33,
+    "high": 0.33
+   },
+   "facility_pct_of_tool": {
+    "nominal": 10,
+    "low": 10,
+    "high": 10
+   },
+   "floor_m2": null,
+   "spares_pct_capex_per_yr": {
+    "nominal": 4,
+    "low": 4,
+    "high": 4
+   },
+   "power_kW": {
+    "nominal": 4.6,
+    "low": 4.6,
+    "high": 4.6
+   },
+   "throughput_m2_per_h": {
+    "nominal": 830,
+    "low": 830,
+    "high": 830
+   },
+   "downtime_pct": null,
+   "staff_operation": null,
+   "staff_maintenance": null,
+   "price_year": 2024,
+   "why": "bhati2025a Table 3 (tier 1): base cost 0.33 MUSD, facility 0.10 of tool cost = 10% [C], spares 0.04 = 4%/yr [C], 4.6 kW, 830 m2/h; no ranges; year = 2025 - 1 (cost_year_assumed). martin2021a Table 5 gives 0.25 MUSD per corona station ([A] proposal, not applied: use 0.25 as low). Floor, downtime and staff not given in library.",
+   "label": "[C]",
+   "needs_human_check": true,
+   "check_reason": "floor_m2, downtime_pct, staff_operation and staff_maintenance have no source (null): step is a lower bound; no ranges; price year assumed.",
+   "sources": [
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Corona discharge Surface treatment 1.0E−01 4.0E−02 4.6E+00 3.3E−01 8.3E+02",
+     "supports": "facility fraction, spares, power kW, base cost MUSD, throughput m2/h"
+    },
+    {
+     "study_id": "bhati2025a",
+     "page": 6,
+     "quote": "Equipment Processing step Facility cost (% of tool cost) Spare parts (% capex/year) Electricity usage (kW) Base cost ($M) Throughput (m2/h)",
+     "supports": "column meaning and units"
+    },
+    {
+     "study_id": "martin2021a",
+     "page": 8,
+     "quote": "Corona discharge 1 0.25 0.25 0.5 0.5 Slot die 4 0.35 1.40 1.0 4.0",
+     "supports": "martin's corona station cost 0.25 MUSD (alternative)"
+    }
+   ]
+  }
+ ],
+ "stack_notes": "martin2021a is a TEA of a modelled R2R film (ITO-PET / SnO2 / MAPbI3 / NiO / Cu, laminated in plastic), not a fabricated device; one case only (both). Rule 13: the paper's material list, ink formulations, usages and prices are in the SI spreadsheet \"COGS\" (doi 10.1016/j.apenergy.2021.118200 Appendix A), which is not in library/ — the student should look up there the SnO2, NiO and Cu ink compositions and loadings, the water volume of the SnO2 ink, the lamination plastic, and the ITO/PET price. Back contact Cu has no layer_map row (only Au, Ag, carbon); mapped to Chang's Evaporation of Silver contact by analogy. Process differences not costed: martin uses slot die + air knife + IPL for all four layers (IPL ~75% of its equipment cost; 4 slot dies, 4 air-knife arrays, R2R handling station) — Chang's spray pyrolysis, blade coater, dip coater and evaporator are kept per the rules; spray pyrolysis on PET needs a student check. Glass cleaning replaced by a corona discharge step (new tool from bhati2025a, floor/downtime/staff null). Module finishing (J-box) is outside martin's COGS scope but kept.",
+ "summary": "From Chang Sequence C: FTO glass is replaced by ITO-coated PET (chang2017b, 10.8 USD/m2); the glass-cleaning step is removed and a corona-discharge surface-treatment step with a new tool type (bhati2025a Table 3, partial inputs) is added; the TiO2 precursors (TAA, acetylacetone, ethanol) are removed from the spray step and SnO2 (li2018a, 0.22 g at 0.1 USD/g) plus water (usage unknown) are added; the mesoporous scaffold print is removed; the MAPbI3 two-step perovskite and all three laser scribes are kept; in Coat HTM, Li-TFSI and tBP are removed and P3HT is replaced by NiO (li2018a, 0.667 g at 0.2 (0.15-0.4) USD/g), chlorobenzene kept; Ag is replaced by Cu (li2018a, 1.1 g at 0.009 USD/g) in the evaporation step; glass/EVA/edge seal is replaced by R2R barrier film and adhesive (chang2017b Table S8); tabbing, solder and J-box/test/pack are kept. All rows are flagged for human check because the paper's own material data are in its SI spreadsheet, which is not in the library."
+}

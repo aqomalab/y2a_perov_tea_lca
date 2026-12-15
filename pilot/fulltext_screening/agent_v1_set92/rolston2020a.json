@@ -1,0 +1,29 @@
+{
+ "study_id": "rolston2020a",
+ "record_id": "R0016",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "The cost-of-ownership model is a bottom-up model that assumes the same p-i-n",
+ "page": 17,
+ "note": "The authors built their own bottom-up cost-of-ownership model for a 9-step perovskite module line, from the glass to the junction box. It gives USD per m2 and USD per W, and they also compute an LCOE from it. The module cost is their own, so E4 does not apply.",
+ "cost_evidence": [
+  {
+   "quote": "and amounted to $36.60/m2.",
+   "page": 13,
+   "what": "total module manufacturing cost of the 9-step process at 12 m/min, USD per m2"
+  },
+  {
+   "quote": "bottlenecks, the full perovskite module cost equates to $0.23/W, a value that is still",
+   "page": 13,
+   "what": "full perovskite module manufacturing cost, USD per W"
+  },
+  {
+   "quote": "production capacity, a manufacturing cost of $0.21/W for 18% PCE modules, $0.23/",
+   "page": 14,
+   "what": "module manufacturing cost at a 100 MW per year facility for 18 % PCE modules, USD per W (also 16 % and 14 % PCE cases)"
+  }
+ ],
+ "cost_basis": "per m2",
+ "scale": "factory",
+ "device": "single junction"
+}

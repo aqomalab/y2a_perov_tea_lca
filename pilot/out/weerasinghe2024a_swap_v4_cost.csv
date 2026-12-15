@@ -1,0 +1,4 @@
+case,nominal_USD2025_per_m2,p10,median,p90,nominal_USD2025_per_W_at_12pct,lower_bound,not_costed
+Au,397.86,302.73,449.92,823.18,3.315,no,
+P3HT-carbon,75.58,65.16,86.77,126.23,0.63,yes,Dichlorobenzene (number missing); HTAB (n-hexyl trimethyl ammonium bromide) (number missing)
+PPDT2FBT-carbon,50.59,48.54,58.55,71.6,0.422,yes,PPDT2FBT (number missing); Dichlorobenzene (number missing)

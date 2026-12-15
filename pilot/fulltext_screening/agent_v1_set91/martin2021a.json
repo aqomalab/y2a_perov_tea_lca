@@ -1,0 +1,24 @@
+{
+ "study_id": "martin2021a",
+ "record_id": "R0286",
+ "decision": "include",
+ "reason_code": "INC",
+ "quote": "A detailed, bottom-up techno economic model was developed which",
+ "page": 5,
+ "note": "The authors built their own bottom-up cost of goods sold model for making roll-to-roll perovskite solar film (materials, equipment, utilities, labor) at 1 to 4 GW per year, and report $0.04 to $0.10 per W. The model stops before encapsulation and framing. The finished-module figure of $0.14 to $0.20 per W adds a c-Si balance-of-module cost taken from another study.",
+ "cost_evidence": [
+  {
+   "quote": "web speeds, costs between $0.04 and $0.10 per watt.",
+   "page": 9,
+   "what": "COGS of roll-to-roll perovskite solar film (cells before encapsulation and framing), USD per W, range at GW-scale production"
+  },
+  {
+   "quote": "perovskite module cost of $0.14 to $0.20 per watt compared to a",
+   "page": 10,
+   "what": "finished perovskite module cost, USD per W: own cell-film cost plus about $0.10 per W balance-of-module cost taken from a c-Si study"
+  }
+ ],
+ "cost_basis": "per W",
+ "scale": "factory",
+ "device": "single junction"
+}
