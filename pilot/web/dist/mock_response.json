@@ -1,0 +1,642 @@
+{
+ "is_device_paper": true,
+ "refuse_reason": "",
+ "paper": {
+  "title": "MOCK: frozen swap_v4 table of cao2022a",
+  "first_author": "",
+  "year": null
+ },
+ "layers": [],
+ "cases": [
+  {
+   "name": "FAMA_x0.05",
+   "description": ""
+  },
+  {
+   "name": "FAPbI3_x0",
+   "description": ""
+  },
+  {
+   "name": "MAPbI3",
+   "description": ""
+  }
+ ],
+ "rows": [
+  {
+   "case": "both",
+   "action": "note",
+   "step": "FTO Glass Receipt",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep Chang's FTO glass receipt: the device is built on bought FTO substrates [V]. That the FTO is on glass (not a flexible film) is an assumption [A], because the paper only says 'FTO substrates'.",
+   "needs_human_check": true,
+   "check_reason": "Paper names only 'FTO substrates', not the base material; FTO on glass assumed.",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO substrates were sequentially cleaned by deionized water, acetone, 2-propanol, ethanol, and deionized water in an ultrasonic cleaner for 30 min"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Glass Cleaning",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep Chang's glass cleaning: the paper cleans its FTO substrates with water, acetone, 2-propanol and ethanol. Chang's lines (DI water, ethanol, acetone) are kept; the paper's extra 2-propanol rinse and UV-ozone are not costed separately.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO substrates were sequentially cleaned by deionized water, acetone, 2-propanol, ethanol, and deionized water in an ultrasonic cleaner for 30 min"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "TAA",
+   "new_step": "TiO2 Spray Pyrolysis",
+   "new_tool": "",
+   "new_item": "SnO2",
+   "lib_id": "L003",
+   "why": "The ETL is SnO2 (from SnCl2 in ethanol, spin-coated in the lab), not TiO2. Chang's spray-pyrolysis step stays as the scalable process, and its TAA line is replaced by SnO2 from li2018a Table 1 (tier 1, the material's own usage and price): usage 0.22 g/m2 [V], price 100 $/kg / 1000 = 0.1 USD/g [C]. No range is given. Price year = li2018a OpenAlex 2018 - 1 = 2017. Chang's ethanol line stays, because the precursor is in ethanol. All three devices use SnO2.",
+   "needs_human_check": true,
+   "check_reason": "no range in li2018a; li2018a prices SnO2 itself, while the device uses an SnCl2 precursor converted in situ; price year assumed",
+   "evidence": []
+  },
+  {
+   "case": "both",
+   "action": "remove_item",
+   "step": "TiO2 Spray Pyrolysis",
+   "item": "Acetylacetone",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Acetylacetone is a chelating agent of Chang's TiO2 (TAA) precursor. The SnO2 precursor is SnCl2 in ethanol with water only, so this line is removed.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "a SnCl2 solution in ethanol (0.1 M) with addition of 0.36 vol.% H2O was spin-coated onto the FTO at a speed of 6000 rpm for 30 s"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Pattern FTO and TiO2",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep P1 laser scribing. The paper makes only single 0.12 cm2 cells and states no other module interconnection, so the factory module keeps Chang's laser steps (layer_map student decision 2026-12-12).",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 10,
+     "quote": "The J-V curves of solar cells were recorded by masking the harvest area with effective area of 0.12 cm2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "remove_step",
+   "step": "Scaffold Print",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "The device is planar FTO/SnO2/perovskite/Spiro-OMeTAD/Au with no mesoporous scaffold, so Chang's scaffold print step is removed.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 7,
+     "quote": "After constructing a planar solar cell with a typical configuration of FTO/SnO2/perovskite/Spiro-OMetAD/Au"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "Blade Coater and Drier",
+   "new_item": "",
+   "lib_id": null,
+   "why": "The KCl/H2O treatment of SnO2 is a separate coating pass, placed between the SnO2 step and the PbI2 coat. Chang has no such step, so it gets its own step. The factory tool is a Blade Coater and Drier, as layer_map does for interlayers [A]. The lab method is spin coating.",
+   "needs_human_check": true,
+   "check_reason": "interlayer tool assumed (layer_map: Chang has no such step); also unclear whether KCl is a separate layer or only a surface treatment",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO/SnO2 substrates were treated by spin-coating a KCl/H2O solution (2.5 mg mL-1) at a speed of 4000 rpm for 20 s"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "",
+   "new_item": "KCl",
+   "lib_id": null,
+   "why": "The KCl material line. No tier-1 table (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and no tier-2 paper in the library gives a KCl price or usage, so both are null. This case is a lower bound.",
+   "needs_human_check": true,
+   "check_reason": "KCl price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO/SnO2 substrates were treated by spin-coating a KCl/H2O solution (2.5 mg mL-1) at a speed"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "",
+   "new_item": "DI Water",
+   "lib_id": null,
+   "why": "Water is the KCl solvent. The DI water price comes from chang2017a Table 8: 0.012 (0.005-0.03) USD/L [V]. No source gives the solvent usage per m2 for this step, so usage is null. Price year = chang2017a OpenAlex 2017 - 1.",
+   "needs_human_check": true,
+   "check_reason": "usage per m2 of KCl solvent missing",
+   "evidence": []
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "Blade Coater and Drier",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Same as in case FAMA_x0.05: the KCl/H2O treatment is its own coating pass between SnO2 and perovskite. The tool is a Blade Coater and Drier [A]. The methods use the same device fabrication for x=0 and x=0.05.",
+   "needs_human_check": true,
+   "check_reason": "interlayer tool assumed; KCl separate layer vs surface treatment unclear",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO/SnO2 substrates were treated by spin-coating a KCl/H2O solution (2.5 mg mL-1) at a speed of 4000 rpm for 20 s"
+    }
+   ]
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "",
+   "new_item": "KCl",
+   "lib_id": null,
+   "why": "The KCl material line. The tier-1 tables (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and the tier-2 papers have no KCl, so both numbers are null. Lower bound.",
+   "needs_human_check": true,
+   "check_reason": "KCl price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "FTO/SnO2 substrates were treated by spin-coating a KCl/H2O solution (2.5 mg mL-1) at a speed"
+    }
+   ]
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "KCl interlayer coat",
+   "new_tool": "",
+   "new_item": "DI Water",
+   "lib_id": null,
+   "why": "The water solvent of KCl. Price from chang2017a Table 8: 0.012 (0.005-0.03) USD/L [V]. Usage per m2 has no source, so it is null.",
+   "needs_human_check": true,
+   "check_reason": "usage per m2 of KCl solvent missing",
+   "evidence": []
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Perovskite PbI2 coat",
+   "item": "DMF",
+   "new_step": "Perovskite PbI2 coat",
+   "new_tool": "",
+   "new_item": "Triethyl phosphate (TEP)",
+   "lib_id": null,
+   "why": "All devices dissolve the lead halide in the green solvent TEP instead of DMF, so DMF is replaced by TEP. Usage is kept from Chang's DMF line, 2.8 (1.8-18) g/m2 [A] (same solvent role; no source for TEP usage). No tier-1 table (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and no tier-2 paper has a TEP price, so the price is null.",
+   "needs_human_check": true,
+   "check_reason": "TEP price missing in library; usage taken from Chang's DMF usage by assumption",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "or 33 mg MAPbBr3 (for x=0.05) into 900 \u00b5L TEP"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Perovskite PbI2 coat",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "The lab perovskite is a one-step spin coat with DEE (dibutyl ether) anti-solvent. The factory keeps Chang's scalable two-step route (PbI2 blade coat + MAI dip), so the DEE anti-solvent is not costed. Chang's PbI2 line stays, because all devices are lead-iodide based.",
+   "needs_human_check": true,
+   "check_reason": "DEE anti-solvent is part of the paper's green-solvent method but has no place in Chang's two-step route and no price in the library",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "At the last 10 s in the second process, 200 \u00b5L anti-solvent of DEE was dropped onto the substrates"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern PbI2",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep P2 laser scribing. The paper has single cells only and no stated module interconnection (layer_map decision 2026-12-12).",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 10,
+     "quote": "The J-V curves of solar cells were recorded by masking the harvest area with effective area of 0.12 cm2"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "replace_item",
+   "step": "Dip coat MAI",
+   "item": "MAI",
+   "new_step": "Dip coat MAI",
+   "new_tool": "",
+   "new_item": "FAI",
+   "lib_id": "L004",
+   "why": "The A-site iodide salt is FAI, not MAI. MA enters only through MAPbBr3 and MACl. From chang2017b Table S8 (tier 1, with range): usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g [V]. Price year = chang2017b OpenAlex 2017 - 1.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": []
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "Dip coat MAI",
+   "new_tool": "",
+   "new_item": "MACl",
+   "lib_id": null,
+   "why": "The MACl additive brings the Cl ion (and MA), so it gets a line in the A-site salt step (layer_map v2). No tier-1 table (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and no tier-2 paper has MACl, so both numbers are null. Lower bound.",
+   "needs_human_check": true,
+   "check_reason": "MACl price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "mixing 705.33 mg PbI2, 240 mg FAI, 42.53 mg MACl and"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "Dip coat MAI",
+   "new_tool": "",
+   "new_item": "MABr (for MAPbBr3)",
+   "lib_id": "L005",
+   "why": "33 mg MAPbBr3 brings Br (and MA). Its Pb is covered by the PbI2 line, so the Br carrier is costed as MABr (CH3NH3Br) from li2018a Table 1 (tier 1; no tier-1 source has MAPbBr3 itself). Usage 0.11 g/m2 [V]; price 400 $/kg / 1000 = 0.4 USD/g [C]. No range. Price year = li2018a 2018 - 1.",
+   "needs_human_check": true,
+   "check_reason": "no range; MAPbBr3 costed as MABr; li2018a usage is for its own composition, not x=0.05",
+   "evidence": []
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "replace_item",
+   "step": "Dip coat MAI",
+   "item": "MAI",
+   "new_step": "Dip coat MAI",
+   "new_tool": "",
+   "new_item": "FAI",
+   "lib_id": "L004",
+   "why": "For x=0 (FAPbI3) the A-site salt is FAI; MAI is not used (MA comes only from the MACl additive). From chang2017b Table S8: usage 0.14 (0.13-0.15) g/m2 and price 1.14 (0.73-1.7) USD/g [V]. Year assumed 2016.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": []
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "Dip coat MAI",
+   "new_tool": "",
+   "new_item": "MACl",
+   "lib_id": null,
+   "why": "The MACl additive (Cl and MA ions) gets a line. The tier-1 tables (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and the tier-2 papers have no MACl, so both numbers are null. Lower bound.",
+   "needs_human_check": true,
+   "check_reason": "MACl price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "mixing 705.33 mg PbI2, 240 mg FAI, 42.53 mg MACl and 0 mg MAPbBr3 (for x=0)"
+    }
+   ]
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Complete-gate answer: the x=0 device needs no bromide (Br) source. The paper's precursor recipe adds 0 mg MAPbBr3 for x=0 (33 mg only for x=0.05), so this case's perovskite is FAPbI3 with MACl additive, not (FAPbI3)0.95(MAPbBr3)0.05. Its halides are I (PbI2, FAI) and Cl (MACl line L_MACl_b); no MABr line is added [V].",
+   "needs_human_check": true,
+   "check_reason": "The complete gate read the main device's composition (FAPbI3)0.95(MAPbBr3)0.05 from stack.csv for this case; stack.csv row '5. perovskite (alternative: x=0, FAPbI3)' gives x=0. Student to confirm the gate's case mapping.",
+   "evidence": [
+    {
+     "page": 8,
+     "quote": "0 mg MAPbBr3 (for x=0) or 33 mg MAPbBr3 (for x=0.05) into 900 \u00b5L TEP"
+    }
+   ]
+  },
+  {
+   "case": "MAPbI3",
+   "action": "note",
+   "step": "Dip coat MAI",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "The MAPbI3 device has Chang's composition, so the PbI2 and MAI lines are kept (TEP replaces DMF via the 'both' row). The paper does not say whether this device also gets the KCl and PEAI treatments, so no KCl or PEAI steps are added for this case.",
+   "needs_human_check": true,
+   "check_reason": "stack detail not in the library: MAPbI3 device process details (Figure S6, supplementary) not in library; KCl and PEAI treatments for this device not stated",
+   "evidence": [
+    {
+     "page": 15,
+     "quote": "device configuration of FTO/SnO2/MAPbI3/Spiro-OMeTAD/Au"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "Blade Coater and Drier",
+   "new_item": "",
+   "lib_id": null,
+   "why": "The PEAI surface passivation is a separate coating pass between the perovskite (Dip coat MAI) and Coat HTM, so it gets its own step. The tool is a Blade Coater and Drier [A] (layer_map interlayer rule).",
+   "needs_human_check": true,
+   "check_reason": "interlayer tool assumed; Chang has no such step",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "PEAI/IPA solution (10 mM) was spin-coated onto the perovskite films at a speed of 3000 rpm for 20 s"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "",
+   "new_item": "PEAI",
+   "lib_id": null,
+   "why": "The PEAI material line. No tier-1 table (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) has PEAI. principe2026a (tier 2) lists only F-PEAI, a different compound. Both numbers are null; lower bound.",
+   "needs_human_check": true,
+   "check_reason": "PEAI price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "PEAI/IPA solution (10 mM) was spin-coated onto the perovskite"
+    }
+   ]
+  },
+  {
+   "case": "FAMA_x0.05",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "",
+   "new_item": "IPA",
+   "lib_id": null,
+   "why": "IPA is the PEAI solvent. Price from chang2017a Table 8: 0.006 (0.003-0.012) USD/mL [V]. No source gives the usage per m2 for this step, so usage is null.",
+   "needs_human_check": true,
+   "check_reason": "IPA usage per m2 for PEAI step missing",
+   "evidence": []
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_step",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "Blade Coater and Drier",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Same as in FAMA_x0.05: the PEAI passivation is its own coating pass after the perovskite. The tool is a Blade Coater and Drier [A].",
+   "needs_human_check": true,
+   "check_reason": "interlayer tool assumed",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "PEAI/IPA solution (10 mM) was spin-coated onto the perovskite films at a speed of 3000 rpm for 20 s"
+    }
+   ]
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "",
+   "new_item": "PEAI",
+   "lib_id": null,
+   "why": "PEAI line. No tier-1 or tier-2 source in the library prices PEAI (principe2026a has only F-PEAI), so both numbers are null. Lower bound.",
+   "needs_human_check": true,
+   "check_reason": "PEAI price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "PEAI/IPA solution (10 mM) was spin-coated onto the perovskite"
+    }
+   ]
+  },
+  {
+   "case": "FAPbI3_x0",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "PEAI passivation coat",
+   "new_tool": "",
+   "new_item": "IPA",
+   "lib_id": null,
+   "why": "The IPA solvent for PEAI. Price from chang2017a Table 8: 0.006 (0.003-0.012) USD/mL [V]. Usage is null.",
+   "needs_human_check": true,
+   "check_reason": "IPA usage per m2 for PEAI step missing",
+   "evidence": []
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Coat HTM",
+   "item": "P3HT",
+   "new_step": "Coat HTM",
+   "new_tool": "",
+   "new_item": "Spiro-OMeTAD (layer cost)",
+   "lib_id": "L006",
+   "why": "The HTM is doped Spiro-OMeTAD, not P3HT. The only tier-1 source is bhati2025a Table 2: 8.17E-01 $/m2 at a reference capacity of 5.00E+05 m2/yr, with a 64.7% price decrease per 10x volume. Price [C]: 8.17E-01 = 8.17 x 10^-1 = 0.817 USD/m2 (only the notation is changed; low = high = nominal, no range). Usage 1 m2/m2 (layer-cost rule). The tier-1 tables liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a and song2018a have no Spiro price. Year = bhati2025a 2025 - 1. Chang's Li-TFSI, tBP and chlorobenzene lines are kept (the device uses them). Fix round: label changed from [V] to [C] because the quote writes the number as 8.17E\u221201.",
+   "needs_human_check": true,
+   "check_reason": "layer cost: unclear whether bhati's Spiro layer cost includes dopants (Li-TFSI, tBP) and chlorobenzene that Chang's step keeps (possible double count); no range",
+   "evidence": []
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "Coat HTM",
+   "new_tool": "",
+   "new_item": "FK209",
+   "lib_id": null,
+   "why": "FK209 (Co(III) dopant) is an extra Spiro dopant that Chang's HTM lacks. No tier-1 table (bhati2025a T2, liu2025a T1, chang2017a T8, chang2017b S8, li2018a T1, song2017a, song2018a) and no tier-2 paper gives its price or usage, so both are null. Lower bound.",
+   "needs_human_check": true,
+   "check_reason": "FK209 price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "and 28.8 \u00b5L FK209/acetonitrile (300 mg mL-1), was spin-coated onto perovskite films"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "add_line",
+   "step": "",
+   "item": "",
+   "new_step": "Coat HTM",
+   "new_tool": "",
+   "new_item": "Acetonitrile",
+   "lib_id": null,
+   "why": "Acetonitrile is the stock solvent of Li-TFSI and FK209. No tier-1 or tier-2 source in the library prices it, so both numbers are null. Minor line.",
+   "needs_human_check": true,
+   "check_reason": "acetonitrile price and usage per m2 missing in library",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "17.5 \u00b5L Li-TFSI/acetonitrile (520 mg mL-1) and 28.8 \u00b5L FK209/acetonitrile (300 mg mL-1)"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Laser pattern HTM",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep P3 laser scribing. The paper has single cells only and no stated module interconnection (layer_map decision 2026-12-12).",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 10,
+     "quote": "The J-V curves of solar cells were recorded by masking the harvest area with effective area of 0.12 cm2"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "replace_item",
+   "step": "Evaporation of Silver contact",
+   "item": "Silver",
+   "new_step": "Evaporation of Silver contact",
+   "new_tool": "",
+   "new_item": "Gold",
+   "lib_id": "L002",
+   "why": "The back contact is evaporated Au (60 nm), not Ag. Same evaporator. The Silver line is replaced by Chang's own Gold Evap line (chang2017a Table 8, tier 1): usage 5 (3.3-6.7) g/m2, price 46 (36-100) USD/g [V]. The Mask line is kept, as in Chang's Gold Evap. The usage is not scaled to 60 nm.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": []
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "Ribbon and encapsulate",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep Chang's glass/EVA/edge-seal encapsulation and ribbons. The device is on rigid FTO glass (not flexible). The paper tests unencapsulated cells in a glovebox and states no module encapsulation, so the factory default stays.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 14,
+     "quote": "Figure 5f shows the stability of the PSCs in the glovebox at dark conditions"
+    }
+   ]
+  },
+  {
+   "case": "both",
+   "action": "note",
+   "step": "J-box, test and package",
+   "item": "",
+   "new_step": "",
+   "new_tool": "",
+   "new_item": "",
+   "lib_id": null,
+   "why": "Keep the J-box, test and package step. It is not a layer, and every factory module needs it; the paper describes cells only.",
+   "needs_human_check": false,
+   "check_reason": "",
+   "evidence": [
+    {
+     "page": 10,
+     "quote": "The J-V curves of solar cells were recorded by masking the harvest area with effective area of 0.12 cm2"
+    }
+   ]
+  }
+ ],
+ "summary": "Test answer built from the saved offline run; no API call was made."
+}

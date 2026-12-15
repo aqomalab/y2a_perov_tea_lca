@@ -1,5 +1,7 @@
 # Demo 录屏稿（第 6 页，2 分钟以内）
 
+> 12-15 更新：导师在会上说不需要录视频。比赛现场改为在 paper2cost.pages.dev 现场演示（第 6 页）；这份录屏脚本只作为断网时的备用。
+
 2026-12-14，Claude 起草，你审核。旁白是英文，和第 6 页的讲稿备注一字不差（2026-12-15：演示移到第 6 页，排在整个系统那页之后；删掉"请记住这一行"），所以现场放视频、你自己念，用的是同一份稿子。
 屏幕上会出现的每个数字，都来自 `run_demo_output.txt`（12-14 运行）和 `cost_reports/cao2022a_tea_summary.md`。
 
@@ -36,7 +38,7 @@
 
 | 时间 | 屏幕上做什么 | 旁白（英文） |
 |---|---|---|
-| 0:00–0:15 | 终端，输入 `python3 -I pilot/run_demo.py` 后回车，输出开始滚动 | This is TraceCost on my laptop. This command shows the agent's saved results, step by step. They were made earlier. One paper takes about ten to twelve minutes. |
+| 0:00–0:15 | 终端，输入 `python3 -I pilot/run_demo.py` 后回车，输出开始滚动 | This is Paper2Cost on my laptop. This command shows the agent's saved results, step by step. They were made earlier. One paper takes about ten to twelve minutes. |
 | 0:15–0:28 | 输出跑完后往上滚，停在 **"5. The cost agent … (cao2022a)"**，鼠标指着前两行 | Section five is the cost agent on cao2022a. It is a gold-contact cell the agent had never seen. First, a self-check. With no layer changed, the cost model gives 90.7 dollars per square metre. The paper says 90. |
 | 0:28–0:42 | 鼠标指 "Swap table … 35 rows" 和 "sent to a person: 24" | The agent took a published factory model, Chang 2017. It edited it for this cell in 35 rows. Eleven gates check every row. 24 rows were sent to me, most because a number was missing. |
 | 0:42–0:55 | 鼠标指 **"Gold: 5 g/m2 x 46 USD/g (2016) = 230.00 USD/m2"** | The most expensive new line is gold: 230 dollars per square metre, in 2016 prices. |
