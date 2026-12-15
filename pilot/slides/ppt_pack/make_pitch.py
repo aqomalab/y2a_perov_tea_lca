@@ -359,6 +359,12 @@ def source(s, txt, dark=False):
     s.notes = (s.notes + "\n\n" if s.notes else "") + "Source: " + txt
 
 
+def chart_head(s, x, y, w, title, sub):
+    """Chart title (what is shown) and a muted line with units and method, the same on every chart."""
+    s.text(x, y, w, 0.36, [[R(title, 15, TEXT, bold=True, font=HEAD)]], inset=0)
+    s.text(x, y + 0.38, w, 0.32, [[R(sub, 12.5, MUTED)]], inset=0)
+
+
 def hbars(s, x, y, w, items, vmax, bar_h=0.4, gap=0.16, label_w=3.0, value_w=2.6, line_at=None, line_label="",
           label_size=14):
     """items: (label, value, colour, value text[, (part value, part colour)]). Value labels sit right of the bar."""
@@ -800,34 +806,38 @@ def build():
         "printed in the paper. They were rebuilt and labelled as assumptions."))
     frame(s, 9, 2, "Unchanged, the engine reproduces the published cost within 1 %")
     s.card(X0, 1.95, 7.75, 4.75)
-    s.text(X0 + 0.3, 2.1, 7.0, 0.35, [[R("Factory cost, USD per m2 (paper dollars), Chang 2017 sequence C", 13, MUTED)]],
-           inset=0)
-    s.text(X0 + 0.3, 2.45, 5.0, 0.35, [[R("■ ", 14, "8D99A4"), R("Chang 2017 (paper)    ", 13), R("■ ", 14, TEAL),
-                                        R("Paper2Cost rebuild", 13)]], inset=0)
-    pairs = [("P10", 87.0, 87), ("Median", 107.5, 107), ("P90", 140.1, 140)]
-    base, top, vmax = 6.15, 3.1, 150
-    gx0, gw = X0 + 0.75, 0.95
-    for gv in (50, 100, 150):
+    chart_head(s, X0 + 0.3, 2.07, 7.2, "Published vs rebuilt factory cost, Chang 2017 sequence C",
+               "USD per m² (paper dollars); low end, median and high end of the cost range")
+    s.rect(X0 + 0.3, 2.95, 0.2, 0.2, "8D99A4")
+    s.text(X0 + 0.58, 2.88, 2.2, 0.34, [[R("Chang 2017 (paper)", 14)]], anchor="ctr", inset=0)
+    s.rect(X0 + 2.75, 2.95, 0.2, 0.2, TEAL)
+    s.text(X0 + 3.03, 2.88, 2.4, 0.34, [[R("Paper2Cost rebuild", 14)]], anchor="ctr", inset=0)
+    pairs = [("Low end (P10)", 87.0, 87), ("Median", 107.5, 107), ("High end (P90)", 140.1, 140)]
+    base, top, vmax = 6.05, 3.55, 150
+    gx0, gw = X0 + 1.05, 0.9
+    for gv in (0, 50, 100, 150):
         yy = base - (base - top) * gv / vmax
-        s.rect(X0 + 0.55, yy, 6.95, 0.01, LINE)
-        s.text(X0 + 0.05, yy - 0.15, 0.45, 0.3, [[R(str(gv), 10, MUTED)]], align="r", inset=0)
-    s.rect(X0 + 0.55, base, 6.95, 0.02, MUTED)
+        if gv:
+            s.rect(X0 + 0.85, yy, 6.65, 0.008, LINE)
+        s.text(X0 + 0.1, yy - 0.16, 0.65, 0.32, [[R(str(gv), 12, MUTED)]], align="r", anchor="ctr", inset=0)
+    s.rect(X0 + 0.85, base, 6.65, 0.02, MUTED)
     for k, (lab, mod, pap) in enumerate(pairs):
-        x = gx0 + k * 2.3
+        x = gx0 + k * 2.2
         for j, (v, col) in enumerate([(pap, "8D99A4"), (mod, TEAL)]):
             hh = (base - top) * v / vmax
             bx = x + j * (gw + 0.06)
             s.rect(bx, base - hh, gw, hh, col)
-            s.text(bx - 0.1, base - hh - 0.36, gw + 0.2, 0.34, [[R(f"{v:g}", 14, bold=True)]], align="ctr", inset=0)
-        s.text(x, base + 0.08, 2 * gw + 0.06, 0.35, [[R(lab, 13, MUTED, bold=True)]], align="ctr", inset=0)
+            s.text(bx - 0.15, base - hh - 0.38, gw + 0.3, 0.36, [[R(f"{v:g}", 15, bold=True)]], align="ctr",
+                   anchor="b", inset=0)
+        s.text(x - 0.2, base + 0.1, 2 * gw + 0.46, 0.4, [[R(lab, 14, TEXT, bold=True)]], align="ctr", inset=0)
     s.card(8.65, 1.95, 4.08, 2.3)
     icon(s, "check", 9.2, 2.55, 0.62, bg=TEAL_BG, fg=TEAL)
     s.text(9.65, 2.12, 2.95, 0.9, [[R("+0.5 %", 44, TEAL, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(8.95, 3.15, 3.6, 0.9, [[R("median difference\n(107.5 vs 107 USD/m2, paper dollars)", 14, MUTED)]], inset=0)
+    s.text(8.95, 3.15, 3.6, 0.95, [[R("median difference\n(107.5 vs 107 USD/m², paper dollars)", 15, MUTED)]], inset=0)
     s.card(8.65, 4.45, 4.08, 2.25)
-    s.text(8.9, 4.6, 3.65, 2.0, [B(R("Nominal cost: 90.7 vs 90 (+0.8 %)", 14, bold=True)),
-                                  B(R("Rebuilt from Tables 5-8 of the paper", 14)),
-                                  B(R("Ten other seeds: median 107.0-108.1", 14))], inset=0, spc=5)
+    s.text(8.9, 4.65, 3.65, 2.0, [B(R("Nominal cost: 90.7 vs 90 (+0.8 %)", 15, bold=True)),
+                                   B(R("Rebuilt from Tables 5-8 of the paper", 15)),
+                                   B(R("Ten other seeds: median 107.0-108.1", 15))], inset=0, spc=8)
     caveat(s, "Formulas the paper does not print were reconstructed and marked as assumptions.")
     source(s, "Chang et al. 2017, Prog. Photovolt., doi 10.1002/pip.2871, Table 10 [V]; run_chang_validation.py, "
               "Seq C, before CPI (notes/tea_README.md; chang2017_seqC_validation.csv) [C].")
@@ -843,52 +853,53 @@ def build():
         f"{CI_F[0]:.0f} to {CI_F[1]:.0f}."))
     frame(s, 10, 2, f"On three unseen papers the frozen agent got {FINAL[0]} of {FINAL[1]} rows right")
     s.card(X0, 1.95, 7.9, 4.75)
-    s.text(X0 + 0.3, 2.08, 7.3, 0.32, [[R("Cost agent: rows judged correct by the student, first pass (axis starts at 80 %)",
-                                         13, MUTED)]], inset=0)
+    chart_head(s, X0 + 0.3, 2.07, 7.3, "Rows judged correct by me, per agent version",
+               "% of rows, first pass; whiskers: 95 % interval; red line: pass level 95 %")
     pts = [("v2", "first 5 papers", V2), ("v3", "test set 1, 3 new", T1), ("v4", "test set 2, 3 new", T2),
            ("Final, frozen", "3 new papers", FINAL)]
-    lo, hi = 80, 100
-    px0, px1, py_top, py_bot = X0 + 1.0, X0 + 7.3, 2.75, 5.65
+    lo, hi = 70, 100
+    px0, px1, py_top, py_bot = X0 + 1.05, X0 + 7.6, 3.35, 5.7
 
     def yv(v):
         return py_bot - (py_bot - py_top) * (v - lo) / (hi - lo)
-    s.rect(px0 - 0.1, yv(100), px1 - px0 + 0.2, yv(95) - yv(100), TEAL_BG)
-    s.text(px0, yv(100) + 0.03, 3.0, 0.28, [[R("pass zone (95 % and above)", 10, TEAL, bold=True)]], inset=0.03)
-    for gv in (80, 85, 90, 95, 100):
-        s.rect(px0 - 0.1, yv(gv), px1 - px0 + 0.2, 0.01, BRICK if gv == 95 else LINE)
-        s.text(X0 + 0.25, yv(gv) - 0.15, 0.55, 0.3, [[R(f"{gv} %", 10, BRICK if gv == 95 else MUTED, bold=gv == 95)]],
-               align="r", inset=0)
-    xs = [px0 + 0.45 + k * (px1 - px0 - 0.9) / 3 for k in range(4)]
-    for k in range(3):
-        s.arrow(xs[k], yv(pts[k][2][2]), xs[k + 1], yv(pts[k + 1][2][2]), color=DARK, lw=2.5, head=False)
-    # laser-delete note removed from the face of slide 10 at the student's request (2026-12-15); still in the notes
+    s.rect(px0, yv(100), px1 - px0, yv(95) - yv(100), TEAL_BG)
+    for gv in (70, 75, 80, 85, 90, 95, 100):
+        s.rect(px0, yv(gv), px1 - px0, 0.008 if gv != 95 else 0.016, BRICK if gv == 95 else LINE)
+        s.text(X0 + 0.2, yv(gv) - 0.16, 0.7, 0.32, [[R(f"{gv} %", 12, BRICK if gv == 95 else MUTED, bold=gv == 95)]],
+               align="r", anchor="ctr", inset=0)
+    s.rect(px0, py_bot, px1 - px0, 0.02, MUTED)
+    xs = [px0 + 0.7 + k * (px1 - px0 - 1.75) / 3 for k in range(4)]
     for k, (ver, sub, t3) in enumerate(pts):
         c, n, p = t3[:3]
+        clo, chi = wilson(c, n)
         last = k == 3
-        d = 0.3 if last else 0.2
-        s.rect(xs[k] - d / 2, yv(p) - d / 2, d, d, AMBER if last else (MUTED if k == 0 else TEAL), geom="ellipse",
-               line=WHITE, lw=1.5)
-        s.text(xs[k] - 0.8, yv(p) - 0.72, 1.6, 0.55, [[R(f"{p:.1f} %", 15 if last else 13, TEXT, bold=True)],
-                                                       [R(f"{c}/{n}", 10, MUTED)]], align="ctr", anchor="b", inset=0,
-               spc=0)
-        s.text(xs[k] - 0.85, py_bot + 0.15, 1.7, 0.6, [[R(ver, 13, TEXT, bold=True)], [R(sub, 10, MUTED)]],
+        col = AMBER if last else (MUTED if k == 0 else TEAL)
+        s.rect(xs[k] - 0.012, yv(chi), 0.024, yv(clo) - yv(chi), DARK)
+        for cv in (clo, chi):
+            s.rect(xs[k] - 0.09, yv(cv) - 0.008, 0.18, 0.016, DARK)
+        d = 0.26 if last else 0.22
+        s.rect(xs[k] - d / 2, yv(p) - d / 2, d, d, col, geom="ellipse", line=DARK, lw=1.0)
+        s.text(xs[k] - 0.9, yv(chi) - 0.36, 1.8, 0.32, [[R(f"{p:.1f} %", 16 if last else 15, TEXT, bold=True),
+                                                         R(f"  {c}/{n}", 12, MUTED)]], align="ctr", anchor="b",
+               inset=0, spc=0)
+        s.text(xs[k] - 0.9, py_bot + 0.1, 1.8, 0.65, [[R(ver, 14, TEXT, bold=True)], [R(sub, 12, MUTED)]],
                align="ctr", inset=0, spc=0)
     s.card(8.8, 1.95, 3.93, 4.75)
-    s.text(9.05, 2.08, 3.5, 0.4, [[R("How it was measured", 16, bold=True, font=HEAD)]], inset=0)
-    s.text(9.05, 2.55, 1.95, 0.6, [[R(f"{CI_F[0]:.0f}-{CI_F[1]:.0f} %", 28, TEAL, bold=True, font=HEAD)]],
+    s.text(9.05, 2.08, 3.5, 0.4, [[R("How it was measured", 17, bold=True, font=HEAD)]], inset=0)
+    s.text(9.05, 2.55, 3.5, 0.6, [[R(f"{CI_F[0]:.0f}-{CI_F[1]:.0f} %", 30, TEAL, bold=True, font=HEAD)]],
            anchor="ctr", inset=0)
-    s.text(11.0, 2.55, 1.6, 0.6, [[R(f"95 % interval ({FINAL[0]} of {FINAL[1]} rows)", 11.5, MUTED)]],
-           anchor="ctr", inset=0)
-    s.text(9.05, 3.45, 3.5, 0.6, [[R("Before the test I predicted 90 % of rows right; the result was ", 12, MUTED),
-                                   R(f"{FINAL[2]:.1f} %", 12, TEXT, bold=True), R(".", 12, MUTED)]], inset=0)
-    s.rect(9.05, 4.4, 3.45, 0.015, LINE)
+    s.text(9.05, 3.13, 3.5, 0.35, [[R(f"95 % interval of the final test ({FINAL[0]} of {FINAL[1]} rows)", 13, MUTED)]],
+           inset=0)
+    s.text(9.05, 3.6, 3.5, 0.7, [[R("Before the test I predicted 90 %; the result was ", 14, MUTED),
+                                  R(f"{FINAL[2]:.1f} %", 14, TEXT, bold=True), R(".", 14, MUTED)]], inset=0)
+    s.rect(9.05, 4.45, 3.45, 0.015, LINE)
     facts = ["Papers drawn by seed; agent frozen first",
              "A row is one decision, not a cost error",
              "Every row judged by me"]
     for k, txt in enumerate(facts):
-        y = 4.55 + k * 0.45
-        status(s, "check", 9.2, y + 0.17, 0.24)
-        s.text(9.45, y, 3.15, 0.36, [[R(txt, 12.5, TEXT)]], anchor="ctr", inset=0)
+        y = 4.6 + k * 0.62
+        status(s, "check", 9.2, y + 0.27, 0.26)
+        s.text(9.45, y, 3.2, 0.55, [[R(txt, 14, TEXT)]], anchor="ctr", inset=0)
     caveat(s, "2 rows I marked unsure are left out of 97/99. Missed decisions (1, 3, 0) are not in the line; with "
               f"them, set 2 is 92.9 %. If laser steps were judged 'delete', the final test gives {LASER_DEL[2]:.1f} %.")
     source(s, "data/swap_check_swap_v4_final_score.csv, _laserdelete_score.csv, swap_check_swap_v3_test_score_FIRSTPASS.csv; "
@@ -911,31 +922,34 @@ def build():
                  [("Ag", "silver contact"), ("Au/Mo", "gold + molybdenum contact"),
                   ("Mo no ITO buffer", "molybdenum, no ITO buffer"), ("Ti/Mo", "titanium + molybdenum contact")])]
     score = {r["study_id"]: r for r in rows(DATA / "swap_check_swap_v4_final_score.csv")}
-    # range chart: one bar per cell design (P10-P90), dot = most likely, tick = average
-    ctop, cbot = 1.85, 6.3
-    s.card(X0, ctop, CW, cbot - ctop)
-    px, dx, a0, a1, nx = X0 + 0.25, X0 + 2.45, X0 + 5.15, X0 + 9.95, X0 + 10.2
-    vmax = 1000.0
+    # range chart, log axis: one bar per cell design (P10-P90), dot = most likely, tick = average
+    import math
+    ctop = 1.75
+    px, dx, a0, a1, nx = X0 + 0.25, X0 + 2.5, X0 + 5.3, X0 + 9.65, X0 + 10.4
+    vlo, vhi = 50.0, 1000.0
 
     def xv(v):
-        return a0 + (a1 - a0) * v / vmax
-    s.text(px, ctop + 0.1, 2.1, 0.3, [[R("Paper", 11, MUTED, bold=True)]], inset=0)
-    s.text(dx, ctop + 0.1, 2.6, 0.3, [[R("Cell design", 11, MUTED, bold=True)]], inset=0)
-    s.text(a0, ctop + 0.1, a1 - a0, 0.3, [[R("Cost to make, 2025 USD per m²", 11, MUTED, bold=True)]], inset=0)
-    s.rect(a0, ctop + 0.43, 0.3, 0.13, TEAL_BG, line=TEAL, lw=0.75)
-    s.text(a0 + 0.36, ctop + 0.37, 1.5, 0.25, [[R("8 in 10 runs", 10, MUTED)]], anchor="ctr", inset=0)
-    s.rect(a0 + 1.45, ctop + 0.415, 0.16, 0.16, TEAL, geom="ellipse")
-    s.text(a0 + 1.67, ctop + 0.37, 1.0, 0.25, [[R("most likely", 10, MUTED)]], anchor="ctr", inset=0)
-    s.rect(a0 + 2.6, ctop + 0.37, 0.024, 0.25, DARK)
-    s.text(a0 + 2.7, ctop + 0.37, 0.9, 0.25, [[R("average", 10, MUTED)]], anchor="ctr", inset=0)
-    s.text(nx, ctop + 0.1, X0 + CW - 0.2 - nx, 0.3, [[R("Most likely · average", 11, MUTED, bold=True)]],
-           align="r", inset=0)
-    y0, rh, gap = ctop + 0.75, 0.38, 0.14
-    heights = [max(rh * len(c), 0.8) for *_, c in papers_t]
+        return a0 + (a1 - a0) * math.log(v / vlo) / math.log(vhi / vlo)
+    y0, rh, gap = ctop + 0.82, 0.4, 0.1
+    heights = [max(rh * len(c), 0.74) for *_, c in papers_t]
     yend = y0 + sum(heights) + gap * (len(heights) - 1)
-    for v in (0, 250, 500, 750, 1000):
-        s.rect(xv(v) - 0.004, y0 - 0.05, 0.008, yend - y0 + 0.1, LINE)
-        s.text(xv(v) - 0.4, yend + 0.07, 0.8, 0.25, [[R(f"{v}", 10, MUTED)]], align="ctr", inset=0)
+    cbot = yend + 0.42
+    s.card(X0, ctop, CW, cbot - ctop)
+    hd = ctop + 0.08
+    s.text(px, hd, 2.2, 0.32, [[R("Paper", 13, MUTED, bold=True)]], inset=0)
+    s.text(dx, hd, 2.7, 0.32, [[R("Cell design", 13, MUTED, bold=True)]], inset=0)
+    s.text(a0, hd, a1 - a0, 0.32, [[R("Cost to make, 2025 USD per m² (log scale)", 13, MUTED, bold=True)]], inset=0)
+    s.text(nx, hd, X0 + CW - 0.2 - nx, 0.32, [[R("Most likely · avg.", 13, MUTED, bold=True)]], align="r", inset=0)
+    lg = ctop + 0.42
+    s.rect(a0, lg + 0.07, 0.32, 0.15, TEAL_BG, line=TEAL, lw=0.75)
+    s.text(a0 + 0.38, lg, 1.5, 0.3, [[R("8 in 10 runs", 12, MUTED)]], anchor="ctr", inset=0)
+    s.rect(a0 + 1.6, lg + 0.06, 0.18, 0.18, TEAL, geom="ellipse")
+    s.text(a0 + 1.84, lg, 1.2, 0.3, [[R("most likely", 12, MUTED)]], anchor="ctr", inset=0)
+    s.rect(a0 + 3.05, lg + 0.02, 0.026, 0.26, DARK)
+    s.text(a0 + 3.15, lg, 1.0, 0.3, [[R("average", 12, MUTED)]], anchor="ctr", inset=0)
+    for v in (50, 100, 200, 500, 1000):
+        s.rect(xv(v) - 0.004, y0 - 0.06, 0.008, yend - y0 + 0.12, LINE)
+        s.text(xv(v) - 0.45, yend + 0.08, 0.9, 0.28, [[R(f"{v}", 12, MUTED)]], align="ctr", inset=0)
     y = y0
     for g, ((who, journal, sid, cases), gh) in enumerate(zip(papers_t, heights)):
         if g:
@@ -943,35 +957,35 @@ def build():
         sc = score[sid]
         if int(sc["unsure"]):
             caveat(s, f"{who}: {sc['unsure']} rows I marked unsure are not counted in 'lines right'.")
-        s.text(px, y + 0.02, 2.15, 0.78, [
-            [R(who, 12.5, TEXT, bold=True)],
-            [R(journal, 10.5, MUTED, italic=True)],
-            [R(f"{sc['correct']} of {int(sc['rows']) - int(sc['unsure'])} lines right", 10.5, MUTED)]],
+        s.text(px, y + 0.02, 2.25, 0.74, [
+            [R(who, 14, TEXT, bold=True)],
+            [R(journal, 12, MUTED, italic=True)],
+            [R(f"{sc['correct']} of {int(sc['rows']) - int(sc['unsure'])} lines right", 12, MUTED)]],
             inset=0, spc=0)
         for k, (case, label) in enumerate(cases):
             r = STATS[(sid, case)]
             ml, mean = float(r["most_likely_USD2025_per_m2"]), float(r["mean_USD2025_per_m2"])
             p10, p90 = float(r["p10"]), float(r["p90"])
             cy = y + k * rh + rh / 2
-            s.text(dx, cy - rh / 2, 2.65, rh, [[R(label, 12, TEXT)]], anchor="ctr", inset=0)
-            s.rect(xv(p10), cy - 0.08, xv(p90) - xv(p10), 0.16, TEAL_BG, line=TEAL, lw=0.75)
-            s.rect(xv(mean) - 0.012, cy - 0.13, 0.024, 0.26, DARK)
-            s.rect(xv(ml) - 0.085, cy - 0.085, 0.17, 0.17, TEAL, geom="ellipse", line=WHITE, lw=0.75)
-            s.text(xv(p90) + 0.08, cy - 0.14, 0.75, 0.28, [[R(f"{p10:.0f}–{p90:.0f}", 9.5, MUTED)]],
+            s.text(dx, cy - rh / 2, 2.8, rh, [[R(label, 14, TEXT)]], anchor="ctr", inset=0)
+            s.rect(xv(p10), cy - 0.09, xv(p90) - xv(p10), 0.18, TEAL_BG, line=TEAL, lw=0.75)
+            s.rect(xv(mean) - 0.013, cy - 0.15, 0.026, 0.3, DARK)
+            s.rect(xv(ml) - 0.095, cy - 0.095, 0.19, 0.19, TEAL, geom="ellipse", line=WHITE, lw=0.75)
+            s.text(xv(p90) + 0.1, cy - rh / 2, 0.95, rh, [[R(f"{p10:.0f}–{p90:.0f}", 12, MUTED)]],
                    anchor="ctr", inset=0)
-            s.text(nx, cy - rh / 2, X0 + CW - 0.2 - nx, rh, [[R(f"{ml:.0f}", 14, TEAL, bold=True),
-                                                             R(f"  ·  {mean:.0f}", 12, MUTED)]],
+            s.text(nx, cy - rh / 2, X0 + CW - 0.2 - nx, rh, [[R(f"{ml:.0f}", 17, TEAL, bold=True),
+                                                             R(f"  ·  {mean:.0f}", 14, MUTED)]],
                    align="r", anchor="ctr", inset=0)
         y += gh + gap
-    y = cbot + 0.04
-    s.text(X0, y + 0.02, CW, 0.3, [[R("5,000 random runs per design. ", 11.5, MUTED),
-                                    R("All are lower bounds: ", 11.5, TEXT, bold=True),
-                                    R("a few small items had no price and are listed in each report.", 11.5, MUTED)]],
+    y = cbot + 0.03
+    s.text(X0, y, CW, 0.3, [[R("5,000 random runs per design. ", 12.5, MUTED),
+                             R("All are lower bounds: ", 12.5, TEXT, bold=True),
+                             R("a few small items had no price and are listed in each report.", 12.5, MUTED)]],
            inset=0)
     refs = ["[1] Cao, X. et al. (2022). Chemical Engineering Journal. doi:10.1016/j.cej.2022.135458",
             "[2] Tong, G. et al. (2019). Nano Energy. doi:10.1016/j.nanoen.2019.104015",
             "[3] Fan, R. et al. (2024). Advanced Materials. doi:10.1002/adma.202309844"]
-    s.text(X0, y + 0.36, CW, 0.7, [[R(t, 10.5, TEXT)] for t in refs], inset=0, spc=0)
+    s.text(X0, y + 0.33, CW, 0.6, [[R(t, 11.5, TEXT)] for t in refs], inset=0, spc=0)
     source(s, "data/cost_stats_swap_v4.csv (cost_stats.py: the frozen agent's saved output re-costed with the same seeds; "
               "P10, median, P90 match *_swap_v4_cost.csv); lines right: swap_check_swap_v4_final_score.csv; references "
               "checked in OpenAlex 2026-12-15 [C].")
@@ -992,48 +1006,48 @@ def build():
              "control_back_contact": "correct row: back contact", "control_tco": "correct row: TCO",
              "control_module_cost": "correct row: module cost"}
     s.card(X0, 1.95, 7.05, 4.75)
-    s.text(X0 + 0.3, 2.05, 6.5, 0.3, [[R("12 test rows from song2017a", 13, MUTED)]],
-           inset=0)
+    s.text(X0 + 0.3, 2.05, 3.3, 0.35, [[R("12 test rows (song2017a)", 15, TEXT, bold=True, font=HEAD)]], inset=0)
     order = PLANTED + CONTROLS
-    gate_x = X0 + 3.55
-    ry0, rh = 2.62, 0.33
+    gate_x = X0 + 3.6
+    ry0, rh = 2.6, 0.33
     s.rect(gate_x, ry0 - 0.08, 0.32, len(order) * rh + 0.1, DARK, geom="roundRect", adj={"adj": 30000})
     icon(s, "shield", gate_x + 0.16, ry0 - 0.32, 0.42, bg=DARK, fg=WHITE)
     for k, r in enumerate(order):
         y = ry0 + k * rh
         planted = r in PLANTED
         stopped = r["sent_to_person"] == "yes"
-        s.rect(X0 + 0.3, y + 0.08, 0.13, 0.13, BRICK if planted else TEAL, geom="ellipse")
-        s.text(X0 + 0.5, y, 2.6, rh, [[R(short.get(r["case"], r["case"]), 12, TEXT)]], anchor="ctr", inset=0)
+        s.rect(X0 + 0.3, y + 0.1, 0.14, 0.14, BRICK if planted else TEAL, geom="ellipse")
+        s.text(X0 + 0.52, y, 2.75, rh, [[R(short.get(r["case"], r["case"]), 13, TEXT)]], anchor="ctr", inset=0)
         if stopped:
-            s.arrow(X0 + 2.75, y + 0.145, gate_x - 0.05, y + 0.145, color=BRICK, lw=1.25)
+            s.arrow(X0 + 2.85, y + 0.165, gate_x - 0.05, y + 0.165, color=BRICK, lw=1.25)
         else:
-            s.arrow(X0 + 2.75, y + 0.145, gate_x + 0.75, y + 0.145, color=TEAL if not planted else BRICK, lw=1.25)
-            status(s, "cross" if planted else "check", gate_x + 0.92, y + 0.145, 0.24)
-    # tallies
-    s.text(gate_x + 1.25, 2.55, 2.1, 1.75, [[R(f"{CAUGHT}/{len(PLANTED)}", 34, BRICK, bold=True, font=HEAD)],
-                                            [R("planted errors stopped and sent to a person", 12, TEXT)]],
+            s.arrow(X0 + 2.85, y + 0.165, gate_x + 0.75, y + 0.165, color=TEAL if not planted else BRICK, lw=1.25)
+            status(s, "cross" if planted else "check", gate_x + 0.92, y + 0.165, 0.26)
+    s.text(gate_x + 1.25, 2.4, 2.1, 1.9, [[R(f"{CAUGHT}/{len(PLANTED)}", 36, BRICK, bold=True, font=HEAD)],
+                                          [R("planted errors stopped and sent to a person", 14, TEXT)]],
            fill=BRICK_BG, geom="roundRect", adj={"adj": 8000}, inset=0.15, spc=2)
-    s.text(gate_x + 1.25, 4.45, 2.1, 1.75, [[R(f"{FALSE_ALARM}/{len(CONTROLS)}", 34, TEAL, bold=True, font=HEAD)],
-                                            [R("false alarms on correct rows", 12, TEXT)],
-                                            [R("missed: a value that contradicts its own quote", 10, MUTED, italic=True)]],
+    s.text(gate_x + 1.25, 4.45, 2.1, 2.1, [[R(f"{FALSE_ALARM}/{len(CONTROLS)}", 36, TEAL, bold=True, font=HEAD)],
+                                           [R("false alarms on correct rows", 14, TEXT)],
+                                           [R("missed: a value that contradicts its own quote", 12, MUTED, italic=True)]],
            fill=TEAL_BG, geom="roundRect", adj={"adj": 8000}, inset=0.15, spc=2)
     rx = 7.95
-    s.text(rx, 1.95, 4.78, 0.4, [[R("Real errors found in my checks  →  gate added", 14, MUTED, bold=True)]], inset=0)
-    fixes = [("Lab per-cell amount × 10,000: cost 58.5 → 700 USD/m2", "scale"),
+    s.text(rx, 1.95, 4.78, 0.4, [[R("Real errors found in my checks  →  gate added", 15, TEXT, bold=True, font=HEAD)]],
+           inset=0)
+    fixes = [("Lab per-cell amount × 10,000: cost 58.5 → 700 USD/m²", "scale"),
              ("Price left empty although the library had it", "lookup"),
              ("A precursor salt put in the wrong factory step", "place"),
              ("A caesium source missing from the cost", "complete")]
     for k, (err, gate) in enumerate(fixes):
-        y = 2.4 + k * 0.84
-        s.card(rx, y, 3.35, 0.7)
-        s.text(rx + 0.15, y, 3.1, 0.7, [[R(err, 12.5)]], anchor="ctr", inset=0)
-        s.arrow(rx + 3.4, y + 0.35, rx + 3.62, y + 0.35, color=TEAL, lw=1.5)
-        s.text(rx + 3.67, y + 0.1, 1.11, 0.5, [[R(gate, 13, WHITE, bold=True)]], fill=TEAL, geom="roundRect",
+        y = 2.45 + k * 0.86
+        s.card(rx, y, 3.35, 0.74)
+        s.text(rx + 0.15, y, 3.1, 0.74, [[R(err, 14)]], anchor="ctr", inset=0)
+        s.arrow(rx + 3.4, y + 0.37, rx + 3.62, y + 0.37, color=TEAL, lw=1.5)
+        s.text(rx + 3.67, y + 0.12, 1.11, 0.5, [[R(gate, 14, WHITE, bold=True)]], fill=TEAL, geom="roundRect",
                adj={"adj": 50000}, align="ctr", anchor="ctr", inset=0)
-    s.text(rx, 5.8, 4.78, 0.9, [[R("118 unit tests pass. ", 12.5, TEXT, bold=True),
-                                 R("On the 11 saved outputs the new gates caught 9 of 9 known errors and flagged 0 of 216 "
-                                   "correct rows (a development result).", 12.5, MUTED, italic=True)]], inset=0)
+    s.text(rx, 5.92, 4.78, 0.85, [[R("118 unit tests pass. ", 14, TEXT, bold=True),
+                                  R("On 11 saved outputs the new gates caught 9 of 9 known errors and flagged 0 of 216 "
+                                    "correct rows.", 14, MUTED)]], inset=0)
+    caveat(s, "The 9 of 9 and 0 of 216 on the saved outputs are a development result.")
     source(s, "injected_errors.csv (extraction gates, song2017a); 118 tests in pilot/tests (2026-12-14); gates place, lookup, scale, "
               "complete: notes/tea_README.md 2026-12-12 [C].")
     S.append(s)
@@ -1050,36 +1064,36 @@ def build():
         "The costs are lower bounds. The tests are small. One paper takes ten to twelve minutes. And a paper's own "
         f"cost and ours can differ up to {max(SP12):.1f} times. So we report a range."))
     frame(s, 13, 3, "It can grow to the whole literature; today's costs are lower bounds")
-    s.text(X0, 1.75, 7.3, 0.35, [[R("Impact", 15, MUTED, bold=True)]], inset=0)
+    s.text(X0, 1.75, 7.3, 0.35, [[R("Impact", 16, MUTED, bold=True)]], inset=0)
     tiles = [("flask", AMBER, "Labs", "a sourced cost for their own cell stack, from one command"),
              ("chart", TEAL, "Cost researchers", f"a path to put {tea} cost papers on one basis"),
              ("</>", DARK, "Feasible today", "a laptop, Python and NumPy, one command per paper"),
              ("book", TEAL, "Scales", "every paper grows the price library; same gates for carbon (LCA)")]
-    tw12, th12 = 3.6, 1.6
+    tw12, th12 = 3.6, 1.65
     for k, (kind, col, head, body) in enumerate(tiles):
-        x, y = X0 + (k % 2) * (tw12 + 0.18), 2.15 + (k // 2) * (th12 + 0.18)
+        x, y = X0 + (k % 2) * (tw12 + 0.18), 2.15 + (k // 2) * (th12 + 0.15)
         s.card(x, y, tw12, th12)
-        icon(s, kind, x + 0.55, y + 0.55, 0.62, bg=col, fg=DARK if col == AMBER else WHITE)
-        s.text(x + 1.0, y + 0.3, tw12 - 1.1, 0.5, [[R(head, 17, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-        s.text(x + 0.3, y + 0.92, tw12 - 0.5, 0.62, [[R(body, 13, TEXT)]], inset=0)
+        icon(s, kind, x + 0.55, y + 0.52, 0.62, bg=col, fg=DARK if col == AMBER else WHITE)
+        s.text(x + 1.0, y + 0.27, tw12 - 1.1, 0.5, [[R(head, 18, bold=True, font=HEAD)]], anchor="ctr", inset=0)
+        s.text(x + 0.3, y + 0.92, tw12 - 0.5, 0.7, [[R(body, 15, TEXT)]], inset=0)
     lx12 = X0 + 2 * tw12 + 0.18 + 0.3
     lw12 = X0 + CW - lx12
-    s.card(lx12, 2.15, lw12, 2 * th12 + 0.18)
+    s.card(lx12, 2.15, lw12, 2 * th12 + 0.15)
     icon(s, "!", lx12 + 0.5, 2.62, 0.56, bg=BRICK, fg=WHITE)
     s.text(lx12 + 0.95, 2.35, lw12 - 1.1, 0.55, [[R("Limits", 20, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(lx12 + 0.3, 3.05, lw12 - 0.5, 1.95, [
-        B(R("Lower bounds: ", 13, bold=True), R("some prices missing (e.g. KCl, MACl, CsBr)", 13)),
-        B(R("Small tests: ", 13, bold=True), R(f"3 papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %", 13)),
-        B(R("Time: ", 13, bold=True), R("about 10-12 min per paper", 13)),
-        B(R("After the freeze: ", 13, bold=True), R(f"{float(CK12['accuracy_pct']):.1f} % of rows right (4 papers); paper vs agent cost {min(SP12):.1f}-{max(SP12):.1f}x apart (slide 17)", 13))], inset=0, spc=4)
+    s.text(lx12 + 0.3, 3.0, lw12 - 0.45, 2.45, [
+        B(R("Lower bounds: ", 14, bold=True), R("some prices missing (e.g. KCl, MACl, CsBr)", 14)),
+        B(R("Small tests: ", 14, bold=True), R(f"3 papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %", 14)),
+        B(R("Time: ", 14, bold=True), R("about 10-12 min per paper", 14)),
+        B(R("After the freeze: ", 14, bold=True), R(f"{float(CK12['accuracy_pct']):.1f} % of rows right (4 papers); paper vs agent cost {min(SP12):.1f}-{max(SP12):.1f}x apart (slide 17)", 14))], inset=0, spc=4)
     caveat(s, f"Catalogue prices (flagged) are biased high; one judging rule gives {LASER_DEL[2]:.1f} %.")
     road = [("NOW", f"frozen agent: {FINAL[2]:.1f} % on 3 unseen papers", DARK, WHITE),
-            ("NEXT", "a layer-map gate; more papers; Monte Carlo per cost component; run in parallel", TEAL, WHITE),
+            ("NEXT", "a layer-map gate; more papers; Monte Carlo per cost component", TEAL, WHITE),
             ("THEN", f"same gates for carbon (LCA); the {tea} cost papers on one basis", AMBER, DARK)]
     rw = CW / 3 + 0.12
     for k, (lab, txt, col, tcol) in enumerate(road):
         x = X0 + k * (rw - 0.18)
-        s.text(x, 5.72, rw, 0.95, [[R(lab, 11, tcol, bold=True)], [R(txt, 13, tcol)]], fill=col,
+        s.text(x, 5.78, rw, 1.0, [[R(lab, 12, tcol, bold=True)], [R(txt, 14, tcol)]], fill=col,
                geom="homePlate" if k == 0 else "chevron", adj={"adj": 28000}, anchor="ctr", inset=0.1, spc=0)
     source(s, f"search_rerun/ ({tea} papers); data/*_swap_v4_cost.csv (not_costed); score files in data/; own-cost "
               "check: data/own_cost_check_v4_all.csv [C].")
@@ -1094,24 +1108,32 @@ def build():
         "bound. Thank you. I am happy to take your questions."))
     frame(s, 14, "Takeaway", "", dark=True)
     pts = [("1", "Paper in, factory cost out", "every number with its page and a verbatim quote"),
-           ("2", f"{FINAL[2]:.1f} % of rows correct", f"{FINAL[0]}/{FINAL[1]} rows, 3 unseen papers, every row judged; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %"),
-           ("3", "It does not guess", "a missing price makes the cost a LOWER BOUND, and the report lists it")]
+           ("2", f"{FINAL[2]:.1f} % of rows correct", f"{FINAL[0]}/{FINAL[1]} rows on 3 unseen papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %"),
+           ("3", "It does not guess", "a missing price makes the cost a lower bound, and the report lists it")]
     for k, (n, head, sub) in enumerate(pts):
-        y = 1.0 + k * 1.3
-        s.text(X0, y, 0.85, 0.85, [[R(n, 28, DARK, bold=True, font=HEAD)]], fill=AMBER, geom="ellipse", align="ctr",
+        y = 1.05 + k * 1.3
+        s.text(X0, y, 0.9, 0.9, [[R(n, 30, DARK, bold=True, font=HEAD)]], fill=AMBER, geom="ellipse", align="ctr",
                anchor="ctr", inset=0)
-        s.text(X0 + 1.15, y - 0.05, 7.3, 0.6, [[R(head, 26, WHITE, bold=True, font=HEAD)]], inset=0)
-        s.text(X0 + 1.15, y + 0.5, 7.3, 0.45, [[R(sub, 16, LIGHT)]], inset=0)
-    stack(s, 9.0, 4.55, 1.9, 0.6, 0.3, label_x=11.2, label_size=11, label_color=LIGHT, line_color="5E6E7C", dark=True,
-          labels=["Glass", "Charge layer", "Perovskite", "Charge layer", "Gold contact"], label_w=1.55)
-    s.text(X0, 5.05, CW, 1.55, [
-        [R("AI use (disclosed as the rules require). ", 13, AMBER, bold=True),
+        s.text(X0 + 1.2, y - 0.08, 7.0, 0.6, [[R(head, 28, WHITE, bold=True, font=HEAD)]], inset=0)
+        s.text(X0 + 1.2, y + 0.52, 6.6, 0.45, [[R(sub, 16, LIGHT)]], inset=0)
+    # right: where to try it (replaces the layer drawing, which repeated the cover)
+    tx, tw = 8.55, X0 + CW - 8.55
+    s.text(tx, 1.0, tw, 3.75, [], fill=DARK2, geom="roundRect", adj={"adj": 6000})
+    s.text(tx + 0.3, 1.2, tw - 0.6, 0.4, [[R("TRY IT", 13, AMBER, bold=True)]], inset=0)
+    s.text(tx + 0.3, 1.6, tw - 0.6, 0.55, [[R("paper2cost.pages.dev", 21, WHITE, bold=True, font=HEAD)]], inset=0)
+    s.text(tx + 0.3, 2.2, tw - 0.6, 0.65, [[R("Upload a paper, get its cost. No install; runs in the browser.", 15,
+                                             LIGHT)]], inset=0)
+    s.rect(tx + 0.3, 3.05, tw - 0.6, 0.012, "3A4B6A")
+    s.text(tx + 0.3, 3.25, tw - 0.6, 0.4, [[R("CODE", 13, AMBER, bold=True)]], inset=0)
+    s.text(tx + 0.3, 3.62, tw - 0.6, 0.9, [[R("github.com/aqomalab/\ny2a_perov_tea_lca", 16, WHITE, bold=True)]],
+           inset=0, spc=0)
+    s.text(X0, 5.1, CW, 1.6, [
+        [R("AI use (disclosed as the rules require). ", 14, AMBER, bold=True),
          R("Claude Code (Claude Opus 5.5) is the agent's model (claude -p) and wrote the agent code, which I reviewed. "
            "Claude also drafted these slides and the script at my request, with my supervisor's approval; I reviewed every "
            "sentence. Papers were downloaded with Claude in Chrome; I logged in to the library myself. Every result row "
-           "was judged by me.", 13, LIGHT)],
-        [R("Try it: ", 13, AMBER, bold=True), R("paper2cost.pages.dev", 13, WHITE, bold=True), R("     Code: ", 13, AMBER, bold=True), R("github.com/aqomalab/y2a_perov_tea_lca", 13, WHITE)]],
-           fill=DARK2, geom="roundRect", adj={"adj": 6000}, inset=0.2)
+           "was judged by me.", 14, LIGHT)]],
+           fill=DARK2, geom="roundRect", adj={"adj": 6000}, inset=0.22, anchor="ctr")
     S.append(s)
 
     # 14 ---------------------------------------------------------- backup: gates
@@ -1130,10 +1152,10 @@ def build():
         case_gate = g == "complete"
         s.card(x, y, gw4, 1.4)
         icon(s, "shield", x + 0.45, y + 0.45, 0.5, bg=AMBER if case_gate else TEAL, fg=DARK if case_gate else WHITE)
-        s.text(x + 0.85, y + 0.2, gw4 - 0.95, 0.5, [[R(g, 17, bold=True)]], anchor="ctr", inset=0)
-        s.text(x + 0.25, y + 0.8, gw4 - 0.4, 0.55, [[R(what, 12.5, TEXT)]], inset=0)
-    s.text(X0, 6.6, CW, 0.3, [[R("■ ", 12, TEAL), R("row gates   ", 11, MUTED), R("■ ", 12, AMBER),
-                               R("case gate", 11, MUTED)]], inset=0)
+        s.text(x + 0.85, y + 0.2, gw4 - 0.95, 0.5, [[R(g, 18, bold=True)]], anchor="ctr", inset=0)
+        s.text(x + 0.25, y + 0.78, gw4 - 0.35, 0.6, [[R(what, 14, TEXT)]], inset=0)
+    s.text(X0, 6.62, CW, 0.34, [[R("■ ", 14, TEAL), R("row gates   ", 13, MUTED), R("■ ", 14, AMBER),
+                               R("case gate", 13, MUTED)]], inset=0)
     source(s, "gate_* columns in data/*_swap_v4.csv; pilot/tea/run_swap_agent.py; notes/tea_README.md. Labels describe "
               "the code; check them against it [C].")
     S.append(s)
@@ -1141,21 +1163,53 @@ def build():
     # 15 ---------------------------------------------------------- backup: Sobol
     s = Slide(notes="Backup: what drives the uncertainty of a cost (Sobol total-order indices).")
     frame(s, 16, "Backup · what drives the cost range", "For a PCBM cell, one price explains about half of the cost range")
-    sob = [("PCBM price", 0.47, AMBER), ("Silver evaporator: tool cost", 0.24, TEAL),
-           ("Silver evaporator: throughput", 0.19, TEAL), ("All other inputs (group)", 0.01, MUTED)]
+    SOB = {r["input"]: r for r in rows(HERE.parents[1] / "tea" / "results" / "sensitivity" /
+                                         "sobol_chen2019a_etl_pcbm.csv")}
+    sob = [("PCBM price", "Coat HTM | PCBM | price"),
+           ("Silver evaporator: tool cost", "Evaporation of Silver contact | Evaporator | tool_cost_MUSD"),
+           ("Silver evaporator: throughput", "Evaporation of Silver contact | Evaporator | throughput_m2_per_h"),
+           ("Encapsulation materials: price", "Ribbon and encapsulate | Glass/Eva/Edge Seal | price"),
+           ("FTO glass: price", "FTO Glass Receipt | FTO Glass | price"),
+           ("All other inputs (group)", "all other inputs")]
     s.card(X0, 1.95, 8.6, 4.75)
-    s.text(X0 + 0.3, 2.08, 8.0, 0.35, [[R("Sobol total-order index ST (share of cost variance), chen2019a with PCBM, "
-                                         "N = 2048", 13, MUTED)]], inset=0)
-    hbars(s, X0 + 0.2, 2.75, 8.2, [(a, v, c, f"{v:.2f}") for a, v, c in sob], 0.5, bar_h=0.62, gap=0.3, label_w=3.3,
-          value_w=0.8)
+    chart_head(s, X0 + 0.3, 2.07, 8.0, "Share of the cost variance explained by each input",
+               "Sobol indices, chen2019a with PCBM, N = 2048; whiskers: 95 % confidence")
+    s.rect(X0 + 0.3, 3.0, 0.22, 0.16, TEAL)
+    s.text(X0 + 0.58, 2.93, 2.6, 0.3, [[R("ST total (with interactions)", 12.5, MUTED)]], anchor="ctr", inset=0)
+    s.rect(X0 + 3.4, 3.0, 0.22, 0.16, "9DB6F5")
+    s.text(X0 + 3.68, 2.93, 2.4, 0.3, [[R("S1 first order (alone)", 12.5, MUTED)]], anchor="ctr", inset=0)
+    lx, pl, pr, vmax = X0 + 0.3, X0 + 3.55, X0 + 7.75, 0.6
+    def xs_(v):
+        return pl + (pr - pl) * max(0.0, v) / vmax
+    ry, rstep = 3.42, 0.46
+    yend = ry + len(sob) * rstep
+    for gv in (0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6):
+        s.rect(xs_(gv) - 0.004, ry - 0.06, 0.008, yend - ry + 0.04, LINE if gv else MUTED)
+        s.text(xs_(gv) - 0.35, yend + 0.02, 0.7, 0.28, [[R(f"{gv:.1f}", 12, MUTED)]], align="ctr", inset=0)
+    for k, (lab, key) in enumerate(sob):
+        r = SOB[key]
+        st, stc = float(r["ST_N2048"]), float(r["ST_conf_N2048"] or 0)
+        s1, s1c = float(r["S1_N2048"]), float(r["S1_conf_N2048"] or 0)
+        y = ry + k * rstep
+        top_in = k == 0
+        s.text(lx, y - 0.02, pl - lx - 0.15, 0.42, [[R(lab, 14, TEXT, bold=top_in)]], align="r", anchor="ctr", inset=0)
+        for j, (v, c, col) in enumerate([(st, stc, TEAL), (s1, s1c, "9DB6F5")]):
+            by, bh = y + 0.02 + j * 0.19, 0.17
+            s.rect(pl, by, max(0.02, xs_(v) - pl), bh, col)
+            if c:
+                s.rect(xs_(v - c), by + bh / 2 - 0.006, xs_(v + c) - xs_(v - c), 0.012, DARK)
+                for cv in (v - c, v + c):
+                    s.rect(xs_(cv) - 0.006, by + 0.02, 0.012, bh - 0.04, DARK)
+        s.text(xs_(st + stc) + 0.1, y + 0.02, 0.8, 0.19, [[R(f"{st:.2f}", 12.5, TEXT, bold=True)]], anchor="ctr",
+               inset=0)
     s.card(9.5, 1.95, 3.23, 4.75)
     icon(s, "gear", 9.95, 2.5, 0.6, bg=TEAL_BG, fg=TEAL)
-    s.text(9.75, 3.05, 2.8, 3.55, [[R("What to do with it", 15, bold=True, font=HEAD)],
-                                  [R("A better PCBM price would narrow the cost range the most.", 14)],
-                                  [R("S1 is close to ST for the top inputs: they act mostly alone.", 14)],
+    s.text(9.75, 3.05, 2.8, 3.55, [[R("What to do with it", 16, bold=True, font=HEAD)],
+                                  [R("A better PCBM price would narrow the cost range the most.", 15)],
+                                  [R("S1 is close to ST for the top inputs: they act mostly alone.", 15)],
                                   [R("Checked first on the Ishigami test function (SALib 1.6.0).", 13, MUTED)]],
            inset=0, spc=10)
-    source(s, "run_sobol.py, seed 20261215, N = 1024 and 2048 (notes/tea_README.md) [C].")
+    source(s, "pilot/tea/results/sensitivity/sobol_chen2019a_etl_pcbm.csv (run_sobol.py, seed 20261215, N = 1024 and 2048; notes/tea_README.md) [C].")
     S.append(s)
 
     # 16 ---------------------------------------------------------- backup: own cost vs the agent's range, all eligible papers
@@ -1188,12 +1242,12 @@ def build():
         "for C60 and BCP."))
     frame(s, 17, "Backup · own cost vs other sources",
           f"Cost range per paper: own cost and agent differ {min(spread):.1f}-{max(spread):.1f}x")
-    top, rh = 1.8, 0.355
+    top, rh = 1.8, 0.37
     s.card(X0, top, CW, 0.34 + rh * len(MOD) + 0.3 + rh * len(SIDE) + 0.06)
     cols = ((X0 + 0.3, 3.4, "Paper (module cost unless noted)"), (X0 + 3.75, 1.15, "Own, 2025 USD"),
-            (X0 + 5.0, 4.0, "Own (diamond), agent P10-P90 (box), range (line)"), (X0 + 9.4, 2.6, "Range, 2025 USD"))
+            (X0 + 5.0, 4.3, "Own (diamond), agent P10-P90 (box); scale per row"), (X0 + 9.4, 2.6, "Range, 2025 USD"))
     for x, w, t in cols:
-        s.text(x, top + 0.07, w, 0.26, [[R(t, 10.5, MUTED, bold=True)]], inset=0)
+        s.text(x, top + 0.06, w, 0.28, [[R(t, 12, MUTED, bold=True)]], inset=0)
     ctx = {"weerasinghe2024a": "per W at 15.5 %, R2R", "liu2025a": "per W at 15 %, 100 MW",
            "martin2021a": "per W at 18 %, GW R2R", "song2017a": "per m2, 200 MW", "rolston2020a": "per m2, 100 MW",
            "rolston2021a": "per m2, same model as 2020a", "dauskardt2026a conventional": "per m2, 100 MW",
@@ -1210,13 +1264,13 @@ def build():
     def row(r, y):
         comp = r.get("comparison") or r["study_id"]
         name, jr = cite[comp]
-        s.text(X0 + 0.3, y + 0.05, 3.45, 0.27, [[R(name, 11.5, bold=True), R("  " + jr, 9.5, MUTED, italic=True)]],
+        s.text(X0 + 0.3, y + 0.05, 3.45, 0.27, [[R(name, 12.5, bold=True), R("  " + jr, 11, MUTED, italic=True)]],
                anchor="ctr", inset=0)
         own = [float(v) for v in r["own_USD2025"].split("-")]
         p10, med, p90 = float(r["agent_p10"]), float(r["agent_median"]), float(r["agent_p90"])
         perw = r["agent_unit"].endswith("/W")
         fmt = (lambda v: f"{v:.2f}") if perw else (lambda v: f"{v:.0f}")
-        s.text(X0 + 3.75, y + 0.05, 1.15, 0.27, [[R("-".join(fmt(v) for v in own) + (" /W" if perw else " /m2"), 11)]],
+        s.text(X0 + 3.75, y + 0.05, 1.15, 0.27, [[R("-".join(fmt(v) for v in own) + (" /W" if perw else " /m²"), 12.5)]],
                anchor="ctr", inset=0)
         hi = max(p90, own[-1]) * 1.1
         a0, a1, ay = X0 + 5.0, X0 + 8.85, y + 0.3
@@ -1232,8 +1286,8 @@ def build():
         for v in own:
             s.rect(xv(v) - 0.075, ay - 0.19, 0.15, 0.15, AMBER, geom="diamond", line=DARK, lw=0.5)
         side = r.get("group") != "module"
-        s.text(X0 + 9.4, y + 0.05, 2.65, 0.27, [[R(f"{fmt(lo)}-{fmt(hi_r)}", 11.5, MUTED if side else TEXT, bold=True),
-                                                 R(f"  {spr(r):.1f}x apart", 9.5, MUTED)]], anchor="ctr", inset=0)
+        s.text(X0 + 9.4, y + 0.05, 2.65, 0.27, [[R(f"{fmt(lo)}-{fmt(hi_r)}", 12.5, MUTED if side else TEXT, bold=True),
+                                                 R(f"  {spr(r):.1f}x apart", 11, MUTED)]], anchor="ctr", inset=0)
     y = top + 0.34
     for k, r in enumerate(MOD):
         if k:
@@ -1241,16 +1295,16 @@ def build():
         row(r, y)
         y += rh
     s.text(X0 + 0.3, y + 0.04, CW - 0.6, 0.24, [[R("Side comparison: Chen et al. 2021 reports materials only (drawn from an "
-                                                   "agent row I had marked as not a module cost)", 10, MUTED, italic=True)]],
+                                                   "agent row I had marked as not a module cost)", 11.5, MUTED, italic=True)]],
            inset=0)
     y += 0.3
     for r in SIDE:
         row(r, y)
         y += rh
-    s.text(X0, y + 0.1, CW, 6.86 - y - 0.1, [
-        B(R("The paper's own cost is one source and the agent's estimate another; together they make the range.", 10.5)),
-        B(R(f"The agent's estimate is higher for {n_hi} of {len(papers)} papers.", 10.5)),
-        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows right.", 10.5))],
+    s.text(X0, y + 0.08, CW, 7.02 - y - 0.08, [
+        B(R("The paper's own cost is one source and the agent's estimate another; together they make the range.", 12.5)),
+        B(R(f"The agent's estimate is higher for {n_hi} of {len(papers)} papers.", 12.5)),
+        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows right.", 12.5))],
            fill=BRICK_BG, geom="roundRect", adj={"adj": 5000}, inset=0.1, spc=0)
     caveat(s, "Reading of the supervisor's point 2. The agent is probably higher because it always starts from the "
               "Chang 2017 factory, while each paper models its own. Partly circular: Liu 2025 10/13, Chen 2021 4/11 "
