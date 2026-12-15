@@ -344,6 +344,11 @@ def frame(s, num, step, title, dark=False):
                inset=0, name="Title")
 
 
+def caveat(s, txt):
+    """Caveats live in the speaker notes, not on the slide face (student's request, 2026-12-15)."""
+    s.notes = (s.notes + "\n\n" if s.notes else "") + "Caveat: " + txt
+
+
 def source(s, txt, dark=False):
     """Sources stay with the slide, in its speaker notes, not on the slide face (student's request, 2026-12-15)."""
     s.notes = (s.notes + "\n\n" if s.notes else "") + "Source: " + txt
@@ -817,8 +822,8 @@ def build():
     s.card(8.65, 4.45, 4.08, 2.25)
     s.text(8.9, 4.6, 3.65, 2.0, [B(R("Nominal cost: 90.7 vs 90 (+0.8 %)", 14, bold=True)),
                                   B(R("Rebuilt from Tables 5-8 of the paper", 14)),
-                                  B(R("Unprinted formulas: reconstructed, marked as assumptions", 14)),
                                   B(R("Ten other seeds: median 107.0-108.1", 14))], inset=0, spc=5)
+    caveat(s, "Formulas the paper does not print were reconstructed and marked as assumptions.")
     source(s, "Chang et al. 2017, Prog. Photovolt., doi 10.1002/pip.2871, Table 10 [V]; run_chang_validation.py, "
               "Seq C, before CPI (notes/tea_README.md; chang2017_seqC_validation.csv) [C].")
     S.append(s)
@@ -873,13 +878,13 @@ def build():
     s.rect(9.05, 4.4, 3.45, 0.015, LINE)
     facts = ["Papers drawn by seed; agent frozen first",
              "A row is one decision, not a cost error",
-             "Every row judged; 2 unsure rows left out"]
+             "Every row judged by me"]
     for k, txt in enumerate(facts):
         y = 4.55 + k * 0.45
         status(s, "check", 9.2, y + 0.17, 0.24)
         s.text(9.45, y, 3.15, 0.36, [[R(txt, 12.5, TEXT)]], anchor="ctr", inset=0)
-    s.text(9.05, 5.95, 3.5, 0.6, [[R("Missed decisions (1, 3, 0) are not in the line; with them set 2 is 92.9 %", 10.5,
-                                     MUTED, italic=True)]], inset=0)
+    caveat(s, "2 rows I marked unsure are left out of 97/99. Missed decisions (1, 3, 0) are not in the line; with "
+              f"them, set 2 is 92.9 %. If laser steps were judged 'delete', the final test gives {LASER_DEL[2]:.1f} %.")
     source(s, "data/swap_check_swap_v4_final_score.csv, _laserdelete_score.csv, swap_check_swap_v3_test_score_FIRSTPASS.csv; "
               "test set 2 first pass and v2: notes/predictions.md, tea_README.md; pass level set by the supervisor; "
               "95 % Wilson interval computed from 97/99; papers drawn by seed 20261212; agent frozen at commit 156520b [C].")
@@ -919,7 +924,7 @@ def build():
         sc = score[sid]
         right = [[R(f"{sc['correct']} of {int(sc['rows']) - int(sc['unsure'])}", 13, TEXT)]]
         if int(sc["unsure"]):
-            right.append([R(f"{sc['unsure']} unsure, not counted", 10.5, MUTED, italic=True)])
+            caveat(s, f"{who}: {sc['unsure']} rows I marked unsure are not counted in 'lines right'.")
         s.text(xs[5] + 0.05, y + 0.04, cols_t[5][1] - 0.17, 0.6, right, align="r", inset=0, spc=0)
         for k, (case, label) in enumerate(cases):
             r = STATS[(sid, case)]
@@ -1039,8 +1044,7 @@ def build():
         B(R("Small tests: ", 13, bold=True), R(f"3 papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %", 13)),
         B(R("Time: ", 13, bold=True), R("about 10-12 min per paper", 13)),
         B(R("After the freeze: ", 13, bold=True), R(f"{float(CK12['accuracy_pct']):.1f} % of rows right (4 papers); paper vs agent cost {min(SP12):.1f}-{max(SP12):.1f}x apart (slide 17)", 13))], inset=0, spc=4)
-    s.text(lx12 + 0.3, 5.0, lw12 - 0.5, 0.5, [[R("Also: catalogue prices (flagged) are biased high; one judging rule "
-                                                 f"gives {LASER_DEL[2]:.1f} %.", 11, MUTED, italic=True)]], inset=0)
+    caveat(s, f"Catalogue prices (flagged) are biased high; one judging rule gives {LASER_DEL[2]:.1f} %.")
     road = [("NOW", f"frozen agent: {FINAL[2]:.1f} % on 3 unseen papers", DARK, WHITE),
             ("NEXT", "a layer-map gate; more papers; Monte Carlo per cost component; run in parallel", TEAL, WHITE),
             ("THEN", f"same gates for carbon (LCA); the {tea} cost papers on one basis", AMBER, DARK)]
@@ -1216,13 +1220,14 @@ def build():
         row(r, y)
         y += rh
     s.text(X0, y + 0.1, CW, 6.86 - y - 0.1, [
-        B(R("My reading of my supervisor's point 2: the paper's cost is one source, the agent another; "
-            "together they make the range. Next: Monte Carlo per cost component, ranges from all sources", 10.5)),
-        B(R(f"Agent higher for {n_hi} of {len(papers)} (probably because it always starts from the Chang 2017 factory, while each paper models its own). "
-            "Partly circular: Liu 2025 10/13, Chen 2021 4/11 rows", 10.5)),
-        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows; Song, Rolston x2, Dauskardt not yet "
-            "(Rolston 2021: likely wrong evaporators). Cost year assumed", 10.5))],
+        B(R("The paper's own cost is one source and the agent's estimate another; together they make the range.", 10.5)),
+        B(R(f"The agent's estimate is higher for {n_hi} of {len(papers)} papers.", 10.5)),
+        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows right.", 10.5))],
            fill=BRICK_BG, geom="roundRect", adj={"adj": 5000}, inset=0.1, spc=0)
+    caveat(s, "Reading of the supervisor's point 2. The agent is probably higher because it always starts from the "
+              "Chang 2017 factory, while each paper models its own. Partly circular: Liu 2025 10/13, Chen 2021 4/11 "
+              "rows. Song, Rolston x2 and Dauskardt not yet checked by me (Rolston 2021: likely wrong evaporators). "
+              "Cost year assumed. Next: Monte Carlo per cost component, ranges from all sources.")
     source(s, "References: Weerasinghe, H. C. et al. (2024) Nature Communications, 10.1038/s41467-024-46016-1; "
               "Liu, Y. et al. (2025) Nano-Micro Letters, 10.1007/s40820-025-01744-x; Martin, B. et al. (2021) Applied "
               "Energy, 10.1016/j.apenergy.2021.118200; Song, Z. et al. (2017) Energy & Environmental Science, "
