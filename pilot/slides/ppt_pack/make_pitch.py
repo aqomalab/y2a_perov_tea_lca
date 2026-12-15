@@ -1111,29 +1111,27 @@ def build():
            ("2", f"{FINAL[2]:.1f} % of rows correct", f"{FINAL[0]}/{FINAL[1]} rows on 3 unseen papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %"),
            ("3", "It does not guess", "a missing price makes the cost a lower bound, and the report lists it")]
     for k, (n, head, sub) in enumerate(pts):
-        y = 1.05 + k * 1.3
+        y = 1.75 + k * 1.55
         s.text(X0, y, 0.9, 0.9, [[R(n, 30, DARK, bold=True, font=HEAD)]], fill=AMBER, geom="ellipse", align="ctr",
                anchor="ctr", inset=0)
         s.text(X0 + 1.2, y - 0.08, 7.0, 0.6, [[R(head, 28, WHITE, bold=True, font=HEAD)]], inset=0)
         s.text(X0 + 1.2, y + 0.52, 6.6, 0.45, [[R(sub, 16, LIGHT)]], inset=0)
     # right: where to try it (replaces the layer drawing, which repeated the cover)
     tx, tw = 8.55, X0 + CW - 8.55
-    s.text(tx, 1.0, tw, 3.75, [], fill=DARK2, geom="roundRect", adj={"adj": 6000})
-    s.text(tx + 0.3, 1.2, tw - 0.6, 0.4, [[R("TRY IT", 13, AMBER, bold=True)]], inset=0)
-    s.text(tx + 0.3, 1.6, tw - 0.6, 0.55, [[R("paper2cost.pages.dev", 21, WHITE, bold=True, font=HEAD)]], inset=0)
-    s.text(tx + 0.3, 2.2, tw - 0.6, 0.65, [[R("Upload a paper, get its cost. No install; runs in the browser.", 15,
+    s.text(tx, 1.6, tw, 4.15, [], fill=DARK2, geom="roundRect", adj={"adj": 6000})
+    s.text(tx + 0.3, 2.00, tw - 0.6, 0.4, [[R("TRY IT", 13, AMBER, bold=True)]], inset=0)
+    s.text(tx + 0.3, 2.40, tw - 0.6, 0.55, [[R("paper2cost.pages.dev", 21, WHITE, bold=True, font=HEAD)]], inset=0)
+    s.text(tx + 0.3, 3.00, tw - 0.6, 0.65, [[R("Upload a paper, get its cost. No install; runs in the browser.", 15,
                                              LIGHT)]], inset=0)
-    s.rect(tx + 0.3, 3.05, tw - 0.6, 0.012, "3A4B6A")
-    s.text(tx + 0.3, 3.25, tw - 0.6, 0.4, [[R("CODE", 13, AMBER, bold=True)]], inset=0)
-    s.text(tx + 0.3, 3.62, tw - 0.6, 0.9, [[R("github.com/aqomalab/\ny2a_perov_tea_lca", 16, WHITE, bold=True)]],
+    s.rect(tx + 0.3, 3.85, tw - 0.6, 0.012, "3A4B6A")
+    s.text(tx + 0.3, 4.05, tw - 0.6, 0.4, [[R("CODE", 13, AMBER, bold=True)]], inset=0)
+    s.text(tx + 0.3, 4.42, tw - 0.6, 0.9, [[R("github.com/aqomalab/\ny2a_perov_tea_lca", 16, WHITE, bold=True)]],
            inset=0, spc=0)
-    s.text(X0, 5.1, CW, 1.6, [
-        [R("AI use (disclosed as the rules require). ", 14, AMBER, bold=True),
-         R("Claude Code (Claude Opus 5.5) is the agent's model (claude -p) and wrote the agent code, which I reviewed. "
-           "Claude also drafted these slides and the script at my request, with my supervisor's approval; I reviewed every "
-           "sentence. Papers were downloaded with Claude in Chrome; I logged in to the library myself. Every result row "
-           "was judged by me.", 14, LIGHT)]],
-           fill=DARK2, geom="roundRect", adj={"adj": 6000}, inset=0.22, anchor="ctr")
+    s.notes += ("\n\nAI use (not on the slide face, at the student's request 2026-12-15; say it if asked): Claude Code "
+                "(Claude Opus 5.5) is the agent's model (claude -p) and wrote the agent code, which I reviewed. Claude also "
+                "drafted these slides and the script at my request, with my supervisor's approval; I reviewed every sentence. "
+                "Papers were downloaded with Claude in Chrome; I logged in to the library myself. Every result row was "
+                "judged by me.")
     S.append(s)
 
     # 14 ---------------------------------------------------------- backup: gates
