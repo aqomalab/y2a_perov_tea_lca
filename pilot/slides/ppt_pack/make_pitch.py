@@ -338,7 +338,12 @@ def frame(s, num, step, title, dark=False):
         s.text(X0, 0.32, 9.0, 0.35, [runs], inset=0, name="Story tracker")
     elif step:
         s.text(X0, 0.32, 9.0, 0.35, [[R(step.upper(), 11, col, bold=True)]], inset=0, name="Section")
-    s.text(11.73, 0.32, 1.0, 0.35, [[R(str(num), 11, col)]], align="r", inset=0, name="Slide number")
+    s.text(12.23, 0.32, 0.5, 0.35, [[R(str(num), 11, col)]], align="r", inset=0, name="Slide number")
+    if num != "":   # the cover already carries the large logo
+        lw = 1.45
+        s.image(12.08 - lw, 0.24, lw, lw * 411 / 1670,
+                ASSETS / ("aqoma_lab_logo_dark.png" if dark else "aqoma_lab_logo.png"),
+                name="AQOMA LAB logo")
     if title:
         s.text(X0, 0.72, CW, 1.1, [[R(title, 25, WHITE if dark else TEXT, bold=True, font=HEAD)]], anchor="ctr",
                inset=0, name="Title")
