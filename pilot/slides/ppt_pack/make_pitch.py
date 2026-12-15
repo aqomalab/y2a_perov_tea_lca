@@ -870,11 +870,12 @@ def build():
                align="ctr", inset=0, spc=0)
     s.card(8.8, 1.95, 3.93, 4.75)
     s.text(9.05, 2.08, 3.5, 0.4, [[R("How it was measured", 16, bold=True, font=HEAD)]], inset=0)
-    for k, (big, small, col) in enumerate([(f"{CI_F[0]:.0f}-{CI_F[1]:.0f} %", f"95 % interval ({FINAL[0]} of {FINAL[1]} rows)", TEAL),
-                                           ("90 %", "my prediction, written before the test", MUTED)]):
-        y = 2.55 + k * 0.92
-        s.text(9.05, y, 1.95, 0.6, [[R(big, 28, col, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-        s.text(11.0, y, 1.6, 0.6, [[R(small, 11.5, MUTED)]], anchor="ctr", inset=0)
+    s.text(9.05, 2.55, 1.95, 0.6, [[R(f"{CI_F[0]:.0f}-{CI_F[1]:.0f} %", 28, TEAL, bold=True, font=HEAD)]],
+           anchor="ctr", inset=0)
+    s.text(11.0, 2.55, 1.6, 0.6, [[R(f"95 % interval ({FINAL[0]} of {FINAL[1]} rows)", 11.5, MUTED)]],
+           anchor="ctr", inset=0)
+    s.text(9.05, 3.45, 3.5, 0.6, [[R("Before the test I predicted 90 % of rows right; the result was ", 12, MUTED),
+                                   R(f"{FINAL[2]:.1f} %", 12, TEXT, bold=True), R(".", 12, MUTED)]], inset=0)
     s.rect(9.05, 4.4, 3.45, 0.015, LINE)
     facts = ["Papers drawn by seed; agent frozen first",
              "A row is one decision, not a cost error",
@@ -896,7 +897,7 @@ def build():
         "Here are the results for the three new papers, with their full references. For each cell design you see "
         "the most likely cost, the average and the range, all in 2025 dollars per square metre. The gold cell costs "
         "the most. In Tong's paper, the carbon contact is cheaper than silver. All are lower bounds."))
-    frame(s, 11, 2, "Results on three new papers: most likely cost, average and range")
+    frame(s, 11, 2, "Three new papers: the gold cell costs most, carbon the least")
     papers_t = [("[1] Cao et al. 2022", "Chem. Eng. J.", "cao2022a",
                  [("FAMA_x0.05", "gold contact (3 recipes, within 1 %)")]),
                 ("[2] Tong et al. 2019", "Nano Energy", "tong2019a",
@@ -905,45 +906,67 @@ def build():
                  [("Ag", "silver contact"), ("Au/Mo", "gold + molybdenum contact"),
                   ("Mo no ITO buffer", "molybdenum, no ITO buffer"), ("Ti/Mo", "titanium + molybdenum contact")])]
     score = {r["study_id"]: r for r in rows(DATA / "swap_check_swap_v4_final_score.csv")}
-    cols_t = [("Paper", 2.55, "l"), ("Cell design", 3.15, "l"), ("Most likely", 1.45, "r"), ("Average", 1.35, "r"),
-              ("Range, 8 in 10 runs", 2.05, "r"), ("Lines right", 1.58, "r")]
-    xs, x = [], X0
-    for _, wd, _ in cols_t:
-        xs.append(x)
-        x += wd
-    ytab, rh = 1.95, 0.4
-    s.rect(X0, ytab, CW, 0.5, DARK)
-    for (lab, wd, al), cx in zip(cols_t, xs):
-        s.text(cx + 0.12, ytab, wd - 0.24, 0.5, [[R(lab, 13, WHITE, bold=True)]], align=al, anchor="ctr", inset=0)
-    y = ytab + 0.56
-    for g, (who, journal, sid, cases) in enumerate(papers_t):
-        gh = max(rh * len(cases), 0.64)
-        s.rect(X0, y, CW, gh, WHITE if g % 2 == 0 else PANEL)
-        s.text(xs[0] + 0.12, y + 0.02, cols_t[0][1] - 0.2, 0.3, [[R(who, 13, TEXT, bold=True)]], inset=0)
-        s.text(xs[0] + 0.12, y + 0.3, cols_t[0][1] - 0.2, 0.28, [[R(journal, 11.5, MUTED, italic=True)]], inset=0)
+    # range chart: one bar per cell design (P10-P90), dot = most likely, tick = average
+    ctop, cbot = 1.85, 6.3
+    s.card(X0, ctop, CW, cbot - ctop)
+    px, dx, a0, a1, nx = X0 + 0.25, X0 + 2.45, X0 + 5.15, X0 + 9.95, X0 + 10.2
+    vmax = 1000.0
+
+    def xv(v):
+        return a0 + (a1 - a0) * v / vmax
+    s.text(px, ctop + 0.1, 2.1, 0.3, [[R("Paper", 11, MUTED, bold=True)]], inset=0)
+    s.text(dx, ctop + 0.1, 2.6, 0.3, [[R("Cell design", 11, MUTED, bold=True)]], inset=0)
+    s.text(a0, ctop + 0.1, a1 - a0, 0.3, [[R("Cost to make, 2025 USD per m²", 11, MUTED, bold=True)]], inset=0)
+    s.rect(a0, ctop + 0.43, 0.3, 0.13, TEAL_BG, line=TEAL, lw=0.75)
+    s.text(a0 + 0.36, ctop + 0.37, 1.5, 0.25, [[R("8 in 10 runs", 10, MUTED)]], anchor="ctr", inset=0)
+    s.rect(a0 + 1.45, ctop + 0.415, 0.16, 0.16, TEAL, geom="ellipse")
+    s.text(a0 + 1.67, ctop + 0.37, 1.0, 0.25, [[R("most likely", 10, MUTED)]], anchor="ctr", inset=0)
+    s.rect(a0 + 2.6, ctop + 0.37, 0.024, 0.25, DARK)
+    s.text(a0 + 2.7, ctop + 0.37, 0.9, 0.25, [[R("average", 10, MUTED)]], anchor="ctr", inset=0)
+    s.text(nx, ctop + 0.1, X0 + CW - 0.2 - nx, 0.3, [[R("Most likely · average", 11, MUTED, bold=True)]],
+           align="r", inset=0)
+    y0, rh, gap = ctop + 0.75, 0.38, 0.14
+    heights = [max(rh * len(c), 0.8) for *_, c in papers_t]
+    yend = y0 + sum(heights) + gap * (len(heights) - 1)
+    for v in (0, 250, 500, 750, 1000):
+        s.rect(xv(v) - 0.004, y0 - 0.05, 0.008, yend - y0 + 0.1, LINE)
+        s.text(xv(v) - 0.4, yend + 0.07, 0.8, 0.25, [[R(f"{v}", 10, MUTED)]], align="ctr", inset=0)
+    y = y0
+    for g, ((who, journal, sid, cases), gh) in enumerate(zip(papers_t, heights)):
+        if g:
+            s.rect(px, y - gap / 2 - 0.004, X0 + CW - 0.2 - px, 0.008, LINE)
         sc = score[sid]
-        right = [[R(f"{sc['correct']} of {int(sc['rows']) - int(sc['unsure'])}", 13, TEXT)]]
         if int(sc["unsure"]):
             caveat(s, f"{who}: {sc['unsure']} rows I marked unsure are not counted in 'lines right'.")
-        s.text(xs[5] + 0.05, y + 0.04, cols_t[5][1] - 0.17, 0.6, right, align="r", inset=0, spc=0)
+        s.text(px, y + 0.02, 2.15, 0.78, [
+            [R(who, 12.5, TEXT, bold=True)],
+            [R(journal, 10.5, MUTED, italic=True)],
+            [R(f"{sc['correct']} of {int(sc['rows']) - int(sc['unsure'])} lines right", 10.5, MUTED)]],
+            inset=0, spc=0)
         for k, (case, label) in enumerate(cases):
             r = STATS[(sid, case)]
-            yy = y + k * rh
-            vals = [label, f"{float(r['most_likely_USD2025_per_m2']):.0f}", f"{float(r['mean_USD2025_per_m2']):.0f}",
-                    f"{float(r['p10']):.0f} – {float(r['p90']):.0f}"]
-            for j, v in enumerate(vals, 1):
-                s.text(xs[j] + 0.12, yy, cols_t[j][1] - 0.24, rh,
-                       [[R(v, 13 if j > 1 else 12.5, TEAL if j == 2 else TEXT, bold=(j == 2))]],
-                       align=cols_t[j][2], anchor="ctr", inset=0)
-        y += gh + 0.06
-    s.text(X0, y + 0.02, CW, 0.35, [[R("All costs: 2025 USD per m² of module, from 5,000 random runs. ", 12, MUTED),
-                                     R("All are lower bounds: ", 12, TEXT, bold=True),
-                                     R("a few small items had no price and are listed in each report.", 12, MUTED)]],
+            ml, mean = float(r["most_likely_USD2025_per_m2"]), float(r["mean_USD2025_per_m2"])
+            p10, p90 = float(r["p10"]), float(r["p90"])
+            cy = y + k * rh + rh / 2
+            s.text(dx, cy - rh / 2, 2.65, rh, [[R(label, 12, TEXT)]], anchor="ctr", inset=0)
+            s.rect(xv(p10), cy - 0.08, xv(p90) - xv(p10), 0.16, TEAL_BG, line=TEAL, lw=0.75)
+            s.rect(xv(mean) - 0.012, cy - 0.13, 0.024, 0.26, DARK)
+            s.rect(xv(ml) - 0.085, cy - 0.085, 0.17, 0.17, TEAL, geom="ellipse", line=WHITE, lw=0.75)
+            s.text(xv(p90) + 0.08, cy - 0.14, 0.75, 0.28, [[R(f"{p10:.0f}–{p90:.0f}", 9.5, MUTED)]],
+                   anchor="ctr", inset=0)
+            s.text(nx, cy - rh / 2, X0 + CW - 0.2 - nx, rh, [[R(f"{ml:.0f}", 14, TEAL, bold=True),
+                                                             R(f"  ·  {mean:.0f}", 12, MUTED)]],
+                   align="r", anchor="ctr", inset=0)
+        y += gh + gap
+    y = cbot + 0.04
+    s.text(X0, y + 0.02, CW, 0.3, [[R("5,000 random runs per design. ", 11.5, MUTED),
+                                    R("All are lower bounds: ", 11.5, TEXT, bold=True),
+                                    R("a few small items had no price and are listed in each report.", 11.5, MUTED)]],
            inset=0)
     refs = ["[1] Cao, X. et al. (2022). Chemical Engineering Journal. doi:10.1016/j.cej.2022.135458",
             "[2] Tong, G. et al. (2019). Nano Energy. doi:10.1016/j.nanoen.2019.104015",
             "[3] Fan, R. et al. (2024). Advanced Materials. doi:10.1002/adma.202309844"]
-    s.text(X0, y + 0.42, CW, 0.75, [[R(t, 11, TEXT)] for t in refs], inset=0, spc=1)
+    s.text(X0, y + 0.36, CW, 0.7, [[R(t, 10.5, TEXT)] for t in refs], inset=0, spc=0)
     source(s, "data/cost_stats_swap_v4.csv (cost_stats.py: the frozen agent's saved output re-costed with the same seeds; "
               "P10, median, P90 match *_swap_v4_cost.csv); lines right: swap_check_swap_v4_final_score.csv; references "
               "checked in OpenAlex 2026-12-15 [C].")
