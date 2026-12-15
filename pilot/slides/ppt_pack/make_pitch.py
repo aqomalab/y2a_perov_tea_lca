@@ -851,11 +851,7 @@ def build():
     xs = [px0 + 0.45 + k * (px1 - px0 - 0.9) / 3 for k in range(4)]
     for k in range(3):
         s.arrow(xs[k], yv(pts[k][2][2]), xs[k + 1], yv(pts[k + 1][2][2]), color=DARK, lw=2.5, head=False)
-    s.arrow(xs[3], yv(FINAL[2]) + 0.12, xs[3], yv(LASER_DEL[2]) - 0.08, color=BRICK, lw=1.25, head=False, dash=True)
-    s.rect(xs[3] - 0.09, yv(LASER_DEL[2]) - 0.09, 0.18, 0.18, WHITE, geom="ellipse", line=BRICK, lw=1.75)
-    s.text(xs[3] - 3.5, yv(LASER_DEL[2]) - 0.17, 3.35, 0.34, [[R(f"{LASER_DEL[2]:.1f} % if laser steps were judged "
-                                                                   "'delete'", 10, BRICK)]], align="r", anchor="ctr",
-           inset=0)
+    # laser-delete note removed from the face of slide 10 at the student's request (2026-12-15); still in the notes
     for k, (ver, sub, t3) in enumerate(pts):
         c, n, p = t3[:3]
         last = k == 3
@@ -1044,7 +1040,7 @@ def build():
         B(R("Time: ", 13, bold=True), R("about 10-12 min per paper", 13)),
         B(R("After the freeze: ", 13, bold=True), R(f"{float(CK12['accuracy_pct']):.1f} % of rows right (4 papers); paper vs agent cost {min(SP12):.1f}-{max(SP12):.1f}x apart (slide 17)", 13))], inset=0, spc=4)
     s.text(lx12 + 0.3, 5.0, lw12 - 0.5, 0.5, [[R("Also: catalogue prices (flagged) are biased high; one judging rule "
-                                                 f"gives {LASER_DEL[2]:.1f} % (slide 10).", 11, MUTED, italic=True)]], inset=0)
+                                                 f"gives {LASER_DEL[2]:.1f} %.", 11, MUTED, italic=True)]], inset=0)
     road = [("NOW", f"frozen agent: {FINAL[2]:.1f} % on 3 unseen papers", DARK, WHITE),
             ("NEXT", "a layer-map gate; more papers; Monte Carlo per cost component; run in parallel", TEAL, WHITE),
             ("THEN", f"same gates for carbon (LCA); the {tea} cost papers on one basis", AMBER, DARK)]
@@ -1082,7 +1078,7 @@ def build():
            "Claude also drafted these slides and the script at my request, with my supervisor's approval; I reviewed every "
            "sentence. Papers were downloaded with Claude in Chrome; I logged in to the library myself. Every result row "
            "was judged by me.", 13, LIGHT)],
-        [R("Try it: ", 13, AMBER, bold=True), R("paper2cost.pages.dev", 13, WHITE, bold=True), R("     Code: ", 13, AMBER, bold=True), R("github.com/ZhaoQianhui273/y2a_perov_tea_lca", 13, WHITE)]],
+        [R("Try it: ", 13, AMBER, bold=True), R("paper2cost.pages.dev", 13, WHITE, bold=True), R("     Code: ", 13, AMBER, bold=True), R("github.com/aqomalab/y2a_perov_tea_lca", 13, WHITE)]],
            fill=DARK2, geom="roundRect", adj={"adj": 6000}, inset=0.2)
     S.append(s)
 
@@ -1171,9 +1167,18 @@ def build():
            "rolston2021a": "per m2, same model as 2020a", "dauskardt2026a conventional": "per m2, 100 MW",
            "dauskardt2026a open-air": "per m2, 100 MW", "chen2021a": "materials only, per m2",
            "chen2021a, same items": "Chen's Table 1 items only"}
+    cite = {"weerasinghe2024a": ("Weerasinghe et al. 2024", "Nat. Commun."),     # all checked in OpenAlex 2026-12-15
+            "liu2025a": ("Liu et al. 2025", "Nano-Micro Lett."), "martin2021a": ("Martin et al. 2021", "Appl. Energy"),
+            "song2017a": ("Song et al. 2017", "Energy Environ. Sci."), "rolston2020a": ("Rolston et al. 2020", "Joule"),
+            "rolston2021a": ("Rolston et al. 2021", "Front. Energy Res."),
+            "dauskardt2026a conventional": ("Dauskardt 2026, conventional", "DOE report"),
+            "dauskardt2026a open-air": ("Dauskardt 2026, open-air", "DOE report"),
+            "chen2021a": ("Chen et al. 2021", "Nat. Commun."), "chen2021a, same items": ("Chen et al. 2021, same items", "")}
+
     def row(r, y):
         comp = r.get("comparison") or r["study_id"]
-        s.text(X0 + 0.3, y + 0.05, 3.45, 0.27, [[R(comp, 11.5, bold=True), R("  " + ctx[comp], 9.5, MUTED)]],
+        name, jr = cite[comp]
+        s.text(X0 + 0.3, y + 0.05, 3.45, 0.27, [[R(name, 11.5, bold=True), R("  " + jr, 9.5, MUTED, italic=True)]],
                anchor="ctr", inset=0)
         own = [float(v) for v in r["own_USD2025"].split("-")]
         p10, med, p90 = float(r["agent_p10"]), float(r["agent_median"]), float(r["agent_p90"])
@@ -1203,7 +1208,7 @@ def build():
             s.rect(X0 + 0.3, y, CW - 0.6, 0.008, LIGHT)
         row(r, y)
         y += rh
-    s.text(X0 + 0.3, y + 0.04, CW - 0.6, 0.24, [[R("Side comparison: chen2021a reports materials only (drawn from an "
+    s.text(X0 + 0.3, y + 0.04, CW - 0.6, 0.24, [[R("Side comparison: Chen et al. 2021 reports materials only (drawn from an "
                                                    "agent row I had marked as not a module cost)", 10, MUTED, italic=True)]],
            inset=0)
     y += 0.3
@@ -1214,10 +1219,17 @@ def build():
         B(R("My reading of my supervisor's point 2: the paper's cost is one source, the agent another; "
             "together they make the range. Next: Monte Carlo per cost component, ranges from all sources", 10.5)),
         B(R(f"Agent higher for {n_hi} of {len(papers)} (probably because it always starts from the Chang 2017 factory, while each paper models its own). "
-            "Partly circular: liu2025a 10/13, chen2021a 4/11 rows", 10.5)),
-        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows; song, rolston x2, dauskardt not yet "
-            "(rolston2021a: likely wrong evaporators). Cost year assumed", 10.5))],
+            "Partly circular: Liu 2025 10/13, Chen 2021 4/11 rows", 10.5)),
+        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows; Song, Rolston x2, Dauskardt not yet "
+            "(Rolston 2021: likely wrong evaporators). Cost year assumed", 10.5))],
            fill=BRICK_BG, geom="roundRect", adj={"adj": 5000}, inset=0.1, spc=0)
+    source(s, "References: Weerasinghe, H. C. et al. (2024) Nature Communications, 10.1038/s41467-024-46016-1; "
+              "Liu, Y. et al. (2025) Nano-Micro Letters, 10.1007/s40820-025-01744-x; Martin, B. et al. (2021) Applied "
+              "Energy, 10.1016/j.apenergy.2021.118200; Song, Z. et al. (2017) Energy & Environmental Science, "
+              "10.1039/c7ee00757d; Rolston, N. et al. (2020) Joule, 10.1016/j.joule.2020.11.001; Rolston, N. et al. "
+              "(2021) Frontiers in Energy Research, 10.3389/fenrg.2021.684082; Dauskardt, R. H. (2026) DOE final "
+              "technical report (OSTI), 10.2172/3377855; Chen, B. et al. (2021) Nature Communications, "
+              "10.1038/s41467-021-26121-1. Row details: " + "; ".join(f"{k}: {v}" for k, v in ctx.items()) + ".")
     source(s, "data/own_cost_check_v4_all.csv (own_cost_table_all.py; frozen prompt_swap_v4, runs 2026-12-14); rule, "
               "prediction and fixed values: pilot/eval/own_cost_check_2026-12-14.md; CPI tea/cpi.py [C].")
     S.append(s)
