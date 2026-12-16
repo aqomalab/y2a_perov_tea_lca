@@ -5,10 +5,19 @@ Reads every chart number from data/, injected_errors.csv and search_rerun/ (name
 only in notes/tea_README.md (Chang 2017 rebuild, Sobol, run time) are typed here with that file named as the source.
 Slide text and speaker notes drafted by Claude Code (Claude Opus 5.5), 2026-12-12, at the student's request, with
 the supervisor's approval as reported by the student; the student reviews every sentence.
+v6 (2026-12-15, Claude Code at the student's request): one main message per slide, details moved to the
+speaker notes; fewer cards and big-number tiles; cover photo of a real perovskite module (NREL, public domain).
+v5 (2026-12-15, Claude Code at the student's request): no story tracker; real screenshots (check page row 33,
+Chang 2017 p. 12 row, website); fewer words on slide 6; fixes: slide 8 counts decision rows only (no source_only rows),
+slide 5/7/8 price sources (Agent 2 searches the cost papers itself; 36 tier-1/2 papers), 514 = search hits, web caveat.
 v4 (2026-12-14): corrections from the update pack (118 tests, 11+1 gates, 10-12 min per paper,
 95 % intervals, architecture diagram from update_2026-12-14/pipeline_diagram.png).
 v2 (same day): new visual layer (cards, icons, layer-stack drawing, line chart, gate diagram); numbers unchanged.
 Charts and icons are drawn shapes, not PowerPoint chart objects.
+v11 (2026-12-16, Claude Code at the student's request): less 'AI look'. Icons only on the Agent 2 flow; tables
+instead of tick badges, the arrow drawing and the shield grid; old slides 7 and 8 merged (16 slides); plain timeline;
+one-sentence takeaway with a QR code; titles in plain spoken style for the student to edit; no text removed (moved
+text is in the speaker notes); larger logo on slides 2 to 16.
 """
 import csv
 import json
@@ -25,6 +34,7 @@ W, H = 13.333, 7.5
 DARK, AMBER, TEAL, BRICK = "0B1F3A", "FFD23F", "2456E8", "E5484D"   # ink navy, sun yellow, cobalt, red
 MUTED, PANEL, WHITE, TEXT, LIGHT = "5E6B7D", "F1F4F9", "FFFFFF", "0B1F3A", "A9B4C4"
 TEAL_BG, AMBER_BG, BRICK_BG = "E7EEFD", "FFF6D5", "FDE9EA"
+SUN = "FFF5B0"     # light bright yellow for text on dark slides; shapes and images keep AMBER
 BG, LINE, DARK2 = "F6F8FB", "DCE3EC", "1C3358"
 HEAD, BODY, EA = "Arial", "Calibri", "Hiragino Sans GB"
 X0, CW = 0.6, 12.13          # left margin, content width
@@ -91,9 +101,11 @@ _t1 = next(r for r in rows(DATA / "swap_check_swap_v3_test_score_FIRSTPASS.csv")
 T1 = (int(_t1["correct"]), int(_t1["rows"]) - int(_t1["unsure"]), float(_t1["accuracy_pct"]))
 T2 = (78, 81, 96.3)                  # first pass, notes/predictions.md 2026-12-11 (the score file now holds the fixed rows)
 V2 = (71, 86, 82.6)                  # notes/tea_README.md, "Student check of v2"
-FLAGGED = {s: sum(1 for x in rows(DATA / f"{s}_swap_v4.csv") if x["needs_human_check"] == "True")
+# decision rows only: source_only rows are extra quotes of a row above, they pass through no gate (v5 fix)
+FLAGGED = {s: sum(1 for x in rows(DATA / f"{s}_swap_v4.csv") if x["check_status"] == "needs_human_check")
            for s in ("cao2022a", "tong2019a", "fan2024a")}
-AGENT_ROWS = {s: len(rows(DATA / f"{s}_swap_v4.csv")) for s in ("cao2022a", "tong2019a", "fan2024a")}
+AGENT_ROWS = {s: sum(1 for x in rows(DATA / f"{s}_swap_v4.csv") if x["action"] != "source_only")
+              for s in ("cao2022a", "tong2019a", "fan2024a")}
 
 # cao2022a device stack, bottom to top (layers from the agent's rows for cao2022a, judged correct)
 STACK = [("FTO glass", 0.30, "7FA7B8"), ("SnO2", 0.11, "C9CED3"), ("Perovskite", 0.26, "7A5A44"),
@@ -129,7 +141,10 @@ class Slide:
         """paras: list of paragraphs; a paragraph is a str or a list of runs (text, dict(size,color,bold,italic,font))
         or a dict(runs=..., bullet=True, align=...)."""
         i = self._id()
-        fill_xml = f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill>' if fill else "<a:noFill/>"
+        if isinstance(fill, dict):
+            fill_xml = grad_xml(fill)
+        else:
+            fill_xml = f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill>' if fill else "<a:noFill/>"
         if line:
             ln = (f'<a:ln w="{int(lw * 12700)}"><a:solidFill><a:srgbClr val="{line}"/></a:solidFill>'
                   + ('<a:prstDash val="dash"/>' if dash else "") + "</a:ln>")
@@ -173,7 +188,7 @@ class Slide:
         self.shapes.append(
             f'<p:sp><p:nvSpPr><p:cNvPr id="{i}" name="{nm}"/><p:cNvSpPr{txbox}/><p:nvPr/></p:nvSpPr>'
             f'<p:spPr><a:xfrm><a:off x="{e(x)}" y="{e(y)}"/><a:ext cx="{e(w)}" cy="{e(h)}"/></a:xfrm>'
-            f'<a:prstGeom prst="{geom}"><a:avLst>{av}</a:avLst></a:prstGeom>{fill_xml}{ln}'
+            f'<a:prstGeom prst="{geom}"><a:avLst>{av}</a:avLst></a:prstGeom>{fill_xml}{ln}{shadow_xml(shadow)}'
             '</p:spPr>'
             f'<p:txBody><a:bodyPr wrap="square" lIns="{m}" tIns="{m}" rIns="{m}" bIns="{m}" anchor="{anchor}">'
             f'<a:noAutofit/></a:bodyPr><a:lstStyle/>{"".join(ps)}</p:txBody></p:sp>')
@@ -210,7 +225,10 @@ class Slide:
             body.append("".join(seg))
         fattr = "" if fill else ' fill="none"'
         paths = "".join(f'<a:path w="{pw}" h="{ph}"{fattr}>{b}</a:path>' for b in body)
-        fill_xml = f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill>' if fill else "<a:noFill/>"
+        if isinstance(fill, dict):
+            fill_xml = grad_xml(fill)
+        else:
+            fill_xml = f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill>' if fill else "<a:noFill/>"
         self.shapes.append(
             f'<p:sp><p:nvSpPr><p:cNvPr id="{i}" name="Icon {i}"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>'
             f'<p:spPr><a:xfrm><a:off x="{e(x)}" y="{e(y)}"/><a:ext cx="{pw}" cy="{ph}"/></a:xfrm>'
@@ -229,6 +247,51 @@ class Slide:
                 '<p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sld>')
 
 
+def mix(c1, c2, f):
+    """Blend hex colour c1 towards c2 by fraction f (0 = c1, 1 = c2)."""
+    a, b = [int(c1[k:k + 2], 16) for k in (0, 2, 4)], [int(c2[k:k + 2], 16) for k in (0, 2, 4)]
+    return "".join(f"{round(x + (y - x) * f):02X}" for x, y in zip(a, b))
+
+
+def grad_xml(spec):
+    """spec: dict(stops=[(pos 0-100, hex)], ang=degrees) for a linear fill, or radial=(l, t, r, b) in % for a
+    sphere-like fill whose light centre sits in that box."""
+    gs = "".join(f'<a:gs pos="{int(pos * 1000)}"><a:srgbClr val="{c}"/></a:gs>' for pos, c in spec["stops"])
+    if "radial" in spec:
+        l, t, r, b = spec["radial"]
+        shade = (f'<a:path path="circle"><a:fillToRect l="{l * 1000}" t="{t * 1000}" r="{r * 1000}" '
+                 f'b="{b * 1000}"/></a:path>')
+    else:
+        shade = f'<a:lin ang="{int(spec.get("ang", 90) * 60000)}" scaled="0"/>'
+    return f'<a:gradFill rotWithShape="1"><a:gsLst>{gs}</a:gsLst>{shade}</a:gradFill>'
+
+
+def shadow_xml(shadow):
+    """Soft drop shadow below a shape; shadow = True or a strength 0-1."""
+    if not shadow:
+        return ""
+    k = 0.3 if shadow is True else float(shadow)
+    return (f'<a:effectLst><a:outerShdw blurRad="{e(0.07)}" dist="{e(0.035)}" dir="5400000" algn="t" '
+            f'rotWithShape="0"><a:srgbClr val="0B1F3A"><a:alpha val="{int(k * 100000)}"/></a:srgbClr>'
+            '</a:outerShdw></a:effectLst>')
+
+
+def sphere(col):
+    """Fill that makes a circle look like a lit ball: light top-left, darker rim."""
+    return dict(stops=[(0, mix(col, "FFFFFF", 0.45)), (55, col), (100, mix(col, "000000", 0.28))],
+                radial=(30, 22, 70, 62))
+
+
+def bar_fill(col, vertical=True):
+    """Fill that makes a bar look like a rounded rod: light band near one edge, darker far edge."""
+    return dict(stops=[(0, mix(col, "000000", 0.12)), (28, mix(col, "FFFFFF", 0.32)), (60, col),
+                       (100, mix(col, "000000", 0.3))], ang=0 if vertical else 90)
+
+
+def bar3d(s, x, y, w, h, col, vertical=True):
+    s.rect(x, y, w, h, bar_fill(col, vertical), shadow=0.28)
+
+
 def R(t, size=16, color=TEXT, bold=False, italic=False, font=BODY):
     return (t, dict(size=size, color=color, bold=bold, italic=italic, font=font))
 
@@ -238,10 +301,22 @@ def B(*runs):
 
 
 # ---------------------------------------------------------------- icons (drawn from shapes, no image files)
-def icon(s, kind, cx, cy, d, bg=TEAL, fg=WHITE):
-    """A glyph of the given kind centred at (cx, cy) in a circle of diameter d (no circle if bg is None)."""
+def tile(col):
+    """Fill that makes a flat tile look raised: light top, darker bottom."""
+    return dict(stops=[(0, mix(col, "FFFFFF", 0.38)), (45, col), (100, mix(col, "000000", 0.25))], ang=90)
+
+
+def icon(s, kind, cx, cy, d, bg=TEAL, fg=WHITE, shape="hex"):
+    """A glyph of the given kind centred at (cx, cy) on a raised tile about d wide (no tile if bg is None).
+    shape: 'hex' (hexagon, for the big idea icons) or 'badge' (rounded square, for small ticks and crosses)."""
     if bg:
-        s.rect(cx - d / 2, cy - d / 2, d, d, bg, geom="ellipse", name=f"Icon {kind}")
+        if shape == "badge":
+            s.rect(cx - d / 2, cy - d / 2, d, d, tile(bg), geom="roundRect", adj={"adj": 22000}, shadow=0.3,
+                   name=f"Icon {kind}")
+        else:
+            hw, hh = d * 1.06, d * 0.92          # regular hexagon: width / height = 2 / sqrt(3)
+            s.rect(cx - hw / 2, cy - hh / 2, hw, hh, tile(bg), geom="hexagon", adj={"adj": 25000, "vf": 115470},
+                   shadow=0.32, name=f"Icon {kind}")
     g = d * 0.5
     x0, y0 = cx - g / 2, cy - g / 2
     lw = max(1.25, d * 2.6)
@@ -297,9 +372,137 @@ def icon(s, kind, cx, cy, d, bg=TEAL, fg=WHITE):
                align="ctr", anchor="ctr", inset=0)
 
 
+def gear_outline(s, cx, cy, ro, teeth, depth, fill, line, lw=0.75, name="background gear"):
+    """A toothed disc as one freeform shape (custGeom): `teeth` trapezoid teeth, tooth depth as a share of ro."""
+    import math
+    ri = ro * (1 - depth)
+    sz = 2 * ro
+    k = 100000 / sz                        # path units per inch
+    pts = []
+    for t in range(teeth):
+        a0 = 2 * math.pi * t / teeth
+        step = 2 * math.pi / teeth
+        for frac, r in ((0.0, ri), (0.12, ro), (0.42, ro), (0.54, ri)):
+            ang = a0 + frac * step
+            pts.append((ro + r * math.sin(ang), ro - r * math.cos(ang)))
+    path = "".join((f'<a:moveTo><a:pt x="{int(x * k)}" y="{int(y * k)}"/></a:moveTo>' if j == 0 else
+                    f'<a:lnTo><a:pt x="{int(x * k)}" y="{int(y * k)}"/></a:lnTo>') for j, (x, y) in enumerate(pts))
+    i = s._id()
+    fx = f'<a:solidFill><a:srgbClr val="{fill}"/></a:solidFill>' if fill else "<a:noFill/>"
+    ln = (f'<a:ln w="{int(lw * 12700)}"><a:solidFill><a:srgbClr val="{line}"/></a:solidFill></a:ln>' if line
+          else "<a:ln><a:noFill/></a:ln>")
+    s.shapes.append(
+        f'<p:sp><p:nvSpPr><p:cNvPr id="{i}" name="{name}"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr><p:spPr>'
+        f'<a:xfrm><a:off x="{e(cx - ro)}" y="{e(cy - ro)}"/><a:ext cx="{e(sz)}" cy="{e(sz)}"/></a:xfrm>'
+        '<a:custGeom><a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/><a:rect l="0" t="0" r="r" b="b"/><a:pathLst>'
+        f'<a:path w="100000" h="100000">{path}<a:close/></a:path></a:pathLst></a:custGeom>{fx}{ln}</p:spPr>'
+        '<p:txBody><a:bodyPr/><a:lstStyle/><a:p><a:endParaRPr lang="en-GB"/></a:p></p:txBody></p:sp>')
+
+
+def gears(s, specs, dark=False):
+    """Background gears in a few styles (student, 2026-12-16, after a reference sheet of drawn gears);
+    drawn behind everything on the slide. specs: (cx, cy, d, style, teeth, rot_deg).
+    style: 'holes' (disc, hub hole, ring of round holes), 'spokes' (rim, spokes, hub), 'ring' (toothed ring only),
+    'plain' (disc, hub hole, one inner ring line)."""
+    import math
+    n0 = len(s.shapes)
+    bg = DARK if dark else BG
+    col, edge = ("1B3359", "2A4672") if dark else ("DCE4EF", "BFCADA")
+    for cx, cy, d, style, teeth, rot in specs:
+        ro = d / 2
+        depth = 0.07 if teeth >= 30 else 0.11
+        gear_outline(s, cx, cy, ro, teeth, depth, col, edge)
+        if rot:
+            s.shapes[-1] = s.shapes[-1].replace("<a:xfrm>", f'<a:xfrm rot="{int(rot * 60000)}">', 1)
+        ri = ro * (1 - depth)
+
+        def disc(r, fill, line=None, lw=0.75):
+            s.rect(cx - r, cy - r, 2 * r, 2 * r, fill, geom="ellipse", line=line, lw=lw)
+        if style == "holes":
+            disc(ro * 0.17, bg, edge)
+            for k in range(6):
+                ang = math.radians(rot + 30 + 60 * k)
+                hx, hy = cx + ri * 0.62 * math.sin(ang), cy - ri * 0.62 * math.cos(ang)
+                s.rect(hx - ro * 0.1, hy - ro * 0.1, ro * 0.2, ro * 0.2, bg, geom="ellipse", line=edge, lw=0.75)
+        elif style == "spokes":
+            disc(ri * 0.82, bg, edge)
+            n = 5 if teeth % 2 else 6
+            for k in range(n):
+                th = rot + 360 * k / n
+                ang = math.radians(th)
+                L, t = ri * 0.82, ro * 0.08
+                mx, my = cx + L / 2 * math.sin(ang), cy - L / 2 * math.cos(ang)
+                s.rect(mx - t / 2, my - L / 2, t, L, col, line=edge, lw=0.75)
+                s.shapes[-1] = s.shapes[-1].replace("<a:xfrm>", f'<a:xfrm rot="{int((th % 360) * 60000)}">', 1)
+            disc(ro * 0.2, col, edge)
+            disc(ro * 0.08, bg, edge)
+        elif style == "ring":
+            disc(ri * 0.86, bg, edge)
+        else:   # plain
+            disc(ri * 0.8, None, edge, 1.0)
+            disc(ro * 0.25, bg, edge)
+    import re
+    s.shapes[n0:] = [re.sub(r'name="[^"]*"', 'name="background gear"', x, count=1) for x in s.shapes[n0:]]
+    s.shapes[:] = s.shapes[n0:] + s.shapes[:n0]
+
+
+FRAME_NAMES = {"Title", "Section", "Slide number", "AQOMA LAB logo", "background gear"}
+
+
+def balance(s):
+    """v12 (student, 2026-12-16): move the slide content up or down so the space under the title equals the space
+    at the bottom of the slide. Frame parts (title, logo, number, section label) and background gears stay."""
+    import re
+    if getattr(s, "ty", None) is None:
+        return
+    boxes = []
+    for k, x in enumerate(s.shapes):
+        nm = re.search(r'name="([^"]*)"', x)
+        if nm and nm.group(1) in FRAME_NAMES:
+            continue
+        m = re.search(r'<a:off x="(-?\d+)" y="(-?\d+)"/><a:ext cx="(\d+)" cy="(\d+)"/>', x)
+        if m:
+            y0, hh = int(m.group(2)) / EMU, int(m.group(4)) / EMU
+            boxes.append((k, y0, y0 + hh))
+    if not boxes:
+        return
+    top, bottom = s.ty + 0.78, H
+    lo, hi = min(b[1] for b in boxes), max(b[2] for b in boxes)
+    dy = (top + bottom) / 2 - (lo + hi) / 2
+    dy = max(dy, top + 0.22 - lo)          # never closer than 0.22 in to the title
+    dy += getattr(s, "nudge", 0.0)
+    for k, *_ in boxes:
+        s.shapes[k] = re.sub(r'<a:off x="(-?\d+)" y="(-?\d+)"/>',
+                             lambda m: f'<a:off x="{m.group(1)}" y="{int(m.group(2)) + int(round(dy * EMU))}"/>',
+                             s.shapes[k], count=1)
+
+
+def face(s, cx, cy, d, mood, col):
+    """Simple line drawing of a face (student, 2026-12-16): mood 'sad', 'cry' (sad with tears) or 'happy';
+    outline, two dots, one arc."""
+    lw = max(1.5, d * 4.2)
+    s.rect(cx - d / 2, cy - d / 2, d, d, None, geom="ellipse", line=col, lw=lw, name=f"{mood} face")
+    ed = d * 0.11
+    for sx in (-1, 1):
+        s.rect(cx + sx * d * 0.17 - ed / 2, cy - d * 0.13 - ed / 2, ed, ed, col, geom="ellipse")
+    mw, mh = d * 0.5, d * 0.4
+    if mood == "happy":      # lower part of an ellipse: angles 20 to 160 degrees (clockwise from 3 o'clock)
+        s.rect(cx - mw / 2, cy - d * 0.2, mw, mh, None, geom="arc", line=col, lw=lw,
+               adj={"adj1": 20 * 60000, "adj2": 160 * 60000})
+    else:                    # upper part of an ellipse: 200 to 340 degrees
+        s.rect(cx - mw / 2, cy + d * 0.12, mw, mh, None, geom="arc", line=col, lw=lw,
+               adj={"adj1": 200 * 60000, "adj2": 340 * 60000})
+    if mood == "cry":        # one tear under each eye: a teardrop turned so its point is at the top
+        td = d * 0.15
+        for sx in (-1, 1):
+            s.rect(cx + sx * d * 0.21 - td / 2, cy - d * 0.04, td, td * 1.2, "4A90E2", geom="teardrop",
+                   adj={"adj": 100000}, name="tear")
+            s.shapes[-1] = s.shapes[-1].replace("<a:xfrm>", '<a:xfrm rot="18900000">', 1)
+
+
 def status(s, kind, cx, cy, d=0.3):
     col = {"check": TEAL, "cross": BRICK, "dash": AMBER}[kind]
-    icon(s, kind, cx, cy, d, bg=col)
+    icon(s, kind, cx, cy, d, bg=col, shape="badge")
 
 
 def stack(s, x, y_bottom, w, depth, gap, label_x=None, label_size=13, label_color=TEXT, line_color=LIGHT,
@@ -326,7 +529,7 @@ def stack(s, x, y_bottom, w, depth, gap, label_x=None, label_size=13, label_colo
     return yf
 
 
-def frame(s, num, step, title, dark=False):
+def frame(s, num, step, title, dark=False, ty=0.45):
     """step: index into STORY, or a label such as 'Backup · the 12 gates'."""
     col = LIGHT if dark else MUTED
     if isinstance(step, int):
@@ -334,18 +537,19 @@ def frame(s, num, step, title, dark=False):
         for k, name in enumerate(STORY):
             if k:
                 runs.append(R("   ›   ", 11, "C3CBD2"))
-            runs.append(R(name.upper(), 11, (AMBER if dark else TEAL) if k == step else ("8A97A3" if dark else "9AA5AF"), bold=(k == step)))
-        s.text(X0, 0.32, 9.0, 0.35, [runs], inset=0, name="Story tracker")
-    elif step:
-        s.text(X0, 0.32, 9.0, 0.35, [[R(step.upper(), 11, col, bold=True)]], inset=0, name="Section")
+            runs.append(R(name.upper(), 11, (SUN if dark else TEAL) if k == step else ("8A97A3" if dark else "9AA5AF"), bold=(k == step)))
+        pass   # story tracker removed in v5 (it made every slide look like a template)
+    elif step:   # v11: sentence case, not small capitals
+        s.text(X0, 0.32, 9.0, 0.35, [[R(step, 12, col)]], inset=0, name="Section")
     s.text(12.23, 0.32, 0.5, 0.35, [[R(str(num), 11, col)]], align="r", inset=0, name="Slide number")
     if num != "":   # the cover already carries the large logo
-        lw = 1.45
-        s.image(12.08 - lw, 0.24, lw, lw * 411 / 1670,
+        lw = 1.9         # student, 2026-12-16: larger than before (1.45), smaller than the cover logo (2.3)
+        s.image(12.08 - lw, 0.2, lw, lw * 411 / 1670,
                 ASSETS / ("aqoma_lab_logo_dark.png" if dark else "aqoma_lab_logo.png"),
                 name="AQOMA LAB logo")
     if title:
-        s.text(X0, 0.72, CW, 1.1, [[R(title, 25, WHITE if dark else TEXT, bold=True, font=HEAD)]], anchor="ctr",
+        s.ty = ty        # v12: balance() centres the content between the title and the bottom edge
+        s.text(X0, ty, CW, 1.1, [[R(title, 25, WHITE if dark else TEXT, bold=True, font=HEAD)]], anchor="ctr",
                inset=0, name="Title")
 
 
@@ -409,30 +613,24 @@ def build():
         "Can anyone check it? My project is Paper2Cost. It is an AI agent. It reads the research paper. "
         "It works out the factory cost. And every number points back to a page in a paper."))
     frame(s, "", "XMUM AI Agent Innovation Competition 2026", "", dark=True)
-    s.image(10.13, 0.22, 2.6, 2.6 * 411 / 1670, ASSETS / "aqoma_lab_logo_dark.png",
-            name="AQOMA LAB, Xiamen University Malaysia")
-    s.text(X0, 1.55, 7.0, 1.2, [[R("Paper2Cost", 66, AMBER, bold=True, font=HEAD)]], inset=0, name="Project name")
-    s.text(X0, 2.8, 7.0, 1.6, [[R("An AI agent that reads a solar-cell research paper and works out what the cell "
-                                  "would cost to make in a factory. Every number points back to the paper.", 22,
-                                  WHITE)]], inset=0, name="Tagline")
-    chips = [("Paper", 1.1), ("AI reads it", 1.5), ("Code checks it", 1.75), ("Factory cost", 1.6)]
-    cx = X0
-    for k, (c, wch) in enumerate(chips):
-        last = k == len(chips) - 1
-        s.text(cx, 4.55, wch, 0.5, [[R(c, 14, DARK if last else WHITE, bold=True)]], fill=AMBER if last else DARK2,
-               align="ctr", anchor="ctr", geom="roundRect", adj={"adj": 50000})
-        if not last:
-            s.arrow(cx + wch + 0.06, 4.8, cx + wch + 0.26, 4.8, color=AMBER, lw=1.75)
-        cx += wch + 0.32
-    s.text(X0, 5.6, 7.0, 0.45, [[R("Zhao Qianhui", 20, AMBER, bold=True)]], inset=0, name="Presenter")
-    s.text(X0, 6.05, 7.0, 0.4, [[R("New Energy Science and Engineering, Xiamen University Malaysia", 15, LIGHT)]],
+    gears(s, [(6.6, 6.85, 3.9, "spokes", 48, 10), (4.15, 7.05, 1.8, "holes", 18, 0)], dark=True)
+    # v6: a real perovskite module photo fills the right side (NREL, public domain, Wikimedia Commons)
+    s.image(7.6, 0, W - 7.6, H, ASSETS / "real_perovskite_module_nrel.jpg",
+            name="Photo: an NREL researcher holds a flexible perovskite module")
+    s.text(7.75, 7.0, 4.45, 0.32, [[R("A perovskite module. Photo: Dennis Schroeder / NREL (public domain)", 10, WHITE)]],
+           fill=DARK, inset=0.06)
+    s.text(X0, 1.55, 6.8, 1.2, [[R("Paper2Cost", 66, SUN, bold=True, font=HEAD)]], inset=0, name="Project name")
+    s.text(X0, 2.85, 6.6, 1.6, [[R("An AI agent that reads a solar-cell paper and works out what the cell would "
+                                  "cost to make in a factory.", 24, WHITE)]], inset=0, name="Tagline")
+    s.text(X0, 4.65, 6.8, 0.45, [[R("Zhao Qianhui", 20, SUN, bold=True)]], inset=0, name="Presenter")
+    s.text(X0, 5.1, 6.8, 0.4, [[R("New Energy Science and Engineering, Xiamen University Malaysia", 15, LIGHT)]],
            inset=0, name="Programme")
-    s.text(X0, 6.45, 7.0, 0.4, [[R("Supervisor: Havid Aqoma", 15, LIGHT)]], inset=0, name="Supervisor")
-    stack(s, 7.75, 5.55, 2.5, 0.75, 0.42, label_x=10.5, label_color=WHITE, line_color="5E6E7C", dark=True,
-          labels=["Glass (bottom)", "Charge layer", "Perovskite: catches light", "Charge layer", "Gold contact (top)"],
-          label_w=2.3)
-    s.text(7.75, 5.95, 5.0, 0.7, [[R("A solar cell is a stack of thin layers. Each layer becomes a line in the cost.",
-                                     13, LIGHT, italic=True)]], inset=0)
+    s.text(X0, 5.5, 6.8, 0.4, [[R("Supervisor: Havid Aqoma", 15, LIGHT)]], inset=0, name="Supervisor")
+    s.image(X0, 6.35, 2.3, 2.3 * 411 / 1670, ASSETS / "aqoma_lab_logo_dark.png",
+            name="AQOMA LAB, Xiamen University Malaysia")
+    source(s, "Cover photo: 'Perovskite solar cell.jpg', Wikimedia Commons, public domain (US DOE / NREL), NREL researcher "
+              "Mengjin Yang holds a PET perovskite module, 2021; downloaded 2026-12-15, sha1 "
+              "b4ef346bc0e2907e5d41be8aebec775f4975c098; cropped. It is not one of the cells costed in this talk.")
     S.append(s)
 
     # 2 ----------------------------------------------------------- problem: a paper is a recipe with no prices
@@ -442,40 +640,32 @@ def build():
         "in thin layers. Labs publish new designs all the time. "
         "A lab paper is like a recipe. It lists the layers, how much of each material, the steps, and how well "
         "the cell works. But it has no price list. It never says what the cell would cost to make in a factory. "
-        f"Some researchers do work out costs: this month I found {tea} such papers. But each one uses its own "
-        "prices, factory size and year, so their answers cannot be compared. "
+        f"Some researchers do work out costs: a search this month finds {tea} papers on perovskite costs. Those that "
+        "work out a cost each use their own prices, factory size and year, so their answers cannot be compared. "
         "So labs choose their materials without knowing the cost."))
-    frame(s, 2, 0, "A solar-cell paper is like a recipe with no prices")
-    s.card(X0, 1.95, 6.3, 4.75)
-    s.text(X0 + 0.3, 2.08, 5.8, 1.0, [[R("Perovskite solar cell: ", 15, bold=True),
-                                        R("a new kind of solar cell, made from cheap materials in thin layers. "
-                                          "Labs publish new designs all the time.", 15)]], anchor="ctr", inset=0)
-    s.rect(X0 + 0.3, 3.18, 5.7, 0.012, LINE)
-    s.text(X0 + 0.3, 3.3, 5.8, 0.4, [[R("Each lab paper tells you:", 15, MUTED, bold=True)]], inset=0)
-    told = [("check", "the layers and the materials"), ("check", "how much of each material"),
-            ("check", "the steps to make it"), ("check", "how well it turns sunlight into power"),
-            ("cross", "what it would cost to make in a factory")]
-    for k, (st, t) in enumerate(told):
-        y = 3.78 + k * 0.54
-        status(s, st, X0 + 0.5, y + 0.22, 0.32)
-        s.text(X0 + 0.85, y, 5.2, 0.44, [[R(t, 17, BRICK if st == "cross" else TEXT, bold=(st == "cross"))]],
-               anchor="ctr", inset=0)
-    rx, rw = X0 + 6.6, CW - 6.6
-    s.card(rx, 1.95, rw, 2.3, fill=AMBER_BG)
-    icon(s, "flask", rx + 0.62, 3.1, 0.66, bg=AMBER, fg=DARK)
-    s.text(rx + 1.2, 2.05, rw - 1.45, 2.1, [[R("So labs choose their materials ", 19),
-                                             R("without knowing what the cell would cost to make.", 19, bold=True)]],
-           anchor="ctr", inset=0)
-    s.card(rx, 4.45, rw, 2.25)
-    s.text(rx + 0.3, 4.55, 1.9, 1.0, [[R(str(tea), 44, DARK, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(rx + 2.1, 4.6, rw - 2.35, 0.95, [[R("research papers do work out the cost of these cells.", 15, TEXT)]],
-           anchor="ctr", inset=0)
-    s.text(rx + 0.3, 5.6, rw - 0.55, 1.0, [[R("But each one uses its own prices, factory size and year, ", 15, MUTED),
-                                            R("so their answers cannot be compared.", 15, TEXT, bold=True)]],
-           inset=0)
+    frame(s, 2, 0, "A solar-cell paper reads like a recipe, but it never gives the prices")
+    # v11: no tick list; the real paper is the main picture, the same facts as plain sentences on the left
+    s.text(X0, 2.0, 5.3, 4.6, [
+        [R("A lab paper tells you the layers and the materials, how much of each material, the steps to make it, "
+           "and how well the cell turns sunlight into power.", 20, TEXT)],
+        [R("It does not tell you what the cell would cost to make in a factory.", 20, BRICK, bold=True)],
+        [R("So labs choose their materials without knowing the cost.", 20, TEXT)]], inset=0, spc=18)
+    face(s, X0 + 0.45, 5.85, 0.85, "sad", BRICK)
+    mw, mx = 5.9, X0 + CW - 5.9
+    mh = mw * 1123 / 1400
+    s.rect(mx - 0.03, 1.95 - 0.03, mw + 0.06, mh + 0.06, WHITE, line="C9D2DE", lw=0.75, shadow=0.45)
+    s.image(mx, 1.95, mw, mh, ASSETS / "real_methods_weerasinghe2024.jpg",
+            name="Methods paragraph of Weerasinghe et al. 2024: materials and suppliers, no prices")
+    s.text(mx + mw - 1.5, 2.01, 1.4, 0.33, [[R("No prices", 14, WHITE, bold=True)]],
+           fill=BRICK, align="ctr", anchor="ctr", inset=0.04)
+    s.text(mx, 1.95 + mh + 0.1, mw, 0.34, [[R("The materials paragraph of a real paper (Nature Communications, 2024)",
+                                            13, MUTED, italic=True)]], inset=0)
     source(s, f"OpenAlex title-and-abstract search, 2026-12-12, query of notes/CLAUDE.md A11 (search_rerun/, [C]). "
               "'Cannot be compared': supervisor's scan found no harmonised perovskite cost study, 2026-10-25 "
-              "(CLAUDE.md A3, [C]).")
+              "(CLAUDE.md A3, [C]). Picture: Methods, Materials paragraph, p. 8 of Weerasinghe et al. 2024, "
+              "Nature Communications 15:1656, doi 10.1038/s41467-024-46016-1, CC BY 4.0 (licence checked in OpenAlex, "
+              "2026-12-16); cropped from pilot/fulltext/weerasinghe2024a.pdf. It lists materials and suppliers, "
+              "but no prices.")
     S.append(s)
 
     # 3 ----------------------------------------------------------- users and why it is hard (plain words)
@@ -486,34 +676,30 @@ def build():
         "many studies. Today they type every price in by hand. Why is it hard? To cost one cell by hand, you must "
         "find 171 numbers in papers: prices, amounts, machines and staff. And it is easy to get wrong. In my "
         "tests, one small scaling slip made a cell look twelve times too expensive."))
-    frame(s, 3, 0, "Working out a cost by hand is slow, and easy to get wrong")
-    users = [("Lab researchers", "make new solar cells", AMBER, "flask",
-              "“Is my new cell cheap to make?”", "Their papers give no cost."),
-             ("Cost researchers", "compare cost studies", TEAL, "chart",
-              "“Which design is cheapest?”", "Every price is typed in by hand.")]
-    for k, (who, what, col, kind, ask, today) in enumerate(users):
-        x = X0 + k * 4.05
-        s.card(x, 1.95, 3.8, 3.55)
-        icon(s, kind, x + 0.6, 2.55, 0.66, bg=col, fg=DARK if col == AMBER else WHITE)
-        s.text(x + 1.1, 2.2, 2.6, 0.45, [[R(who, 19, bold=True, font=HEAD)]], inset=0)
-        s.text(x + 1.1, 2.62, 2.6, 0.4, [[R(what, 13, MUTED, italic=True)]], inset=0)
-        s.text(x + 0.3, 3.25, 3.25, 1.0, [[R(ask, 19, TEXT, italic=True)]], inset=0)
-        status(s, "cross", x + 0.41, 4.72, 0.26)
-        s.text(x + 0.65, 4.45, 3.0, 0.55, [[R("Today: ", 15, BRICK, bold=True), R(today, 15, TEXT)]], anchor="ctr",
-               inset=0)
-    s.text(X0, 5.75, 7.85, 0.75, [[R("Both need a cost that is fast ", 17, bold=True),
-                                   R("and that anyone can check, number by number.", 17)]],
-           fill=AMBER_BG, geom="roundRect", adj={"adj": 9000}, anchor="ctr", inset=0.2)
-    px = X0 + 8.25
-    s.text(px, 1.95, 3.88, 0.4, [[R("Why it is hard", 16, MUTED, bold=True)]], inset=0)
-    pains = [("171", "numbers to find in papers to cost one cell by hand: prices, amounts, machines, staff"),
-             ("12×", "too high: in my tests, a lab amount for one tiny cell was wrongly used for a whole panel")]
-    for k, (big, small) in enumerate(pains):
-        y = 2.4 + k * 2.08
-        s.card(px, y, 3.88, 1.9)
-        s.text(px + 0.25, y + 0.1, 3.4, 0.8, [[R(big, 40, BRICK if k == 1 else DARK, bold=True, font=HEAD)]],
-               anchor="ctr", inset=0)
-        s.text(px + 0.25, y + 0.9, 3.45, 0.95, [[R(small, 14, TEXT)]], inset=0)
+    frame(s, 3, 0, "To cost one cell by hand, you need 171 numbers from papers")
+    s.text(X0, 1.85, 5.8, 1.9, [[R("171", 120, DARK, bold=True, font=HEAD)]], anchor="b", inset=0)
+    face(s, 4.25, 2.85, 0.95, "cry", BRICK)
+    s.text(X0, 3.85, 5.0, 1.0, [[R("numbers to find in papers to cost one cell by hand. It is slow, and easy to "
+                                   "get wrong.", 20, TEXT)]], inset=0)
+    # v11: no icons and no invented quotes; who needs the cost, as plain statements
+    users = [("Lab researchers", "want to know if a new cell is cheap to make. Their papers give no cost."),
+             ("Cost researchers", "want to know which design is cheapest. They type every price in by hand.")]
+    for k, (who, what) in enumerate(users):
+        s.text(X0, 5.05 + k * 0.85, 5.6, 0.8, [[R(who + " ", 17, TEXT, bold=True), R(what, 17, TEXT)]], inset=0)
+    hw = 6.35
+    hx = X0 + CW - hw
+    s.rect(hx - 0.03, 1.95 - 0.03, hw + 0.06, hw * 824 / 1800 + 0.06, WHITE, line="C9D2DE", lw=0.75, shadow=0.45)
+    s.image(hx, 1.95, hw, hw * 824 / 1800, ASSETS / "real_hand_sheet_chang2017.jpg",
+            name="My hand sheet: Chang 2017 materials, amounts, prices and page of each")
+    s.text(hx, 1.95 + hw * 824 / 1800 + 0.12, hw, 0.6,
+           [[R("My hand sheet for one paper, 25 of its rows. Every amount and price is typed in, with its page.", 14,
+               MUTED, italic=True)]], inset=0)
+    s.notes += ("\n\nThe picture is my own sheet hand/chang2017_materials.xlsx (sheet "
+                "'materials', rows 2-26 of 40, columns shown: step, material, amount, unit, price, unit, source page); "
+                "display copy with wider columns, values unchanged."
+                "\n\nOn the slide face before v6, now said aloud only: both groups need a cost that is fast and that "
+                "anyone can check, number by number; 12 times too high: in my tests a lab amount for one tiny cell was "
+                "wrongly used for a whole panel.")
     source(s, "171 inputs: make_ranges.py, Chang 2017 Seq C; 12×: zhang2024b 58.5 vs 699.9 USD2025/m2 after a lab "
               "per-cell amount was scaled to 1 m2 (notes/tea_README.md, predictions.md) [C].")
     S.append(s)
@@ -526,15 +712,13 @@ def build():
         "And nobody checks it. Paper2Cost takes the best of both. For every number, the agent writes down the page "
         "and the exact sentence. Then a program checks every line. A person looks only at the doubtful ones. "
         "One paper takes about ten to twelve minutes, on its own."))
-    frame(s, 4, 1, "A chatbot's number cannot be checked; Paper2Cost's can")
+    frame(s, 4, 1, "A chatbot gives a number. Paper2Cost shows where it came from")
     cols = [("By hand", "person"), ("Chatbot alone", "AI"), ("Paper2Cost", "shield")]
-    rowsx = [("How fast?", [("cross", "Slow: every price looked up by hand"), ("check", "Seconds"),
-                            ("check", "About 10-12 minutes per paper, on its own")]),
-             ("Where does each number come from?", [("dash", "Only if the expert writes it down"),
-                                                    ("cross", "No source; it can make numbers up"),
-                                                    ("check", "The page and the exact sentence in the paper")]),
+    rowsx = [("How fast?", [("cross", "Slow"), ("check", "Seconds"), ("check", "10-12 min per paper")]),
+             ("Where is each number from?", [("dash", "If the expert notes it"), ("cross", "No source"),
+                                             ("check", "Page and exact quote")]),
              ("Who checks it?", [("dash", "The same person"), ("cross", "Nobody"),
-                                 ("check", "A program checks every number; a person checks the doubtful ones")])]
+                                 ("check", "Code, then me")])]
     lx, cw0, cw = X0, 2.6, 3.12
     tx = lx + cw0 + 2 * (cw + 0.12)
     s.rect(tx, 1.95, cw, 4.75, TEAL_BG)
@@ -543,16 +727,17 @@ def build():
         hl = j == 2
         s.text(x, 1.95, cw, 0.7, [[R(c, 19, WHITE if hl else TEXT, bold=True, font=HEAD)]],
                fill=DARK if hl else None, align="ctr", anchor="ctr")
+        face(s, x + 0.36, 2.3, 0.42, "happy" if hl else "sad", SUN if hl else BRICK)
     for i, (lab, cells) in enumerate(rowsx):
         y = 2.85 + i * 1.28
         s.rect(lx, y + 1.2, cw0 + 3 * cw + 0.24, 0.012, LINE)
         s.text(lx, y, cw0 - 0.15, 1.15, [[R(lab, 16, MUTED, bold=True)]], anchor="ctr", inset=0)
-        for j, (st, c) in enumerate(cells):
+        for j, (st, c) in enumerate(cells):      # v11: plain text, no tick or cross badges
             x = lx + cw0 + j * (cw + 0.12)
-            status(s, st, x + 0.3, y + 0.58, 0.34)
-            s.text(x + 0.6, y, cw - 0.7, 1.15, [[R(c, 16, TEXT, bold=(j == 2))]], anchor="ctr", inset=0)
+            s.text(x + 0.3, y, cw - 0.5, 1.15, [[R(c, 19, TEXT if j == 2 else MUTED, bold=(j == 2))]],
+                   anchor="ctr", inset=0)
     source(s, "Run time: fan2024a, file times in pilot/out/, 2026-12-12: about 10-12 min per paper (update pack "
-              "2026-12-14) [C]; checks: pilot/tea/run_swap_agent.py (GATES, completeness()). Ticks and crosses: my judgement.")
+              "2026-12-14) [C]; checks: pilot/tea/run_swap_agent.py (GATES, completeness()). By hand and chatbot columns: my judgement.")
     S.append(s)
 
     # 5 ----------------------------------------------------------- the whole system, in plain words
@@ -560,57 +745,54 @@ def build():
     s = Slide(notes=(
         "[2:35-3:15]\n"
         "Here is the whole system. First, AI finds research papers and sorts out the useful ones. "
-        "Then two AI agents share the work. Agent 1 reads papers that already have prices. It copies every "
-        "price and amount, with the page and the sentence it came from. That builds a price list. "
+        "Then two AI agents share the work. Agent 1 reads papers that already have a cost. It copies every "
+        "number, with the page and the sentence it came from. "
         "Agent 2 takes a paper about a new cell, which has no cost. It swaps the new layers into a known "
-        "factory and adds up the cost from the price list. A program checks every line. I check only the "
+        "factory, finds each price in those same cost papers, and quotes the page. A program checks every line. I check only the "
         "doubtful ones. I checked both agents by hand: 96 % and 98 % of their numbers were right. "
         "Here is Agent 2 at work."))
-    frame(s, 5, 1, "How it works: two AI agents, one builds a price list, one prices a new cell")
-    s.card(X0, 1.95, 8.75, 4.75)
-    bx = X0 + 0.25
-    yt, yb, bh = 2.3, 4.15, 1.2          # top row, bottom row, box height
+    frame(s, 5, 1, "Agent 1 reads the cost papers, and Agent 2 uses them to price a new cell")
+    gears(s, [(12.35, 6.55, 3.9, "spokes", 49, 0), (9.85, 7.2, 1.8, "plain", 18, 8)])
+    yt, yb, bh = 2.15, 4.55, 1.45          # top row, bottom row, box height (v6: no card, no stat tiles)
 
-    def box(x, y, w, h, head, sub, fill, ink, line=None):
-        s.text(x, y, w, h, [[R(head, 14, ink, bold=True)], [R(sub, 12, ink)]], fill=fill, line=line, lw=0.75,
-               geom="roundRect", adj={"adj": 12000}, align="ctr", anchor="ctr", inset=0.08, spc=2)
+    def box(x, y, w, h, paras, fill, line=None):
+        s.text(x, y, w, h, paras, fill=fill, line=line, lw=0.75, geom="roundRect", adj={"adj": 10000},
+               align="ctr", anchor="ctr", inset=0.08, spc=2)
 
     ym = (yt + yb + bh) / 2 - bh / 2
-    box(bx, ym, 1.15, bh, "Find", "511 papers found online", PANEL, TEXT, line=LINE)
-    s.arrow(bx + 1.19, ym + bh / 2, bx + 1.41, ym + bh / 2, color=MUTED)
-    box(bx + 1.43, ym, 1.15, bh, "AI sorts", "useful or not", PANEL, TEXT, line=LINE)
-    jx = bx + 2.75
-    s.arrow(bx + 2.6, ym + bh / 2, jx, ym + bh / 2, color=MUTED, head=False)
+    x = X0
+    box(x, ym, 1.55, bh, [[R("Find", 17, TEXT, bold=True)], [R("511 papers", 14, TEXT)]], PANEL, line=LINE)
+    s.arrow(x + 1.6, ym + bh / 2, x + 1.9, ym + bh / 2, color=MUTED)
+    box(x + 1.95, ym, 1.55, bh, [[R("AI sorts", 17, TEXT, bold=True)], [R("useful or not", 14, TEXT)]], PANEL,
+        line=LINE)
+    jx = x + 3.75
+    s.arrow(x + 3.55, ym + bh / 2, jx, ym + bh / 2, color=MUTED, head=False)
     s.arrow(jx, yt + bh / 2, jx, yb + bh / 2, color=MUTED, head=False)
-    rows5 = [(yt, "Cost papers", "already have prices", "Agent 1", "copies every price, with its page and sentence",
-              TEAL, "Price list", "prices, amounts, sources"),
-             (yb, "New-cell papers", "no cost given", "Agent 2", "swaps the new layers into a known factory",
-              DARK, "Factory cost", "USD per m² and per W")]
-    for y, pa, pb, ag, ad, col, oa, ob in rows5:
-        s.arrow(jx, y + bh / 2, jx + 0.2, y + bh / 2, color=MUTED)
-        box(jx + 0.22, y, 1.5, bh, pa, pb, WHITE, TEXT, line=LINE)
-        s.arrow(jx + 1.76, y + bh / 2, jx + 1.98, y + bh / 2, color=MUTED)
-        box(jx + 2.0, y, 1.95, bh, ag, ad, col, WHITE)
-        s.arrow(jx + 3.99, y + bh / 2, jx + 4.21, y + bh / 2, color=MUTED)
-        box(jx + 4.23, y, 1.32, bh, oa, ob, AMBER_BG, TEXT, line="F2D77A")
-    # the price list feeds agent 2
-    s.arrow(jx + 4.89, yt + bh + 0.05, jx + 4.89, yt + bh + 0.32, color=AMBER, lw=1.5, dash=True, head=False)
-    s.arrow(jx + 4.89, yt + bh + 0.32, jx + 2.97, yt + bh + 0.32, color=AMBER, lw=1.5, dash=True, head=False)
-    s.arrow(jx + 2.97, yt + bh + 0.32, jx + 2.97, yb - 0.05, color=AMBER, lw=1.5, dash=True)
-    s.text(jx + 3.05, yt + bh + 0.05, 1.8, 0.27, [[R("prices go to Agent 2", 11, "8A6A00", italic=True)]], inset=0)
-    s.text(bx, 5.65, 8.25, 0.75, [[R("A program checks every line. ", 14, TEXT, bold=True),
-                                   R("Doubtful lines go to a person (me).", 14, TEXT)]],
-           fill=TEAL_BG, geom="roundRect", adj={"adj": 15000}, align="ctr", anchor="ctr", inset=0.1)
-    stats = [(f"{a3[2]:.1f} %", DARK, "Agent 1 copied right",
-              f"{a3[0]} of {a3[1]} numbers, 5 papers,\nall checked by hand"),
-             (f"{FINAL[2]:.1f} %", TEAL, "Agent 2 got right",
-              f"{FINAL[0]} of {FINAL[1]} cost lines, 3 papers\nit had never seen")]
-    for k, (big, col, lab, sub) in enumerate(stats):
-        y = 1.95 + k * 2.43
-        s.card(9.6, y, 3.13, 2.32)
-        s.text(9.85, y + 0.15, 2.7, 0.75, [[R(big, 34, col, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-        s.text(9.85, y + 0.95, 2.7, 0.4, [[R(lab, 15, bold=True)]], inset=0)
-        s.text(9.85, y + 1.38, 2.75, 0.85, [[R(sub, 13, MUTED)]], inset=0)
+    rows5 = [(yt, "Cost papers", "have prices", "Agent 1", "copies every number, with its page",
+              f"{a3[2]:.0f} % right", TEAL, "Cost table", "values with sources"),
+             (yb, "New-cell papers", "no cost", "Agent 2", "swaps the new layers into a known factory",
+              f"{FINAL[2]:.0f} % right", DARK, "Factory cost", "USD per m² and per W")]
+    pw, aw, ow = 1.95, 3.0, 2.0
+    for y, pa, pb, ag, ad, acc, col, oa, ob in rows5:
+        s.arrow(jx, y + bh / 2, jx + 0.25, y + bh / 2, color=MUTED)
+        box(jx + 0.3, y, pw, bh, [[R(pa, 17, TEXT, bold=True)], [R(pb, 14, MUTED)]], WHITE, line=LINE)
+        ax = jx + 0.3 + pw + 0.4
+        s.arrow(ax - 0.35, y + bh / 2, ax - 0.05, y + bh / 2, color=MUTED)
+        box(ax, y, aw, bh, [[R(ag, 18, WHITE, bold=True)], [R(ad, 13, WHITE)], [R(acc, 15, SUN, bold=True)]], col)
+        ox = ax + aw + 0.4
+        s.arrow(ox - 0.35, y + bh / 2, ox - 0.05, y + bh / 2, color=MUTED)
+        box(ox, y, ow, bh, [[R(oa, 17, TEXT, bold=True)], [R(ob, 13, TEXT)]], WHITE, line=MUTED)
+    # agent 2 looks up its prices in the same cost papers (page texts of the tier-1/2 papers, run_swap_agent.py)
+    px = jx + 0.3 + pw / 2
+    a2x = jx + 0.3 + pw + 0.4 + aw / 2
+    ymid = (yt + bh + yb) / 2
+    s.arrow(px, yt + bh + 0.05, px, ymid, color=TEAL, lw=1.5, dash=True, head=False)
+    s.arrow(px, ymid, a2x, ymid, color=TEAL, lw=1.5, dash=True, head=False)
+    s.arrow(a2x, ymid, a2x, yb - 0.05, color=TEAL, lw=1.5, dash=True)
+    s.text(a2x + 0.1, ymid - 0.36, 3.0, 0.32, [[R("Agent 2 finds its prices here", 12, TEAL, italic=True)]], inset=0)
+    s.notes += ("\n\nSaid aloud, no longer on the slide face: a program checks every line and doubtful lines go to me; "
+                f"Agent 1: {a3[0]} of {a3[1]} numbers right on 5 papers, all checked by hand; Agent 2: {FINAL[0]} of "
+                f"{FINAL[1]} cost lines right on 3 papers it had never seen.")
     source(s, f"Sorting: 511 OpenAlex records, blind check right on 46 of 50 (92.0 %). Agent 1: accuracy_v3_set3_all.csv, "
               f"95 % interval {CI_X[0]:.0f}-{CI_X[1]:.0f} %; Agent 2: swap_check_swap_v4_final_score.csv, 95 % interval "
               f"{CI_F[0]:.0f}-{CI_F[1]:.0f} % (Wilson); notes/pilot_README.md [C].")
@@ -637,164 +819,143 @@ def build():
         f"runs are very costly. Eight in ten runs fall between {float(cao['p10']):.0f} and {float(cao['p90']):.0f}. "
         f"{n_missing} small items had no price, so this is a lower bound: the real cost is at least this much. "
         "The report lists those items instead of guessing. You can try it yourself on our website."), bg=DARK)
-    frame(s, 6, 1, "Example: a new cell priced, with every number traced", dark=True)
-    # left: one line of the cost, as on the check page (redrawn in English from the row's own fields)
-    cx0, cw7 = X0, 7.25
-    s.card(cx0, 1.95, cw7, 4.15)
-    s.text(cx0 + 0.3, 2.08, cw7 - 0.6, 0.3, [[R("ONE LINE OF THE COST, AS I CHECKED IT", 10, MUTED, bold=True)]],
+    frame(s, 6, 1, "Here is a gold-contact cell the agent had never seen", dark=True)
+    # left: one line of the cost, as real screenshots (v5); v6: straight on the dark slide, no card, no panel
+    iw = 7.0
+    s.text(X0, 1.85, iw, 0.3, [[R("One line of the cost, on my check page", 13, LIGHT, italic=True)]], inset=0)
+    s.rect(X0 - 0.03, 2.2 - 0.03, iw + 0.06, iw * 656 / 2000 + 0.06, WHITE, line="C9D2DE", lw=0.75, shadow=0.7)
+    s.image(X0, 2.2, iw, iw * 656 / 2000, ASSETS / "real_check_card_cao33.png",
+            name="Screenshot of the check page, cao2022a row 33 (silver to gold)")
+    s.text(X0, 4.65, iw, 0.3, [[R(f"Where the price came from: Chang 2017, page {GOLD['source_page']}", 13, LIGHT, italic=True)]],
            inset=0)
-    s.text(cx0 + 0.3, 2.36, cw7 - 0.6, 0.45, [[R("Silver contact  →  ", 19, bold=True, font=HEAD),
-                                               R("Gold", 19, "8A6A00", bold=True, font=HEAD),
-                                               R("   the new cell uses gold", 13, MUTED, italic=True)]], inset=0)
-    vals = [("HOW MUCH", f"{GOLD['new_usage_nominal']} g per m²",
-             f"could be {GOLD['new_usage_low']} to {GOLD['new_usage_high']}"),
-            ("PRICE", f"{GOLD['new_price_nominal']} USD per g",
-             f"could be {GOLD['new_price_low']} to {GOLD['new_price_high']}"),
-            ("PRICE YEAR", GOLD["new_price_year"], "turned into 2025 money")]
-    for k, (lab, v, sub) in enumerate(vals):
-        x = cx0 + 0.3 + k * 2.25
-        s.rect(x, 2.9, 2.1, 0.95, PANEL, geom="roundRect", adj={"adj": 9000})
-        s.text(x + 0.15, 2.95, 1.9, 0.25, [[R(lab, 10, MUTED, bold=True)]], inset=0)
-        s.text(x + 0.15, 3.17, 1.9, 0.4, [[R(v, 18, bold=True)]], inset=0)
-        s.text(x + 0.15, 3.53, 1.9, 0.28, [[R(sub, 11, MUTED)]], inset=0)
-    s.text(cx0 + 0.3, 3.98, cw7 - 0.6, 0.8, [
-        [R(f"Where it came from: Chang 2017, page {GOLD['source_page']} (a row of its price table)", 12, TEAL, bold=True)],
-        [R(f"“{gold_q}”", 14, TEXT, italic=True)]], fill=TEAL_BG, geom="roundRect", adj={"adj": 9000}, inset=0.12)
-    s.text(cx0 + 0.3, 4.9, cw7 - 0.6, 0.62, [[
-        R("Checked by the code gates: ", 12.5, TEAL, bold=True),
-        R(f"the quote is really on page {GOLD['source_page']}, the numbers match it, and the unit and price year "
-          f"are right ({len(GOLD_PASS)} checks passed).", 12.5, TEXT)]], inset=0)
-    status(s, "check", cx0 + 0.47, 5.78, 0.34)
-    s.text(cx0 + 0.75, 5.61, 4.0, 0.34, [[R("Checked by me: ", 14, MUTED), R(GOLD_VERDICT, 14, TEAL, bold=True)]],
+    s.rect(X0 - 0.03, 5.0 - 0.03, iw + 0.06, iw * 374 / 4416 + 0.06, WHITE, line="C9D2DE", lw=0.75, shadow=0.7)
+    s.image(X0, 5.0, iw, iw * 374 / 4416, ASSETS / "real_chang2017_p12_gold.png",
+            name="Chang et al. 2017, page 12, gold row highlighted")
+    status(s, "check", X0 + 0.17, 5.98, 0.32)
+    s.text(X0 + 0.45, 5.81, iw - 0.5, 0.34, [[R("Checked by me: ", 15, LIGHT), R(GOLD_VERDICT, 15, SUN, bold=True)]],
            anchor="ctr", inset=0)
-    # right: the answer for the whole cell (numbers from the same saved run)
-    rx, rw = 8.15, X0 + CW - 8.15
-    s.text(rx, 1.95, rw, 0.3, [[R("THE ANSWER FOR THE WHOLE CELL", 11, AMBER, bold=True)]], inset=0)
-    s.rect(rx, 2.32, rw, 3.78, DARK2, geom="roundRect", adj={"adj": 5000})
+    rx, rw = 8.3, X0 + CW - 8.3
     st = STATS[("cao2022a", "FAMA_x0.05")]
-    s.text(rx + 0.3, 2.45, rw - 0.6, 0.3, [[R("Most likely cost to make, per square metre", 13, LIGHT)]], inset=0)
-    s.text(rx + 0.3, 2.75, rw - 0.6, 0.85, [[R(f"≈ {float(st['most_likely_USD2025_per_m2']):.0f} USD", 40, AMBER,
-                                              bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(rx + 0.3, 3.62, rw - 0.6, 0.35, [[R("in 2025 money, from 5,000 Monte Carlo runs", 13, LIGHT)]], inset=0)
-    facts = [("Average", f"≈ {float(st['mean_USD2025_per_m2']):.0f} USD per m² (a few costly runs pull it up)"),
-             ("Range", f"{float(st['p10']):.0f} to {float(st['p90']):.0f} USD per m² (8 in 10 runs)"),
-             ("Lower bound", f"{n_missing} small items had no price, so the real cost is at least this. "
-                             "They are listed, not guessed.")]
-    for k, (a, b) in enumerate(facts):
-        y = 4.05 + k * 0.6
-        s.text(rx + 0.3, y, 1.4, 0.55, [[R(a, 13, WHITE, bold=True)]], inset=0)
-        s.text(rx + 1.7, y, rw - 1.95, 0.6, [[R(b, 13, LIGHT)]], inset=0)
-    s.text(X0, 6.25, CW, 0.5, [[R("Live demo  ", 14, AMBER, bold=True),
-                               R("upload any paper, get its cost:  ", 14, LIGHT),
-                               R("paper2cost.pages.dev", 14, WHITE, bold=True),
-                               R("     no install, runs in the browser", 14, LIGHT)]],
-           fill=DARK2, geom="roundRect", adj={"adj": 15000}, anchor="ctr", inset=0.2)
+    s.text(rx, 2.35, rw, 0.4, [[R("Most likely cost to make the whole cell", 18, LIGHT)]], inset=0)
+    s.text(rx, 2.8, rw, 1.1, [[R(f"≈ {float(st['most_likely_USD2025_per_m2']):.0f} USD", 48, SUN, bold=True,
+                                 font=HEAD)]], anchor="ctr", inset=0)
+    s.text(rx, 3.9, rw, 0.4, [[R("per m², in 2025 money", 18, LIGHT)]], inset=0)
+    s.text(rx, 4.75, rw, 0.4, [[R(f"8 in 10 runs: {float(st['p10']):.0f} to {float(st['p90']):.0f}", 18, WHITE)]],
+           inset=0)
+    s.text(rx, 5.2, rw, 0.4, [[R("A lower bound: ", 18, WHITE, bold=True), R(f"{n_missing} items had no price", 18, LIGHT)]],
+           inset=0)
+    s.text(X0, 6.6, CW, 0.4, [[R("Live demo  ", 16, SUN, bold=True), R("paper2cost.pages.dev", 16, WHITE, bold=True)]],
+           inset=0)
+    s.notes += ("\n\nNot on the slide face: the average is "
+                f"{float(st['mean_USD2025_per_m2']):.0f} USD per m² (a few costly runs pull it up); gold usage could be "
+                f"{GOLD['new_usage_low']} to {GOLD['new_usage_high']} g per m², price {GOLD['new_price_low']} to "
+                f"{GOLD['new_price_high']} USD per g; {len(GOLD_PASS)} code gates passed on this line. The website is the "
+                "web version of Agent 2; the accuracy tests used the offline agent.")
     source(s, "data/cao2022a_swap_v4.csv (row L_Au, gate_* columns), cao2022a_swap_v4_cost.csv and cost_stats_swap_v4.csv (case "
-              "FAMA_x0.05; most likely = peak of a kernel density of 5,000 Monte Carlo runs; range = P10-P90); card redrawn in English from check_pages/swap_check_page_swap_v4_final.html; "
+              "FAMA_x0.05; most likely = peak of a kernel density of 5,000 Monte Carlo runs; range = P10-P90); left: real screenshots of check_pages/swap_check_page_swap_v4_final.html (row 33) and of Chang et al. 2017 (10.1002/pip.2871) p. 12, gold row highlighted, 2026-12-15; "
               "verdict: data/swap_check_swap_v4_final.csv; demo: python3 -I pilot/run_demo.py, run 2026-12-14 [C].", dark=True)
     S.append(s)
 
-    # 7 ----------------------------------------------------------- inside agent 2, in plain words
+    # 7 ----------------------------------------------------------- inside agent 2 and who decides (v11: old 7 + 8)
+    n_rows, n_flag = sum(AGENT_ROWS.values()), sum(FLAGGED.values())
     s = Slide(notes=(
-        "[5:15-5:50]\n"
+        "[5:15-6:25]\n"
         "Inside Agent 2 there are five steps. One: the AI reads the paper and lists every layer, with a quote. "
-        "Two: it swaps those layers into a published factory model, Chang 2017, using prices from the price list. "
+        "Two: it swaps those layers into a published factory model, Chang 2017, with prices it finds in the cost papers. "
         "Three: a program checks every line. Lines that fail go back to the AI once to be fixed. "
         "Four: I check only the doubtful lines. Five: a program, not the AI, adds up the cost in 2025 dollars, "
         "and gives a likely range. The AI is Claude Opus 5.5. It can read files but not change them, and every "
-        "step is logged."))
-    frame(s, 7, 1, "Inside Agent 2: five steps, and a program, not the AI, does the maths")
-    steps = [("Read", "the paper; list every\nlayer, with a quote", DARK, "doc", "AI"),
-             ("Swap", "put the new layers into\na known factory", DARK, "swap", "AI"),
-             ("Check", "11 code gates:\nautomatic checks on every line", TEAL, "shield", "PROGRAM"),
-             ("Person", "I check only the\ndoubtful lines", AMBER, "person", "ME"),
-             ("Cost", "adds it up in 2025\ndollars, with a range", TEAL, "$", "PROGRAM")]
-    step_w = 2.426
-    cy = 2.62
-    centers = [X0 + step_w / 2 + k * step_w for k in range(5)]
-    for k, (t, sub, col, kind, who) in enumerate(steps):
-        c = centers[k]
-        if k < 4:
-            s.arrow(c + 0.6, cy - (0.1 if k == 1 else 0), centers[k + 1] - 0.6, cy - (0.1 if k == 1 else 0),
-                    color=MUTED, lw=2)
-        icon(s, kind, c, cy, 1.0, bg=col, fg=DARK if col == AMBER else WHITE)
-        s.text(c + 0.22, cy - 0.62, 0.38, 0.38, [[R(str(k + 1), 13, DARK, bold=True)]], fill=WHITE, line=col, lw=1.5,
-               geom="ellipse", align="ctr", anchor="ctr", inset=0)
-        s.text(c - 1.15, cy + 0.6, 2.3, 0.28, [[R(who, 10, {"AI": MUTED, "PROGRAM": TEAL, "ME": "8A6A00"}[who],
-                                                  bold=True)]], align="ctr", inset=0)
-        s.text(c - 1.15, cy + 0.85, 2.3, 0.4, [[R(t, 18, bold=True, font=HEAD)]], align="ctr", inset=0)
-        s.text(c - 1.15, cy + 1.25, 2.3, 0.6, [[R(sub, 13, TEXT)]], align="ctr", inset=0)
-    # repair round: a back arrow under the forward arrow between Swap and Check
-    s.arrow(centers[2] - 0.6, cy + 0.14, centers[1] + 0.6, cy + 0.14, color=TEAL, lw=2)
-    s.text(centers[1] + 0.5, cy + 0.22, 1.42, 0.42, [[R("failed lines go\nback to the AI", 10, TEAL, italic=True, bold=True)]],
-           align="ctr", inset=0)
-    tech = [("AI", "The AI", "Claude Opus 5.5 as an agent with read-only tools: it reads the paper but cannot "
-                             "change any file. Every tool call is logged."),
-            ("book", "What it knows", "A price list from 70 cost papers (built by Agent 1), and a published "
-                                      "factory model, Chang 2017, to start from."),
-            ("cloud", "Data it looks up", "OpenAlex to find papers; US CPI and World Bank exchange rates turn old "
-                                          "prices into 2025 dollars."),
-            ("</>", "Monte Carlo", "The program works out the cost 5,000 times with different likely prices, "
-                                   "giving a range. 118 unit tests.")]
-    tw = (CW - 3 * 0.25) / 4
-    for k, (kind, lab, txt) in enumerate(tech):
-        x = X0 + k * (tw + 0.25)
-        s.card(x, 4.75, tw, 1.95)
-        icon(s, kind, x + 0.45, 5.17, 0.5, bg=PANEL, fg=DARK)
-        s.text(x + 0.82, 4.95, tw - 0.9, 0.45, [[R(lab, 15, bold=True)]], anchor="ctr", inset=0)
-        s.text(x + 0.22, 5.55, tw - 0.4, 1.1, [[R(txt, 12.5, TEXT)]], inset=0)
-    source(s, "pilot/tea/run_paper_tea.py, run_swap_agent.py (claude -p, read-only tools, audited tool calls), model.py "
-              "(seed 20261211, 5000 runs); price index: US BLS CPI-U; notes/tea_README.md; 118 tests in pilot/tests, "
-              "run 2026-12-14 (run_demo_output.txt) [C].")
-    S.append(s)
-
-    # 8 ----------------------------------------------------------- autonomy
-    n_rows, n_flag = sum(AGENT_ROWS.values()), sum(FLAGGED.values())
-    s = Slide(notes=(
-        "[5:50-6:25]\n"
-        "Who does what? The agent works alone. It decides which layers change. It finds each price and repairs its "
+        "step is logged.\n"
+        "So who does what? The agent works alone. It decides which layers change. It finds each price and repairs its "
         "own failed rows. Code makes the trust decision. When a price cannot be found, code marks the cost as a "
         f"lower bound. It does not guess. I set the rules. I judge only the flagged rows: in the final test, "
         f"{n_flag} of {n_rows}. The agent does the work. A person signs off."))
-    frame(s, 8, 1, "The AI does the work, a program checks it, a person has the final say")
-    colsx = [("AI", "works on its own", DARK, WHITE, "C9D3DC", "AI", "Does the work",
-              ["Reads the paper, picks the steps",
-               "Finds prices in 70 papers",
-               "Fixes lines the checks send back"]),
-             ("Program", "fixed rules, no AI", TEAL, WHITE, "DCE6FF", "shield", "Checks every line",
-              ["11 code gates on every line",
-               "No price? A lower bound, never a guess",
-               "Monte Carlo range, in 2025 dollars"]),
-             ("Person", "the student", AMBER, DARK, "5C4A00", "person", "Signs off",
-              ["Sets the rules",
-               "Checks only the flagged lines",
-               "Makes the final call"])]
-    cwid = 3.45
-    gap6 = (CW - 3 * cwid) / 2
-    for k, (head, sub, col, tcol, scol, kind, big, items) in enumerate(colsx):
-        x = X0 + k * (cwid + gap6)
-        s.rect(x, 1.95, cwid, 3.45, col, geom="roundRect", shadow=True, adj={"adj": 6000}, name=f"Role {head}")
-        icon(s, kind, x + 0.65, 2.6, 0.78, bg=WHITE, fg=col if col != AMBER else DARK)
-        s.text(x + 1.2, 2.22, cwid - 1.3, 0.45, [[R(head, 22, tcol, bold=True, font=HEAD)]], inset=0)
-        s.text(x + 1.2, 2.64, cwid - 1.3, 0.35, [[R(sub, 13, scol, italic=True)]], inset=0)
-        s.text(x + 0.3, 3.2, cwid - 0.5, 0.45, [[R(big, 19, tcol, bold=True)]], inset=0)
-        s.text(x + 0.3, 3.8, cwid - 0.5, 1.5, [[R(t, 14, scol)] for t in items], inset=0, spc=8)
-        if k < 2:
-            ax = x + cwid + 0.08
-            s.arrow(ax, 3.67, ax + gap6 - 0.16, 3.67, color=MUTED, lw=2.5)
-            s.text(ax - 0.12, 3.25, gap6 + 0.08, 0.35, [[R(["every line", "flagged"][k], 11, MUTED, bold=True)]],
-                   align="ctr", inset=0)
-    # proportion bar of the final test
-    by, bw = 6.05, CW
+    frame(s, 7, 1, "Four real lines the agent wrote for one paper, and who checked each part")
+    # v12 (student, 2026-12-16): real rows of data/cao2022a_swap_v4.csv instead of five step icons
+    sw = rows(DATA / "cao2022a_swap_v4.csv")
+    pick = [("replace_item", "Gold"), ("replace_item", "FAI"), ("add_line", "MACl"),
+            ("replace_item", "Spiro-OMeTAD (layer cost)")]
+    show = [next(r for r in sw if r["action"] == a_ and r["new_item"] == n_) for a_, n_ in pick]
+    gcols = ["gate_names", "gate_quote", "gate_numbers", "gate_range", "gate_unit", "gate_tool", "gate_source",
+             "gate_year", "gate_place", "gate_lookup", "gate_scale"]
+    src_name = {"chang2017a": "Chang 2017a", "chang2017b": "Chang 2017b", "cao2022a": "Cao 2022 (this paper)",
+                "bhati2025a": "Bhati 2025"}
+    me_why = {"MACl": "No price in any cost paper, so the cost becomes a lower bound",
+              "Spiro-OMeTAD (layer cost)": "The AI was unsure: this price may already include the dopants"}
+
+    def num(v):
+        return f"{float(v):g}"
+
+    cols7 = [("Change", 1.85), ("Amount/m²", 1.05), ("Price (year)", 1.5), ("Source", 1.45),
+             ("Quote the AI copied", 2.95), ("Gates", 1.33), ("Sent to me?", 2.0)]
+    xs7 = [X0]
+    for _, w in cols7[:-1]:
+        xs7.append(xs7[-1] + w)
+    gy = 1.5      # student, 2026-12-16: whole slide moved up
+    for lab, c0, c1, col in (("Written by the AI", 0, 4, DARK), ("The code", 5, 5, TEAL),
+                             ("Me", 6, 6, "8A6A00")):
+        x0, x1 = xs7[c0], xs7[c1] + cols7[c1][1] - 0.15
+        s.text(x0, gy, x1 - x0, 0.34, [[R(lab, 15, col, bold=True)]], inset=0)
+        s.rect(x0, gy + 0.38, x1 - x0, 0.025, col)
+    hy = gy + 0.5
+    for (t, w), x in zip(cols7, xs7):
+        s.text(x, hy, w - 0.15, 0.32, [[R(t, 12, MUTED, bold=True)]], inset=0)
+    s.rect(X0, hy + 0.36, CW, 0.012, MUTED)
+    rh = 0.92
+    for k, r in enumerate(show):
+        y = hy + 0.46 + k * rh
+        if k:
+            s.rect(X0, y - 0.08, CW, 0.008, LINE)
+        change = (f"{r['item']} → {r['new_item']}" if r["action"] == "replace_item" else f"add {r['new_item']}")
+        change = change.replace(" (layer cost)", "")
+        unit = r["new_usage_unit"]
+        if r["new_usage_nominal"]:
+            amount = "whole layer" if unit == "m2" else f"{num(r['new_usage_nominal'])} {unit}"
+        else:
+            amount = "none found"
+        price = (f"{num(r['new_price_nominal'])} {r['new_price_unit'].replace('m2', 'm²')} ({r['new_price_year']})"
+                 if r["new_price_nominal"] else "none found")
+        src = f"{src_name.get(r['source_study'], r['source_study'])}, p. {r['source_page']}"
+        fails = [g[5:] for g in gcols if str(r[g]).startswith("fail")]
+        gates_txt = "all passed" if not fails else "failed: " + ", ".join(fails)
+        sent = r["check_status"] == "needs_human_check"
+        cells = [(change, 14, TEXT, True, BODY), (amount, 13, TEXT if r["new_usage_nominal"] else BRICK, False, BODY),
+                 (price, 13, TEXT if r["new_price_nominal"] else BRICK, False, BODY), (src, 13, TEXT, False, BODY),
+                 ("\u201c" + r["source_quote"] + "\u201d", 11, MUTED, False, "Courier New"),
+                 (gates_txt, 13, BRICK if fails else TEAL, bool(fails), BODY)]
+        for (t, sz, col, bold, font), x, (_, w) in zip(cells, xs7, cols7):
+            s.text(x, y, w - 0.15, rh - 0.1, [[R(t, sz, col, bold=bold, font=font)]], inset=0, anchor="ctr")
+        me = ([R("Yes. ", 13, TEXT, bold=True), R(me_why[r["new_item"]], 12, TEXT)] if sent
+              else [R("No", 13, MUTED)])
+        s.text(xs7[6], y, cols7[6][1], rh - 0.1, [me], inset=0, anchor="ctr")
+    # what happens after the lines, and the final-test count (flat bar, no gradient)
+    n_rows, n_flag = sum(AGENT_ROWS.values()), sum(FLAGGED.values())
     n_ok = n_rows - n_flag
-    s.text(X0, 5.62, CW, 0.35, [[R(f"Final test: the AI wrote {n_rows} cost lines for 3 papers", 14, MUTED, bold=True)]],
-           inset=0)
-    s.text(X0, by, bw * n_ok / n_rows, 0.58, [[R(f"{n_ok} lines passed every gate", 14, WHITE, bold=True)]],
-           fill=TEAL, anchor="ctr", inset=0.15)
-    s.text(X0 + bw * n_ok / n_rows, by, bw * n_flag / n_rows, 0.58,
-           [[R(f"{n_flag} lines flagged for me to check", 14, DARK, bold=True)]], fill=AMBER, anchor="ctr", align="r",
-           inset=0.15)
-    source(s, "data/cao2022a_swap_v4.csv, tong2019a_swap_v4.csv, fan2024a_swap_v4.csv (column needs_human_check) [C].")
+    ty = hy + 0.46 + 4 * rh + 0.05
+    s.text(X0, ty, CW, 0.36, [[R("Then the code, not the AI, adds up every line in 2025 dollars. ", 15, TEXT, bold=True),
+                               R(f"In the final test the AI wrote {n_rows} lines for 3 papers; {n_flag} came to me.",
+                                 15, TEXT)]], inset=0)
+    by = ty + 0.48
+    s.text(X0, by, CW * n_ok / n_rows, 0.4, [[R(f"{n_ok} passed", 13, WHITE, bold=True)]], fill=TEAL,
+           anchor="ctr", inset=0.12)
+    s.text(X0 + CW * n_ok / n_rows, by, CW * n_flag / n_rows, 0.4, [[R(f"{n_flag} sent to me", 13, DARK, bold=True)]],
+           fill=AMBER_BG, line="E8C64A", lw=0.75, anchor="ctr", align="r", inset=0.12)
+    s.notes += ("\n\nThe four rows on the slide are copied by the generator from data/cao2022a_swap_v4.csv (actions "
+                "replace_item Gold and FAI, add_line MACl, replace_item Spiro-OMeTAD layer cost): change, usage, price, "
+                "price year, source page, quote, gate columns and check_status, unchanged. A row comes to me when a "
+                "gate fails or when the AI itself sets needs_human_check (run_swap_agent.py, gate_rows). Gate columns "
+                "marked n/a are not shown. Slide redrawn in v12 (2026-12-16) at the student's request: real rows "
+                "instead of five icons.")
+    s.notes += ("\n\nDetail moved from the slide face (v6, v11): Claude Opus 5.5 with read-only tools; prices from 36 "
+                "cost papers; 5,000 Monte Carlo runs; 118 unit tests. The AI reads the paper but cannot change any file, "
+                "and every tool call is logged. It may take prices from 36 cost papers, each quoted with its page, and "
+                "starts from a published factory model, Chang 2017. OpenAlex finds papers; US CPI and World Bank "
+                "exchange rates turn old prices into 2025 dollars. The program works out the cost 5,000 times with "
+                "different likely prices. Slides 7 and 8 of v10 were merged into this slide in v11.")
+    source(s, "pilot/tea/run_paper_tea.py, run_swap_agent.py (claude -p, read-only tools, audited tool calls), model.py "
+              "(seed 20261211, 5000 runs); 36 = tier 1 and 2 papers in pilot/agent/source_tiers.csv (18 + 18; tier 3 never gives a price); price index: US BLS CPI-U; notes/tea_README.md; 118 tests in pilot/tests, "
+              "run 2026-12-14 (run_demo_output.txt) [C].")
+    source(s, "data/cao2022a_swap_v4.csv, tong2019a_swap_v4.csv, fan2024a_swap_v4.csv (rows with action other than source_only; column check_status) [C].")
     S.append(s)
 
     # 9 ----------------------------------------------------------- engine validation
@@ -804,40 +965,33 @@ def build():
         "Chang 2017. It does. The median is 107.5 against 107 dollars per square metre. That is half a percent "
         "apart. The nominal cost is 0.8 percent apart. The low and high ends match too. Some formulas are not "
         "printed in the paper. They were rebuilt and labelled as assumptions."))
-    frame(s, 9, 2, "Unchanged, the engine reproduces the published cost within 1 %")
-    s.card(X0, 1.95, 7.75, 4.75)
-    chart_head(s, X0 + 0.3, 2.07, 7.2, "Published vs rebuilt factory cost, Chang 2017 sequence C",
-               "USD per m² (paper dollars); low end, median and high end of the cost range")
-    s.rect(X0 + 0.3, 2.95, 0.2, 0.2, "8D99A4")
-    s.text(X0 + 0.58, 2.88, 2.2, 0.34, [[R("Chang 2017 (paper)", 14)]], anchor="ctr", inset=0)
-    s.rect(X0 + 2.75, 2.95, 0.2, 0.2, TEAL)
-    s.text(X0 + 3.03, 2.88, 2.4, 0.34, [[R("Paper2Cost rebuild", 14)]], anchor="ctr", inset=0)
-    pairs = [("Low end (P10)", 87.0, 87), ("Median", 107.5, 107), ("High end (P90)", 140.1, 140)]
-    base, top, vmax = 6.05, 3.55, 150
-    gx0, gw = X0 + 1.05, 0.9
-    for gv in (0, 50, 100, 150):
-        yy = base - (base - top) * gv / vmax
-        if gv:
-            s.rect(X0 + 0.85, yy, 6.65, 0.008, LINE)
-        s.text(X0 + 0.1, yy - 0.16, 0.65, 0.32, [[R(str(gv), 12, MUTED)]], align="r", anchor="ctr", inset=0)
-    s.rect(X0 + 0.85, base, 6.65, 0.02, MUTED)
-    for k, (lab, mod, pap) in enumerate(pairs):
-        x = gx0 + k * 2.2
-        for j, (v, col) in enumerate([(pap, "8D99A4"), (mod, TEAL)]):
-            hh = (base - top) * v / vmax
-            bx = x + j * (gw + 0.06)
-            s.rect(bx, base - hh, gw, hh, col)
-            s.text(bx - 0.15, base - hh - 0.38, gw + 0.3, 0.36, [[R(f"{v:g}", 15, bold=True)]], align="ctr",
-                   anchor="b", inset=0)
-        s.text(x - 0.2, base + 0.1, 2 * gw + 0.46, 0.4, [[R(lab, 14, TEXT, bold=True)]], align="ctr", inset=0)
-    s.card(8.65, 1.95, 4.08, 2.3)
-    icon(s, "check", 9.2, 2.55, 0.62, bg=TEAL_BG, fg=TEAL)
-    s.text(9.65, 2.12, 2.95, 0.9, [[R("+0.5 %", 44, TEAL, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(8.95, 3.15, 3.6, 0.95, [[R("median difference\n(107.5 vs 107 USD/m², paper dollars)", 15, MUTED)]], inset=0)
-    s.card(8.65, 4.45, 4.08, 2.25)
-    s.text(8.9, 4.65, 3.65, 2.0, [B(R("Nominal cost: 90.7 vs 90 (+0.8 %)", 15, bold=True)),
-                                   B(R("Rebuilt from Tables 5-8 of the paper", 15)),
-                                   B(R("Ten other seeds: median 107.0-108.1", 15))], inset=0, spc=8)
+    frame(s, 8, 2, "First I tested the cost engine on Chang 2017. It matches within 1 %")
+    # v11: a plain table instead of three pairs of almost equal bars
+    s.card(X0, 1.95, CW, 4.75)
+    chart_head(s, X0 + 0.3, 2.07, 11.0, "Published vs rebuilt factory cost, Chang 2017 sequence C",
+               "USD per m², in the paper's own dollars; no layer changed")
+    trows = [("Nominal cost", 90.0, 90.7), ("Low end (P10)", 87.0, 87.0), ("Median", 107.0, 107.5),
+             ("High end (P90)", 140.0, 140.1)]
+    cx = [X0 + 0.5, X0 + 3.3, X0 + 6.0, X0 + 8.7]      # v12: number columns moved left (student)
+    cwd = [2.8, 2.6, 2.4, 2.2]
+    hy = 3.05
+    s.rect(X0 + 0.3, hy - 0.06, CW - 0.6, 0.52, DARK)          # v12: dark header band
+    for x, w, t in zip(cx, cwd, ["", "Chang 2017 (paper)", "Paper2Cost rebuild", "Difference"]):
+        s.text(x, hy, w, 0.4, [[R(t, 15, WHITE, bold=True)]], align="l" if x == cx[0] else "r", anchor="ctr",
+               inset=0)
+    for k, (lab, pap, mod) in enumerate(trows):
+        y = hy + 0.62 + k * 0.72
+        if k:
+            s.rect(X0 + 0.5, y - 0.06, CW - 1.0, 0.008, LINE)
+        d = 100 * (mod - pap) / pap
+        cells = [(lab, TEXT, True), (f"{pap:g}", TEXT, False), (f"{mod:.1f}", TEXT, False),
+                 (f"{d:+.1f} %", TEAL, True)]
+        for (t, col, bold), x, w in zip(cells, cx, cwd):
+            s.text(x, y, w, 0.6, [[R(t, 22, col, bold=bold)]], align="l" if x == cx[0] else "r", anchor="ctr",
+                   inset=0)
+    s.notes += ("\n\nNot on the slide face (v6): median difference +0.5 % (107.5 vs 107 USD per m², paper dollars); "
+                "nominal cost 90.7 vs 90 (+0.8 %); rebuilt from Tables 5-8 of the paper; ten other seeds give a median "
+                "of 107.0-108.1.")
     caveat(s, "Formulas the paper does not print were reconstructed and marked as assumptions.")
     source(s, "Chang et al. 2017, Prog. Photovolt., doi 10.1002/pip.2871, Table 10 [V]; run_chang_validation.py, "
               "Seq C, before CPI (notes/tea_README.md; chang2017_seqC_validation.csv) [C].")
@@ -851,14 +1005,14 @@ def build():
         f"froze the agent. I tested three random papers. {FINAL[0]} of {FINAL[1]} rows were correct: "
         f"{FINAL[2]:.0f} percent. My supervisor's pass level is 95. With so few rows, the 95 percent interval is "
         f"{CI_F[0]:.0f} to {CI_F[1]:.0f}."))
-    frame(s, 10, 2, f"On three unseen papers the frozen agent got {FINAL[0]} of {FINAL[1]} rows right")
-    s.card(X0, 1.95, 7.9, 4.75)
-    chart_head(s, X0 + 0.3, 2.07, 7.3, "Rows judged correct by me, per agent version",
+    frame(s, 9, 2, f"I froze the agent and gave it three new papers. It got {FINAL[0]} of {FINAL[1]} rows right")
+    s.card(X0, 1.95, CW, 4.75)
+    chart_head(s, X0 + 0.3, 2.07, 9.0, "Rows judged correct by me, per agent version",
                "% of rows, first pass; whiskers: 95 % interval; red line: pass level 95 %")
     pts = [("v2", "first 5 papers", V2), ("v3", "test set 1, 3 new", T1), ("v4", "test set 2, 3 new", T2),
            ("Final, frozen", "3 new papers", FINAL)]
     lo, hi = 70, 100
-    px0, px1, py_top, py_bot = X0 + 1.05, X0 + 7.6, 3.35, 5.7
+    px0, px1, py_top, py_bot = X0 + 1.05, X0 + CW - 0.4, 3.35, 5.7
 
     def yv(v):
         return py_bot - (py_bot - py_top) * (v - lo) / (hi - lo)
@@ -878,28 +1032,23 @@ def build():
         for cv in (clo, chi):
             s.rect(xs[k] - 0.09, yv(cv) - 0.008, 0.18, 0.016, DARK)
         d = 0.26 if last else 0.22
-        s.rect(xs[k] - d / 2, yv(p) - d / 2, d, d, col, geom="ellipse", line=DARK, lw=1.0)
+        s.rect(xs[k] - d / 2, yv(p) - d / 2, d, d, sphere(col), geom="ellipse", line=DARK, lw=1.0, shadow=0.3)
         s.text(xs[k] - 0.9, yv(chi) - 0.36, 1.8, 0.32, [[R(f"{p:.1f} %", 16 if last else 15, TEXT, bold=True),
                                                          R(f"  {c}/{n}", 12, MUTED)]], align="ctr", anchor="b",
                inset=0, spc=0)
         s.text(xs[k] - 0.9, py_bot + 0.1, 1.8, 0.65, [[R(ver, 14, TEXT, bold=True)], [R(sub, 12, MUTED)]],
                align="ctr", inset=0, spc=0)
-    s.card(8.8, 1.95, 3.93, 4.75)
-    s.text(9.05, 2.08, 3.5, 0.4, [[R("How it was measured", 17, bold=True, font=HEAD)]], inset=0)
-    s.text(9.05, 2.55, 3.5, 0.6, [[R(f"{CI_F[0]:.0f}-{CI_F[1]:.0f} %", 30, TEAL, bold=True, font=HEAD)]],
-           anchor="ctr", inset=0)
-    s.text(9.05, 3.13, 3.5, 0.35, [[R(f"95 % interval of the final test ({FINAL[0]} of {FINAL[1]} rows)", 13, MUTED)]],
-           inset=0)
-    s.text(9.05, 3.6, 3.5, 0.7, [[R("Before the test I predicted 90 %; the result was ", 14, MUTED),
-                                  R(f"{FINAL[2]:.1f} %", 14, TEXT, bold=True), R(".", 14, MUTED)]], inset=0)
-    s.rect(9.05, 4.45, 3.45, 0.015, LINE)
-    facts = ["Papers drawn by seed; agent frozen first",
-             "A row is one decision, not a cost error",
-             "Every row judged by me"]
-    for k, txt in enumerate(facts):
-        y = 4.6 + k * 0.62
-        status(s, "check", 9.2, y + 0.27, 0.26)
-        s.text(9.45, y, 3.2, 0.55, [[R(txt, 14, TEXT)]], anchor="ctr", inset=0)
+    # v11: one real mistake, in the empty space next to v2 (notes/tea_README.md, "Student check of v2")
+    s.text(xs[0] + 0.25, yv(85.5), xs[1] - xs[0] - 0.55, 0.95, [
+        [R("What v2 got wrong most: ", 12, TEXT, bold=True),
+         R("in 10 rows it took a lab's price when a factory price was in the library. I wrote a rule for price "
+           "sources, and two new gates check it.", 12, TEXT)]], fill=WHITE, line=LINE, lw=0.75, inset=0.08)
+    s.notes += ("\n\nNot on the slide face (v6): before the test I predicted 90 %; the result was "
+                f"{FINAL[2]:.1f} %. 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %. Papers drawn by seed and the agent frozen "
+                "first; a row is one decision, not a cost error; every row judged by me.")
+    source(s, "v2 mistake: notes/tea_README.md, 'Student check of v2 (2026-12-11)': main error the source of a price "
+              "(10 rows: lab synthesis cost, literature table or pilot-line list chosen while bhati2025a Table 2 gives a "
+              "factory value); fix in v3: source tiers and gates source and year [C].")
     caveat(s, "2 rows I marked unsure are left out of 97/99. Missed decisions (1, 3, 0) are not in the line; with "
               f"them, set 2 is 92.9 %. If laser steps were judged 'delete', the final test gives {LASER_DEL[2]:.1f} %.")
     source(s, "data/swap_check_swap_v4_final_score.csv, _laserdelete_score.csv, swap_check_swap_v3_test_score_FIRSTPASS.csv; "
@@ -913,7 +1062,7 @@ def build():
         "Here are the results for the three new papers, with their full references. For each cell design you see "
         "the most likely cost, the average and the range, all in 2025 dollars per square metre. The gold cell costs "
         "the most. In Tong's paper, the carbon contact is cheaper than silver. All are lower bounds."))
-    frame(s, 11, 2, "Three new papers: the gold cell costs most, carbon the least")
+    frame(s, 10, 2, "The gold-contact cell costs the most, and carbon the least")
     papers_t = [("[1] Cao et al. 2022", "Chem. Eng. J.", "cao2022a",
                  [("FAMA_x0.05", "gold contact (3 recipes, within 1 %)")]),
                 ("[2] Tong et al. 2019", "Nano Energy", "tong2019a",
@@ -924,7 +1073,7 @@ def build():
     score = {r["study_id"]: r for r in rows(DATA / "swap_check_swap_v4_final_score.csv")}
     # range chart, log axis: one bar per cell design (P10-P90), dot = most likely, tick = average
     import math
-    ctop = 1.75
+    ctop = 1.4    # student, 2026-12-16: whole slide moved up
     px, dx, a0, a1, nx = X0 + 0.25, X0 + 2.5, X0 + 5.3, X0 + 9.65, X0 + 10.4
     vlo, vhi = 50.0, 1000.0
 
@@ -943,7 +1092,7 @@ def build():
     lg = ctop + 0.42
     s.rect(a0, lg + 0.07, 0.32, 0.15, TEAL_BG, line=TEAL, lw=0.75)
     s.text(a0 + 0.38, lg, 1.5, 0.3, [[R("8 in 10 runs", 12, MUTED)]], anchor="ctr", inset=0)
-    s.rect(a0 + 1.6, lg + 0.06, 0.18, 0.18, TEAL, geom="ellipse")
+    s.rect(a0 + 1.6, lg + 0.06, 0.18, 0.18, sphere(TEAL), geom="ellipse", shadow=0.3)
     s.text(a0 + 1.84, lg, 1.2, 0.3, [[R("most likely", 12, MUTED)]], anchor="ctr", inset=0)
     s.rect(a0 + 3.05, lg + 0.02, 0.026, 0.26, DARK)
     s.text(a0 + 3.15, lg, 1.0, 0.3, [[R("average", 12, MUTED)]], anchor="ctr", inset=0)
@@ -970,7 +1119,8 @@ def build():
             s.text(dx, cy - rh / 2, 2.8, rh, [[R(label, 14, TEXT)]], anchor="ctr", inset=0)
             s.rect(xv(p10), cy - 0.09, xv(p90) - xv(p10), 0.18, TEAL_BG, line=TEAL, lw=0.75)
             s.rect(xv(mean) - 0.013, cy - 0.15, 0.026, 0.3, DARK)
-            s.rect(xv(ml) - 0.095, cy - 0.095, 0.19, 0.19, TEAL, geom="ellipse", line=WHITE, lw=0.75)
+            s.rect(xv(ml) - 0.095, cy - 0.095, 0.19, 0.19, sphere(TEAL), geom="ellipse", line=WHITE, lw=0.75,
+                   shadow=0.3)
             s.text(xv(p90) + 0.1, cy - rh / 2, 0.95, rh, [[R(f"{p10:.0f}–{p90:.0f}", 12, MUTED)]],
                    anchor="ctr", inset=0)
             s.text(nx, cy - rh / 2, X0 + CW - 0.2 - nx, rh, [[R(f"{ml:.0f}", 17, TEAL, bold=True),
@@ -998,55 +1148,55 @@ def build():
         f"invented quote, a wrong page, wrong units. The gates stopped {CAUGHT} of {len(PLANTED)}. There was no "
         "false alarm on the correct rows. The one they miss: a value that contradicts its own quote. Every real "
         "error I found became a new gate. Remember the scaling mistake from the start? The scale gate now stops it."))
-    frame(s, 12, 2, f"We tried to break it: the gates stopped {CAUGHT} of {len(PLANTED)} planted errors")
+    frame(s, 11, 2, f"I planted {len(PLANTED)} errors on purpose. The gates stopped {CAUGHT} of them")
     short = {"wrong_doi": "wrong DOI", "invented_quote": "invented quote", "wrong_page": "wrong page",
              "value_not_in_quote": "value not in quote", "per_m2_read_as_per_W": "per m2 read as per W",
              "per_energy_unit": "per-kWh unit", "price_as_cost": "selling price as cost",
              "category_not_allowed": "value not allowed", "category_contradicts_quote": "value contradicts quote",
              "control_back_contact": "correct row: back contact", "control_tco": "correct row: TCO",
              "control_module_cost": "correct row: module cost"}
-    s.card(X0, 1.95, 7.05, 4.75)
-    s.text(X0 + 0.3, 2.05, 3.3, 0.35, [[R("12 test rows (song2017a)", 15, TEXT, bold=True, font=HEAD)]], inset=0)
-    order = PLANTED + CONTROLS
-    gate_x = X0 + 3.6
-    ry0, rh = 2.6, 0.33
-    s.rect(gate_x, ry0 - 0.08, 0.32, len(order) * rh + 0.1, DARK, geom="roundRect", adj={"adj": 30000})
-    icon(s, "shield", gate_x + 0.16, ry0 - 0.32, 0.42, bg=DARK, fg=WHITE)
-    for k, r in enumerate(order):
-        y = ry0 + k * rh
-        planted = r in PLANTED
-        stopped = r["sent_to_person"] == "yes"
-        s.rect(X0 + 0.3, y + 0.1, 0.14, 0.14, BRICK if planted else TEAL, geom="ellipse")
-        s.text(X0 + 0.52, y, 2.75, rh, [[R(short.get(r["case"], r["case"]), 13, TEXT)]], anchor="ctr", inset=0)
-        if stopped:
-            s.arrow(X0 + 2.85, y + 0.165, gate_x - 0.05, y + 0.165, color=BRICK, lw=1.25)
-        else:
-            s.arrow(X0 + 2.85, y + 0.165, gate_x + 0.75, y + 0.165, color=TEAL if not planted else BRICK, lw=1.25)
-            status(s, "cross" if planted else "check", gate_x + 0.92, y + 0.165, 0.26)
-    s.text(gate_x + 1.25, 2.4, 2.1, 1.9, [[R(f"{CAUGHT}/{len(PLANTED)}", 36, BRICK, bold=True, font=HEAD)],
-                                          [R("planted errors stopped and sent to a person", 14, TEXT)]],
-           fill=BRICK_BG, geom="roundRect", adj={"adj": 8000}, inset=0.15, spc=2)
-    s.text(gate_x + 1.25, 4.45, 2.1, 2.1, [[R(f"{FALSE_ALARM}/{len(CONTROLS)}", 36, TEAL, bold=True, font=HEAD)],
-                                           [R("false alarms on correct rows", 14, TEXT)],
-                                           [R("missed: a value that contradicts its own quote", 12, MUTED, italic=True)]],
-           fill=TEAL_BG, geom="roundRect", adj={"adj": 8000}, inset=0.15, spc=2)
-    rx = 7.95
-    s.text(rx, 1.95, 4.78, 0.4, [[R("Real errors found in my checks  →  gate added", 15, TEXT, bold=True, font=HEAD)]],
+    # v11: a plain table from injected_errors.csv instead of the arrow drawing
+    tw = 7.1
+    s.card(X0, 1.95, tw, 4.75)
+    s.text(X0 + 0.3, 2.05, tw - 0.6, 0.35, [[R("12 test rows from song2017a", 15, TEXT, bold=True, font=HEAD)]],
            inset=0)
-    fixes = [("Lab per-cell amount × 10,000: cost 58.5 → 700 USD/m²", "scale"),
-             ("Price left empty although the library had it", "lookup"),
-             ("A precursor salt put in the wrong factory step", "place"),
-             ("A caesium source missing from the cost", "complete")]
-    for k, (err, gate) in enumerate(fixes):
-        y = 2.45 + k * 0.86
-        s.card(rx, y, 3.35, 0.74)
-        s.text(rx + 0.15, y, 3.1, 0.74, [[R(err, 14)]], anchor="ctr", inset=0)
-        s.arrow(rx + 3.4, y + 0.37, rx + 3.62, y + 0.37, color=TEAL, lw=1.5)
-        s.text(rx + 3.67, y + 0.12, 1.11, 0.5, [[R(gate, 14, WHITE, bold=True)]], fill=TEAL, geom="roundRect",
-               adj={"adj": 50000}, align="ctr", anchor="ctr", inset=0)
-    s.text(rx, 5.92, 4.78, 0.85, [[R("118 unit tests pass. ", 14, TEXT, bold=True),
-                                  R("On 11 saved outputs the new gates caught 9 of 9 known errors and flagged 0 of 216 "
-                                    "correct rows.", 14, MUTED)]], inset=0)
+    c1, c2, c3 = X0 + 0.3, X0 + 3.55, X0 + 5.55
+    hy = 2.5
+    s.rect(c1 - 0.12, hy - 0.04, tw - 0.36, 0.38, DARK)          # v12: dark header band
+    for x, w, t in ((c1, 3.2, "Row"), (c2, 1.9, "Gate that failed"), (c3, 1.3, "Sent to me?")):
+        s.text(x, hy, w, 0.3, [[R(t, 12, WHITE, bold=True)]], inset=0, anchor="ctr")
+    rh = 0.315
+    for k, r in enumerate(PLANTED + CONTROLS):
+        y = hy + 0.38 + k * rh
+        if k == len(PLANTED):
+            s.rect(c1, y - 0.02, tw - 0.6, 0.008, LINE)
+        planted = r in PLANTED
+        sent = r["sent_to_person"] == "yes"
+        ok = sent == planted
+        gate = r["gates_failed"] if r["gates_failed"] != "none" else "none"
+        s.text(c1, y, 3.2, rh, [[R(short.get(r["case"], r["case"]), 13, TEXT if planted else MUTED)]],
+               anchor="ctr", inset=0)
+        s.text(c2, y, 1.9, rh, [[R(gate, 13, TEXT)]], anchor="ctr", inset=0)
+        s.text(c3, y, 1.3, rh, [[R("yes" if sent else "no", 13, TEXT if ok else BRICK, bold=not ok)]],
+               anchor="ctr", inset=0)
+    rx, rw = X0 + tw + 0.45, CW - tw - 0.45
+    s.text(rx, 1.95, rw, 1.55, [                                   # v12: dark result panel
+        [R(f"{CAUGHT} of {len(PLANTED)}", 24, SUN, bold=True, font=HEAD), R("  planted errors stopped", 16, WHITE)],
+        [R(f"{FALSE_ALARM} of {len(CONTROLS)}", 24, SUN, bold=True, font=HEAD), R("  false alarms on correct rows", 16, WHITE)],
+        [R("Missed: a value that contradicts its own quote.", 14, LIGHT, italic=True)]], fill=DARK, inset=0.2, spc=6)
+    s.text(rx, 3.75, rw, 2.9, [
+        [R("Real mistakes I found, and the gate each one added", 15, TEXT, bold=True)],
+        [R("A lab amount for one tiny cell used for a whole panel (58.5 became 700 USD/m²) → ", 13, TEXT),
+         R("scale", 13, TEAL, bold=True)],
+        [R("A price left empty although the library had it → ", 13, TEXT), R("lookup", 13, TEAL, bold=True)],
+        [R("A precursor salt in the wrong factory step → ", 13, TEXT), R("place", 13, TEAL, bold=True)],
+        [R("A caesium source missing from the cost → ", 13, TEXT), R("complete", 13, TEAL, bold=True)]],
+        inset=0, spc=7)
+    s.notes += ("\n\nNot on the slide face (v6), real errors I found and the gate each one added: a lab per-cell amount "
+                "x 10,000 (cost 58.5 to 700 USD/m²) -> scale; a price left empty although the library had it -> lookup; "
+                "a precursor salt in the wrong factory step -> place; a caesium source missing from the cost -> complete. "
+                "118 unit tests pass. On 11 saved outputs the new gates caught 9 of 9 known errors and flagged 0 of 216 "
+                "correct rows.")
     caveat(s, "The 9 of 9 and 0 of 216 on the saved outputs are a development result.")
     source(s, "injected_errors.csv (extraction gates, song2017a); 118 tests in pilot/tests (2026-12-14); gates place, lookup, scale, "
               "complete: notes/tea_README.md 2026-12-12 [C].")
@@ -1059,42 +1209,43 @@ def build():
     s = Slide(notes=(
         "[8:25-9:15]\n"
         "What is the impact? A lab gets a checked cost for its own cell from one command. Cost researchers get a "
-        f"path to put the {tea} cost papers on one basis. That is my next year of research. It runs on a laptop "
+        "path to put the published cost studies on one basis. That is my next year of research. It runs on a laptop "
         "today. Every new paper grows the price library. The same gates can check carbon next. Now the limits. "
         "The costs are lower bounds. The tests are small. One paper takes ten to twelve minutes. And a paper's own "
         f"cost and ours can differ up to {max(SP12):.1f} times. So we report a range."))
-    frame(s, 13, 3, "It can grow to the whole literature; today's costs are lower bounds")
-    s.text(X0, 1.75, 7.3, 0.35, [[R("Impact", 16, MUTED, bold=True)]], inset=0)
-    tiles = [("flask", AMBER, "Labs", "a sourced cost for their own cell stack, from one command"),
-             ("chart", TEAL, "Cost researchers", f"a path to put {tea} cost papers on one basis"),
-             ("</>", DARK, "Feasible today", "a laptop, Python and NumPy, one command per paper"),
-             ("book", TEAL, "Scales", "every paper grows the price library; same gates for carbon (LCA)")]
-    tw12, th12 = 3.6, 1.65
-    for k, (kind, col, head, body) in enumerate(tiles):
-        x, y = X0 + (k % 2) * (tw12 + 0.18), 2.15 + (k // 2) * (th12 + 0.15)
-        s.card(x, y, tw12, th12)
-        icon(s, kind, x + 0.55, y + 0.52, 0.62, bg=col, fg=DARK if col == AMBER else WHITE)
-        s.text(x + 1.0, y + 0.27, tw12 - 1.1, 0.5, [[R(head, 18, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-        s.text(x + 0.3, y + 0.92, tw12 - 0.5, 0.7, [[R(body, 15, TEXT)]], inset=0)
-    lx12 = X0 + 2 * tw12 + 0.18 + 0.3
-    lw12 = X0 + CW - lx12
-    s.card(lx12, 2.15, lw12, 2 * th12 + 0.15)
-    icon(s, "!", lx12 + 0.5, 2.62, 0.56, bg=BRICK, fg=WHITE)
-    s.text(lx12 + 0.95, 2.35, lw12 - 1.1, 0.55, [[R("Limits", 20, bold=True, font=HEAD)]], anchor="ctr", inset=0)
-    s.text(lx12 + 0.3, 3.0, lw12 - 0.45, 2.45, [
-        B(R("Lower bounds: ", 14, bold=True), R("some prices missing (e.g. KCl, MACl, CsBr)", 14)),
-        B(R("Small tests: ", 14, bold=True), R(f"3 papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %", 14)),
-        B(R("Time: ", 14, bold=True), R("about 10-12 min per paper", 14)),
-        B(R("After the freeze: ", 14, bold=True), R(f"{float(CK12['accuracy_pct']):.1f} % of rows right (4 papers); paper vs agent cost {min(SP12):.1f}-{max(SP12):.1f}x apart (slide 17)", 14))], inset=0, spc=4)
+    frame(s, 12, 3, "Who could use it, and what it cannot do yet")
+    gears(s, [(11.95, 6.25, 3.7, "holes", 52, 0), (9.45, 7.05, 1.7, "plain", 18, 10)])
+    # v11: two plain columns, no icons
+    cols13 = [("Who gains", TEXT, [("Labs:", "a checked cost for their own cell"),
+                                   ("Cost researchers:", "published studies on one basis"),
+                                   ("Anyone:", "a laptop and one command per paper")]),
+              ("Limits", BRICK, [("Lower bounds:", "some prices are missing, so the real cost is at least this"),
+                                 ("Small tests:", "3 papers"),
+                                 ("Slow:", "about 10-12 minutes per paper")])]
+    for c, (head, hcol, items) in enumerate(cols13):
+        x = X0 + c * 6.25
+        s.text(x, 1.9, 5.8, 0.45, [[R(head, 20, hcol, bold=True, font=HEAD)]], inset=0)
+        s.text(x, 2.5, 5.7, 2.6, [[R(lead + " ", 18, TEXT, bold=True), R(txt, 18, TEXT)] for lead, txt in items],
+               inset=0, spc=14)
+    s.notes += ("\n\nNot on the slide face (v6): every paper grows the price library, and the same gates can check carbon "
+                f"(LCA); next steps also include a Monte Carlo per cost component. After the freeze: {float(CK12['accuracy_pct']):.1f} % of rows right on 4 papers; a paper's own "
+                f"cost and the agent's are {min(SP12):.1f}-{max(SP12):.1f} times apart (slide 16). Missing prices include "
+                f"KCl, MACl and CsBr; 95 % interval of the final test {CI_F[0]:.0f}-{CI_F[1]:.0f} %.")
     caveat(s, f"Catalogue prices (flagged) are biased high; one judging rule gives {LASER_DEL[2]:.1f} %.")
-    road = [("NOW", f"frozen agent: {FINAL[2]:.1f} % on 3 unseen papers", DARK, WHITE),
-            ("NEXT", "a layer-map gate; more papers; Monte Carlo per cost component", TEAL, WHITE),
-            ("THEN", f"same gates for carbon (LCA); the {tea} cost papers on one basis", AMBER, DARK)]
-    rw = CW / 3 + 0.12
-    for k, (lab, txt, col, tcol) in enumerate(road):
-        x = X0 + k * (rw - 0.18)
-        s.text(x, 5.78, rw, 1.0, [[R(lab, 12, tcol, bold=True)], [R(txt, 14, tcol)]], fill=col,
-               geom="homePlate" if k == 0 else "chevron", adj={"adj": 28000}, anchor="ctr", inset=0.1, spc=0)
+    # v11: a plain timeline instead of chevron arrows
+    road = [("Now, December 2026", f"frozen agent: {FINAL[2]:.1f} % of rows right on 3 unseen papers"),
+            ("Next", "more papers; a layer-map gate"),
+            ("Later", "the same gates for carbon (LCA)")]
+    ly = 5.35
+    s.rect(0, ly - 0.85, W, 1.9, DARK, name="Timeline band")     # v12: dark band, drawn over the background gears
+    s.rect(X0, ly, CW, 0.02, LIGHT)
+    seg = CW / 3
+    for k, (lab, txt) in enumerate(road):
+        x = X0 + k * seg
+        s.rect(x - 0.0, ly - 0.09, 0.2, 0.2, SUN if k == 0 else DARK, geom="ellipse", line=SUN if k == 0 else WHITE,
+               lw=1.5)
+        s.text(x, ly - 0.55, seg - 0.2, 0.38, [[R(lab, 15, SUN if k == 0 else WHITE, bold=True)]], inset=0, anchor="b")
+        s.text(x, ly + 0.25, seg - 0.25, 0.7, [[R(txt, 15, WHITE)]], inset=0)
     source(s, f"search_rerun/ ({tea} papers); data/*_swap_v4_cost.csv (not_costed); score files in data/; own-cost "
               "check: data/own_cost_check_v4_all.csv [C].")
     S.append(s)
@@ -1106,61 +1257,78 @@ def build():
         "page. Code gates keep it honest, with a person on the flagged rows. 98 percent of rows were correct on "
         "unseen papers. When a price is missing, it says so. It does not guess. The cost is marked as a lower "
         "bound. Thank you. I am happy to take your questions."))
-    frame(s, 14, "Takeaway", "", dark=True)
-    pts = [("1", "Paper in, factory cost out", "every number with its page and a verbatim quote"),
-           ("2", f"{FINAL[2]:.1f} % of rows correct", f"{FINAL[0]}/{FINAL[1]} rows on 3 unseen papers; 95 % interval {CI_F[0]:.0f}-{CI_F[1]:.0f} %"),
-           ("3", "It does not guess", "a missing price makes the cost a lower bound, and the report lists it")]
-    for k, (n, head, sub) in enumerate(pts):
-        y = 1.75 + k * 1.55
-        s.text(X0, y, 0.9, 0.9, [[R(n, 30, DARK, bold=True, font=HEAD)]], fill=AMBER, geom="ellipse", align="ctr",
-               anchor="ctr", inset=0)
-        s.text(X0 + 1.2, y - 0.08, 7.0, 0.6, [[R(head, 28, WHITE, bold=True, font=HEAD)]], inset=0)
-        s.text(X0 + 1.2, y + 0.52, 6.6, 0.45, [[R(sub, 16, LIGHT)]], inset=0)
-    # right: where to try it (replaces the layer drawing, which repeated the cover)
-    tx, tw = 8.55, X0 + CW - 8.55
-    s.text(tx, 1.6, tw, 4.15, [], fill=DARK2, geom="roundRect", adj={"adj": 6000})
-    s.text(tx + 0.3, 2.00, tw - 0.6, 0.4, [[R("TRY IT", 13, AMBER, bold=True)]], inset=0)
-    s.text(tx + 0.3, 2.40, tw - 0.6, 0.55, [[R("paper2cost.pages.dev", 21, WHITE, bold=True, font=HEAD)]], inset=0)
-    s.text(tx + 0.3, 3.00, tw - 0.6, 0.65, [[R("Upload a paper, get its cost. No install; runs in the browser.", 15,
-                                             LIGHT)]], inset=0)
-    s.rect(tx + 0.3, 3.85, tw - 0.6, 0.012, "3A4B6A")
-    s.text(tx + 0.3, 4.05, tw - 0.6, 0.4, [[R("CODE", 13, AMBER, bold=True)]], inset=0)
-    s.text(tx + 0.3, 4.42, tw - 0.6, 0.9, [[R("github.com/aqomalab/\ny2a_perov_tea_lca", 16, WHITE, bold=True)]],
-           inset=0, spc=0)
+    frame(s, 13, "", "", dark=True)
+    gears(s, [(0.45, 0.85, 4.1, "ring", 46, 0), (3.1, 1.7, 1.7, "holes", 18, 0)], dark=True)
+    # v11: one sentence and two plain lines instead of three numbered circles; all three points kept
+    s.text(X0, 1.5, 6.5, 2.4, [[R("Give it a solar-cell paper, and it returns a factory cost with a page and a "
+                                  "quote for every number.", 30, WHITE, bold=True, font=HEAD)]], inset=0, anchor="b")
+    s.text(X0, 4.2, 6.4, 2.6, [
+        [R(f"{FINAL[0]} of {FINAL[1]} rows were right on three papers it had never seen ({FINAL[2]:.1f}\u00a0%, "
+           f"95\u00a0% interval {CI_F[0]:.0f}-{CI_F[1]:.0f}\u00a0%).", 18, LIGHT)],
+        [R("When a price is missing, it does not guess. ", 18, SUN, bold=True),
+         R("The cost becomes a lower bound, and the report lists what is missing.", 18, LIGHT)]],
+        inset=0, spc=14)
+    # right: where to try it, with a QR code
+    tx, tw = 7.45, X0 + CW - 7.45      # v11b: wider panel, larger screenshot (student, 2026-12-16)
+    s.text(tx, 1.4, tw, 5.4, [], fill=DARK2, geom="roundRect", adj={"adj": 5000})
+    s.text(tx + 0.3, 1.55, tw - 0.6, 0.35, [[R("Try it", 15, SUN, bold=True)]], inset=0)
+    s.text(tx + 0.3, 1.87, tw - 0.6, 0.5, [[R("paper2cost.pages.dev", 21, WHITE, bold=True, font=HEAD)]], inset=0)
+    s.rect(tx + 0.27, 2.39, tw - 0.54, (tw - 0.6) * 800 / 1800 + 0.06, WHITE, line="C9D2DE", lw=0.75, shadow=0.7)
+    s.image(tx + 0.3, 2.42, tw - 0.6, (tw - 0.6) * 800 / 1800, ASSETS / "real_web_home.png",
+            name="Screenshot of paper2cost.pages.dev")
+    q = 1.45
+    s.rect(tx + 0.3, 4.95, q, q, WHITE)
+    s.image(tx + 0.36, 5.01, q - 0.12, q - 0.12, ASSETS / "qr_paper2cost.png",
+            name="QR code for https://paper2cost.pages.dev")
+    s.text(tx + 0.3 + q + 0.2, 4.95, tw - q - 0.8, 0.6, [[R("Scan to open the demo", 13, LIGHT, italic=True)]],
+           inset=0)
+    s.text(tx + 0.3 + q + 0.2, 5.45, tw - q - 0.8, 0.3, [[R("Code", 13, SUN, bold=True)]], inset=0)
+    s.text(tx + 0.3 + q + 0.2, 5.75, tw - q - 0.8, 0.8, [[R("github.com/aqomalab/\ny2a_perov_tea_lca", 13, WHITE,
+                                                         bold=True)]], inset=0, spc=0)
+    s.notes += ("\n\nQR code: assets/qr_paper2cost.png, made 2026-12-16 with macOS CoreImage (CIQRCodeGenerator, level M) "
+                "for https://paper2cost.pages.dev; scan it once with a phone before the talk.")
     s.notes += ("\n\nAI use (not on the slide face, at the student's request 2026-12-15; say it if asked): Claude Code "
                 "(Claude Opus 5.5) is the agent's model (claude -p) and wrote the agent code, which I reviewed. Claude also "
                 "drafted these slides and the script at my request, with my supervisor's approval; I reviewed every sentence. "
-                "Papers were downloaded with Claude in Chrome; I logged in to the library myself. Every result row was "
-                "judged by me.")
+                "The web version calls the same model through the Anthropic API. Papers were downloaded with Claude in "
+                "Chrome; I logged in to the library myself. Every result row was judged by me.")
     S.append(s)
 
     # 14 ---------------------------------------------------------- backup: gates
     s = Slide(notes="Backup for questions about the gates.")
-    frame(s, 15, "Backup · the 12 gates", "Code checks every row in 11 ways and every case in one more")
+    frame(s, 14, "Backup: the 12 gates", "Twelve checks the code runs before I see a single line")
     gates = [("names", "step and item exist in the factory"), ("quote", "verbatim quote on the stated page"),
              ("numbers", "every number appears in the quote"), ("range", "low ≤ nominal ≤ high"),
              ("unit", "price and usage units match"), ("tool", "new step has a sourced tool"),
              ("source", "source tier allowed (no lab synthesis)"), ("year", "price year stated or rule-based"),
              ("place", "precursor salt in the right step"), ("lookup", "no empty price the library has"),
              ("scale", "usage not above the factory line"), ("complete", "every perovskite ion has a cost line")]
-    gw4 = (CW - 3 * 0.25) / 4
-    for k, (g, what) in enumerate(gates):
-        col, row = k % 4, k // 4
-        x, y = X0 + col * (gw4 + 0.25), 1.95 + row * 1.6
-        case_gate = g == "complete"
-        s.card(x, y, gw4, 1.4)
-        icon(s, "shield", x + 0.45, y + 0.45, 0.5, bg=AMBER if case_gate else TEAL, fg=DARK if case_gate else WHITE)
-        s.text(x + 0.85, y + 0.2, gw4 - 0.95, 0.5, [[R(g, 18, bold=True)]], anchor="ctr", inset=0)
-        s.text(x + 0.25, y + 0.78, gw4 - 0.35, 0.6, [[R(what, 14, TEXT)]], inset=0)
-    s.text(X0, 6.62, CW, 0.34, [[R("■ ", 14, TEAL), R("row gates   ", 13, MUTED), R("■ ", 14, AMBER),
-                               R("case gate", 13, MUTED)]], inset=0)
+    # v11: a two-column table instead of 12 identical shield icons
+    half = (CW - 0.5) / 2
+    for c in range(2):
+        x = X0 + c * (half + 0.5)
+        s.rect(x, 1.9, half, 0.42, DARK)                              # v12: dark header band
+        s.text(x + 0.12, 1.9, 1.6, 0.42, [[R("Gate", 13, WHITE, bold=True)]], inset=0, anchor="ctr")
+        s.text(x + 1.7, 1.9, half - 1.7, 0.42, [[R("What the code checks", 13, WHITE, bold=True)]], inset=0,
+               anchor="ctr")
+        for k, (g, what) in enumerate(gates[c * 6:(c + 1) * 6]):
+            y = 2.45 + k * 0.68
+            if k:
+                s.rect(x, y - 0.06, half, 0.008, LINE)
+            case_gate = g == "complete"
+            s.text(x, y, 1.7, 0.56, [[R(g, 18, "8A6A00" if case_gate else TEAL, bold=True)]], anchor="ctr", inset=0)
+            s.text(x + 1.7, y, half - 1.7, 0.56, [[R(what + (" (on the whole cell)" if case_gate else ""), 16, TEXT)]],
+                   anchor="ctr", inset=0)
+    s.text(X0, 6.65, CW, 0.34, [[R("11 gates run on every line; ", 14, MUTED),
+                                R("complete", 14, "8A6A00", bold=True), R(" runs once on the whole cell.", 14, MUTED)]],
+           inset=0)
     source(s, "gate_* columns in data/*_swap_v4.csv; pilot/tea/run_swap_agent.py; notes/tea_README.md. Labels describe "
               "the code; check them against it [C].")
     S.append(s)
 
     # 15 ---------------------------------------------------------- backup: Sobol
     s = Slide(notes="Backup: what drives the uncertainty of a cost (Sobol total-order indices).")
-    frame(s, 16, "Backup · what drives the cost range", "For a PCBM cell, one price explains about half of the cost range")
+    frame(s, 15, "Backup: what drives the cost range", "For a PCBM cell, one price explains about half of the cost range")
     SOB = {r["input"]: r for r in rows(HERE.parents[1] / "tea" / "results" / "sensitivity" /
                                          "sobol_chen2019a_etl_pcbm.csv")}
     sob = [("PCBM price", "Coat HTM | PCBM | price"),
@@ -1172,9 +1340,9 @@ def build():
     s.card(X0, 1.95, 8.6, 4.75)
     chart_head(s, X0 + 0.3, 2.07, 8.0, "Share of the cost variance explained by each input",
                "Sobol indices, chen2019a with PCBM, N = 2048; whiskers: 95 % confidence")
-    s.rect(X0 + 0.3, 3.0, 0.22, 0.16, TEAL)
+    bar3d(s, X0 + 0.3, 3.0, 0.22, 0.16, TEAL, vertical=False)
     s.text(X0 + 0.58, 2.93, 2.6, 0.3, [[R("ST total (with interactions)", 12.5, MUTED)]], anchor="ctr", inset=0)
-    s.rect(X0 + 3.4, 3.0, 0.22, 0.16, "9DB6F5")
+    bar3d(s, X0 + 3.4, 3.0, 0.22, 0.16, "9DB6F5", vertical=False)
     s.text(X0 + 3.68, 2.93, 2.4, 0.3, [[R("S1 first order (alone)", 12.5, MUTED)]], anchor="ctr", inset=0)
     lx, pl, pr, vmax = X0 + 0.3, X0 + 3.55, X0 + 7.75, 0.6
     def xs_(v):
@@ -1193,7 +1361,7 @@ def build():
         s.text(lx, y - 0.02, pl - lx - 0.15, 0.42, [[R(lab, 14, TEXT, bold=top_in)]], align="r", anchor="ctr", inset=0)
         for j, (v, c, col) in enumerate([(st, stc, TEAL), (s1, s1c, "9DB6F5")]):
             by, bh = y + 0.02 + j * 0.19, 0.17
-            s.rect(pl, by, max(0.02, xs_(v) - pl), bh, col)
+            bar3d(s, pl, by, max(0.02, xs_(v) - pl), bh, col, vertical=False)
             if c:
                 s.rect(xs_(v - c), by + bh / 2 - 0.006, xs_(v + c) - xs_(v - c), 0.012, DARK)
                 for cv in (v - c, v + c):
@@ -1201,8 +1369,7 @@ def build():
         s.text(xs_(st + stc) + 0.1, y + 0.02, 0.8, 0.19, [[R(f"{st:.2f}", 12.5, TEXT, bold=True)]], anchor="ctr",
                inset=0)
     s.card(9.5, 1.95, 3.23, 4.75)
-    icon(s, "gear", 9.95, 2.5, 0.6, bg=TEAL_BG, fg=TEAL)
-    s.text(9.75, 3.05, 2.8, 3.55, [[R("What to do with it", 16, bold=True, font=HEAD)],
+    s.text(9.75, 2.2, 2.8, 4.4, [[R("What to do with it", 16, bold=True, font=HEAD)],
                                   [R("A better PCBM price would narrow the cost range the most.", 15)],
                                   [R("S1 is close to ST for the top inputs: they act mostly alone.", 15)],
                                   [R("Checked first on the Ishigami test function (SALib 1.6.0).", 13, MUTED)]],
@@ -1238,8 +1405,8 @@ def build():
         f"which sources count. I checked every row of the first four runs: {float(CK['accuracy_pct']):.1f} percent correct. "
         "The four newer runs are not yet checked, and rolston2021a likely repeats an error I found before: new evaporators "
         "for C60 and BCP."))
-    frame(s, 17, "Backup · own cost vs other sources",
-          f"Cost range per paper: own cost and agent differ {min(spread):.1f}-{max(spread):.1f}x")
+    frame(s, 16, "Backup: own cost vs other sources",
+          f"A paper's own cost and the agent's estimate differ by {min(spread):.1f} to {max(spread):.1f} times")
     top, rh = 1.8, 0.37
     s.card(X0, top, CW, 0.34 + rh * len(MOD) + 0.3 + rh * len(SIDE) + 0.06)
     cols = ((X0 + 0.3, 3.4, "Paper (module cost unless noted)"), (X0 + 3.75, 1.15, "Own, 2025 USD"),
@@ -1282,7 +1449,8 @@ def build():
         if len(own) == 2:
             s.rect(xv(own[0]), ay - 0.135, xv(own[1]) - xv(own[0]), 0.04, AMBER)
         for v in own:
-            s.rect(xv(v) - 0.075, ay - 0.19, 0.15, 0.15, AMBER, geom="diamond", line=DARK, lw=0.5)
+            s.rect(xv(v) - 0.075, ay - 0.19, 0.15, 0.15, sphere(AMBER), geom="diamond", line=DARK, lw=0.5,
+                   shadow=0.3)
         side = r.get("group") != "module"
         s.text(X0 + 9.4, y + 0.05, 2.65, 0.27, [[R(f"{fmt(lo)}-{fmt(hi_r)}", 12.5, MUTED if side else TEXT, bold=True),
                                                  R(f"  {spr(r):.1f}x apart", 11, MUTED)]], anchor="ctr", inset=0)
@@ -1299,11 +1467,10 @@ def build():
     for r in SIDE:
         row(r, y)
         y += rh
-    s.text(X0, y + 0.08, CW, 7.02 - y - 0.08, [
-        B(R("The paper's own cost is one source and the agent's estimate another; together they make the range.", 12.5)),
-        B(R(f"The agent's estimate is higher for {n_hi} of {len(papers)} papers.", 12.5)),
-        B(R(f"Checked by me: first 4 runs, {float(CK['accuracy_pct']):.1f} % of rows right.", 12.5))],
-           fill=BRICK_BG, geom="roundRect", adj={"adj": 5000}, inset=0.1, spc=0)
+    s.text(X0, y + 0.1, CW, 7.1 - y - 0.1, [   # v11: plain sentences, no coloured box, no bullets
+        [R("The paper's own cost is one source and the agent's estimate is another. Together they make the range. "
+           f"The agent's estimate is higher for {n_hi} of {len(papers)} papers. I checked the first 4 runs: "
+           f"{float(CK['accuracy_pct']):.1f} % of rows were right.", 13, TEXT)]], inset=0, spc=0)
     caveat(s, "Reading of the supervisor's point 2. The agent is probably higher because it always starts from the "
               "Chang 2017 factory, while each paper models its own. Partly circular: Liu 2025 10/13, Chen 2021 4/11 "
               "rows. Song, Rolston x2 and Dauskardt not yet checked by me (Rolston 2021: likely wrong evaporators). "
@@ -1318,6 +1485,8 @@ def build():
     source(s, "data/own_cost_check_v4_all.csv (own_cost_table_all.py; frozen prompt_swap_v4, runs 2026-12-14); rule, "
               "prediction and fixed values: pilot/eval/own_cost_check_2026-12-14.md; CPI tea/cpi.py [C].")
     S.append(s)
+    for s in S:
+        balance(s)
     return S
 
 # ---------------------------------------------------------------- package
